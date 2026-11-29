@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Inspect one organisational source case across conceptual, organisational and OWL/gUFO viewpoints, with explicit source identities, mapping decisions and limitations.">
   <title>Viewpoint explorer · OntoGraph Research</title>
@@ -15,8 +17,9 @@
 <body>
   <a class="skip" href="#explorer">Skip to explorer</a>
   <header class="masthead">
-    <a class="brand" href="../"><img class="brand-mark" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"> OntoGraph <span>Research</span></a>
+    <a class="brand" href="../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32"> OntoGraph <span>Research</span></a>
     <nav aria-label="Research navigation"><a href="../">Research overview</a><a href="../../docs/model-catalog">Model catalog</a><a href="#limitations">Scope &amp; limitations</a><a href="data/manifest.json">Data manifest</a></nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
   </header>
   <main>
     <section class="hero" aria-labelledby="page-title">
@@ -75,5 +78,6 @@
     </section>
   </main>
   <footer><a href="../">← Research overview</a><p>Traceable source. Purpose-specific views. Explicit open questions.</p><p class="small">Checked by automated agent review only; no human ontologist has reviewed this case yet. <a href="data/case/LICENSE.md">Source license status</a> · <a href="README.md">Method and verification</a></p></footer>
+<script src="../theme.js"></script>
 </body>
 </html>
