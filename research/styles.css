@@ -92,6 +92,7 @@ nav {
   flex-wrap:wrap
 }
 nav a {
+  white-space:nowrap;
   font-size:13px;
   text-decoration:none;
   font-weight:600
@@ -832,3 +833,26 @@ pre.command code{background:none;color:inherit;padding:0;font-size:inherit}
 .model-diagrams details{margin:8px 4px 0}
 .model-diagrams details summary{cursor:pointer;color:var(--muted);font-size:14px}
 .model-diagrams details pre{margin:8px 0 0}
+
+/* Theme toggle (sun in light mode, moon in dark mode) and themed brand mark */
+.theme-toggle{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
+.theme-toggle:hover{background:var(--pale)}
+.theme-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.theme-toggle .icon-moon,html[data-theme=dark] .theme-toggle .icon-sun,html[data-theme=dark] .brand-mark-light,.brand-mark-dark{display:none}
+html[data-theme=dark] .theme-toggle .icon-moon,html[data-theme=dark] .brand-mark-dark{display:block}
+
+/* Dark theme: Ink ground, Off-White text, Sage secondary text, Seed Gold accent
+   (6.3:1 on Ink). Status badges keep their light pills so their meaning and
+   contrast are unchanged. Diagrams drawn for a light ground sit on a light card. */
+html[data-theme=dark]{color-scheme:dark;--paper:#0e211c;--ink:#fbfaf6;--muted:#b9c4bf;--line:#2b4a42;--accent:#c8963e;--pale:#132a24}
+html[data-theme=dark] .skip,html[data-theme=dark] .button{background:#c8963e;color:#0e211c}
+html[data-theme=dark] .button:hover{background:#d6a856;color:#0e211c}
+html[data-theme=dark] .flow-core,html[data-theme=dark] .methods,html[data-theme=dark] pre.command{background:#18362f;color:#fbfaf6}
+html[data-theme=dark] .callout{background:#1f2b1f}
+html[data-theme=dark] .conceptual,html[data-theme=dark] .arch,html[data-theme=dark] .model-diagrams figure,html[data-theme=dark] .model-diagrams figure img{background:#fbfaf6;color:#18362f;border-color:#b9c4bf}
+html[data-theme=dark] .arch{border-radius:6px;padding:12px;border:1px solid #b9c4bf}
+html[data-theme=dark] .conceptual,html[data-theme=dark] .arch,html[data-theme=dark] .model-diagrams figure{--ink:#18362f;--muted:#55675f;--line:#d3dcd7;--accent:#8f6420}
+html[data-theme=dark] .model-diagrams details pre{background:#edf1e9;color:#18362f}
+
+/* Small screens: keep the theme toggle at the top right of the stacked masthead. */
+@media(max-width:760px){.masthead{position:relative}.masthead .theme-toggle{position:absolute;top:18px;right:18px}}
