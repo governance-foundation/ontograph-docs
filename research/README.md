@@ -76,6 +76,15 @@ does not do yet stated.
   `downloads/reviews/explorer/asset-checks.json` predates the 24 November 2026
   edits to `explorer/`.
 
+## Brand assets
+
+`brand/` holds the OntoGraph marks from the November 2026 media pack (small
+mark for the 32 px header, favicons, apple-touch icon, primary marks, and the
+1200x630 Open Graph card). `fonts/` self-hosts Latin subsets of Gelasio
+(headings, wordmark) and Inter (body) under the SIL Open Font License; see
+`fonts/OFL-*.txt`. The class diagrams in `diagrams/` are generated and keep
+their own system fonts.
+
 ## Preview
 
 The pages are static and have no build step. To preview them, serve the
