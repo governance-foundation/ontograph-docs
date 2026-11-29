@@ -1,0 +1,6 @@
+/* OntoGraph brand fonts, self-hosted (SIL Open Font License 1.1; see OFL-*.txt).
+   Latin subsets of the Gelasio and Inter variable fonts, weight axis 400-700. */
+@font-face{font-family:"Gelasio";font-style:normal;font-weight:400 700;font-display:swap;src:url("gelasio-var.woff2") format("woff2")}
+@font-face{font-family:"Gelasio";font-style:italic;font-weight:400 700;font-display:swap;src:url("gelasio-italic-var.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url("inter-var.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-style:italic;font-weight:400 700;font-display:swap;src:url("inter-italic-var.woff2") format("woff2")}

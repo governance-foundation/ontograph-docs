@@ -1,12 +1,17 @@
+@import url("fonts/fonts.css");
 :root {
   --paper:#fbfaf6;
   --ink:#18362f;
-  --muted:#53675f;
-  --line:#d6ded5;
-  --accent:#b94d30;
+  --muted:#55675f;
+  --line:#d3dcd7;
+  --accent:#8f6420;
   --pale:#edf1e9;
-  --serif:Georgia,'Times New Roman',serif;
-  --sans:Inter,'Segoe UI',Arial,sans-serif
+  --serif:Gelasio,Georgia,'Times New Roman',serif;
+  --sans:Inter,system-ui,'Segoe UI',Arial,sans-serif;
+  --gold:#c8963e;
+  --moss:#2f5b4f;
+  --sage:#b9c4bf;
+  --deep:#0e211c
 }
 * {
   box-sizing:border-box
@@ -29,10 +34,10 @@ a {
   text-underline-offset:4px
 }
 a:hover {
-  color:#8e371f
+  color:var(--accent)
 }
 a:focus-visible,summary:focus-visible,[tabindex]:focus-visible {
-  outline:3px solid #a4492d;
+  outline:3px solid var(--accent);
   outline-offset:5px;
   border-radius:2px
 }
@@ -59,6 +64,7 @@ a:focus-visible,summary:focus-visible,[tabindex]:focus-visible {
   gap:30px
 }
 .brand {
+  font-family:var(--serif);
   display:flex;
   align-items:center;
   gap:10px;
@@ -75,14 +81,10 @@ a:focus-visible,summary:focus-visible,[tabindex]:focus-visible {
   border-left:1px solid var(--line)
 }
 .brand-mark {
-  display:grid;
-  place-items:center;
+  display:block;
   width:32px;
   height:32px;
-  border:2px solid var(--ink);
-  border-radius:50%;
-  font-family:var(--serif);
-  font-size:19px
+  flex:none
 }
 nav {
   display:flex;
@@ -166,7 +168,7 @@ h1 em {
   font-weight:700
 }
 .button:hover {
-  background:#2e5146;
+  background:var(--moss);
   color:white
 }
 .text-link {
@@ -335,7 +337,7 @@ h2 {
 }
 .diagram-lines path {
   fill:none;
-  stroke:#365d54;
+  stroke:var(--moss);
   stroke-width:2
 }
 .diagram-card rect {
@@ -356,7 +358,7 @@ h2 {
 }
 .diagram-label {
   font-size:15px;
-  fill:#365d54;
+  fill:var(--moss);
   text-anchor:middle
 }
 .diagram-note {
@@ -404,7 +406,7 @@ code {
 }
 .callout {
   border-left:3px solid var(--accent);
-  background:#f3eee5;
+  background:#f5efe3;
   padding:21px 24px
 }
 .callout strong {
@@ -470,7 +472,7 @@ thead th {
   font-size:10px;
   text-transform:uppercase;
   letter-spacing:.07em;
-  background:#f1f3ed
+  background:var(--pale)
 }
 tbody th {
   font-weight:600;
@@ -488,10 +490,10 @@ tbody td {
   margin:10px auto 70px
 }
 .methods .section-heading p,.methods .caption {
-  color:#ccd8cf
+  color:var(--sage)
 }
 .methods .section-number {
-  color:#e5b088
+  color:var(--gold)
 }
 .method-grid {
   display:grid;
@@ -499,19 +501,19 @@ tbody td {
   gap:25px
 }
 .method-grid article {
-  border-top:1px solid #557066;
+  border-top:1px solid var(--moss);
   padding-top:17px
 }
 .method-grid article>span {
   font-size:11px;
-  color:#e5b088
+  color:var(--gold)
 }
 .method-grid h3 {
   font-size:18px
 }
 .method-grid p {
   font-size:13px;
-  color:#ccd8cf
+  color:var(--sage)
 }
 .evidence-links {
   display:grid;
@@ -782,7 +784,7 @@ h1 a,.lead a{color:inherit}
 .results td{vertical-align:top}
 .results .violation{font-size:13px;color:var(--muted);margin:8px 0 0;max-width:46ch}
 .results th[scope=row]{min-width:12ch}
-pre.command{background:var(--ink);color:#f3f1ea;border-radius:5px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.55;margin:0 0 22px}
+pre.command{background:var(--ink);color:var(--paper);border-radius:5px;padding:16px 18px;overflow-x:auto;font-size:14px;line-height:1.55;margin:0 0 22px}
 pre.command code{background:none;color:inherit;padding:0;font-size:inherit}
 .plain-list{padding-left:20px;max-width:80ch}
 .plain-list li{margin-bottom:12px}
