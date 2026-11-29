@@ -26,22 +26,27 @@
 </a>
 <nav aria-label="Primary">
 <a href="#examples">Examples</a>
-<a href="#model-diagrams">Diagrams</a>
+<a href="#model-diagrams">Models</a>
 <a href="#findings">Findings</a>
 <a href="#how-it-works">How it works</a>
-<a href="#existing-demos">Existing demos</a>
+<a href="#existing-demos">Shared workspace</a>
 <a href="#results">Results</a>
+<a href="#differences">Differences</a>
 <a href="#check">Check it yourself</a>
 <a href="#tonto">Tonto</a>
+<a href="#extension">Extension</a>
+<a href="#turtle-round-trip">Turtle check</a>
+<a href="#provenance">Provenance</a>
+<a href="#limits">Limits</a>
 <a href="#questions">Questions</a>
-<a href="#own-case">Own worked case</a>
+<a href="#own-case">Own case</a>
 <a href="../docs/model-catalog.html">Model catalog</a>
 <a href="../docs/intro.html">Documentation ↗</a>
 </nav>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="title">
-<div class="eyebrow">OntoGraph research · gUFO usage examples · updated 27 November 2026</div>
+<div class="eyebrow">OntoGraph research · gUFO usage examples · updated 29 November 2026</div>
 <h1 id="title">One engine for OntoUML:<br>load models, feed data, and query.</h1>
 <p class="lead">OntoGraph productises OntoUML into a single engine: you load many models, as cartridges, feed them instance data, and query the result. The nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> are the acceptance suite for that semantic core — proof that the engine stays faithful to UFO, OntoUML and gUFO. <code>ontograph-dsl-tonto</code> is the side-channel that takes Tonto, NEMO's text DSL for OntoUML, and lowers it into the same engine without changing a model to satisfy Tonto.</p>
 <div class="callout direction">
@@ -81,13 +86,13 @@
 
 <section class="section model-diagrams" id="model-diagrams" aria-labelledby="diagrams-title">
 <div class="section-heading">
-<span class="section-number">The models</span>
+<span class="section-number">02 / The models</span>
 <h2 id="diagrams-title">Class diagrams from the OntoUML JSON</h2>
 <p>Each diagram is generated from the authored OntoUML JSON published in the <a href="ontouml-to-gufo-check/README.md">check bundle</a>. Classes show their OntoUML stereotype; hollow triangles are generalisations; diamonds mark composition or collection wholes. They are a reading aid for the cases above, not figures from the upstream examples, and OntoGraph does not yet ship a diagram command.</p>
 </div>
 <div class="diagram-card" id="diagram-01-endurant-types">
 <figure>
-<img src="diagrams/01-endurant-types.svg" alt="Class diagram of 1. Endurant types, generated from the authored OntoUML JSON.">
+<img src="diagrams/01-endurant-types.svg" alt="Class diagram of 1. Endurant types, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1. Endurant types</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -130,7 +135,7 @@
 </div>
 <div class="diagram-card" id="diagram-02-objects-and-parts">
 <figure>
-<img src="diagrams/02-objects-and-parts.svg" alt="Class diagram of 2. Objects and their parts, generated from the authored OntoUML JSON.">
+<img src="diagrams/02-objects-and-parts.svg" alt="Class diagram of 2. Objects and their parts, drawn from the authored OntoUML JSON. Classes: Car (kind); Engine (kind); Wheel (kind); Fleet (collective); QuantityOfGasoline (quantity); QuantityOfEthanol (quantity); QuantityOfPetroleumDistillate (quantity); QuantityOfBenzene (quantity). Relations: componentOf between Engine and Car; componentOf between Wheel and Car; memberOf between Car and Fleet; subCollectionOf between Fleet and Fleet; subQuantityOf between QuantityOfEthanol and QuantityOfGasoline; subQuantityOf between QuantityOfPetroleumDistillate and QuantityOfGasoline; subQuantityOf between QuantityOfBenzene and QuantityOfPetroleumDistillate; historicalDependence between QuantityOfGasoline and QuantityOfGasoline.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html">2. Objects and their parts</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -165,7 +170,7 @@
 </div>
 <div class="diagram-card" id="diagram-03-qualities">
 <figure>
-<img src="diagrams/03-qualities.svg" alt="Class diagram of 3. Qualities and quality values, generated from the authored OntoUML JSON.">
+<img src="diagrams/03-qualities.svg" alt="Class diagram of 3. Qualities and quality values, drawn from the authored OntoUML JSON. Classes: Gemstone (kind); TShirt (kind); Painting (kind); double (datatype); nonNegativeInteger (datatype); Mass (quality); ShirtSize (enumeration); Size (quality); ColorValueInRGB (datatype); Color (quality). Relations: characterization between Mass and Gemstone; characterization between Size and TShirt; characterization between Color and Painting.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/03-qualities/index.html">3. Qualities and quality values</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -199,7 +204,7 @@
 </div>
 <div class="diagram-card" id="diagram-04-relators">
 <figure>
-<img src="diagrams/04-relators.svg" alt="Class diagram of 4. Relators and extrinsic aspects, generated from the authored OntoUML JSON.">
+<img src="diagrams/04-relators.svg" alt="Class diagram of 4. Relators and extrinsic aspects, drawn from the authored OntoUML JSON. Classes: Person (kind); Organization (kind); Employee (role); Employer (role); Employment (relator); RightToSalary (mode); DutyToPaySalary (mode); DutyToWork (mode); RightToLabor (mode); Marriage (relator). Generalisations: Employee specialises Person; Employer specialises Organization. Relations: mediation between Employment and Employee; mediation between Employment and Employer; characterization between RightToSalary and Employee; externalDependence between RightToSalary and Employer; association between RightToSalary and Employment; characterization between DutyToPaySalary and Employer; externalDependence between DutyToPaySalary and Employee; association between DutyToPaySalary and Employment; characterization between DutyToWork and Employee; externalDependence between DutyToWork and Employer; association between DutyToWork and Employment; characterization between RightToLabor and Employer; externalDependence between RightToLabor and Employee; association between RightToLabor and Employment; material between Employee and Employer; mediation between Marriage and Person.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">4. Relators and extrinsic aspects</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -248,7 +253,7 @@
 </div>
 <div class="diagram-card" id="diagram-05-events">
 <figure>
-<img src="diagrams/05-events.svg" alt="Class diagram of 5. Events, generated from the authored OntoUML JSON.">
+<img src="diagrams/05-events.svg" alt="Class diagram of 5. Events, drawn from the authored OntoUML JSON. Classes: Tournament (event); Match (event); SemiFinal (event); Final (event); OpeningCeremony (event); Player (kind); Club (kind); MatchParticipation (event); KneeInjury (mode). Generalisations: SemiFinal specialises Match; Final specialises Match. Relations: association between Match and Tournament; association between OpeningCeremony and Tournament; historicalDependence between Final and SemiFinal; participation between Player and Match; participational between MatchParticipation and Match; participation between Player and MatchParticipation; characterization between KneeInjury and Player; manifestation between KneeInjury and Match; creation between Club and OpeningCeremony; termination between Club and OpeningCeremony.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html">5. Events</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -289,7 +294,7 @@
 </div>
 <div class="diagram-card" id="diagram-06-situations">
 <figure>
-<img src="diagrams/06-situations.svg" alt="Class diagram of 6. Situations, generated from the authored OntoUML JSON.">
+<img src="diagrams/06-situations.svg" alt="Class diagram of 6. Situations, drawn from the authored OntoUML JSON. Classes: Patient (kind); OverweightPerson (phase); FebrilePatient (phase); Weight (quality); double (datatype); Heart (kind); HeartTransplantSurgery (event); DentalCrown (kind); PorcelainQuantity (quantity); CompositeResinQuantity (quantity); SepsisAlert (event). Generalisations: OverweightPerson specialises Patient; FebrilePatient specialises Patient. Relations: characterization between Weight and Patient; componentOf between Heart and Patient; comparative between Patient and Patient.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/06-situations/index.html">6. Situations</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -327,7 +332,7 @@
 </div>
 <div class="diagram-card" id="diagram-07-higher-order-types">
 <figure>
-<img src="diagrams/07-higher-order-types.svg" alt="Class diagram of 7. Higher-order types, generated from the authored OntoUML JSON.">
+<img src="diagrams/07-higher-order-types.svg" alt="Class diagram of 7. Higher-order types, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7. Higher-order types</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -353,7 +358,7 @@
 </div>
 <div class="diagram-card" id="diagram-invalid-01-endurant-types">
 <figure>
-<img src="diagrams/invalid-01-endurant-types.svg" alt="Class diagram of 1, invalid variant, generated from the authored OntoUML JSON.">
+<img src="diagrams/invalid-01-endurant-types.svg" alt="Class diagram of 1, invalid variant, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin); Manager (kind). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent; Manager specialises Employee.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1, invalid variant</a>. Drawn from the authored OntoUML JSON in the check bundle. Invalid variant. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -399,7 +404,7 @@
 </div>
 <div class="diagram-card" id="diagram-invalid-07-higher-order-types">
 <figure>
-<img src="diagrams/invalid-07-higher-order-types.svg" alt="Class diagram of 7, invalid variant, generated from the authored OntoUML JSON.">
+<img src="diagrams/invalid-07-higher-order-types.svg" alt="Class diagram of 7, invalid variant, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration); Tiger (subkind). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal; Tiger specialises Animal.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7, invalid variant</a>. Drawn from the authored OntoUML JSON in the check bundle. Invalid variant. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
 <details>
@@ -430,15 +435,15 @@
 
 <section class="section" id="findings" aria-labelledby="findings-title">
 <div class="section-heading">
-<span class="section-number">02 / Findings</span>
+<span class="section-number">03 / Findings</span>
 <h2 id="findings-title">What we found</h2>
 <p>The full classified diffs, reviewed notes and Tonto discussion remain in the evidence sections below. This is the short account.</p>
 </div>
-<p>Every unmatched triple against the upstream Turtle is classified (0 unclassified on all nine cases). Most differences are annotations and ontology headers, individuals that appear only in the Turtle, extra axioms OntoGraph derives from UFO, equivalent OWL forms, or stereotypes OntoUML requires and upstream sometimes leaves untyped. The genuine content differences, recorded in <a href="ontouml-to-gufo-check/reviewed-differences.v1.json">reviewed-differences.v1.json</a>, have had a self-review only. We would value a view on three of them:</p>
+<p>Every unmatched triple against the upstream Turtle is classified (0 unclassified on all nine cases). Most differences are annotations and ontology headers, individuals that appear only in the Turtle, extra axioms OntoGraph derives from UFO, equivalent OWL forms, or stereotypes OntoUML requires and upstream sometimes leaves untyped. The genuine content differences, recorded in <a href="ontouml-to-gufo-check/reviewed-differences.v1.json">reviewed-differences.v1.json</a>, have had a self-review only. We would value a view on three of them, set out in full under <a href="#differences">differences</a>:</p>
 <ol>
-<li><strong>Invalid 07, encoding of the pitfall.</strong> OntoUML has no way to add a member to a generalization set while omitting only the OWL disjointness, so the pitfall is modelled as a second, non-disjoint set {Tiger} with the same categorizer, which projects as <code>gufo:categorizes</code> alongside <code>gufo:partitions</code>. Is that faithful?</li>
-<li><strong>Example 05, <code>MatchParticipation</code>.</strong> OntoUML has no instance level, so the reified participation in the prose is an «event» class, of which <code>JordanLeeParticipationInFinal</code> is an instance. Is that an acceptable encoding?</li>
-<li><strong>Example 05, range of <code>:participatedInMatch</code>.</strong> Upstream, that property has range <code>:Match</code> and is used to link a player to a participation. Under OWL the participation would also be a Match. OntoGraph projects <code>gufo:participatedIn</code> instead. Was the upstream range intended?</li>
+<li><strong>Invalid 07:</strong> is a second, non-disjoint generalization set {Tiger} sharing the categorizer a faithful encoding of the pitfall? <a href="#q-invalid-07">Full question</a>.</li>
+<li><strong>Example 05:</strong> is an «event» class <code>MatchParticipation</code> an acceptable encoding of the reified participation? <a href="#q-match-participation">Full question</a>.</li>
+<li><strong>Example 05:</strong> was the upstream range <code>:Match</code> of <code>:participatedInMatch</code> intended? <a href="#q-participated-in-match">Full question</a>.</li>
 </ol>
 <p>Tonto 0.9.4 was a cross-check, not a modelling authority, and no model was changed to satisfy it. <code>ontograph-dsl-tonto</code> lowers and writes Tonto with dual verdicts. It diverges from published OntoUML/UFO in rejecting «event» specialising «event» (example 05) and in being unable to accept an optional same-type sub-collection (example 02). It reads a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when only a generalisation-set categorizer is written. The 0.9.4 CLI has no OntoUML JSON export, and <code>tonto ast</code> can exit 0 on a file that does not parse.</p>
 <p>Where Tonto is right, we say so. Its rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016). We had earlier read <code>isDisjoint</code> as merely leaving disjointness unasserted, and we have withdrawn that objection. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B. The gap that remains on our side is that OntoGraph's UFO rules do not yet check the Table 3 combination from the 2016 paper.</p>
@@ -446,7 +451,7 @@
 
 <section class="section" id="how-it-works" aria-labelledby="how-title">
 <div class="section-heading">
-<span class="section-number">03 / How we executed it</span>
+<span class="section-number">04 / How we executed it</span>
 <h2 id="how-title">Engine, cartridges, and a model Tonto gives us</h2>
 <p>OntoGraph is the engine. A cartridge, in this setting, is a model you load into it — an OntoUML project, with optional instance data — so several can sit in one workspace and be queried together. <code>ontograph-dsl-tonto</code> is not a second engine: it is the library that turns a <code>.tonto</code> file into that same OntoUML project, then hands it to OntoGraph unchanged.</p>
 </div>
@@ -589,7 +594,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 
 <section class="section" id="existing-demos" aria-labelledby="demos-title">
 <div class="section-heading">
-<span class="section-number">What already exists</span>
+<span class="section-number">05 / Shared workspace</span>
 <h2 id="demos-title">Existing demonstrations, and a shared-workspace query</h2>
 <p>There is already executable demonstration material for one model at a time. Since OntoGraph <code>develop@c15bf4f2c</code>, several of these nine models can also be loaded into <em>one</em> workspace, fed instance data, and indexed, searched and queried together. The run below is real: every command and output is copied from it.</p>
 </div>
@@ -641,7 +646,7 @@ ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-object
 ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-events --instances fixtures/gufo-examples-ontouml/05-events/instances.json
 ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json
 ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-examples-01-endurant-types --instances fixtures/gufo-examples-ontouml/01-endurant-types/instances.json   # exit 66
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-examples-01-endurant-types --instances fixtures/gufo-examples-ontouml/01-endurant-types/instances.json   # exit 66: intended refusal, this instance file is for a different model, so nothing is written
 ontograph status demo/workspace
 ontograph build-index demo/workspace
 ontograph search demo/workspace stereotype:kind
@@ -684,6 +689,7 @@ instance file fixtures/gufo-examples-ontouml/01-endurant-types/instances.json is
 </div>
 <pre class="command" tabindex="0"><code>workspace status demo/workspace: status=usable, graph_loaded=true, objects=443, sources=3, artifacts=7, evidence=214, assertions=214, provenance_gaps=1, semantic_gaps=0, caveat_refs=1, blockers=0, manual_review=false, validation_artifact=true, exports=0, artifacts=0, commits=0, branches=0, active_versions=0, promotions=0
 built search index demo/workspace/indexes/search-index.json: entries=443, digest=sha256:851994143d6c72eacc33913838ecdb3bf3b6f9ea6bf7eef3d9814fd856318b79</code></pre>
+<p class="small"><code>provenance_gaps=1</code> is one declared record, <code>gap:ontograph-ontouml-loader-self-declared</code>: the canonical graph requires every record to cite a provenance, and nothing upstream vouches for the loader's own system actor or for the three Source records it creates from the staged imports, so <code>ontouml-load</code> cites this declared gap for them instead of leaving them uncited. <code>caveat_refs=1</code> counts that same gap (no record carries other caveats), and every assertion still has its own evidence record. It is not a validation error: <code>blockers=0</code>.</p>
 
 <h3>Queries across the three models</h3>
 <p>One search over the shared index finds every class stereotyped kind, in all three models:</p>
@@ -717,7 +723,7 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 
 <section class="section" id="results" aria-labelledby="results-title">
 <div class="section-heading">
-<span class="section-number">04 / Results</span>
+<span class="section-number">06 / Results</span>
 <h2 id="results-title">Results for each example</h2>
 <p>All numbers below come from the retained run completed at 27 November 2026, 07:05:47 Australia/Sydney, published in the <a href="ontouml-to-gufo-check/README.md">check bundle</a>. For each case: OntoGraph's UFO-rule findings, gufoshapes on the projected output (pySHACL and Apache Jena 6.2.0), Pellet consistency, and the classified comparison with the upstream Turtle. The short account of each case is in <a href="#examples">How each example played out</a>.</p>
 </div>
@@ -836,24 +842,24 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 
 <section class="section" id="differences" aria-labelledby="differences-title">
 <div class="section-heading">
-<span class="section-number">05 / Differences</span>
+<span class="section-number">07 / Differences</span>
 <h2 id="differences-title">Differences from the upstream Turtle</h2>
 <p>Because the models were authored from the example prose, the projected gUFO is not identical to the published Turtle. Every unmatched triple in the retained run was classified. The ordinary categories are annotations and ontology headers, individuals that appear only in the Turtle and not in the prose, extra axioms that OntoGraph derives from UFO, equivalent OWL forms, and stereotypes that OntoUML requires and upstream sometimes leaves untyped. The genuine content differences are recorded in <a href="ontouml-to-gufo-check/reviewed-differences.v1.json">reviewed-differences.v1.json</a>. They have had a self-review only. NEMO review is still pending, and the following are offered as questions, not as corrections of the upstream examples.</p>
 </div>
 <div class="feedback">
 <ol>
-<li><strong>Invalid 07, encoding of the pitfall.</strong> OntoUML has no way to add a member to a generalization set while omitting only the OWL disjointness, so the pitfall is modelled as a second, non-disjoint generalization set {Tiger} with the same categorizer. That set projects as <code>gufo:categorizes</code> in addition to the existing <code>gufo:partitions</code>. Is that a faithful encoding of the invalid-07 pitfall?</li>
-<li><strong>Example 05, <code>MatchParticipation</code>.</strong> OntoUML has no instance level and cannot type an individual by a gUFO class directly, so the reified participation in the prose is modelled as an «event» class <code>MatchParticipation</code>, of which <code>JordanLeeParticipationInFinal</code> is an instance. Pellet then derives the upstream typing as a <code>gufo:Participation</code>. Is that an acceptable OntoUML encoding?</li>
-<li><strong>Example 05, range of <code>:participatedInMatch</code>.</strong> In the upstream Turtle, <code>:participatedInMatch</code> has range <code>:Match</code> and is used to link <code>:JordanLee</code> to <code>:JordanLeeParticipationInFinal</code>. Under OWL that would also classify the participation as a Match. OntoGraph instead projects <code>gufo:participatedIn</code> from Player to MatchParticipation. Was the upstream range intended?</li>
+<li id="q-invalid-07"><strong>Invalid 07, encoding of the pitfall.</strong> In OntoUML, <code>isDisjoint</code> is a single boolean on a GeneralizationSet, so one set cannot be disjoint for some members and not for others. There is therefore no way to add Tiger to the existing disjoint set while omitting only its disjointness, so the pitfall is modelled as a second, non-disjoint generalization set {Tiger} that shares the same categorizer. That set projects as <code>gufo:categorizes</code> in addition to the existing <code>gufo:partitions</code>. Is that a faithful encoding of the invalid-07 pitfall?</li>
+<li id="q-match-participation"><strong>Example 05, <code>MatchParticipation</code>.</strong> OntoUML has no instance level and cannot type an individual by a gUFO class directly, so the reified participation in the prose is modelled as an «event» class <code>MatchParticipation</code>, of which <code>JordanLeeParticipationInFinal</code> is an instance. The projection makes <code>MatchParticipation</code> a subclass of <code>gufo:Participation</code>, so the upstream typing of the individual as a <code>gufo:Participation</code> follows from that subclass axiom. Is that an acceptable OntoUML encoding?</li>
+<li id="q-participated-in-match"><strong>Example 05, range of <code>:participatedInMatch</code>.</strong> In the upstream Turtle, <code>:participatedInMatch</code> has range <code>:Match</code> and is used to link <code>:JordanLee</code> to <code>:JordanLeeParticipationInFinal</code>. Under OWL that would also classify the participation as a Match. OntoGraph instead projects <code>gufo:participatedIn</code> from Player to MatchParticipation. Was the upstream range intended?</li>
 </ol>
 </div>
 <p>A further reviewed difference in example 06 is not a modelling disagreement: the prose names the sepsis alert but does not state the time it fired, so the begin timestamp that appears only in the upstream Turtle was omitted.</p>
-<p class="small">No class or instance diagrams are published in this edition. The OntoUML models are in JSON, with the projected Turtle beside them.</p>
+<p class="small">Class diagrams of all nine models, generated from the OntoUML JSON, are shown in <a href="#model-diagrams">the class diagrams section</a>. No instance diagrams are published in this edition. The OntoUML models are in JSON, with the projected Turtle beside them.</p>
 </section>
 
 <section class="section reproduce" id="check" aria-labelledby="check-title">
 <div class="section-heading">
-<span class="section-number">06 / Check it yourself</span>
+<span class="section-number">08 / Check it yourself</span>
 <h2 id="check-title">Re-run the checks in one command</h2>
 <p>The bundle contains the nine OntoUML models and instance files, OntoGraph's gUFO output for each, the upstream Turtle for comparison, classified diffs, recorded findings and oracles, gUFO and gufoshapes at the pinned commit, the expected results and a short Python script. It doesn't need OntoGraph.</p>
 </div>
@@ -880,7 +886,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="tonto" aria-labelledby="tonto-title">
 <div class="section-heading">
-<span class="section-number">07 / Tonto 0.9.4</span>
+<span class="section-number">09 / Tonto 0.9.4</span>
 <h2 id="tonto-title">A cross-check, not a modelling authority</h2>
 <p>Tonto 0.9.4, NEMO's text DSL for OntoUML, was used as a cross-check. It is not the authority for these models, and no model was changed to satisfy it. OntoGraph provides an OntoUML-faithful Tonto conversion, <code>ontograph-dsl-tonto</code>, with dual verdicts: Tonto's own check, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
 </div>
@@ -897,7 +903,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="extension" aria-labelledby="extension-title">
 <div class="section-heading">
-<span class="section-number">08 / Extension</span>
+<span class="section-number">10 / Extension</span>
 <h2 id="extension-title">Temporal order on example 05, not an acceptance case</h2>
 <p>Separately from the acceptance suite, an OntoGraph extension of example 05 records that the semi-final is before the final. gUFO has no <code>before</code> property, so the extension uses <code>ogx:before</code> (<code>https://ontograph.dev/ns/gufo-ext#before</code>). These two cases are not compared with the upstream Turtle and are not part of the nine-example acceptance result.</p>
 </div>
@@ -918,7 +924,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="turtle-round-trip" aria-labelledby="turtle-title">
 <div class="section-heading">
-<span class="section-number">09 / Earlier Turtle check</span>
+<span class="section-number">11 / Earlier Turtle check</span>
 <h2 id="turtle-title">A separate Turtle admit-and-regenerate result, not the headline</h2>
 <p>On 9 October 2026 we ran the nine upstream Turtle files themselves through OntoGraph: admit, store, and regenerate. Every assertion came back unchanged (808 / 808), the seven valid files still conformed to gufoshapes, and the two invalid files failed with exactly 2 and 5 violations, matching the upstream files. OWL 2 DL consistency was 9 / 9, including both invalid files. That result is a Turtle round-trip. It is not evidence that OntoGraph projects OntoUML into gUFO, and it is not the result this page now leads with.</p>
 </div>
@@ -927,14 +933,14 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="provenance" aria-labelledby="provenance-title">
 <div class="section-heading">
-<span class="section-number">10 / How this was checked</span>
+<span class="section-number">12 / How this was checked</span>
 <h2 id="provenance-title">Who checked what</h2>
 </div>
 <ul class="plain-list">
 <li><strong>Recorded projection run (27 November 2026, 07:05:47 Australia/Sydney).</strong> An OntoGraph binary with SHA-256 <code>485faa176b2edec1000eedb9fbec0f9c51c354e787fe71d86610d867c12bbc3e</code>, built from commit <code>a0f9f3e30</code> and later merged to <code>develop</code> as <code>ec03a119d</code>, projected all nine OntoUML models. SHACL used pySHACL 0.40.2 and Apache Jena 6.2.0 (Java 21.0.7), which agreed in every case. OWL used Pellet via owlready2 0.51. The published run record is <a href="ontouml-to-gufo-check/run/summary.json">run/summary.json</a>.</li>
 <li><strong>Provenance record.</strong> <a href="ontouml-to-gufo-check/independent-review.json">independent-review.json</a> states, honestly, that this is a self-review. It is not an independent review, and no human ontologist has reviewed the models or the results. The October 2026 <a href="downloads/organisation-independent-review.json">organisation-independent-review.json</a> is an automated agent review of the earlier organisational demonstration and Turtle work. It does not cover this projection.</li>
 <li><strong>Portable re-check (27 November 2026).</strong> The bundle above reproduced the pySHACL verdicts, finding counts and file hashes with RDFLib 7.6.0 and pySHACL 0.40.2.</li>
-<li><strong>Authoring.</strong> The models were written by OntoGraph (an automated agent) on 25 November 2026, transcribed from the example prose. The case catalogue records that the upstream Turtle was read during authoring of examples 04, 05 and 06. In every case the Turtle was not used as the projector input.</li>
+<li><strong>Authoring.</strong> The OntoUML models were authored with an AI assistant from the example prose on 25 November 2026, and have not yet had human ontologist review. The case catalogue records that the upstream Turtle was read during authoring of examples 04, 05 and 06. In every case the Turtle was not used as the projector input.</li>
 <li><strong>Not yet done.</strong> No independent human ontologist has reviewed these models or results. The OntoGraph runtime is not public, so a third party cannot regenerate the outputs from the models with this engine.</li>
 </ul>
 <p class="small">The upstream examples, gUFO and gufoshapes are by the NEMO/UFES authors and are used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> at <a href="https://github.com/nemo-ufes/gufo/tree/f4122544133544eb4c6c467ba316302ab20b754a">gUFO f412254</a>. See the <a href="ontouml-to-gufo-check/NOTICE.md">bundle notices</a> and the <a href="downloads/license-notices.txt">licence notices</a>.</p>
@@ -942,7 +948,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="limits" aria-labelledby="limits-title">
 <div class="section-heading">
-<span class="section-number">11 / Limits</span>
+<span class="section-number">13 / Limits</span>
 <h2 id="limits-title">What this edition does not claim</h2>
 </div>
 <ul class="plain-list">
@@ -955,12 +961,12 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="questions" aria-labelledby="questions-title">
 <div class="section-heading">
-<span class="section-number">12 / Questions</span>
+<span class="section-number">14 / Questions</span>
 <h2 id="questions-title">Where a review would help most</h2>
 </div>
 <div class="feedback">
 <ol>
-<li><strong>The invalid-07 encoding, the <code>MatchParticipation</code> class, and the range of <code>:participatedInMatch</code>.</strong> These are the three pending questions under <a href="#differences">differences</a>.</li>
+<li><strong>The three pending questions on the examples:</strong> the <a href="#q-invalid-07">invalid-07 encoding</a>, the <a href="#q-match-participation"><code>MatchParticipation</code> class</a> and the <a href="#q-participated-in-match">range of <code>:participatedInMatch</code></a>, set out in full under <a href="#differences">differences</a>.</li>
 <li><strong>Time-qualified grounding.</strong> When a role holds only while a relator exists, should a gUFO projection express that through the relator's own begin and end points, through situations, or through something else?</li>
 <li><strong>Identity and dependence in partial snapshots.</strong> If a graph is a partial snapshot, for example an appointment whose organisation simply isn't recorded, should a UFO-grounded system report a violation (closed world) or an unknown participant (open world)?</li>
 </ol>
@@ -973,7 +979,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section own-case" id="own-case" aria-labelledby="own-case-title">
 <div class="section-heading">
-<span class="section-number">13 / OntoGraph's own worked case</span>
+<span class="section-number">15 / OntoGraph's own worked case</span>
 <h2 id="own-case-title">Research appointments: modelling under revision</h2>
 <p>Separately from the gUFO usage examples, we built a small case of our own about people, organisations and research appointments, to test how OntoGraph keeps identities connected across views. Its evidence is recorded, but the model has known problems, and we'll revise it before asking for feedback on it.</p>
 </div>
@@ -1019,7 +1025,7 @@ All expectations reproduced.</code></pre>
 <footer>
 <a class="brand" href="../">OntoGraph <span>Research</span></a>
 <p>OntoUML-to-gUFO results on the gUFO usage examples, with the evidence to check them.</p>
-<p class="small"><a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · <a href="../docs/concepts/gufo-nine-examples.html">Evidence catalogue</a> · <a href="../docs/published-limitations.html">Published limitations</a> · Updated 27 November 2026.</p>
+<p class="small"><a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · <a href="../docs/concepts/gufo-nine-examples.html">Evidence catalogue</a> · <a href="../docs/published-limitations.html">Published limitations</a> · Updated 29 November 2026.</p>
 </footer>
 </body>
 </html>
