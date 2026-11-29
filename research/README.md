@@ -29,8 +29,8 @@ target only), the portable re-check, the OntoGraph-only temporal extension of
 example 05, and open questions. The October 2026 Turtle admit-and-regenerate
 result (808/808 assertions preserved) is kept on the page and clearly labelled
 as a separate Turtle round-trip, not the headline. OntoGraph's own appointment
-case follows, labelled as modelling under revision with its known issues
-listed.
+case follows: the revised model (v2, 29 November 2026), what was fixed, what
+remains, and its recorded seven-scenario results.
 
 Class diagrams of the nine authored OntoUML models (static SVG, plus Mermaid
 source, with a text description in each SVG) are generated from
