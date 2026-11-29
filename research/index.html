@@ -980,38 +980,47 @@ All expectations reproduced.</code></pre>
 <section class="section own-case" id="own-case" aria-labelledby="own-case-title">
 <div class="section-heading">
 <span class="section-number">15 / OntoGraph's own worked case</span>
-<h2 id="own-case-title">Research appointments: modelling under revision</h2>
-<p>Separately from the gUFO usage examples, we built a small case of our own about people, organisations and research appointments, to test how OntoGraph keeps identities connected across views. Its evidence is recorded, but the model has known problems, and we'll revise it before asking for feedback on it.</p>
+<h2 id="own-case-title">Research appointments: revised model</h2>
+<p>Separately from the gUFO usage examples, we built a small case of our own about people, organisations and research appointments, to test how OntoGraph keeps identities connected across views. The first version had known modelling problems. This revision (v2, 29 November 2026) fixes them in the model and in OntoGraph's source-composition projection, and the five scenarios were rerun, plus two edge-case scenarios. It has had a self-review only; no human ontologist has reviewed it.</p>
 </div>
 <div class="callout">
-<strong>Known issues</strong>
+<strong>What was fixed</strong>
 <ul>
-<li>The «role» Researcher isn't connected to any mediation. Appointment mediates Person and Organization directly, whereas gUFO's <a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">relators example</a> mediates the roles Employee and Employer.</li>
-<li>Time uses a custom <code>comp:begin</code>/<code>comp:end</code> pair instead of gUFO's own properties, such as <code>gufo:hasBeginPointInXSDDateTimeStamp</code>.</li>
-<li>The appointment data is contrived: intervals of two to three hours, a leap day and a +14:00 offset, chosen to test edge cases rather than to look realistic.</li>
-<li>The Mass quality and the Seminar event are in the model without any explanation of why they are there.</li>
-<li>The generated graph types Appointment and Mass as <code>gufo:EndurantType</code>, as subclasses of <code>gufo:Relator</code> and <code>gufo:Quality</code>. That choice hasn't been justified.</li>
+<li><strong>Relator pattern.</strong> The «relator» Appointment now mediates the «role» Researcher (specialising Person) and a new «role» HostInstitution (specialising Organization), following gUFO's <a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">relators example</a>. In OWL and SHACL these role ends use the roles' kinds, Person and Organization, so the graph never types anyone as a Researcher for all time: Pellet confirms that neither "person A is a Researcher" nor "the institute is a HostInstitution" is entailed. When a person is a Researcher is carried by membership records grounded in each appointment.</li>
+<li><strong>gUFO typing.</strong> Appointment is now a <code>gufo:Kind</code> and a subclass of <code>gufo:Relator</code>, as in OntoGraph's projection of the examples. The same fix types a «quality» class as a <code>gufo:Kind</code> under <code>gufo:Quality</code>. There is no <code>gufo:EndurantType</code> typing any more.</li>
+<li><strong>Time.</strong> Each appointment's start and end use gUFO's own <code>gufo:hasBeginPointInXSDDateTimeStamp</code> and <code>gufo:hasEndPointInXSDDateTimeStamp</code>. In gUFO <code>f412254</code> their domain is <code>gufo:ConcreteIndividual</code>, which includes a relator. Membership and participation records keep OntoGraph's <code>comp:begin</code>/<code>comp:end</code>, because those records are not gUFO concrete individuals, and gUFO's properties would make them so.</li>
+<li><strong>Realistic data.</strong> Two multi-year appointments at one institute: 1 March 2023 to 1 March 2026 (AEDT) and 1 July 2024 to 1 July 2027 (AEST), with a seminar on 15 September 2025. The leap-day, +14:00 and two-to-three-hour intervals moved to a <a href="downloads/organisation-v2/instances.edge-cases.json">separate edge-case fixture</a>, run as two extra scenarios.</li>
+<li><strong>Seminar and Mass.</strong> Seminar stays as an «event» in which researchers participate. Mass is dropped, because it served no purpose in the case.</li>
+<li><strong>Targeted SHACL.</strong> The generated shapes now require each appointment's researcher mediation to reach at least one Person and its host-institution mediation to reach at least one Organization. Both relations are subproperties of <code>gufo:mediates</code>. The generic UFO minimum of two mediated entities is kept, and when the host institution is removed both checks fail.</li>
 </ul>
 </div>
-<details>
-<summary>Recorded results for the current version (five scenarios)</summary>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Recorded five-scenario results, horizontally scrollable">
-<table><caption>Recorded results for the current version of the case</caption>
-<thead><tr><th scope="col">Scenario</th><th scope="col">Source check</th><th scope="col">Active memberships</th><th scope="col">Appointment links</th><th scope="col">SHACL</th><th scope="col">OWL</th></tr></thead>
+<div class="callout scope-note">
+<strong>What remains</strong>
+<ul>
+<li>SHACL checks who sits in each mediation position by kind (Person, Organization), not whether they hold the role at a given time. That is answered by the membership records at the time you ask about, as the "active memberships" column shows.</li>
+<li>The participation end is likewise lowered to Person, so the graph doesn't record that someone took part in the seminar <em>as</em> a Researcher. Nothing checks that a participation falls inside an appointment.</li>
+<li>Both mediations are "at least one", not exactly one, and no maximum is generated.</li>
+<li>Membership and participation records use OntoGraph's composition vocabulary, not gUFO. The case is synthetic.</li>
+</ul>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Recorded results for the revised case, horizontally scrollable">
+<table><caption>Recorded results for the revised case (v2): seven scenarios, each run twice with identical results</caption>
+<thead><tr><th scope="col">Scenario</th><th scope="col">Source check</th><th scope="col">Active memberships</th><th scope="col">Appointment links</th><th scope="col">Generated SHACL (Jena and pySHACL)</th><th scope="col">gufoshapes</th><th scope="col">OWL (Pellet)</th></tr></thead>
 <tbody>
-<tr><th scope="row">Valid</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Missing participant, closed world</th><td>Invalid</td><td>2</td><td>1</td><td>Nonconformant</td><td>Consistent</td></tr>
-<tr><th scope="row">Missing participant, open world</th><td>Unknown</td><td>2</td><td>1</td><td>Nonconformant</td><td>Consistent</td></tr>
-<tr><th scope="row">End boundary</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Empty role</th><td>Selected checks satisfied</td><td>0</td><td>2</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Valid, 15 Sep 2025 15:00 AEST</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Missing host institution, closed world</th><td>Invalid</td><td>2</td><td>1</td><td>Nonconformant</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Missing host institution, open world</th><td>Unknown</td><td>2</td><td>1</td><td>Nonconformant</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">End boundary, 1 Mar 2026 00:00 AEDT</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Empty role</th><td>Selected checks satisfied</td><td>0</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Edge case: leap day across +00:00 and +14:00</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Edge case: end boundary, 29 Feb 2024 12:00 UTC</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
 </tbody></table></div>
-<p class="small">The generic generated SHACL checks a total of at least two <code>gufo:mediates</code> values. It doesn't check one correctly typed participant for each mediation relation, so a pass here doesn't establish the model's full grounding commitment. These are outputs of the current model, which will be regenerated after revision.</p>
-</details>
+<p class="small">Every scenario matched expected answers that were worked out by hand from the source facts before the run (<a href="downloads/organisation-v2/expectations.json">expectations</a>). That covers the source outcome, active memberships, query rows, SHACL verdict, Pellet consistency and the three entailment checks. Run on 29 November 2026 with the OntoGraph binary built from <code>42442aa16</code>: Jena 6.2.0 for SHACL and SPARQL, Pellet for OWL, and a pySHACL 0.40.2 cross-check that agreed with Jena in every case. gufoshapes was run with gUFO <code>f412254</code>. Published files: <a href="downloads/organisation-v2/model.json">model</a>, <a href="downloads/organisation-v2/instances.json">data</a>, <a href="downloads/organisation-v2/results.json">results</a>, <a href="downloads/organisation-v2/pyshacl-crosscheck.json">pySHACL cross-check</a>, and the <a href="downloads/organisation-v2/valid-generated.ttl">generated graph</a> and <a href="downloads/organisation-v2/valid-generated-shapes.ttl">shapes</a> for the valid scenario. The first version's results remain in <a href="downloads/organisation-results.json">organisation-results.json</a>.</p>
 <div class="package-grid">
 <article>
 <span class="small-label">Inspect</span>
 <h3>Viewpoint explorer</h3>
-<p>The <a href="explorer/">viewpoint explorer</a> follows one identity across the conceptual, organisational and OWL/gUFO views. It shows the gUFO typing recorded for each element.</p>
+<p>The <a href="explorer/">viewpoint explorer</a> follows one identity across the conceptual, organisational and OWL/gUFO views. It shows the gUFO typing recorded for each element in the first version of the case, from October 2026, and has not been regenerated for the revised model.</p>
 </article>
 <article>
 <span class="small-label">Earlier material, October 2026</span>
