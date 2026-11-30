@@ -1,73 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 999.2 482.0" width="999" height="482" role="img" aria-labelledby="t-04-relators d-04-relators">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1087 804" width="1087" height="804" role="img" aria-labelledby="t-04-relators d-04-relators">
 <title id="t-04-relators">4. Relators and extrinsic aspects</title>
 <desc id="d-04-relators">Class diagram of 4. Relators and extrinsic aspects, drawn from the authored OntoUML JSON. Classes: Person (kind); Organization (kind); Employee (role); Employer (role); Employment (relator); RightToSalary (mode); DutyToPaySalary (mode); DutyToWork (mode); RightToLabor (mode); Marriage (relator). Generalisations: Employee specialises Person; Employer specialises Organization. Relations: mediation between Employment and Employee; mediation between Employment and Employer; characterization between RightToSalary and Employee; externalDependence between RightToSalary and Employer; association between RightToSalary and Employment; characterization between DutyToPaySalary and Employer; externalDependence between DutyToPaySalary and Employee; association between DutyToPaySalary and Employment; characterization between DutyToWork and Employee; externalDependence between DutyToWork and Employer; association between DutyToWork and Employment; characterization between RightToLabor and Employer; externalDependence between RightToLabor and Employee; association between RightToLabor and Employment; material between Employee and Employer; mediation between Marriage and Person.</desc>
 <rect width="100%" height="100%" fill="#fbfaf6"/>
-<defs><marker id="gen-04-relators" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker>
-<marker id="agg-04-relators" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto"><path d="M0,5 L6,0 L12,5 L6,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker>
-<marker id="comp-04-relators" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto"><path d="M0,5 L6,0 L12,5 L6,10 Z" fill="#18362f" stroke="#18362f" stroke-width="1.2"/></marker></defs>
-<line x1="400.2" y1="90.0" x2="425.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="404.9" y="236.7" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«mediation» involvesEmployee</text>
-<line x1="400.2" y1="90.0" x2="573.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="480.0" y="240.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«mediation» involvesEmployer</text>
-<line x1="560.6" y1="90.0" x2="425.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="485.8" y="232.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text>
-<line x1="560.6" y1="90.0" x2="573.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="559.1" y="236.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text>
-<line x1="488.2" y1="64.0" x2="460.2" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="460.2,64.0 466.2,68.2 472.2,64.0 466.2,59.8" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<line x1="742.1" y1="90.0" x2="573.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="650.9" y="232.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text>
-<line x1="742.1" y1="90.0" x2="425.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="578.4" y="230.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text>
-<line x1="661.0" y1="64.0" x2="460.2" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="460.2,64.0 466.2,68.2 472.2,64.0 466.2,59.8" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<line x1="911.2" y1="90.0" x2="425.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="664.3" y="229.1" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text>
-<line x1="911.2" y1="90.0" x2="573.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="737.2" y="229.9" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text>
-<line x1="851.2" y1="64.0" x2="460.2" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="460.2,64.0 466.2,68.2 472.2,64.0 466.2,59.8" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<line x1="425.6" y1="262.0" x2="573.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="494.6" y="328.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text>
-<line x1="425.6" y1="262.0" x2="425.6" y2="382.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="417.6" y="322.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text>
-<line x1="425.6" y1="210.0" x2="400.2" y2="90.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="400.2,90.0 397.3,96.7 402.6,101.7 405.5,95.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<line x1="485.6" y1="408.0" x2="513.6" y2="408.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="499.6" y="416.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«material» employedBy</text>
-<line x1="581.7" y1="210.0" x2="88.0" y2="90.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="336.7" y="142.2" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«mediation»</text>
-<text x="103.5" y="89.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">1..*</text>
-<line x1="425.6" y1="382.0" x2="89.5" y2="91.3" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-04-relators)"/>
-<line x1="573.6" y1="382.0" x2="245.6" y2="91.3" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-04-relators)"/>
-<rect x="28.0" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="88.0" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
-<text x="88.0" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Person</text>
-<rect x="176.0" y="38.0" width="136.2" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="244.1" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
-<text x="244.1" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Organization</text>
-<rect x="365.6" y="382.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="425.6" y="402.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«role»</text>
-<text x="425.6" y="420.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Employee</text>
-<rect x="513.6" y="382.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="573.6" y="402.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«role»</text>
-<text x="573.6" y="420.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Employer</text>
-<rect x="340.2" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="400.2" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«relator»</text>
-<text x="400.2" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Employment</text>
-<rect x="488.2" y="38.0" width="144.8" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="560.6" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
-<text x="560.6" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">RightToSalary</text>
-<rect x="661.0" y="38.0" width="162.2" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="742.1" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
-<text x="742.1" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">DutyToPaySalary</text>
-<rect x="851.2" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="911.2" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
-<text x="911.2" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">DutyToWork</text>
-<rect x="357.5" y="210.0" width="136.2" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="425.6" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
-<text x="425.6" y="248.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">RightToLabor</text>
-<rect x="521.7" y="210.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="581.7" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«relator»</text>
-<text x="581.7" y="248.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Marriage</text>
+<defs><marker id="gen-04-relators" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker></defs>
+<g transform="translate(0,0)">
+<polyline class="edge generalization" points="585.0,364.0 585.0,344.0 681.0,344.0 681.0,296.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-04-relators)"/>
+<polyline class="edge generalization" points="582.0,128.0 582.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-04-relators)"/>
+<polyline class="edge relation" points="639.0,584.0 639.0,564.0 585.0,564.0 585.0,416.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="679.0,584.0 679.0,552.0 812.0,552.0 812.0,224.0 591.0,224.0 591.0,180.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="230.0,724.0 230.0,656.0 276.0,656.0 276.0,436.0 525.0,436.0 525.0,416.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="199.0,724.0 199.0,704.0 87.0,704.0 87.0,200.0 539.0,200.0 539.0,180.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="260.0,724.0 260.0,680.0 623.0,680.0 623.0,636.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="623.0,636.0 618.8,642.0 623.0,648.0 627.2,642.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="361.0,724.0 361.0,668.0 207.0,668.0 207.0,212.0 556.0,212.0 556.0,180.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="396.0,724.0 396.0,448.0 545.0,448.0 545.0,416.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="431.0,724.0 431.0,704.0 647.0,704.0 647.0,636.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="647.0,636.0 642.8,642.0 647.0,648.0 651.2,642.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="628.0,724.0 628.0,692.0 516.0,692.0 516.0,460.0 565.0,460.0 565.0,416.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="688.0,724.0 688.0,692.0 892.0,692.0 892.0,212.0 608.0,212.0 608.0,180.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="658.0,724.0 658.0,704.0 671.0,704.0 671.0,636.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="671.0,636.0 666.8,642.0 671.0,648.0 675.2,642.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="844.0,724.0 844.0,704.0 1012.0,704.0 1012.0,200.0 625.0,200.0 625.0,180.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="814.0,724.0 814.0,564.0 651.0,564.0 651.0,460.0 605.0,460.0 605.0,416.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="784.0,724.0 784.0,704.0 695.0,704.0 695.0,636.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="695.0,636.0 690.8,642.0 695.0,648.0 699.2,642.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="545.0,364.0 545.0,224.0 573.0,224.0 573.0,180.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="732.0,480.0 732.0,460.0 721.0,460.0 721.0,296.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<g class="label"><rect x="539.0" y="491.5" width="92.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="585.0" y="503.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«mediation»</text><text x="585.0" y="516.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">involvesEmployee</text></g>
+<g class="label"><rect x="767.0" y="375.5" width="90.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="812.0" y="387.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«mediation»</text><text x="812.0" y="400.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">involvesEmployer</text></g>
+<g class="label"><rect x="228.0" y="602.0" width="95.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="275.5" y="613.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text></g>
+<g class="label"><rect x="28.0" y="498.0" width="117.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="86.5" y="509.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text></g>
+<g class="label"><rect x="159.0" y="498.0" width="95.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="206.5" y="509.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text></g>
+<g class="label"><rect x="337.0" y="602.0" width="117.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="395.5" y="613.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text></g>
+<g class="label"><rect x="468.0" y="602.0" width="95.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="515.5" y="613.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text></g>
+<g class="label"><rect x="833.0" y="498.0" width="117.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="891.5" y="509.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text></g>
+<g class="label"><rect x="964.0" y="498.0" width="95.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="1011.5" y="509.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text></g>
+<g class="label"><rect x="755.0" y="602.0" width="117.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="813.5" y="613.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«externalDependence»</text></g>
+<g class="label"><rect x="512.0" y="265.5" width="65.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="544.5" y="277.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«material»</text><text x="544.5" y="290.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">employedBy</text></g>
+<g class="label"><rect x="688.0" y="382.0" width="65.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="720.5" y="393.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«mediation»</text></g>
+<g class="card"><rect x="726.0" y="300.0" width="21.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="736.5" y="311.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">1..*</text></g>
+<rect class="class" x="641.0" y="244.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="701.0" y="264.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="701.0" y="282.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Person</text>
+<rect class="class" x="522.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="582.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="582.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Organization</text>
+<rect class="class" x="505.0" y="364.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="565.0" y="384.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«role»</text>
+<text x="565.0" y="402.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Employee</text>
+<rect class="class" x="522.0" y="128.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="582.0" y="148.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«role»</text>
+<text x="582.0" y="166.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Employer</text>
+<rect class="class" x="599.0" y="584.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="659.0" y="604.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«relator»</text>
+<text x="659.0" y="622.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Employment</text>
+<rect class="class" x="169.0" y="724.0" width="121.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="229.5" y="744.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
+<text x="229.5" y="762.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">RightToSalary</text>
+<rect class="class" x="326.0" y="724.0" width="140.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="396.0" y="744.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
+<text x="396.0" y="762.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">DutyToPaySalary</text>
+<rect class="class" x="598.0" y="724.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="658.0" y="744.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
+<text x="658.0" y="762.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">DutyToWork</text>
+<rect class="class" x="754.0" y="724.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="814.0" y="744.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«mode»</text>
+<text x="814.0" y="762.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">RightToLabor</text>
+<rect class="class" x="672.0" y="480.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="732.0" y="500.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«relator»</text>
+<text x="732.0" y="518.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Marriage</text>
+</g>
 </svg>

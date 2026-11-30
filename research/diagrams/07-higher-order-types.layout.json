@@ -1,0 +1,115 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v1",
+ "slug": "07-higher-order-types",
+ "model": "../ontouml-to-gufo-check/models/07-higher-order-types/model.json",
+ "model_sha256": "1afc227db95d278baf60f40648bb578b453bb1ade8655095f7a36981facb6bee",
+ "width": 488,
+ "height": 300,
+ "nodes": {
+  "class:animal": {
+   "x": 184,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:lion": {
+   "x": 28,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:hyena": {
+   "x": 184,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:elephant": {
+   "x": 340,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:animal-species": {
+   "x": 28,
+   "y": 220,
+   "w": 124,
+   "h": 52
+  },
+  "class:conservation-status": {
+   "x": 192,
+   "y": 220,
+   "w": 153,
+   "h": 52
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:lion--animal",
+   "kind": "generalization",
+   "source": "class:lion",
+   "target": "class:animal",
+   "points": [
+    [
+     88,
+     128
+    ],
+    [
+     88,
+     108
+    ],
+    [
+     214,
+     108
+    ],
+    [
+     214,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:hyena--animal",
+   "kind": "generalization",
+   "source": "class:hyena",
+   "target": "class:animal",
+   "points": [
+    [
+     244,
+     128
+    ],
+    [
+     244,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:elephant--animal",
+   "kind": "generalization",
+   "source": "class:elephant",
+   "target": "class:animal",
+   "points": [
+    [
+     400,
+     128
+    ],
+    [
+     400,
+     108
+    ],
+    [
+     274,
+     108
+    ],
+    [
+     274,
+     80
+    ]
+   ],
+   "labels": {}
+  }
+ ]
+}
