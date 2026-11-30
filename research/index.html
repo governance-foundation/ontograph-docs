@@ -60,7 +60,7 @@
 <section class="hero" aria-labelledby="title">
 <div class="eyebrow">OntoGraph research · gUFO usage examples · updated 29 November 2026</div>
 <h1 id="title">One engine for OntoUML:<br>load models, feed data, and query.</h1>
-<p class="lead">OntoGraph productises OntoUML into a single engine: you load many models, as cartridges, feed them instance data, and query the result. The nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> are the acceptance suite for that semantic core — proof that the engine stays faithful to UFO, OntoUML and gUFO. <code>ontograph-dsl-tonto</code> is the side-channel that takes Tonto, NEMO's text DSL for OntoUML, and lowers it into the same engine without changing a model to satisfy Tonto.</p>
+<p class="lead">OntoGraph productises OntoUML into a single engine: you load many models, as cartridges, feed them instance data, and query the result. The nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> are the acceptance suite for that semantic core — proof that the engine stays faithful to UFO, OntoUML and gUFO. <code>ontograph-dsl-tonto</code>, OntoGraph's own module, translates Tonto, NEMO's text DSL for OntoUML, to and from the engine's OntoUML model. Tonto 0.9.4's grammar and verdicts serve only as a cross-check, and no model is changed to satisfy them.</p>
 <div class="callout direction">
 <strong>Product direction</strong>
 <p>The aim is a utility that drives grounded context for AI and can act as a second brain: many OntoUML models and their data, queried as a stable semantic core. This edition does not ship an AI assistant or a prompt layer. What the engine already does today is load OntoUML (from authored JSON or from Tonto), apply UFO rules, project gUFO, merge instance data, store the result, and answer checks and queries against it.</p>
@@ -457,15 +457,15 @@
 <li><strong>Example 05:</strong> is an «event» class <code>MatchParticipation</code> an acceptable encoding of the reified participation? <a href="#q-match-participation">Full question</a>.</li>
 <li><strong>Example 05:</strong> was the upstream range <code>:Match</code> of <code>:participatedInMatch</code> intended? <a href="#q-participated-in-match">Full question</a>.</li>
 </ol>
-<p>Tonto 0.9.4 was a cross-check, not a modelling authority, and no model was changed to satisfy it. <code>ontograph-dsl-tonto</code> lowers and writes Tonto with dual verdicts. It diverges from published OntoUML/UFO in rejecting «event» specialising «event» (example 05) and in being unable to accept an optional same-type sub-collection (example 02). It reads a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when only a generalisation-set categorizer is written. The 0.9.4 CLI has no OntoUML JSON export, and <code>tonto ast</code> can exit 0 on a file that does not parse.</p>
-<p>Where Tonto is right, we say so. Its rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016). We had earlier read <code>isDisjoint</code> as merely leaving disjointness unasserted, and we have withdrawn that objection. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B. The gap that remains on our side is that OntoGraph's UFO rules do not yet check the Table 3 combination from the 2016 paper.</p>
+<p>OntoGraph's own <code>ontograph-dsl-tonto</code> translates Tonto to and from OntoGraph's OntoUML model and records dual verdicts. Tonto 0.9.4's grammar and verdicts were a cross-check only, not a modelling authority, and no model was changed to satisfy them. Tonto 0.9.4 diverges from published OntoUML/UFO in rejecting «event» specialising «event» (example 05) and in being unable to accept an optional same-type sub-collection (example 02). It reads a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when only a generalisation-set categorizer is written.</p>
+<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016). We had earlier read <code>isDisjoint</code> as merely leaving disjointness unasserted, and we have withdrawn that objection. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B. The gap that remains on our side is that OntoGraph's UFO rules do not yet check the Table 3 combination from the 2016 paper.</p>
 </section>
 
 <section class="section" id="how-it-works" aria-labelledby="how-title">
 <div class="section-heading">
 <span class="section-number">04 / How we executed it</span>
 <h2 id="how-title">Engine, cartridges, and a model Tonto gives us</h2>
-<p>OntoGraph is the engine. A cartridge, in this setting, is a model you load into it — an OntoUML project, with optional instance data — so several can sit in one workspace and be queried together. <code>ontograph-dsl-tonto</code> is not a second engine: it is the library that turns a <code>.tonto</code> file into that same OntoUML project, then hands it to OntoGraph unchanged.</p>
+<p>OntoGraph is the engine. A cartridge, in this setting, is a model you load into it — an OntoUML project, with optional instance data — so several can sit in one workspace and be queried together. <code>ontograph-dsl-tonto</code> is not a second engine: it is OntoGraph's own library that translates a <code>.tonto</code> file into that same OntoUML project, and an OntoUML project back into Tonto; the project reaches OntoGraph unchanged. This is the design for DSLs in general: each DSL gets its own <code>ontograph-dsl-*</code> library that translates to and from it, and that DSL's quirks are encoded inside its library, so they never enter the canonical OntoUML model. <code>ontograph-dsl-tonto</code> is the only one today; others are planned.</p>
 </div>
 
 <div class="arch" role="img" aria-labelledby="arch-title" aria-describedby="arch-desc">
@@ -599,7 +599,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
     "severity": "info"
   }
 }</code></pre>
-<p>A second verdict of the same correction is reported for Final under Match. The written Tonto still contains <code>event SemiFinal specializes Match</code>. The model is not rewritten to make <code>tonto check</code> happy.</p>
+<p>A second verdict of the same correction is reported for Final under Match. The written Tonto still contains <code>event SemiFinal specializes Match</code>. The model is not rewritten to satisfy the Tonto 0.9.4 check.</p>
 </div>
 <p>The portable re-check of the published outputs is in <a href="#check">Check it yourself</a>. It does not rerun OntoGraph, Jena or Pellet.</p>
 </section>
@@ -902,16 +902,15 @@ All expectations reproduced.</code></pre>
 <div class="section-heading">
 <span class="section-number">09 / Tonto 0.9.4</span>
 <h2 id="tonto-title">A cross-check, not a modelling authority</h2>
-<p>Tonto 0.9.4, NEMO's text DSL for OntoUML, was used as a cross-check. It is not the authority for these models, and no model was changed to satisfy it. OntoGraph provides an OntoUML-faithful Tonto conversion, <code>ontograph-dsl-tonto</code>, with dual verdicts: Tonto's own check, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
+<p>Each conversion by <code>ontograph-dsl-tonto</code> reports dual verdicts: Tonto 0.9.4's verdict, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
 </div>
-<p>Places where Tonto 0.9.4 diverges from published OntoUML/UFO, or where its tooling is incomplete, include:</p>
+<p>Places where Tonto 0.9.4 diverges from published OntoUML/UFO include:</p>
 <ul class="plain-list">
 <li><strong>«event» specialising «event».</strong> Tonto rejects this, so it rejects example 05 (SemiFinal and Final under Match). Published OntoUML allows an «event» class to specialise an «event» class, and that is how the upstream example is written.</li>
 <li><strong>An optional same-type sub-collection.</strong> Tonto's <code>sub-collection-multiplicity</code> and <code>parthood-descends-forever</code> rules cannot both be satisfied for a collective with an optional sub-collection of its own type, so a fleet-within-a-fleet as in example 02 cannot pass <code>tonto check</code>.</li>
 <li><strong>A partition is not read from a generalization set's categorizer.</strong> Tonto detects a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when the categorizer is written only as a generalization-set categorizer.</li>
-<li><strong>No OntoUML JSON export</strong> in the 0.9.4 CLI, and <strong><code>tonto ast</code> exits 0</strong> on some inputs that do not parse, printing a recovered empty tree.</li>
 </ul>
-<p>Where Tonto is right, we say so. Its rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016): a generalization set that is not disjoint is an overlapping one, and combining that with an «instantiation» upper bound of 1 is invalid. We had earlier read <code>isDisjoint</code> as merely leaving disjointness unasserted, and we have withdrawn that objection. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B: <code>gufo:Participation</code> has exactly one participant.</p>
+<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016): a generalization set that is not disjoint is an overlapping one, and combining that with an «instantiation» upper bound of 1 is invalid. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B: <code>gufo:Participation</code> has exactly one participant.</p>
 <p>The gap that remains on our side is that OntoGraph's own UFO rules do not yet check that Table 3 combination from the 2016 paper. That is an OntoGraph rule to add, not a Tonto issue.</p>
 </section>
 
