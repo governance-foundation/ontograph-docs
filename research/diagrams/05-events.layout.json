@@ -1,0 +1,428 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v1",
+ "slug": "05-events",
+ "model": "../ontouml-to-gufo-check/models/05-events/model.json",
+ "model_sha256": "858a08275dd53f829d2590faf4da04bd6d7d012d6861aa9ee00b3647c1d6b95b",
+ "width": 710,
+ "height": 813,
+ "nodes": {
+  "class:tournament": {
+   "x": 297,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:match": {
+   "x": 277,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:semi-final": {
+   "x": 379,
+   "y": 232,
+   "w": 120,
+   "h": 52
+  },
+  "class:final": {
+   "x": 411,
+   "y": 436,
+   "w": 120,
+   "h": 52
+  },
+  "class:opening-ceremony": {
+   "x": 514,
+   "y": 128,
+   "w": 149,
+   "h": 52
+  },
+  "class:player": {
+   "x": 161,
+   "y": 556,
+   "w": 120,
+   "h": 52
+  },
+  "class:club": {
+   "x": 562,
+   "y": 332,
+   "w": 120,
+   "h": 52
+  },
+  "class:match-participation": {
+   "x": 165,
+   "y": 332,
+   "w": 152,
+   "h": 52
+  },
+  "class:knee-injury": {
+   "x": 227,
+   "y": 733,
+   "w": 120,
+   "h": 52
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:semi-final--match",
+   "kind": "generalization",
+   "source": "class:semi-final",
+   "target": "class:match",
+   "points": [
+    [
+     439,
+     232
+    ],
+    [
+     439,
+     212
+    ],
+    [
+     377,
+     212
+    ],
+    [
+     377,
+     180
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:final--match",
+   "kind": "generalization",
+   "source": "class:final",
+   "target": "class:match",
+   "points": [
+    [
+     451,
+     436
+    ],
+    [
+     451,
+     416
+    ],
+    [
+     357,
+     416
+    ],
+    [
+     357,
+     180
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:match-part-of",
+   "kind": "relation",
+   "source": "class:match",
+   "target": "class:tournament",
+   "points": [
+    [
+     337,
+     128
+    ],
+    [
+     337,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:ceremony-part-of",
+   "kind": "relation",
+   "source": "class:opening-ceremony",
+   "target": "class:tournament",
+   "points": [
+    [
+     589,
+     128
+    ],
+    [
+     589,
+     108
+    ],
+    [
+     377,
+     108
+    ],
+    [
+     377,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:final-depends-on",
+   "kind": "relation",
+   "source": "class:final",
+   "target": "class:semi-final",
+   "points": [
+    [
+     491,
+     436
+    ],
+    [
+     491,
+     404
+    ],
+    [
+     439,
+     404
+    ],
+    [
+     439,
+     284
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 378,
+     "y": 350,
+     "w": 121,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:participated-in-match",
+   "kind": "relation",
+   "source": "class:player",
+   "target": "class:match",
+   "points": [
+    [
+     201,
+     556
+    ],
+    [
+     201,
+     516
+    ],
+    [
+     79,
+     516
+    ],
+    [
+     79,
+     200
+    ],
+    [
+     297,
+     200
+    ],
+    [
+     297,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 28,
+     "y": 343.5,
+     "w": 101,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:participation-part-of",
+   "kind": "relation",
+   "source": "class:match-participation",
+   "target": "class:match",
+   "points": [
+    [
+     241,
+     332
+    ],
+    [
+     241,
+     212
+    ],
+    [
+     317,
+     212
+    ],
+    [
+     317,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 198,
+     "y": 250,
+     "w": 85,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:participant-of",
+   "kind": "relation",
+   "source": "class:player",
+   "target": "class:match-participation",
+   "points": [
+    [
+     241,
+     556
+    ],
+    [
+     241,
+     384
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 202,
+     "y": 454,
+     "w": 77,
+     "h": 16
+    },
+    "property:participant-of:source": {
+     "x": 246,
+     "y": 536,
+     "w": 11,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:had-knee-injury",
+   "kind": "relation",
+   "source": "class:knee-injury",
+   "target": "class:player",
+   "points": [
+    [
+     267,
+     733
+    ],
+    [
+     267,
+     713
+    ],
+    [
+     221,
+     713
+    ],
+    [
+     221,
+     608
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 173,
+     "y": 656,
+     "w": 95,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:manifested-in",
+   "kind": "relation",
+   "source": "class:knee-injury",
+   "target": "class:match",
+   "points": [
+    [
+     307,
+     733
+    ],
+    [
+     307,
+     713
+    ],
+    [
+     334,
+     713
+    ],
+    [
+     334,
+     416
+    ],
+    [
+     337,
+     416
+    ],
+    [
+     337,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 293,
+     "y": 454,
+     "w": 82,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:created-in",
+   "kind": "relation",
+   "source": "class:club",
+   "target": "class:opening-ceremony",
+   "points": [
+    [
+     602,
+     332
+    ],
+    [
+     602,
+     312
+    ],
+    [
+     564,
+     312
+    ],
+    [
+     564,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 535,
+     "y": 250,
+     "w": 57,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:terminated-in",
+   "kind": "relation",
+   "source": "class:club",
+   "target": "class:opening-ceremony",
+   "points": [
+    [
+     642,
+     332
+    ],
+    [
+     642,
+     212
+    ],
+    [
+     613,
+     212
+    ],
+    [
+     613,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 606,
+     "y": 250,
+     "w": 71,
+     "h": 16
+    }
+   }
+  }
+ ]
+}

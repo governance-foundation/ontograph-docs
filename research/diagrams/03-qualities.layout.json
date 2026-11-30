@@ -1,0 +1,150 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v1",
+ "slug": "03-qualities",
+ "model": "../ontouml-to-gufo-check/models/03-qualities/model.json",
+ "model_sha256": "95514ad8a20368c5704701362232dd47723679cb5ea7c1c0897e38e856b192e8",
+ "width": 656,
+ "height": 397,
+ "nodes": {
+  "class:gemstone": {
+   "x": 28,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:tshirt": {
+   "x": 188,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:painting": {
+   "x": 348,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:mass": {
+   "x": 28,
+   "y": 225,
+   "w": 120,
+   "h": 52
+  },
+  "class:size": {
+   "x": 188,
+   "y": 205,
+   "w": 120,
+   "h": 52
+  },
+  "class:color": {
+   "x": 348,
+   "y": 205,
+   "w": 120,
+   "h": 52
+  },
+  "class:double": {
+   "x": 508,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:non-negative-integer": {
+   "x": 28,
+   "y": 317,
+   "w": 156,
+   "h": 52
+  },
+  "class:shirt-size": {
+   "x": 224,
+   "y": 317,
+   "w": 120,
+   "h": 52
+  },
+  "class:color-value-in-rgb": {
+   "x": 384,
+   "y": 317,
+   "w": 144,
+   "h": 52
+  }
+ },
+ "edges": [
+  {
+   "id": "relation:mass-of",
+   "kind": "relation",
+   "source": "class:mass",
+   "target": "class:gemstone",
+   "points": [
+    [
+     88,
+     225
+    ],
+    [
+     88,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 40,
+     "y": 148,
+     "w": 95,
+     "h": 29
+    },
+    "property:mass-of:target": {
+     "x": 93,
+     "y": 84,
+     "w": 11,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:size-of",
+   "kind": "relation",
+   "source": "class:size",
+   "target": "class:tshirt",
+   "points": [
+    [
+     248,
+     205
+    ],
+    [
+     248,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 200,
+     "y": 128,
+     "w": 95,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:color-of",
+   "kind": "relation",
+   "source": "class:color",
+   "target": "class:painting",
+   "points": [
+    [
+     408,
+     205
+    ],
+    [
+     408,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 360,
+     "y": 128,
+     "w": 95,
+     "h": 29
+    }
+   }
+  }
+ ]
+}

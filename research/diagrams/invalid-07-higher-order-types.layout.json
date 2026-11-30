@@ -1,0 +1,146 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v1",
+ "slug": "invalid-07-higher-order-types",
+ "model": "../ontouml-to-gufo-check/models/invalid-07-higher-order-types/model.json",
+ "model_sha256": "69a053a00fa547ec19ac54aad2155d5c642972d05a07b003f85d5cbb53882aeb",
+ "width": 644,
+ "height": 304,
+ "nodes": {
+  "class:animal": {
+   "x": 196,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:lion": {
+   "x": 28,
+   "y": 132,
+   "w": 120,
+   "h": 52
+  },
+  "class:hyena": {
+   "x": 184,
+   "y": 132,
+   "w": 120,
+   "h": 52
+  },
+  "class:elephant": {
+   "x": 340,
+   "y": 132,
+   "w": 120,
+   "h": 52
+  },
+  "class:tiger": {
+   "x": 496,
+   "y": 132,
+   "w": 120,
+   "h": 52
+  },
+  "class:animal-species": {
+   "x": 28,
+   "y": 224,
+   "w": 124,
+   "h": 52
+  },
+  "class:conservation-status": {
+   "x": 192,
+   "y": 224,
+   "w": 153,
+   "h": 52
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:lion--animal",
+   "kind": "generalization",
+   "source": "class:lion",
+   "target": "class:animal",
+   "points": [
+    [
+     88,
+     132
+    ],
+    [
+     88,
+     112
+    ],
+    [
+     220,
+     112
+    ],
+    [
+     220,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:hyena--animal",
+   "kind": "generalization",
+   "source": "class:hyena",
+   "target": "class:animal",
+   "points": [
+    [
+     244,
+     132
+    ],
+    [
+     244,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:elephant--animal",
+   "kind": "generalization",
+   "source": "class:elephant",
+   "target": "class:animal",
+   "points": [
+    [
+     400,
+     132
+    ],
+    [
+     400,
+     112
+    ],
+    [
+     268,
+     112
+    ],
+    [
+     268,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:tiger--animal",
+   "kind": "generalization",
+   "source": "class:tiger",
+   "target": "class:animal",
+   "points": [
+    [
+     556,
+     132
+    ],
+    [
+     556,
+     100
+    ],
+    [
+     292,
+     100
+    ],
+    [
+     292,
+     80
+    ]
+   ],
+   "labels": {}
+  }
+ ]
+}

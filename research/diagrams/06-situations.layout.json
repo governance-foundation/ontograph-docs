@@ -1,0 +1,224 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v1",
+ "slug": "06-situations",
+ "model": "../ontouml-to-gufo-check/models/06-situations/model.json",
+ "model_sha256": "8f71f87a58c0b4e01773dad181b2ba308c0fa4c1fd7f5674fcdd71c82062fcb5",
+ "width": 813,
+ "height": 496,
+ "nodes": {
+  "class:patient": {
+   "x": 143,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:overweight-person": {
+   "x": 268,
+   "y": 132,
+   "w": 147,
+   "h": 52
+  },
+  "class:febrile-patient": {
+   "x": 451,
+   "y": 132,
+   "w": 120,
+   "h": 52
+  },
+  "class:weight": {
+   "x": 28,
+   "y": 232,
+   "w": 120,
+   "h": 52
+  },
+  "class:heart": {
+   "x": 184,
+   "y": 232,
+   "w": 120,
+   "h": 52
+  },
+  "class:double": {
+   "x": 611,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:heart-transplant-surgery": {
+   "x": 28,
+   "y": 324,
+   "w": 184,
+   "h": 52
+  },
+  "class:dental-crown": {
+   "x": 252,
+   "y": 324,
+   "w": 120,
+   "h": 52
+  },
+  "class:porcelain-quantity": {
+   "x": 412,
+   "y": 324,
+   "w": 145,
+   "h": 52
+  },
+  "class:composite-resin-quantity": {
+   "x": 597,
+   "y": 324,
+   "w": 188,
+   "h": 52
+  },
+  "class:sepsis-alert": {
+   "x": 28,
+   "y": 416,
+   "w": 120,
+   "h": 52
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:overweight-person--patient",
+   "kind": "generalization",
+   "source": "class:overweight-person",
+   "target": "class:patient",
+   "points": [
+    [
+     342,
+     132
+    ],
+    [
+     342,
+     112
+    ],
+    [
+     215,
+     112
+    ],
+    [
+     215,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:febrile-patient--patient",
+   "kind": "generalization",
+   "source": "class:febrile-patient",
+   "target": "class:patient",
+   "points": [
+    [
+     511,
+     132
+    ],
+    [
+     511,
+     100
+    ],
+    [
+     239,
+     100
+    ],
+    [
+     239,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:weight-of",
+   "kind": "relation",
+   "source": "class:weight",
+   "target": "class:patient",
+   "points": [
+    [
+     88,
+     232
+    ],
+    [
+     88,
+     112
+    ],
+    [
+     167,
+     112
+    ],
+    [
+     167,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 40,
+     "y": 150,
+     "w": 95,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:heart-of",
+   "kind": "relation",
+   "source": "class:heart",
+   "target": "class:patient",
+   "points": [
+    [
+     244,
+     232
+    ],
+    [
+     244,
+     212
+    ],
+    [
+     191,
+     212
+    ],
+    [
+     191,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 149,
+     "y": 150,
+     "w": 83,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:heavier-than",
+   "kind": "relation",
+   "source": "class:patient",
+   "target": "class:patient",
+   "points": [
+    [
+     143,
+     62.7
+    ],
+    [
+     133,
+     62.7
+    ],
+    [
+     133,
+     45.3
+    ],
+    [
+     143,
+     45.3
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 52,
+     "y": 39.5,
+     "w": 77,
+     "h": 29
+    }
+   }
+  }
+ ]
+}

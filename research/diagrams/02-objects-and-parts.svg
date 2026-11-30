@@ -1,61 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836.2 310.0" width="836" height="310" role="img" aria-labelledby="t-02-objects-and-parts d-02-objects-and-parts">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 542" width="870" height="542" role="img" aria-labelledby="t-02-objects-and-parts d-02-objects-and-parts">
 <title id="t-02-objects-and-parts">2. Objects and their parts</title>
 <desc id="d-02-objects-and-parts">Class diagram of 2. Objects and their parts, drawn from the authored OntoUML JSON. Classes: Car (kind); Engine (kind); Wheel (kind); Fleet (collective); QuantityOfGasoline (quantity); QuantityOfEthanol (quantity); QuantityOfPetroleumDistillate (quantity); QuantityOfBenzene (quantity). Relations: componentOf between Engine and Car; componentOf between Wheel and Car; memberOf between Car and Fleet; subCollectionOf between Fleet and Fleet; subQuantityOf between QuantityOfEthanol and QuantityOfGasoline; subQuantityOf between QuantityOfPetroleumDistillate and QuantityOfGasoline; subQuantityOf between QuantityOfBenzene and QuantityOfPetroleumDistillate; historicalDependence between QuantityOfGasoline and QuantityOfGasoline.</desc>
 <rect width="100%" height="100%" fill="#fbfaf6"/>
-<defs><marker id="gen-02-objects-and-parts" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker>
-<marker id="agg-02-objects-and-parts" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto"><path d="M0,5 L6,0 L12,5 L6,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker>
-<marker id="comp-02-objects-and-parts" markerWidth="12" markerHeight="10" refX="0" refY="5" orient="auto"><path d="M0,5 L6,0 L12,5 L6,10 Z" fill="#18362f" stroke="#18362f" stroke-width="1.2"/></marker></defs>
-<line x1="176.0" y1="64.0" x2="148.0" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="148.0,64.0 154.0,68.2 160.0,64.0 154.0,59.8" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="162.0" y="56.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«componentOf» isEngineOf</text>
-<line x1="324.0" y1="64.0" x2="148.0" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="148.0,64.0 154.0,68.2 160.0,64.0 154.0,59.8" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="236.0" y="56.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«componentOf» isWheelOf</text>
-<line x1="148.0" y1="64.0" x2="472.0" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="472.0,64.0 466.0,59.8 460.0,64.0 466.0,68.2" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="310.0" y="72.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«memberOf» isFleetMemberOf</text>
-<line x1="592.0" y1="64.0" x2="472.0" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="592.0,64.0 586.0,59.8 580.0,64.0 586.0,68.2" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="532.0" y="56.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subCollectionOf»</text>
-<line x1="190.3" y1="210.0" x2="714.1" y2="90.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="714.1,90.0 707.3,87.2 702.4,92.7 709.2,95.4" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="454.0" y="157.8" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subQuantityOf» isEthanolPortionOf</text>
-<text x="205.9" y="202.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">1</text>
-<text x="698.5" y="89.6" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">0..1</text>
-<line x1="418.1" y1="210.0" x2="714.1" y2="90.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="714.1,90.0 707.0,88.4 703.0,94.5 710.1,96.1" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="569.1" y="157.4" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subQuantityOf» isDistillatePortionOf</text>
-<text x="432.9" y="200.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">1</text>
-<text x="699.3" y="92.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">0..1</text>
-<line x1="556.1" y1="236.0" x2="528.1" y2="236.0" stroke="#18362f" stroke-width="1.1"/>
-<polygon points="528.1,236.0 534.1,240.2 540.1,236.0 534.1,231.8" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
-<text x="542.1" y="228.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subQuantityOf» isBenzenePortionOf</text>
-<text x="540.1" y="232.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">1</text>
-<text x="544.1" y="232.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" fill="#53675f">0..1</text>
-<line x1="808.2" y1="64.0" x2="620.0" y2="64.0" stroke="#18362f" stroke-width="1.1"/>
-<text x="714.1" y="56.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«historicalDependence»</text>
-<rect x="28.0" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="88.0" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
-<text x="88.0" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Car</text>
-<rect x="176.0" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="236.0" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
-<text x="236.0" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Engine</text>
-<rect x="324.0" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="384.0" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
-<text x="384.0" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Wheel</text>
-<rect x="472.0" y="38.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="532.0" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«collective»</text>
-<text x="532.0" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">Fleet</text>
-<rect x="620.0" y="38.0" width="188.2" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="714.1" y="58.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
-<text x="714.1" y="76.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">QuantityOfGasoline</text>
-<rect x="100.6" y="210.0" width="179.6" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="190.3" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
-<text x="190.3" y="248.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">QuantityOfEthanol</text>
-<rect x="308.1" y="210.0" width="220.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="418.1" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
-<text x="418.1" y="248.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">QuantityOfPetroleumDistillate</text>
-<rect x="556.1" y="210.0" width="179.6" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="645.9" y="230.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
-<text x="645.9" y="248.0" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#18362f">QuantityOfBenzene</text>
+<defs><marker id="gen-02-objects-and-parts" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker></defs>
+<g transform="translate(0,0)">
+<polyline class="edge relation" points="176.0,382.0 176.0,257.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="176.0,257.0 171.8,263.0 176.0,269.0 180.2,263.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="332.0,382.0 332.0,285.0 216.0,285.0 216.0,257.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="216.0,257.0 211.8,263.0 216.0,269.0 220.2,263.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="196.0,205.0 196.0,80.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="196.0,80.0 191.8,86.0 196.0,92.0 200.2,86.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="136.0,62.7 126.0,62.7 126.0,45.3 136.0,45.3" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="136.0,45.3 130.0,41.1 124.0,45.3 130.0,49.5" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="508.0,245.0 508.0,128.0 679.0,128.0 679.0,80.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="679.0,80.0 674.8,86.0 679.0,92.0 683.2,86.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="731.0,245.0 731.0,80.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="731.0,80.0 726.8,86.0 731.0,92.0 735.2,86.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="731.0,462.0 731.0,297.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polygon class="whole" points="731.0,297.0 726.8,303.0 731.0,309.0 735.2,303.0" fill="#18362f" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="627.0,62.7 617.0,62.7 617.0,45.3 627.0,45.3" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<g class="label"><rect x="134.0" y="305.0" width="83.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="175.5" y="316.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«componentOf»</text><text x="175.5" y="329.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">isEngineOf</text></g>
+<g class="label"><rect x="290.0" y="305.0" width="83.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="331.5" y="316.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«componentOf»</text><text x="331.5" y="329.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">isWheelOf</text></g>
+<g class="label"><rect x="152.0" y="128.0" width="88.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="196.0" y="139.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«memberOf»</text><text x="196.0" y="152.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">isFleetMemberOf</text></g>
+<g class="label"><rect x="28.0" y="46.0" width="94.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="75.0" y="57.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subCollectionOf»</text></g>
+<g class="label"><rect x="461.0" y="148.0" width="94.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="508.0" y="159.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subQuantityOf»</text><text x="508.0" y="172.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">isEthanolPortionOf</text></g>
+<g class="card"><rect x="512.5" y="225.0" width="11.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="518.0" y="236.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">1</text></g>
+<g class="card"><rect x="684.0" y="84.0" width="23.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="695.5" y="95.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">0..1</text></g>
+<g class="label"><rect x="681.0" y="148.0" width="99.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="730.5" y="159.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subQuantityOf»</text><text x="730.5" y="172.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">isDistillatePortionOf</text></g>
+<g class="card"><rect x="735.5" y="225.0" width="11.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="741.0" y="236.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">1</text></g>
+<g class="card"><rect x="736.0" y="84.0" width="23.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="747.5" y="95.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">0..1</text></g>
+<g class="label"><rect x="680.0" y="365.0" width="101.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="730.5" y="376.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«subQuantityOf»</text><text x="730.5" y="389.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">isBenzenePortionOf</text></g>
+<g class="card"><rect x="736.0" y="442.0" width="11.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="741.5" y="453.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">1</text></g>
+<g class="card"><rect x="735.5" y="301.0" width="23.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="747.0" y="312.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">0..1</text></g>
+<g class="label"><rect x="492.0" y="46.0" width="121.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="552.5" y="57.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«historicalDependence»</text></g>
+<rect class="class" x="136.0" y="205.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="196.0" y="225.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="196.0" y="243.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Car</text>
+<rect class="class" x="116.0" y="382.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="176.0" y="402.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="176.0" y="420.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Engine</text>
+<rect class="class" x="272.0" y="382.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="332.0" y="402.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="332.0" y="420.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Wheel</text>
+<rect class="class" x="136.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="196.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«collective»</text>
+<text x="196.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Fleet</text>
+<rect class="class" x="627.0" y="28.0" width="156.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="705.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
+<text x="705.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">QuantityOfGasoline</text>
+<rect class="class" x="432.0" y="245.0" width="151.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="507.5" y="265.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
+<text x="507.5" y="283.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">QuantityOfEthanol</text>
+<rect class="class" x="619.0" y="245.0" width="223.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="730.5" y="265.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
+<text x="730.5" y="283.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">QuantityOfPetroleumDistillate</text>
+<rect class="class" x="654.0" y="462.0" width="154.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="731.0" y="482.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quantity»</text>
+<text x="731.0" y="500.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">QuantityOfBenzene</text>
+</g>
 </svg>
