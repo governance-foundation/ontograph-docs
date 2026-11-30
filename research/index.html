@@ -470,11 +470,11 @@
 
 <div class="arch" role="img" aria-labelledby="arch-title" aria-describedby="arch-desc">
 <p class="small" id="arch-title">Architecture of the acceptance path</p>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" aria-hidden="true">
 <defs>
 <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker>
 </defs>
-<rect x="0" y="0" width="900" height="520" fill="#fbfaf6"/>
+<rect x="0" y="0" width="900" height="500" fill="#fbfaf6"/>
 <text x="16" y="28" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Inputs</text>
 <rect x="16" y="44" width="200" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
 <text x="116" y="68" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Example prose</text>
@@ -497,10 +497,8 @@
 <text x="620" y="144" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">OntoUML model</text>
 <text x="620" y="162" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">same project as authored JSON</text>
 
-<line x1="368" y1="100" x2="368" y2="210" stroke="#18362f" marker-end="url(#arrow)"/>
-<line x1="620" y1="176" x2="620" y2="200" stroke="#18362f"/>
-<line x1="368" y1="200" x2="620" y2="200" stroke="#18362f"/>
-<line x1="494" y1="200" x2="494" y2="210" stroke="#18362f" marker-end="url(#arrow)"/>
+<path d="M478,72 H620 V112" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+<path d="M620,176 V214 H150 V244" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
 
 <text x="16" y="236" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">OntoGraph engine</text>
 <rect x="16" y="252" width="170" height="64" rx="5" fill="#fff" stroke="#18362f"/>
@@ -520,15 +518,17 @@
 <text x="769" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">workspace, query engine</text>
 
 <text x="16" y="348" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Outputs and checks</text>
-<line x1="518" y1="316" x2="518" y2="364" stroke="#18362f" marker-end="url(#arrow)"/>
-<rect x="16" y="372" width="200" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
-<text x="116" y="396" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">gUFO Turtle</text>
-<text x="116" y="414" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">projected output</text>
-<rect x="258" y="364" width="626" height="72" rx="5" fill="#fff" stroke="#18362f"/>
-<text x="571" y="390" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Checks on the output</text>
-<text x="571" y="410" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">pySHACL  ·  Apache Jena 6.2.0 (gufo-shacl-sparql)  ·  Pellet</text>
-<text x="571" y="426" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">upstream Turtle comparison  ·  frozen oracles</text>
-<text x="16" y="500" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">The upstream Turtle is comparison only. It is not an input to the projector.</text>
+<path d="M518,316 V344 H368 V364" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="372" width="220" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="368" y="396" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">gUFO Turtle</text>
+<text x="368" y="414" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">projected output</text>
+<line x1="478" y1="400" x2="512" y2="400" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="520" y="364" width="364" height="80" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="702" y="386" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Checks on the output</text>
+<text x="702" y="404" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">pySHACL  ·  Apache Jena 6.2.0 (gufo-shacl-sparql)</text>
+<text x="702" y="420" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">Pellet  ·  upstream Turtle comparison</text>
+<text x="702" y="436" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">frozen oracles</text>
+<text x="16" y="480" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">The upstream Turtle is comparison only. It is not an input to the projector.</text>
 </svg>
 <p class="arch-legend" id="arch-desc">Two ways in — authored OntoUML JSON from the example prose, or a Tonto file lowered by ontograph-dsl-tonto — meet as an OntoUML model. OntoGraph imports and normalises it, evaluates UFO rules, projects gUFO (merging the instance file), and stores the result so it can be queried. The projected Turtle is then checked with pySHACL, Jena, Pellet, a classified comparison with the upstream Turtle, and the frozen oracles.</p>
 </div>
@@ -629,7 +629,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 <line x1="206" y1="193" x2="252" y2="138" stroke="#18362f" marker-end="url(#mm-arrow)"/>
 <rect x="258" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="343" y="120" fill="#18362f" font-size="13">ontouml-import</text><text x="343" y="137" fill="#53675f" font-size="11">validate, stage one record</text><text x="343" y="152" fill="#53675f" font-size="11">per model (noncanonical)</text>
 <line x1="428" y1="129" x2="474" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<line x1="206" y1="283" x2="474" y2="160" stroke="#18362f" stroke-dasharray="4 3" marker-end="url(#mm-arrow)"/>
+<path d="M206,283 H454 V200 H545 V168" fill="none" stroke="#18362f" stroke-dasharray="4 3" marker-end="url(#mm-arrow)"/>
 <rect x="480" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="565" y="120" fill="#18362f" font-size="13">ontouml-load</text><text x="565" y="137" fill="#53675f" font-size="11">model + --instances feeds</text><text x="565" y="152" fill="#53675f" font-size="11">extracted, evidence-grounded</text>
 <line x1="650" y1="129" x2="690" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
 <rect x="696" y="40" width="190" height="186" rx="5" fill="#edf1e9" stroke="#18362f"/>
@@ -639,9 +639,11 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 <rect x="710" y="154" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="176" fill="#18362f" font-size="11">package 05 · source · artifacts</text>
 <text x="791" y="210" fill="#53675f" font-size="11">shared terms, e.g. stereotype kind</text>
 <line x1="791" y1="226" x2="791" y2="262" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<rect x="480" y="268" width="406" height="62" rx="5" fill="#fff" stroke="#18362f"/>
-<text x="683" y="291" fill="#18362f" font-size="13">status · build-index · search · query-id / type / traverse / neighborhood / filter</text>
-<text x="683" y="310" fill="#53675f" font-size="11">one query surface across all loaded models; per-model provenance kept on every record</text>
+<rect x="480" y="268" width="406" height="84" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="683" y="290" fill="#18362f" font-size="13">status · build-index · search</text>
+<text x="683" y="307" fill="#18362f" font-size="13">query-id / type / traverse / neighborhood / filter</text>
+<text x="683" y="326" fill="#53675f" font-size="11">one query surface across all loaded models;</text>
+<text x="683" y="341" fill="#53675f" font-size="11">per-model provenance kept on every record</text>
 </g>
 </svg>
 <p class="arch-legend" id="mm-desc">Example 01 comes in as Tonto and is lowered by ontograph-dsl-tonto; examples 02 and 05 are authored OntoUML JSON. Each is imported as a staged record, then loaded with its instance data into one canonical graph, where each model keeps its own package, source and artifacts. The existing status, index, search and query commands then work across all of them.</p>
