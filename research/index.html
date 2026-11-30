@@ -102,8 +102,10 @@
 <h2 id="diagrams-title">Class diagrams from the OntoUML JSON</h2>
 <p>Each diagram is generated from the authored OntoUML JSON published in the <a href="ontouml-to-gufo-check/README.md">check bundle</a>. Classes show their OntoUML stereotype; hollow triangles are generalisations; diamonds mark composition or collection wholes. They are a reading aid for the cases above, not figures from the upstream examples, and OntoGraph does not yet ship a diagram command.</p>
 </div>
-<div class="diagram-card" id="diagram-01-endurant-types">
-<figure>
+<div class="diagram-card" id="diagram-01-endurant-types" data-classdiag="01-endurant-types">
+<h3 class="diagram-title" id="dt-01-endurant-types">Example 01 — Endurant types</h3>
+<p class="diagram-desc" id="dd-01-endurant-types">The «category» Agent generalises the «kind»s Person and Organization, the «roleMixin» Customer and the «phaseMixin»s ActiveAgent and InactiveAgent. Person is specialised by the «phase»s Child and Adult and the «role»s Student and Employee; Organization by the «subkind» University.</p>
+<figure aria-labelledby="dt-01-endurant-types" aria-describedby="dd-01-endurant-types">
 <img src="diagrams/01-endurant-types.svg" alt="Class diagram of 1. Endurant types, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1. Endurant types</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -145,8 +147,10 @@
 <p class="small"><a href="diagrams/01-endurant-types.mmd">diagrams/01-endurant-types.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-02-objects-and-parts">
-<figure>
+<div class="diagram-card" id="diagram-02-objects-and-parts" data-classdiag="02-objects-and-parts">
+<h3 class="diagram-title" id="dt-02-objects-and-parts">Example 02 — Objects and their parts</h3>
+<p class="diagram-desc" id="dd-02-objects-and-parts">Parthood among objects and quantities: Engine and Wheel are components of Car, Car is a member of the «collective» Fleet, and a Fleet can be a sub-collection of a Fleet. QuantityOfEthanol and QuantityOfPetroleumDistillate are sub-quantities of QuantityOfGasoline, and QuantityOfBenzene of QuantityOfPetroleumDistillate; QuantityOfGasoline also has a «historicalDependence» on itself.</p>
+<figure aria-labelledby="dt-02-objects-and-parts" aria-describedby="dd-02-objects-and-parts">
 <img src="diagrams/02-objects-and-parts.svg" alt="Class diagram of 2. Objects and their parts, drawn from the authored OntoUML JSON. Classes: Car (kind); Engine (kind); Wheel (kind); Fleet (collective); QuantityOfGasoline (quantity); QuantityOfEthanol (quantity); QuantityOfPetroleumDistillate (quantity); QuantityOfBenzene (quantity). Relations: componentOf between Engine and Car; componentOf between Wheel and Car; memberOf between Car and Fleet; subCollectionOf between Fleet and Fleet; subQuantityOf between QuantityOfEthanol and QuantityOfGasoline; subQuantityOf between QuantityOfPetroleumDistillate and QuantityOfGasoline; subQuantityOf between QuantityOfBenzene and QuantityOfPetroleumDistillate; historicalDependence between QuantityOfGasoline and QuantityOfGasoline.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html">2. Objects and their parts</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -180,8 +184,10 @@
 <p class="small"><a href="diagrams/02-objects-and-parts.mmd">diagrams/02-objects-and-parts.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-03-qualities">
-<figure>
+<div class="diagram-card" id="diagram-03-qualities" data-classdiag="03-qualities">
+<h3 class="diagram-title" id="dt-03-qualities">Example 03 — Qualities and quality values</h3>
+<p class="diagram-desc" id="dd-03-qualities">Three «quality» types each characterise a «kind»: Mass (Gemstone), Size (TShirt) and Color (Painting). Attributes are not drawn, so the value types behind them — the «datatype»s double, nonNegativeInteger and ColorValueInRGB and the «enumeration» ShirtSize — appear unconnected.</p>
+<figure aria-labelledby="dt-03-qualities" aria-describedby="dd-03-qualities">
 <img src="diagrams/03-qualities.svg" alt="Class diagram of 3. Qualities and quality values, drawn from the authored OntoUML JSON. Classes: Gemstone (kind); TShirt (kind); Painting (kind); double (datatype); nonNegativeInteger (datatype); Mass (quality); ShirtSize (enumeration); Size (quality); ColorValueInRGB (datatype); Color (quality). Relations: characterization between Mass and Gemstone; characterization between Size and TShirt; characterization between Color and Painting.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/03-qualities/index.html">3. Qualities and quality values</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -214,8 +220,10 @@
 <p class="small"><a href="diagrams/03-qualities.mmd">diagrams/03-qualities.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-04-relators">
-<figure>
+<div class="diagram-card" id="diagram-04-relators" data-classdiag="04-relators">
+<h3 class="diagram-title" id="dt-04-relators">Example 04 — Relators and extrinsic aspects</h3>
+<p class="diagram-desc" id="dd-04-relators">The «relator» Employment mediates the «role»s Employee (of Person) and Employer (of Organization), which are also linked by the «material» relation employedBy. Four «mode»s are parts of Employment — RightToSalary, DutyToPaySalary, DutyToWork and RightToLabor — each characterising one role and externally dependent on the other. Marriage is a second «relator», mediating Person.</p>
+<figure aria-labelledby="dt-04-relators" aria-describedby="dd-04-relators">
 <img src="diagrams/04-relators.svg" alt="Class diagram of 4. Relators and extrinsic aspects, drawn from the authored OntoUML JSON. Classes: Person (kind); Organization (kind); Employee (role); Employer (role); Employment (relator); RightToSalary (mode); DutyToPaySalary (mode); DutyToWork (mode); RightToLabor (mode); Marriage (relator). Generalisations: Employee specialises Person; Employer specialises Organization. Relations: mediation between Employment and Employee; mediation between Employment and Employer; characterization between RightToSalary and Employee; externalDependence between RightToSalary and Employer; association between RightToSalary and Employment; characterization between DutyToPaySalary and Employer; externalDependence between DutyToPaySalary and Employee; association between DutyToPaySalary and Employment; characterization between DutyToWork and Employee; externalDependence between DutyToWork and Employer; association between DutyToWork and Employment; characterization between RightToLabor and Employer; externalDependence between RightToLabor and Employee; association between RightToLabor and Employment; material between Employee and Employer; mediation between Marriage and Person.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">4. Relators and extrinsic aspects</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -263,8 +271,10 @@
 <p class="small"><a href="diagrams/04-relators.mmd">diagrams/04-relators.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-05-events">
-<figure>
+<div class="diagram-card" id="diagram-05-events" data-classdiag="05-events">
+<h3 class="diagram-title" id="dt-05-events">Example 05 — Events</h3>
+<p class="diagram-desc" id="dd-05-events">Match and OpeningCeremony are parts of the «event» Tournament; SemiFinal and Final specialise Match, and Final has a «historicalDependence» on SemiFinal. The «kind» Player participates in Match directly and through MatchParticipation, an «event» part of Match; the «mode» KneeInjury characterises Player and is manifested in a Match; the «kind» Club is related to OpeningCeremony by «creation» and «termination».</p>
+<figure aria-labelledby="dt-05-events" aria-describedby="dd-05-events">
 <img src="diagrams/05-events.svg" alt="Class diagram of 5. Events, drawn from the authored OntoUML JSON. Classes: Tournament (event); Match (event); SemiFinal (event); Final (event); OpeningCeremony (event); Player (kind); Club (kind); MatchParticipation (event); KneeInjury (mode). Generalisations: SemiFinal specialises Match; Final specialises Match. Relations: association between Match and Tournament; association between OpeningCeremony and Tournament; historicalDependence between Final and SemiFinal; participation between Player and Match; participational between MatchParticipation and Match; participation between Player and MatchParticipation; characterization between KneeInjury and Player; manifestation between KneeInjury and Match; creation between Club and OpeningCeremony; termination between Club and OpeningCeremony.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html">5. Events</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -304,8 +314,10 @@
 <p class="small"><a href="diagrams/05-events.mmd">diagrams/05-events.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-06-situations">
-<figure>
+<div class="diagram-card" id="diagram-06-situations" data-classdiag="06-situations">
+<h3 class="diagram-title" id="dt-06-situations">Example 06 — Situations</h3>
+<p class="diagram-desc" id="dd-06-situations">The «kind» Patient has the «phase»s OverweightPerson and FebrilePatient, the «quality» Weight, the component Heart, and the «comparative» relation heavierThan between patients. HeartTransplantSurgery and SepsisAlert («event»), DentalCrown («kind»), PorcelainQuantity and CompositeResinQuantity («quantity») and the «datatype» double appear without drawn relations.</p>
+<figure aria-labelledby="dt-06-situations" aria-describedby="dd-06-situations">
 <img src="diagrams/06-situations.svg" alt="Class diagram of 6. Situations, drawn from the authored OntoUML JSON. Classes: Patient (kind); OverweightPerson (phase); FebrilePatient (phase); Weight (quality); double (datatype); Heart (kind); HeartTransplantSurgery (event); DentalCrown (kind); PorcelainQuantity (quantity); CompositeResinQuantity (quantity); SepsisAlert (event). Generalisations: OverweightPerson specialises Patient; FebrilePatient specialises Patient. Relations: characterization between Weight and Patient; componentOf between Heart and Patient; comparative between Patient and Patient.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/06-situations/index.html">6. Situations</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -342,8 +354,10 @@
 <p class="small"><a href="diagrams/06-situations.mmd">diagrams/06-situations.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-07-higher-order-types">
-<figure>
+<div class="diagram-card" id="diagram-07-higher-order-types" data-classdiag="07-higher-order-types">
+<h3 class="diagram-title" id="dt-07-higher-order-types">Example 07 — Higher-order types</h3>
+<p class="diagram-desc" id="dd-07-higher-order-types">Lion, Hyena and Elephant are «subkind»s of the «kind» Animal. Generalisation sets and attributes are not drawn, so the higher-order «type» AnimalSpecies, which categorises that set, and the «enumeration» ConservationStatus appear unconnected.</p>
+<figure aria-labelledby="dt-07-higher-order-types" aria-describedby="dd-07-higher-order-types">
 <img src="diagrams/07-higher-order-types.svg" alt="Class diagram of 7. Higher-order types, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7. Higher-order types</a>. Drawn from the authored OntoUML JSON in the check bundle. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -368,8 +382,10 @@
 <p class="small"><a href="diagrams/07-higher-order-types.mmd">diagrams/07-higher-order-types.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-invalid-01-endurant-types">
-<figure>
+<div class="diagram-card" id="diagram-invalid-01-endurant-types" data-classdiag="invalid-01-endurant-types">
+<h3 class="diagram-title" id="dt-invalid-01-endurant-types">Example 01, invalid variant — Endurant types</h3>
+<p class="diagram-desc" id="dd-invalid-01-endurant-types">The endurant-types model with one addition: the «kind» Manager specialises the «role» Employee. This is the specialisation behind the two UFO-rule errors reported for this variant above.</p>
+<figure aria-labelledby="dt-invalid-01-endurant-types" aria-describedby="dd-invalid-01-endurant-types">
 <img src="diagrams/invalid-01-endurant-types.svg" alt="Class diagram of 1, invalid variant, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin); Manager (kind). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent; Manager specialises Employee.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1, invalid variant</a>. Drawn from the authored OntoUML JSON in the check bundle. Invalid variant. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -414,8 +430,10 @@
 <p class="small"><a href="diagrams/invalid-01-endurant-types.mmd">diagrams/invalid-01-endurant-types.mmd</a></p>
 </details>
 </div>
-<div class="diagram-card" id="diagram-invalid-07-higher-order-types">
-<figure>
+<div class="diagram-card" id="diagram-invalid-07-higher-order-types" data-classdiag="invalid-07-higher-order-types">
+<h3 class="diagram-title" id="dt-invalid-07-higher-order-types">Example 07, invalid variant — Higher-order types</h3>
+<p class="diagram-desc" id="dd-invalid-07-higher-order-types">The higher-order model with Tiger added as a fourth «subkind» of Animal, in a second generalisation set (not drawn) that is not declared disjoint from Lion, Hyena and Elephant — the case reported for this variant above.</p>
+<figure aria-labelledby="dt-invalid-07-higher-order-types" aria-describedby="dd-invalid-07-higher-order-types">
 <img src="diagrams/invalid-07-higher-order-types.svg" alt="Class diagram of 7, invalid variant, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration); Tiger (subkind). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal; Tiger specialises Animal.">
 <figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7, invalid variant</a>. Drawn from the authored OntoUML JSON in the check bundle. Invalid variant. This is a reading aid, not an upstream figure.</figcaption>
 </figure>
@@ -1051,5 +1069,6 @@ All expectations reproduced.</code></pre>
 <p class="small"><a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · <a href="../docs/concepts/gufo-nine-examples.html">Evidence catalogue</a> · <a href="../docs/published-limitations.html">Published limitations</a> · Updated 29 November 2026.</p>
 </footer>
 <script src="theme.js"></script>
+<script src="classdiag.js" defer></script>
 </body>
 </html>
