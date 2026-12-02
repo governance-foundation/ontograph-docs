@@ -5,9 +5,9 @@
     "commit": "f412254"
   },
   "authoringMethod": "Hand transcription of the prose and pitfall sections of each upstream examples/<case>/index.html into OntoUML; upstream ontology.ttl / invalid-example.ttl were not used as inputs.",
-  "review": {
-    "status": "pending",
-    "note": "Models are OntoGraph-authored; NEMO review requested after results."
+  "signOff": {
+    "rule": "Sign-off is Max Barrass's recorded owner decision only; there is no external, second or independent reviewer.",
+    "note": "Models are OntoGraph-authored from the upstream example prose; not reviewed by NEMO."
   },
   "cases": [
     {

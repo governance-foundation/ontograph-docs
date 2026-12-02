@@ -20,7 +20,8 @@ acceptance suite for that semantic core.
 
 The page then takes three things in order: how each of the nine examples
 played out, what we found (including Tonto 0.9.4 as a cross-check and the
-three questions pending NEMO review), and how we executed it (architecture, a
+three modelling questions decided by Max Barrass's
+owner decision), and how we executed it (architecture, a
 walkthrough of example 01 from Tonto into a query on the projected graph, and
 the dual-verdict format on example 05). The recorded evidence stays beneath:
 UFO-rule findings, gufoshapes in pySHACL and Apache Jena 6.2.0, Pellet

@@ -7,8 +7,10 @@ https://governance-foundation.github.io/ontograph-docs/research/.
 
 ## What was run
 
-OntoGraph read OntoUML JSON models that were authored from the example prose
-(not from the upstream Turtle), applied its UFO rules, and wrote gUFO. Instance
+OntoGraph read OntoUML JSON models that were authored from the example prose,
+applied its UFO rules, and wrote gUFO. The upstream Turtle was not a projector
+input; the case catalogue records that it was read while authoring examples
+04, 05 and 06. Instance
 data is in a separate OntoGraph-specific file, because OntoUML has no instance
 level. The upstream Turtle at gUFO commit `f412254` is a comparison target
 only; the outputs are not required to be identical to it, and every difference
@@ -24,6 +26,12 @@ produced them.
 A separate October 2026 check, in `../gufo-examples-check/`, admits and
 regenerates the upstream Turtle itself (808/808 assertions preserved). That is
 not this result.
+
+On 2 December 2026 the model descriptions, `cases.v1.json`,
+`reviewed-differences.v1.json` and `independent-review.json` were reworded:
+there is no external reviewer, and sign-off is Max Barrass's recorded owner
+decision. Only that wording changed; the outputs, findings and diffs are the
+27 November run, whose `run/*/findings.json` record the model digests it read.
 
 ## Re-run the portable checks
 
@@ -51,7 +59,7 @@ Jena, Pellet, or OntoGraph.
 - `extensions/` — OntoGraph extension of example 05 (`ogx:before`); not acceptance
 - `reviewed-differences.v1.json` — each genuine content difference and its reason
 - `cases.v1.json` — case catalogue and authoring provenance
-- `independent-review.json` — honest provenance: no independent human ontologist review yet
+- `independent-review.json` — honest provenance: no independent human ontologist review
 - `expected.json` and `SHA256SUMS` — recorded hashes and expected verdicts
 - `check.py` — the portable re-check
 

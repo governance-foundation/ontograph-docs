@@ -30,29 +30,29 @@
     "authoredOn": "2026-11-25",
     "method": "Hand transcription of the prose and pitfall sections of each upstream example page into OntoUML JSON. The upstream ontology.ttl and invalid-example.ttl were not used as projector inputs. The case catalogue records that the Turtle was read during authoring of examples 04, 05 and 06.",
     "instanceData": "OntoGraph-specific, because OntoUML has no instance level.",
-    "reviewStatus": "pending"
+    "reviewStatus": "no external review; sign-off is Max Barrass's recorded owner decision (ontograph #3806)"
   },
   "pendingQuestions": [
     {
       "caseRef": "invalid-07-higher-order-types",
-      "status": "NEMO review pending",
+      "status": "closed by Max Barrass's recorded owner decision under ontograph #3806 (judgement NINE1-J1); not put to NEMO",
       "question": "OntoUML has no way to add a member to a generalization set while omitting only the OWL disjointness, so the pitfall is modelled as a second, non-disjoint generalization set {Tiger} with the same categorizer, which projects as gufo:categorizes in addition to the existing gufo:partitions. Is that a faithful encoding of the invalid-07 pitfall?"
     },
     {
       "caseRef": "05-events",
-      "status": "NEMO review pending",
+      "status": "closed by Max Barrass's recorded owner decision under ontograph #3806 (judgement NINE1-J2); not put to NEMO",
       "question": "The reified participation in the prose is modelled as an event class MatchParticipation, of which JordanLeeParticipationInFinal is an instance. Is that an acceptable OntoUML encoding, given that OntoUML has no instance level and cannot type an individual by a gUFO class directly?"
     },
     {
       "caseRef": "05-events",
-      "status": "NEMO review pending",
+      "status": "closed by Max Barrass's recorded owner decision under ontograph #3806 (judgement NINE1-J2); not put to NEMO",
       "question": "In the upstream Turtle, :participatedInMatch has rdfs:range :Match, and is used to link JordanLee to JordanLeeParticipationInFinal. Under OWL that would also classify the participation as a Match. OntoGraph instead projects gufo:participatedIn from Player to MatchParticipation. Was the upstream range intended?"
     }
   ],
   "reviewedDifferences": "research/ontouml-to-gufo-check/reviewed-differences.v1.json",
   "limitations": [
     "The OntoGraph engine is private, so an independent reviewer cannot regenerate the outputs without it.",
-    "There is no independent human ontologist review of the models or the results yet.",
+    "There is no independent human ontologist review of the models or the results.",
     "No claim is made of parity with the OntoUML official validator, the OntoUML server, or the Visual Paradigm plugin.",
     "Self-review is not independent review."
   ]
