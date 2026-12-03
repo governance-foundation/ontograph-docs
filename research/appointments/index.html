@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research appointments case · OntoGraph research</title>
+<meta name="description" content="OntoGraph's own research-appointments case (v2): revised model, remaining limits, and seven recorded scenarios. Self-review only.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/appointments/">
+<link rel="icon" href="../brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<meta name="theme-color" content="#18362f">
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OntoGraph">
+<meta property="og:title" content="Research appointments case · OntoGraph research">
+<meta property="og:description" content="OntoGraph's own research-appointments case (v2): revised model, remaining limits, and seven recorded scenarios. Self-review only.">
+<meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/appointments/">
+<meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
+<meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Research appointments case · OntoGraph research">
+<meta name="twitter:description" content="OntoGraph's own research-appointments case (v2): revised model, remaining limits, and seven recorded scenarios. Self-review only.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../">
+<img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary">
+<a href="../">Research overview</a>
+<a href="../#claim">The claim</a>
+<a href="../explorer/">Viewpoint explorer</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="eyebrow">OntoGraph research · Own case</div>
+<h1 id="title">Research appointments:<br>revised model.</h1>
+<p class="lead">OntoGraph's own worked case about people, organisations and research appointments — separate from the nine gUFO usage examples. Self-review only. Back to the <a href="../">research overview</a>.</p>
+</section>
+<section class="section own-case" id="own-case" aria-labelledby="own-case-title">
+<div class="section-heading">
+<span class="section-number">15 / OntoGraph's own worked case</span>
+<h2 id="own-case-title">Research appointments: revised model</h2>
+<p>Separately from the gUFO usage examples, we built a small case of our own about people, organisations and research appointments, to test how OntoGraph keeps identities connected across views. The first version had known modelling problems. This revision (v2, 29 November 2026) fixes them in the model and in OntoGraph's source-composition projection, and the five scenarios were rerun, plus two edge-case scenarios. It has had a self-review only; no human ontologist has reviewed it.</p>
+</div>
+<div class="callout">
+<strong>What was fixed</strong>
+<ul>
+<li><strong>Relator pattern.</strong> The «relator» Appointment now mediates the «role» Researcher (specialising Person) and a new «role» HostInstitution (specialising Organization), following gUFO's <a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">relators example</a>. In OWL and SHACL these role ends use the roles' kinds, Person and Organization, so the graph never types anyone as a Researcher for all time: Pellet confirms that neither "person A is a Researcher" nor "the institute is a HostInstitution" is entailed. When a person is a Researcher is carried by membership records grounded in each appointment.</li>
+<li><strong>gUFO typing.</strong> Appointment is now a <code>gufo:Kind</code> and a subclass of <code>gufo:Relator</code>, as in OntoGraph's projection of the examples. The same fix types a «quality» class as a <code>gufo:Kind</code> under <code>gufo:Quality</code>. There is no <code>gufo:EndurantType</code> typing any more.</li>
+<li><strong>Time.</strong> Each appointment's start and end use gUFO's own <code>gufo:hasBeginPointInXSDDateTimeStamp</code> and <code>gufo:hasEndPointInXSDDateTimeStamp</code>. In gUFO <code>f412254</code> their domain is <code>gufo:ConcreteIndividual</code>, which includes a relator. Membership and participation records keep OntoGraph's <code>comp:begin</code>/<code>comp:end</code>, because those records are not gUFO concrete individuals, and gUFO's properties would make them so.</li>
+<li><strong>Realistic data.</strong> Two multi-year appointments at one institute: 1 March 2023 to 1 March 2026 (AEDT) and 1 July 2024 to 1 July 2027 (AEST), with a seminar on 15 September 2025. The leap-day, +14:00 and two-to-three-hour intervals moved to a <a href="../downloads/organisation-v2/instances.edge-cases.json">separate edge-case fixture</a>, run as two extra scenarios.</li>
+<li><strong>Seminar and Mass.</strong> Seminar stays as an «event» in which researchers participate. Mass is dropped, because it served no purpose in the case.</li>
+<li><strong>Targeted SHACL.</strong> The generated shapes now require each appointment's researcher mediation to reach at least one Person and its host-institution mediation to reach at least one Organization. Both relations are subproperties of <code>gufo:mediates</code>. The generic UFO minimum of two mediated entities is kept, and when the host institution is removed both checks fail.</li>
+</ul>
+</div>
+<div class="callout scope-note">
+<strong>What remains</strong>
+<ul>
+<li>SHACL checks who sits in each mediation position by kind (Person, Organization), not whether they hold the role at a given time. That is answered by the membership records at the time you ask about, as the "active memberships" column shows.</li>
+<li>The participation end is likewise lowered to Person, so the graph doesn't record that someone took part in the seminar <em>as</em> a Researcher. Nothing checks that a participation falls inside an appointment.</li>
+<li>Both mediations are "at least one", not exactly one, and no maximum is generated.</li>
+<li>Membership and participation records use OntoGraph's composition vocabulary, not gUFO. The case is synthetic.</li>
+</ul>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Recorded results for the revised case, horizontally scrollable">
+<table><caption>Recorded results for the revised case (v2): seven scenarios, each run twice with identical results</caption>
+<thead><tr><th scope="col">Scenario</th><th scope="col">Source check</th><th scope="col">Active memberships</th><th scope="col">Appointment links</th><th scope="col">Generated SHACL (Jena and pySHACL)</th><th scope="col">gufoshapes</th><th scope="col">OWL (Pellet)</th></tr></thead>
+<tbody>
+<tr><th scope="row">Valid, 15 Sep 2025 15:00 AEST</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Missing host institution, closed world</th><td>Invalid</td><td>2</td><td>1</td><td>Nonconformant</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Missing host institution, open world</th><td>Unknown</td><td>2</td><td>1</td><td>Nonconformant</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">End boundary, 1 Mar 2026 00:00 AEDT</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Empty role</th><td>Selected checks satisfied</td><td>0</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Edge case: leap day across +00:00 and +14:00</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+<tr><th scope="row">Edge case: end boundary, 29 Feb 2024 12:00 UTC</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
+</tbody></table></div>
+<p class="small"><strong>Why the missing-host scenarios differ.</strong> In both, OntoGraph's generated SHACL fails in Jena and pySHACL, while gufoshapes conforms and Pellet stays consistent. Pellet reasons under OWL's open-world assumption: gUFO requires a relator to mediate at least two endurants, and an unrecorded second endurant is assumed to exist rather than treated as a contradiction. gufoshapes conforms for a different reason: at gUFO <code>f412254</code> it has shapes for types only, none for relators or mediation. The generated shapes check the graph as given, so a missing host-institution mediation is a violation, even in the open-world source scenario.</p>
+<p class="small">Every scenario matched the expected answers in the fixture's <a href="../downloads/organisation-v2/expectations.json">expectations</a> file. They were calculated from the source facts, not from runtime output. The file is marked frozen before execution, was committed with the model in <code>42442aa16</code> (the commit the run's binary was built from), and the run recorded its SHA-256, which matches the published file. Like the model, it was written with an AI assistant and has not been checked by a human ontologist. The expectations cover the source outcome, active memberships, query rows, SHACL verdict, Pellet consistency and the three entailment checks. Run on 29 November 2026 with the OntoGraph binary built from <code>42442aa16</code>: Jena 6.2.0 for SHACL and SPARQL, Pellet for OWL, and a pySHACL 0.40.2 cross-check that agreed with Jena in every case. gufoshapes was run with gUFO <code>f412254</code>. Published files: <a href="../downloads/organisation-v2/model.json">model</a>, <a href="../downloads/organisation-v2/instances.json">data</a>, <a href="../downloads/organisation-v2/results.json">results</a>, <a href="../downloads/organisation-v2/pyshacl-crosscheck.json">pySHACL cross-check</a>, and the <a href="../downloads/organisation-v2/valid-generated.ttl">generated graph</a> and <a href="../downloads/organisation-v2/valid-generated-shapes.ttl">shapes</a> for the valid scenario. The first version's results remain in <a href="../downloads/organisation-results.json">organisation-results.json</a>.</p>
+<div class="package-grid">
+<article>
+<span class="small-label">Inspect</span>
+<h3>Viewpoint explorer</h3>
+<p>The <a href="../explorer/">viewpoint explorer</a> follows one identity across the conceptual, organisational and OWL/gUFO views. It shows the gUFO typing recorded for each element in the first version of the case, from October 2026, and has not been regenerated for the revised model.</p>
+</article>
+<article>
+<span class="small-label">Earlier material, October 2026</span>
+<h3>Note and archive</h3>
+<p>The <a href="../downloads/technical-note.pdf">six-page technical note (PDF)</a> predates this page. It presents the appointment case first, and its pages still carry a "Review candidate" header. The <a href="../downloads/semantic-viewpoints-reproduction-v1.1.zip">reproduction archive (ZIP, 5 MB)</a> needs the OntoGraph runtime. See its <a href="../downloads/reproduction-README.txt">instructions</a>, <a href="../downloads/prerequisites.json">prerequisites</a>, <a href="../downloads/package_verify.py">verifier</a> and <a href="../downloads/semantic-viewpoints-reproduction-v1.1.checksum.json">checksums</a>.</p>
+<p class="small">Recorded results: <a href="../downloads/organisation-results.json">organisational results</a> and <a href="../downloads/organisation-independent-review.json">automated agent review of that earlier work</a>. File hashes are in the <a href="../evidence-index.json">evidence index</a>.</p>
+</article>
+</div>
+</section>
+</main>
+<footer>
+<a class="brand" href="../../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<p>OntoGraph's own appointments case, with recorded scenarios and the viewpoint explorer.</p>
+<p class="small"><a href="../">Research overview</a> · <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a></p>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>

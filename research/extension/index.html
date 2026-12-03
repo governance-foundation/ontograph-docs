@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Example 05 ordering extension · OntoGraph research</title>
+<meta name="description" content="OntoGraph temporal-order extension of gUFO example 05 using ogx:before. Not an acceptance case.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/extension/">
+<link rel="icon" href="../brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<meta name="theme-color" content="#18362f">
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OntoGraph">
+<meta property="og:title" content="Example 05 ordering extension · OntoGraph research">
+<meta property="og:description" content="OntoGraph temporal-order extension of gUFO example 05 using ogx:before. Not an acceptance case.">
+<meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/extension/">
+<meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
+<meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Example 05 ordering extension · OntoGraph research">
+<meta name="twitter:description" content="OntoGraph temporal-order extension of gUFO example 05 using ogx:before. Not an acceptance case.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../">
+<img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary">
+<a href="../">Research overview</a>
+<a href="../#claim">The claim</a>
+<a href="../tonto/">Tonto cross-check</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="eyebrow">OntoGraph research · Example 05 extension</div>
+<h1 id="title">Temporal order on example 05,<br>not an acceptance case.</h1>
+<p class="lead">An OntoGraph-only extension that records the semi-final before the final with <code>ogx:before</code>. It is not part of the nine-example acceptance result. Overview: <a href="../">research page</a>.</p>
+</section>
+<section class="section" id="extension" aria-labelledby="extension-title">
+<div class="section-heading">
+<span class="section-number">10 / Extension</span>
+<h2 id="extension-title">Temporal order on example 05, not an acceptance case</h2>
+<p>Separately from the acceptance suite, an OntoGraph extension of example 05 records that the semi-final is before the final. gUFO has no <code>before</code> property, so the extension uses <code>ogx:before</code> (<code>https://ontograph.dev/ns/gufo-ext#before</code>). These two cases are not compared with the upstream Turtle and are not part of the nine-example acceptance result.</p>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="OntoGraph ordering extension of example 05, horizontally scrollable">
+<table class="stack">
+<caption>Retained extension run, 27 November 2026, same binary as the acceptance run</caption>
+<thead>
+<tr><th scope="col">Case</th><th scope="col">Expected</th><th scope="col">gufoshapes</th><th scope="col"><code>ogx:before</code> shapes</th><th scope="col">Pellet</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">05-events-ordering-ext</th><td data-label="Expected">Valid</td><td data-label="gufoshapes"><span class="badge recorded">Conforms</span></td><td data-label="ogx:before shapes"><span class="badge recorded">Conforms</span></td><td data-label="Pellet">Consistent</td></tr>
+<tr><th scope="row">invalid-05-events-ordering-ext</th><td data-label="Expected">Invalid</td><td data-label="gufoshapes"><span class="badge recorded">Conforms</span></td><td data-label="ogx:before shapes"><span class="badge fail">1 violation</span><p class="violation">SemiFinal2 is declared before Final2026, but its dates begin or end on 2026-07-21, after the final begins on 2026-07-19.</p></td><td data-label="Pellet">Consistent</td></tr>
+</tbody>
+</table>
+</div>
+<p class="source-note">Models, outputs and shapes: <a href="../ontouml-to-gufo-check/extensions/README.md">extensions/</a> · <a href="../ontouml-to-gufo-check/vendor/ontograph-temporal-shapes.ttl">ontograph-temporal-shapes.ttl</a>. Jena 6.2.0 agreed with pySHACL on the extension shapes. In the valid case, the acceptance example 05 projection is preserved.</p>
+</section>
+</main>
+<footer>
+<a class="brand" href="../../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<p>OntoGraph ordering extension of example 05, with retained extension-run results.</p>
+<p class="small"><a href="../">Research overview</a> · <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a></p>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>

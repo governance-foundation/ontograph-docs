@@ -6,42 +6,43 @@ directly in this repository. Product documentation elsewhere on the site is
 generated from the ontograph repository's `website/` folder, and the
 `research/` subtree is reserved from that generator.
 
-## What the page shows (updated 3 December 2026)
+## What the page shows
 
-`index.html` leads with the product frame: OntoGraph productises OntoUML into
-one engine you load models (cartridges) into, feed data, and query. The
-direction is a utility that drives grounded context for AI and can act as a
-second brain; that assistant layer is marked as direction, not a shipped
-capability. What the engine already does is load OntoUML (from authored JSON
-or from Tonto via `ontograph-dsl-tonto`), apply UFO rules, project gUFO, merge
-instance data, store the result, and answer checks and queries. The nine
-[gUFO usage examples](https://nemo-ufes.github.io/gufo/examples/) are the
-acceptance suite for that semantic core.
+`index.html` is a short page about the nine
+[gUFO usage examples](https://nemo-ufes.github.io/gufo/examples/): a limited
+claim (one direction, round trip planned and not claimed, not reviewed or
+endorsed by the gUFO authors), one table with a row per example (what it shows,
+our result, whether it matches the upstream version, the difference), "Gap
+discovery" (`#gap-discovery`), questions, how to re-run the check, and links
+to the pages below. It carries no dates. The internal names (NINE-1 profile,
+gate codes) appear once, in the "How we checked" line.
 
-The page then takes three things in order: how each of the nine examples
-played out, what we found (including Tonto 0.9.4 as a cross-check and the
-three modelling questions decided by Max Barrass's
-owner decision), and how we executed it (architecture, a
-walkthrough of example 01 from Tonto into a query on the projected graph, and
-the dual-verdict format on example 05). The recorded evidence stays beneath:
-UFO-rule findings, gufoshapes in pySHACL and Apache Jena 6.2.0, Pellet
-consistency, classified differences from the upstream Turtle (a comparison
-target only), the portable re-check, the OntoGraph-only temporal extension of
-example 05, and open questions. The October 2026 Turtle admit-and-regenerate
-result (808/808 assertions preserved) is kept on the page and clearly labelled
-as a separate Turtle round-trip, not the headline. OntoGraph's own appointment
-case follows: the revised model (v2, 29 November 2026), what was fixed, what
-remains, and its recorded seven-scenario results.
+Moved off the main page onto their own pages:
+
+- `models/` — class diagrams of the nine authored models. Old `#model-diagrams`
+  and the `dt-`/`dd-`/`diagram-` anchors redirect here.
+- `details/` — what we found, the per-example results table, the differences
+  in full, limits and provenance. Old `#limits` and `#provenance` redirect here.
+- `turtle-check/` — October 2026 Turtle admit-and-regenerate result (808/808),
+  not the headline. Old `#turtle-round-trip` redirects here.
+- `shared-workspace/` — recorded shared-workspace demo. Old `#existing-demos`
+  redirects here.
+- `appointments/` — OntoGraph's own appointments case (v2). Old `#own-case`
+  redirects here.
+- `tonto/` — Tonto 0.9.4 cross-check notes and the architecture walkthrough.
+  Old `#tonto` and `#how-it-works` redirect here.
+- `extension/` — example 05 ordering extension. Old `#extension` redirects
+  here.
+
+The main page maps the other old anchors with a small script: `#nine-1-claim`
+to `#claim`, `#examples` and `#results` to `#nine-examples`, `#findings` and
+`#differences` to `#gap-discovery`. `nine-1/index.html` is a redirect stub to
+`../#claim`; the files under `nine-1/` (profile, evidence, scripts) stay.
 
 Class diagrams of the nine authored OntoUML models (static SVG, plus Mermaid
 source, with a text description in each SVG) are generated from
 `ontouml-to-gufo-check/models/` by a generator kept in the private product
-repository. A short section records existing
-demonstrations — the appointment journey, the canon first-run kit, and the
-Tonto walkthrough — and a recorded shared-workspace run: examples 01 (through
-Tonto), 02 and 05 loaded with instance data into one OntoGraph workspace with
-`ontouml-load`, then indexed, searched and queried across models, with what it
-does not do yet stated.
+repository.
 
 - `ontouml-to-gufo-check/` holds the projection evidence (models, instance
   files, outputs, diffs, findings, oracles, the retained run record, pinned
@@ -50,12 +51,10 @@ does not do yet stated.
   `python -m pip install -r requirements.txt && python check.py` inside it.
   `independent-review.json` states honestly that there is no independent
   human ontologist review yet.
-- `nine-1/` is the NINE-1 claim page (`index.html`, published at
-  `/research/nine-1/`) together with its profile, the expected results frozen
-  before the run, the C2-N, C3-N/C4-N and C6-N gate evidence and the check
-  scripts, copied from the private ontograph repository. No engine source is
-  published. See `nine-1/README.md`. The research overview links to the claim
-  with a short line; the old `#nine-1-claim` anchor redirects here.
+- `nine-1/` holds the NINE-1 profile, the expected results frozen before the
+  run, the C2-N, C3-N/C4-N and C6-N gate evidence and the check scripts, copied
+  from the private ontograph repository. No engine source is published. See
+  `nine-1/README.md`. Its `index.html` redirects to the claim on the main page.
 - `gufo-examples-check/` holds the earlier Turtle round-trip check (upstream
   inputs, regenerated outputs, pinned gUFO and gufoshapes, `expected.json`,
   `check.py`), and `downloads/gufo-examples-check.zip` is that bundle as a ZIP.

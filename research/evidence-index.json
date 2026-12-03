@@ -1601,6 +1601,7 @@
     "The October 2026 organisation-independent-review.json and the 808/808 Turtle admit/regenerate result do not cover the OntoUML-to-gUFO projection published in ontouml-to-gufo-check/.",
     "independent-review.json for the 27 November 2026 projection is an honest self-review record: it is not an independent review, and no human ontologist has reviewed that material.",
     "The NINE-1 claim (nine-1/README.md) is profile-only, one direction with no round trip, Windows only, and not reviewed or endorsed by the gUFO authors.",
-    "The formal NINE-1 claim lives at nine-1/index.html (https://governance-foundation.github.io/ontograph-docs/research/nine-1/). The research overview keeps a short link; #nine-1-claim redirects there."
+    "The formal NINE-1 claim lives at nine-1/index.html (https://governance-foundation.github.io/ontograph-docs/research/nine-1/). The research overview keeps a short link; #nine-1-claim redirects there.",
+    "Overview cleanup (3 December 2026): turtle-check/, shared-workspace/, appointments/, tonto/ and extension/ hold content moved off the overview; #turtle-round-trip, #existing-demos, #own-case, #tonto and #extension redirect there."
   ]
 }
