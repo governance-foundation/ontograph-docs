@@ -8,36 +8,37 @@ generated from the ontograph repository's `website/` folder, and the
 
 ## What the page shows
 
-`index.html` is a short page about the nine
+`index.html` is the research showcase for the nine
 [gUFO usage examples](https://nemo-ufes.github.io/gufo/examples/): a limited
 claim (one direction, round trip planned and not claimed, not reviewed or
-endorsed by the gUFO authors), one table with a row per example (what it shows,
-our result, whether it matches the upstream version, the difference), "Gap
-discovery" (`#gap-discovery`), questions, how to re-run the check, and links
-to the pages below. It carries no dates. The internal names (NINE-1 profile,
-gate codes) appear once, in the "How we checked" line.
+endorsed by the gUFO authors); how each example played out; class diagrams;
+what we found; the path from a model to a query; the per-example results
+table; Gap discovery (`#gap-discovery`); questions; and one-line links to the
+pages below, including a plain "Evidence files" link to the check bundle. It
+carries no dates and no run instructions. The internal name NINE-1 appears
+once, in the "How we checked" line.
 
-Moved off the main page onto their own pages:
+These remain on their own pages, with one-line links from the main page:
 
-- `models/` — class diagrams of the nine authored models. Old `#model-diagrams`
-  and the `dt-`/`dd-`/`diagram-` anchors redirect here.
-- `details/` — what we found, the per-example results table, the differences
-  in full, limits and provenance. Old `#limits` and `#provenance` redirect here.
-- `turtle-check/` — October 2026 Turtle admit-and-regenerate result (808/808),
+- `models/` — the class diagrams also as a standalone page.
+- `details/` — limits and provenance, and a copy of the results table.
+  Old `#limits` and `#provenance` redirect here.
+- `turtle-check/` — the earlier Turtle admit-and-regenerate result (808/808),
   not the headline. Old `#turtle-round-trip` redirects here.
 - `shared-workspace/` — recorded shared-workspace demo. Old `#existing-demos`
   redirects here.
 - `appointments/` — OntoGraph's own appointments case (v2). Old `#own-case`
   redirects here.
-- `tonto/` — Tonto 0.9.4 cross-check notes and the architecture walkthrough.
-  Old `#tonto` and `#how-it-works` redirect here.
+- `tonto/` — Tonto cross-check notes. Old `#tonto` redirects here.
 - `extension/` — example 05 ordering extension. Old `#extension` redirects
   here.
 
-The main page maps the other old anchors with a small script: `#nine-1-claim`
-to `#claim`, `#examples` and `#results` to `#nine-examples`, `#findings` and
-`#differences` to `#gap-discovery`. `nine-1/index.html` is a redirect stub to
-`../#claim`; the files under `nine-1/` (profile, evidence, scripts) stay.
+The main page maps old anchors with a small script: `#nine-1-claim` to
+`#claim`, `#nine-examples` to `#examples`, `#differences` to `#gap-discovery`,
+and `#check` to `#more`. `#examples`, `#results`, `#findings`,
+`#model-diagrams` and `#how-it-works` are on the main page again, so they are
+not remapped. `nine-1/index.html` is a redirect stub to `../#claim`; the files
+under `nine-1/` (profile, evidence, scripts) stay.
 
 Class diagrams of the nine authored OntoUML models (static SVG, plus Mermaid
 source, with a text description in each SVG) are generated from
