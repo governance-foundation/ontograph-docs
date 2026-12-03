@@ -50,11 +50,12 @@ does not do yet stated.
   `python -m pip install -r requirements.txt && python check.py` inside it.
   `independent-review.json` states honestly that there is no independent
   human ontologist review yet.
-- `nine-1/` publishes the NINE-1 claim (ontograph #3811, gate C7-N): the
-  claim wording, its profile, the expected results frozen before the run, the
-  C2-N, C3-N/C4-N and C6-N gate evidence and the check scripts, copied from the
-  private ontograph repository. No engine source is published. See
-  `nine-1/README.md`.
+- `nine-1/` is the NINE-1 claim page (`index.html`, published at
+  `/research/nine-1/`) together with its profile, the expected results frozen
+  before the run, the C2-N, C3-N/C4-N and C6-N gate evidence and the check
+  scripts, copied from the private ontograph repository. No engine source is
+  published. See `nine-1/README.md`. The research overview links to the claim
+  with a short line; the old `#nine-1-claim` anchor redirects here.
 - `gufo-examples-check/` holds the earlier Turtle round-trip check (upstream
   inputs, regenerated outputs, pinned gUFO and gufoshapes, `expected.json`,
   `check.py`), and `downloads/gufo-examples-check.zip` is that bundle as a ZIP.
