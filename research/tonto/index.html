@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tonto 0.9.4 cross-check · OntoGraph research</title>
+<meta name="description" content="Tonto 0.9.4 as a cross-check only for the nine gUFO examples: dual verdicts, known divergences, and where Tonto is right.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/tonto/">
+<link rel="icon" href="../brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<meta name="theme-color" content="#18362f">
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OntoGraph">
+<meta property="og:title" content="Tonto 0.9.4 cross-check · OntoGraph research">
+<meta property="og:description" content="Tonto 0.9.4 as a cross-check only for the nine gUFO examples: dual verdicts, known divergences, and where Tonto is right.">
+<meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/tonto/">
+<meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
+<meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tonto 0.9.4 cross-check · OntoGraph research">
+<meta name="twitter:description" content="Tonto 0.9.4 as a cross-check only for the nine gUFO examples: dual verdicts, known divergences, and where Tonto is right.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../">
+<img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary">
+<a href="../">Research overview</a>
+<a href="../nine-1/">NINE-1 claim</a>
+<a href="../extension/">Example 05 extension</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="eyebrow">OntoGraph research · Tonto cross-check · updated 3 December 2026</div>
+<h1 id="title">Tonto 0.9.4 is a cross-check,<br>not a modelling authority.</h1>
+<p class="lead">Full notes on how OntoGraph's <code>ontograph-dsl-tonto</code> records dual verdicts against Tonto 0.9.4. No model was changed to satisfy Tonto. Overview: <a href="../">research page</a>.</p>
+</section>
+<section class="section" id="tonto" aria-labelledby="tonto-title">
+<div class="section-heading">
+<span class="section-number">09 / Tonto 0.9.4</span>
+<h2 id="tonto-title">A cross-check, not a modelling authority</h2>
+<p>Each conversion by <code>ontograph-dsl-tonto</code> reports dual verdicts: Tonto 0.9.4's verdict, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
+</div>
+<p>Places where Tonto 0.9.4 diverges from published OntoUML/UFO include:</p>
+<ul class="plain-list">
+<li><strong>«event» specialising «event».</strong> Tonto rejects this, so it rejects example 05 (SemiFinal and Final under Match). Published OntoUML allows an «event» class to specialise an «event» class, and that is how the upstream example is written.</li>
+<li><strong>An optional same-type sub-collection.</strong> Tonto's <code>sub-collection-multiplicity</code> and <code>parthood-descends-forever</code> rules cannot both be satisfied for a collective with an optional sub-collection of its own type, so a fleet-within-a-fleet as in example 02 cannot pass <code>tonto check</code>.</li>
+<li><strong>A partition is not read from a generalization set's categorizer.</strong> Tonto detects a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when the categorizer is written only as a generalization-set categorizer.</li>
+</ul>
+<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016): a generalization set that is not disjoint is an overlapping one, and combining that with an «instantiation» upper bound of 1 is invalid. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B: <code>gufo:Participation</code> has exactly one participant.</p>
+<p>OntoGraph's own UFO rules now check the Table 3 combinations from the 2016 paper as <code>OG-UFO-INSTANTIATION-GENSET</code>. When a model states an «instantiation» from a base type to a higher-order type, a generalization set of that base type categorized by that type must be disjoint if the upper bound is 1, and must not be complete if the lower bound is 0. None of the nine models states an «instantiation» relation, so the rule reports nothing on them, and invalid 07 is still rejected by <code>OG-UFO-PARTITION-DISJOINT</code>. Once the «instantiation» with upper bound 1 is stated, OntoGraph also rejects invalid 07 under the new rule, on the same Table 3 ground as Tonto.</p>
+</section>
+</main>
+<footer>
+<a class="brand" href="../../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<p>Tonto 0.9.4 cross-check notes for the nine gUFO usage examples.</p>
+<p class="small"><a href="../">Research overview</a> · <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · Updated 3 December 2026.</p>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>
