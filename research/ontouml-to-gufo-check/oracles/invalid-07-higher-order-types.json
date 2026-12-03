@@ -1,6 +1,5 @@
 {
   "caseRef": "invalid-07-higher-order-types",
-  "shaclConforms": false,
   "entailments": [
     {
       "claim": {
@@ -51,6 +50,7 @@
       "stderr": ""
     }
   ],
+  "note": "Entailment claims were checked with Pellet via owlready2 0.51 in the recorded run. The portable check script does not rerun Pellet.",
   "queries": [
     {
       "exactlyEqual": false,
@@ -96,5 +96,5 @@
       "rows": 1
     }
   ],
-  "note": "Entailment claims were checked with Pellet via owlready2 0.51 in the recorded run. The portable check script does not rerun Pellet."
+  "shaclConforms": false
 }

@@ -66,6 +66,18 @@
     ],
     "upstream": "https://purl.org/nemo/gufo-examples/relators#"
   },
+  "isolation": {
+    "passed": true,
+    "projectorModuleFileIoTokens": [],
+    "requestFields": [
+      "instanceSource",
+      "modelSource",
+      "options"
+    ],
+    "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+    "upstreamPathsInRequests": [],
+    "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+  },
   "lint": [],
   "ontographFindings": [],
   "oracleEntailments": [
@@ -169,6 +181,13 @@
   },
   "passed": true,
   "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+  "renameMutation": {
+    "newIriPresent": true,
+    "oldIriAbsent": true,
+    "passed": true,
+    "renamed": "Organization->Company",
+    "sameTripleCount": true
+  },
   "rulesAccept": true,
   "shaclSignatureComparison": {
     "extraInScope": [],
@@ -180,9 +199,5 @@
     "passed": true
   },
   "status": "projected",
-  "unsupportedFindings": 0,
-  "isolation": {
-    "passed": true,
-    "note": "The projector ran in an empty per-call directory. Upstream Turtle was read only after projection, for comparison."
-  }
+  "unsupportedFindings": 0
 }

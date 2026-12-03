@@ -1,17 +1,12 @@
 # Retained run records
 
-`summary.json` is the published record of the acceptance run completed at
-27 November 2026, 07:05:47 Australia/Sydney. Per-case `result.json` and
-`findings.json` files sit beside it. Jena store directories, request files and
-other machine-local working data from the original run folder were not
-published.
+`summary.json` is the record of the installed NINE-1 C6-N run (ontograph #3810) completed at 2026-12-03T02:01:08+11:00
+(Australia/Melbourne). Per-case `result.json` and `findings.json` files sit beside it. Jena store
+directories, request files and other machine-local working data were not kept.
 
-The OntoGraph binary used for the run has SHA-256
-`485faa176b2edec1000eedb9fbec0f9c51c354e787fe71d86610d867c12bbc3e`. It was built
-from commit `a0f9f3e30f2fd42d056c1601819d4f008826cd86` and later merged to
-`develop` as `ec03a119daf83e50a9dee0d6f6765238a6b9dbc8`. The commits between
-the build and that merge were documentation tip-bind merges and the merge
-commit itself.
+The OntoGraph binary was installed outside the source checkout with `cargo install --path rust/ontograph-cli --locked`
+(release profile) from commit `f68dea2f5059958e513a484b0a7eb356c49e739f`; its SHA-256 is `4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef`.
+Every output is byte-identical to the 27 November run and to the #3808 regeneration.
 
-`extensions-summary.json` is the companion record for the two OntoGraph
-extensions of example 05. Those cases are not part of the acceptance suite.
+`extensions-summary.json` is the companion record for the two OntoGraph extensions of example 05 from the
+27 November run. Those cases are not part of the acceptance suite and were not re-run.

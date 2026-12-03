@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": "ontograph.nine1.construct-list.v1",
+  "issue": 3802,
+  "epic": 3801,
+  "statement": "Constructs used by the nine gUFO example OntoUML models, derived mechanically by scripts/build_nine1_construct_list.py from the files named below. It lists what the models use; it is not a conformance claim.",
+  "source": {
+    "casesFile": {
+      "path": "fixtures/gufo-examples-ontouml/cases.v1.json",
+      "sha256": "sha256:c6ceef887108317fb431688b2c557207f539253327767bb6d6dc1825f150a3d9"
+    },
+    "gufoPin": "f412254",
+    "counterpart": "ontograph-docs research/ontouml-to-gufo-check/models/ (digests in expected.json)"
+  },
+  "summary": {
+    "cases": 9,
+    "distinctClassStereotypes": 16,
+    "distinctRelationStereotypes": 16,
+    "distinctStereotypes": 32,
+    "distinctClassOntologicalNatures": 10,
+    "generalizationSets": 10,
+    "generalizations": 34,
+    "attributes": 8,
+    "relationEnds": 84,
+    "literals": 10,
+    "relationsWithoutStereotype": 6,
+    "classes": 84,
+    "relations": 42
+  },
+  "cases": [
+    {
+      "caseRef": "01-endurant-types",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/01-endurant-types/model.json",
+        "sha256": "sha256:36a734a67d04fcd1647f23ebccddec48c0b9be9b5fcde7cab39c642ab07f7c38"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/01-endurant-types/instances.json",
+        "sha256": "sha256:4be484831d3ba225183449a85db20b5d10d27dfab19d51f4323e5158b16f5329"
+      },
+      "constructs": {
+        "elementCounts": {
+          "Class": 11,
+          "Generalization": 10,
+          "GeneralizationSet": 3
+        },
+        "classStereotypes": {
+          "category": 1,
+          "kind": 2,
+          "phase": 2,
+          "phaseMixin": 2,
+          "role": 2,
+          "roleMixin": 1,
+          "subkind": 1
+        },
+        "classOntologicalNatures": {
+          "functional-complex": 11
+        },
+        "classOrders": {
+          "1": 11
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {},
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 10,
+        "generalizationSets": {
+          "count": 3,
+          "disjointnessAndCompleteness": {
+            "isDisjoint=true,isComplete=null": 3
+          },
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 0,
+          "typeStereotypes": {},
+          "multiplicities": {}
+        },
+        "relationEnds": {
+          "count": 0,
+          "typedBy": {},
+          "aggregationKinds": {},
+          "multiplicities": {}
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 0,
+        "instanceData": {
+          "individuals": 3,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 0,
+          "linkRelationStereotypes": {},
+          "attributeValues": 0,
+          "temporalValues": 0,
+          "temporalProperties": {}
+        }
+      }
+    },
+    {
+      "caseRef": "02-objects-and-parts",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/02-objects-and-parts/model.json",
+        "sha256": "sha256:928ea8e3f37414b703f4965b92e713e527f1b6f4c5e33ac55f5785d553d19969"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/02-objects-and-parts/instances.json",
+        "sha256": "sha256:9dfa6fa5d759f4e4dcd6577e4e7a3408d49f48fb4081467dd0110cdb5186edcb"
+      },
+      "constructs": {
+        "elementCounts": {
+          "BinaryRelation": 8,
+          "Class": 8,
+          "Property": 16
+        },
+        "classStereotypes": {
+          "collective": 1,
+          "kind": 3,
+          "quantity": 4
+        },
+        "classOntologicalNatures": {
+          "collective": 1,
+          "functional-complex": 3,
+          "quantity": 4
+        },
+        "classOrders": {
+          "1": 8
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 1,
+        "relationStereotypes": {
+          "componentOf": 2,
+          "historicalDependence": 1,
+          "memberOf": 1,
+          "subCollectionOf": 1,
+          "subQuantityOf": 3
+        },
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 0,
+        "generalizationSets": {
+          "count": 0,
+          "disjointnessAndCompleteness": {},
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 0,
+          "typeStereotypes": {},
+          "multiplicities": {}
+        },
+        "relationEnds": {
+          "count": 16,
+          "typedBy": {
+            "Class": 16
+          },
+          "aggregationKinds": {
+            "COMPOSITE": 7,
+            "NONE": 9
+          },
+          "multiplicities": {
+            "(unspecified)": 10,
+            "0..1": 3,
+            "1": 3
+          }
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 3
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 0,
+        "instanceData": {
+          "individuals": 11,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 10,
+          "linkRelationStereotypes": {
+            "componentOf": 1,
+            "historicalDependence": 3,
+            "memberOf": 2,
+            "subCollectionOf": 1,
+            "subQuantityOf": 3
+          },
+          "attributeValues": 0,
+          "temporalValues": 0,
+          "temporalProperties": {}
+        }
+      }
+    },
+    {
+      "caseRef": "03-qualities",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/03-qualities/model.json",
+        "sha256": "sha256:74bc7829a3cef65c2910a2d4f9eb1dafa5116199e474bdc763345c9e1c9953ab"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/03-qualities/instances.json",
+        "sha256": "sha256:e0c77780805982de0a7cbb92cea72193898b1af299f833d9da1dfb50e726c9fd"
+      },
+      "constructs": {
+        "elementCounts": {
+          "BinaryRelation": 3,
+          "Class": 10,
+          "Literal": 4,
+          "Property": 12
+        },
+        "classStereotypes": {
+          "datatype": 3,
+          "enumeration": 1,
+          "kind": 3,
+          "quality": 3
+        },
+        "classOntologicalNatures": {
+          "abstract": 4,
+          "functional-complex": 3,
+          "quality": 3
+        },
+        "classOrders": {
+          "1": 10
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {
+          "characterization": 3
+        },
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 0,
+        "generalizationSets": {
+          "count": 0,
+          "disjointnessAndCompleteness": {},
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 6,
+          "typeStereotypes": {
+            "datatype": 5,
+            "enumeration": 1
+          },
+          "multiplicities": {
+            "(unspecified)": 6
+          }
+        },
+        "relationEnds": {
+          "count": 6,
+          "typedBy": {
+            "Class": 6
+          },
+          "aggregationKinds": {
+            "NONE": 6
+          },
+          "multiplicities": {
+            "(unspecified)": 5,
+            "1": 1
+          }
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 4,
+        "instanceData": {
+          "individuals": 7,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 1,
+          "links": 3,
+          "linkRelationStereotypes": {
+            "characterization": 3
+          },
+          "attributeValues": 6,
+          "temporalValues": 0,
+          "temporalProperties": {}
+        }
+      }
+    },
+    {
+      "caseRef": "04-relators",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/04-relators/model.json",
+        "sha256": "sha256:72f34ce968380e0e4a4f09178b301fd0bbf3a5fd8ee63a717dc589ed9a815b6f"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/04-relators/instances.json",
+        "sha256": "sha256:0dfdca6fd5490af2188ca687379274e7603c3992e54d5b66e329e437543d89be"
+      },
+      "constructs": {
+        "elementCounts": {
+          "BinaryRelation": 17,
+          "Class": 10,
+          "Generalization": 2,
+          "Property": 34
+        },
+        "classStereotypes": {
+          "kind": 2,
+          "mode": 4,
+          "relator": 2,
+          "role": 2
+        },
+        "classOntologicalNatures": {
+          "extrinsic-mode": 4,
+          "functional-complex": 4,
+          "relator": 2
+        },
+        "classOrders": {
+          "1": 10
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {
+          "characterization": 4,
+          "derivation": 1,
+          "externalDependence": 4,
+          "material": 1,
+          "mediation": 3
+        },
+        "relationsWithoutStereotype": 4,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 2,
+        "generalizationSets": {
+          "count": 0,
+          "disjointnessAndCompleteness": {},
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 0,
+          "typeStereotypes": {},
+          "multiplicities": {}
+        },
+        "relationEnds": {
+          "count": 34,
+          "typedBy": {
+            "BinaryRelation": 1,
+            "Class": 33
+          },
+          "aggregationKinds": {
+            "COMPOSITE": 4,
+            "NONE": 30
+          },
+          "multiplicities": {
+            "(unspecified)": 33,
+            "1..*": 1
+          }
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 0,
+        "instanceData": {
+          "individuals": 10,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 17,
+          "linkRelationStereotypes": {
+            "(unspecified)": 4,
+            "characterization": 4,
+            "externalDependence": 4,
+            "material": 1,
+            "mediation": 4
+          },
+          "attributeValues": 0,
+          "temporalValues": 2,
+          "temporalProperties": {
+            "hasBeginPointInXSDDate": 2
+          }
+        }
+      }
+    },
+    {
+      "caseRef": "05-events",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/05-events/model.json",
+        "sha256": "sha256:1abcc40cf18e51fc29658192ecb132bf50c2d30453a598ef54b0e5cdd1d38f57"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/05-events/instances.json",
+        "sha256": "sha256:f635bfa16d32b4276c73f98a9c4ee28a0398bb6cf8f83adb5f5616fbce103686"
+      },
+      "constructs": {
+        "elementCounts": {
+          "BinaryRelation": 10,
+          "Class": 9,
+          "Generalization": 2,
+          "GeneralizationSet": 1,
+          "Property": 20
+        },
+        "classStereotypes": {
+          "event": 6,
+          "kind": 2,
+          "mode": 1
+        },
+        "classOntologicalNatures": {
+          "event": 6,
+          "functional-complex": 2,
+          "intrinsic-mode": 1
+        },
+        "classOrders": {
+          "1": 9
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {
+          "characterization": 1,
+          "creation": 1,
+          "historicalDependence": 1,
+          "manifestation": 1,
+          "participation": 2,
+          "participational": 1,
+          "termination": 1
+        },
+        "relationsWithoutStereotype": 2,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 2,
+        "generalizationSets": {
+          "count": 1,
+          "disjointnessAndCompleteness": {
+            "isDisjoint=true,isComplete=false": 1
+          },
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 0,
+          "typeStereotypes": {},
+          "multiplicities": {}
+        },
+        "relationEnds": {
+          "count": 20,
+          "typedBy": {
+            "Class": 20
+          },
+          "aggregationKinds": {
+            "COMPOSITE": 3,
+            "NONE": 17
+          },
+          "multiplicities": {
+            "(unspecified)": 19,
+            "1": 1
+          }
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 1
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 0,
+        "instanceData": {
+          "individuals": 12,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 17,
+          "linkRelationStereotypes": {
+            "(unspecified)": 4,
+            "characterization": 1,
+            "creation": 1,
+            "historicalDependence": 2,
+            "manifestation": 1,
+            "participation": 6,
+            "participational": 1,
+            "termination": 1
+          },
+          "attributeValues": 0,
+          "temporalValues": 1,
+          "temporalProperties": {
+            "hasBeginPointInXSDDate": 1
+          }
+        }
+      }
+    },
+    {
+      "caseRef": "06-situations",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/06-situations/model.json",
+        "sha256": "sha256:d826ed8aae6a05ce00df86891482c5c6d2b3f7d87021f6ee731b48c76c37b3b8"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/06-situations/instances.json",
+        "sha256": "sha256:41b602a74088d31a241612bf6dd31bca36094d09e75eda8577e9a52a643b79c0"
+      },
+      "constructs": {
+        "elementCounts": {
+          "BinaryRelation": 4,
+          "Class": 11,
+          "Generalization": 2,
+          "Property": 8
+        },
+        "classStereotypes": {
+          "datatype": 1,
+          "event": 2,
+          "kind": 3,
+          "phase": 2,
+          "quality": 1,
+          "quantity": 2
+        },
+        "classOntologicalNatures": {
+          "abstract": 1,
+          "event": 2,
+          "functional-complex": 5,
+          "quality": 1,
+          "quantity": 2
+        },
+        "classOrders": {
+          "1": 11
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {
+          "characterization": 1,
+          "comparative": 1,
+          "componentOf": 1,
+          "derivation": 1
+        },
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 2,
+        "generalizationSets": {
+          "count": 0,
+          "disjointnessAndCompleteness": {},
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 0,
+          "typeStereotypes": {},
+          "multiplicities": {}
+        },
+        "relationEnds": {
+          "count": 8,
+          "typedBy": {
+            "BinaryRelation": 1,
+            "Class": 7
+          },
+          "aggregationKinds": {
+            "COMPOSITE": 1,
+            "NONE": 7
+          },
+          "multiplicities": {
+            "(unspecified)": 8
+          }
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 0,
+        "instanceData": {
+          "individuals": 18,
+          "situationIndividuals": 9,
+          "anonymousIndividuals": 0,
+          "links": 0,
+          "linkRelationStereotypes": {},
+          "attributeValues": 0,
+          "temporalValues": 14,
+          "temporalProperties": {
+            "hasBeginPointInXSDDate": 7,
+            "hasBeginPointInXSDDateTimeStamp": 1,
+            "hasEndPointInXSDDate": 5,
+            "hasEndPointInXSDDateTimeStamp": 1
+          }
+        }
+      }
+    },
+    {
+      "caseRef": "07-higher-order-types",
+      "expectedValid": true,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/07-higher-order-types/model.json",
+        "sha256": "sha256:548b807952bbd12481226acda6201f930dd57160092424dad0e6cd9fea074297"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/07-higher-order-types/instances.json",
+        "sha256": "sha256:0553df15bcd48fc385035e65606dc005dc743179d6036f65954e6c7f9e6c9489"
+      },
+      "constructs": {
+        "elementCounts": {
+          "Class": 6,
+          "Generalization": 3,
+          "GeneralizationSet": 1,
+          "Literal": 3,
+          "Property": 1
+        },
+        "classStereotypes": {
+          "enumeration": 1,
+          "kind": 1,
+          "subkind": 3,
+          "type": 1
+        },
+        "classOntologicalNatures": {
+          "abstract": 1,
+          "functional-complex": 4,
+          "type": 1
+        },
+        "classOrders": {
+          "1": 5,
+          "2": 1
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {},
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 3,
+        "generalizationSets": {
+          "count": 1,
+          "disjointnessAndCompleteness": {
+            "isDisjoint=true,isComplete=true": 1
+          },
+          "withCategorizer": 1
+        },
+        "attributes": {
+          "count": 1,
+          "typeStereotypes": {
+            "enumeration": 1
+          },
+          "multiplicities": {
+            "(unspecified)": 1
+          }
+        },
+        "relationEnds": {
+          "count": 0,
+          "typedBy": {},
+          "aggregationKinds": {},
+          "multiplicities": {}
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 3,
+        "instanceData": {
+          "individuals": 3,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 0,
+          "linkRelationStereotypes": {},
+          "attributeValues": 3,
+          "temporalValues": 0,
+          "temporalProperties": {}
+        }
+      }
+    },
+    {
+      "caseRef": "invalid-01-endurant-types",
+      "expectedValid": false,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/invalid-01-endurant-types/model.json",
+        "sha256": "sha256:84639caba6e9eda958316617220929f583ca5f7e0a8436d9e58787102d64aae6"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/invalid-01-endurant-types/instances.json",
+        "sha256": "sha256:0284624e4963e7f25ef181419306fbef8156e4cbf611b33ad8dd28810f16da65"
+      },
+      "constructs": {
+        "elementCounts": {
+          "Class": 12,
+          "Generalization": 11,
+          "GeneralizationSet": 3
+        },
+        "classStereotypes": {
+          "category": 1,
+          "kind": 3,
+          "phase": 2,
+          "phaseMixin": 2,
+          "role": 2,
+          "roleMixin": 1,
+          "subkind": 1
+        },
+        "classOntologicalNatures": {
+          "functional-complex": 12
+        },
+        "classOrders": {
+          "1": 12
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {},
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 11,
+        "generalizationSets": {
+          "count": 3,
+          "disjointnessAndCompleteness": {
+            "isDisjoint=true,isComplete=null": 3
+          },
+          "withCategorizer": 0
+        },
+        "attributes": {
+          "count": 0,
+          "typeStereotypes": {},
+          "multiplicities": {}
+        },
+        "relationEnds": {
+          "count": 0,
+          "typedBy": {},
+          "aggregationKinds": {},
+          "multiplicities": {}
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 0,
+        "instanceData": {
+          "individuals": 0,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 0,
+          "linkRelationStereotypes": {},
+          "attributeValues": 0,
+          "temporalValues": 0,
+          "temporalProperties": {}
+        }
+      }
+    },
+    {
+      "caseRef": "invalid-07-higher-order-types",
+      "expectedValid": false,
+      "model": {
+        "path": "fixtures/gufo-examples-ontouml/invalid-07-higher-order-types/model.json",
+        "sha256": "sha256:8e613b9de0f635f58c72067b0f8b9acf19d2b6df308fd574f413298a3c1957c0"
+      },
+      "instances": {
+        "path": "fixtures/gufo-examples-ontouml/invalid-07-higher-order-types/instances.json",
+        "sha256": "sha256:4cef404acebedf18d3389efbf5b6f60180f808abb8c847da87e2a7bb2b58192c"
+      },
+      "constructs": {
+        "elementCounts": {
+          "Class": 7,
+          "Generalization": 4,
+          "GeneralizationSet": 2,
+          "Literal": 3,
+          "Property": 1
+        },
+        "classStereotypes": {
+          "enumeration": 1,
+          "kind": 1,
+          "subkind": 4,
+          "type": 1
+        },
+        "classOntologicalNatures": {
+          "abstract": 1,
+          "functional-complex": 5,
+          "type": 1
+        },
+        "classOrders": {
+          "1": 6,
+          "2": 1
+        },
+        "classFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0,
+          "isPowertype": 0
+        },
+        "classesWithCustomProperties": 0,
+        "relationStereotypes": {},
+        "relationsWithoutStereotype": 0,
+        "relationFlagsTrue": {
+          "isAbstract": 0,
+          "isDerived": 0
+        },
+        "generalizations": 4,
+        "generalizationSets": {
+          "count": 2,
+          "disjointnessAndCompleteness": {
+            "isDisjoint=false,isComplete=false": 1,
+            "isDisjoint=true,isComplete=true": 1
+          },
+          "withCategorizer": 2
+        },
+        "attributes": {
+          "count": 1,
+          "typeStereotypes": {
+            "enumeration": 1
+          },
+          "multiplicities": {
+            "(unspecified)": 1
+          }
+        },
+        "relationEnds": {
+          "count": 0,
+          "typedBy": {},
+          "aggregationKinds": {},
+          "multiplicities": {}
+        },
+        "propertyFlagsTrue": {
+          "isDerived": 0,
+          "isOrdered": 0,
+          "isReadOnly": 0
+        },
+        "propertiesWithSubsettingOrRedefinition": 0,
+        "propertyStereotypes": {},
+        "literals": 3,
+        "instanceData": {
+          "individuals": 4,
+          "situationIndividuals": 0,
+          "anonymousIndividuals": 0,
+          "links": 0,
+          "linkRelationStereotypes": {},
+          "attributeValues": 3,
+          "temporalValues": 0,
+          "temporalProperties": {}
+        }
+      }
+    }
+  ],
+  "union": {
+    "classStereotypes": {
+      "category": {
+        "total": 2,
+        "cases": [
+          "01-endurant-types",
+          "invalid-01-endurant-types"
+        ]
+      },
+      "collective": {
+        "total": 1,
+        "cases": [
+          "02-objects-and-parts"
+        ]
+      },
+      "datatype": {
+        "total": 4,
+        "cases": [
+          "03-qualities",
+          "06-situations"
+        ]
+      },
+      "enumeration": {
+        "total": 3,
+        "cases": [
+          "03-qualities",
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "event": {
+        "total": 8,
+        "cases": [
+          "05-events",
+          "06-situations"
+        ]
+      },
+      "kind": {
+        "total": 20,
+        "cases": [
+          "01-endurant-types",
+          "02-objects-and-parts",
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations",
+          "07-higher-order-types",
+          "invalid-01-endurant-types",
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "mode": {
+        "total": 5,
+        "cases": [
+          "04-relators",
+          "05-events"
+        ]
+      },
+      "phase": {
+        "total": 6,
+        "cases": [
+          "01-endurant-types",
+          "06-situations",
+          "invalid-01-endurant-types"
+        ]
+      },
+      "phaseMixin": {
+        "total": 4,
+        "cases": [
+          "01-endurant-types",
+          "invalid-01-endurant-types"
+        ]
+      },
+      "quality": {
+        "total": 4,
+        "cases": [
+          "03-qualities",
+          "06-situations"
+        ]
+      },
+      "quantity": {
+        "total": 6,
+        "cases": [
+          "02-objects-and-parts",
+          "06-situations"
+        ]
+      },
+      "relator": {
+        "total": 2,
+        "cases": [
+          "04-relators"
+        ]
+      },
+      "role": {
+        "total": 6,
+        "cases": [
+          "01-endurant-types",
+          "04-relators",
+          "invalid-01-endurant-types"
+        ]
+      },
+      "roleMixin": {
+        "total": 2,
+        "cases": [
+          "01-endurant-types",
+          "invalid-01-endurant-types"
+        ]
+      },
+      "subkind": {
+        "total": 9,
+        "cases": [
+          "01-endurant-types",
+          "07-higher-order-types",
+          "invalid-01-endurant-types",
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "type": {
+        "total": 2,
+        "cases": [
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      }
+    },
+    "relationStereotypes": {
+      "characterization": {
+        "total": 9,
+        "cases": [
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations"
+        ]
+      },
+      "comparative": {
+        "total": 1,
+        "cases": [
+          "06-situations"
+        ]
+      },
+      "componentOf": {
+        "total": 3,
+        "cases": [
+          "02-objects-and-parts",
+          "06-situations"
+        ]
+      },
+      "creation": {
+        "total": 1,
+        "cases": [
+          "05-events"
+        ]
+      },
+      "derivation": {
+        "total": 2,
+        "cases": [
+          "04-relators",
+          "06-situations"
+        ]
+      },
+      "externalDependence": {
+        "total": 4,
+        "cases": [
+          "04-relators"
+        ]
+      },
+      "historicalDependence": {
+        "total": 2,
+        "cases": [
+          "02-objects-and-parts",
+          "05-events"
+        ]
+      },
+      "manifestation": {
+        "total": 1,
+        "cases": [
+          "05-events"
+        ]
+      },
+      "material": {
+        "total": 1,
+        "cases": [
+          "04-relators"
+        ]
+      },
+      "mediation": {
+        "total": 3,
+        "cases": [
+          "04-relators"
+        ]
+      },
+      "memberOf": {
+        "total": 1,
+        "cases": [
+          "02-objects-and-parts"
+        ]
+      },
+      "participation": {
+        "total": 2,
+        "cases": [
+          "05-events"
+        ]
+      },
+      "participational": {
+        "total": 1,
+        "cases": [
+          "05-events"
+        ]
+      },
+      "subCollectionOf": {
+        "total": 1,
+        "cases": [
+          "02-objects-and-parts"
+        ]
+      },
+      "subQuantityOf": {
+        "total": 3,
+        "cases": [
+          "02-objects-and-parts"
+        ]
+      },
+      "termination": {
+        "total": 1,
+        "cases": [
+          "05-events"
+        ]
+      }
+    },
+    "classOntologicalNatures": {
+      "abstract": {
+        "total": 7,
+        "cases": [
+          "03-qualities",
+          "06-situations",
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "collective": {
+        "total": 1,
+        "cases": [
+          "02-objects-and-parts"
+        ]
+      },
+      "event": {
+        "total": 8,
+        "cases": [
+          "05-events",
+          "06-situations"
+        ]
+      },
+      "extrinsic-mode": {
+        "total": 4,
+        "cases": [
+          "04-relators"
+        ]
+      },
+      "functional-complex": {
+        "total": 49,
+        "cases": [
+          "01-endurant-types",
+          "02-objects-and-parts",
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations",
+          "07-higher-order-types",
+          "invalid-01-endurant-types",
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "intrinsic-mode": {
+        "total": 1,
+        "cases": [
+          "05-events"
+        ]
+      },
+      "quality": {
+        "total": 4,
+        "cases": [
+          "03-qualities",
+          "06-situations"
+        ]
+      },
+      "quantity": {
+        "total": 6,
+        "cases": [
+          "02-objects-and-parts",
+          "06-situations"
+        ]
+      },
+      "relator": {
+        "total": 2,
+        "cases": [
+          "04-relators"
+        ]
+      },
+      "type": {
+        "total": 2,
+        "cases": [
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      }
+    },
+    "classOrders": {
+      "1": {
+        "total": 82,
+        "cases": [
+          "01-endurant-types",
+          "02-objects-and-parts",
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations",
+          "07-higher-order-types",
+          "invalid-01-endurant-types",
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "2": {
+        "total": 2,
+        "cases": [
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      }
+    },
+    "generalizationSetKinds": {
+      "isDisjoint=false,isComplete=false": {
+        "total": 1,
+        "cases": [
+          "invalid-07-higher-order-types"
+        ]
+      },
+      "isDisjoint=true,isComplete=false": {
+        "total": 1,
+        "cases": [
+          "05-events"
+        ]
+      },
+      "isDisjoint=true,isComplete=null": {
+        "total": 6,
+        "cases": [
+          "01-endurant-types",
+          "invalid-01-endurant-types"
+        ]
+      },
+      "isDisjoint=true,isComplete=true": {
+        "total": 2,
+        "cases": [
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      }
+    },
+    "attributeTypeStereotypes": {
+      "datatype": {
+        "total": 5,
+        "cases": [
+          "03-qualities"
+        ]
+      },
+      "enumeration": {
+        "total": 3,
+        "cases": [
+          "03-qualities",
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      }
+    },
+    "attributeMultiplicities": {
+      "(unspecified)": {
+        "total": 8,
+        "cases": [
+          "03-qualities",
+          "07-higher-order-types",
+          "invalid-07-higher-order-types"
+        ]
+      }
+    },
+    "relationEndTypedBy": {
+      "BinaryRelation": {
+        "total": 2,
+        "cases": [
+          "04-relators",
+          "06-situations"
+        ]
+      },
+      "Class": {
+        "total": 82,
+        "cases": [
+          "02-objects-and-parts",
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations"
+        ]
+      }
+    },
+    "relationEndAggregationKinds": {
+      "COMPOSITE": {
+        "total": 15,
+        "cases": [
+          "02-objects-and-parts",
+          "04-relators",
+          "05-events",
+          "06-situations"
+        ]
+      },
+      "NONE": {
+        "total": 69,
+        "cases": [
+          "02-objects-and-parts",
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations"
+        ]
+      }
+    },
+    "relationEndMultiplicities": {
+      "(unspecified)": {
+        "total": 75,
+        "cases": [
+          "02-objects-and-parts",
+          "03-qualities",
+          "04-relators",
+          "05-events",
+          "06-situations"
+        ]
+      },
+      "0..1": {
+        "total": 3,
+        "cases": [
+          "02-objects-and-parts"
+        ]
+      },
+      "1": {
+        "total": 5,
+        "cases": [
+          "02-objects-and-parts",
+          "03-qualities",
+          "05-events"
+        ]
+      },
+      "1..*": {
+        "total": 1,
+        "cases": [
+          "04-relators"
+        ]
+      }
+    },
+    "temporalProperties": {
+      "hasBeginPointInXSDDate": {
+        "total": 10,
+        "cases": [
+          "04-relators",
+          "05-events",
+          "06-situations"
+        ]
+      },
+      "hasBeginPointInXSDDateTimeStamp": {
+        "total": 1,
+        "cases": [
+          "06-situations"
+        ]
+      },
+      "hasEndPointInXSDDate": {
+        "total": 5,
+        "cases": [
+          "06-situations"
+        ]
+      },
+      "hasEndPointInXSDDateTimeStamp": {
+        "total": 1,
+        "cases": [
+          "06-situations"
+        ]
+      }
+    },
+    "elementCounts": {
+      "BinaryRelation": 42,
+      "Class": 84,
+      "Generalization": 34,
+      "GeneralizationSet": 10,
+      "Literal": 10,
+      "Property": 92
+    }
+  }
+}

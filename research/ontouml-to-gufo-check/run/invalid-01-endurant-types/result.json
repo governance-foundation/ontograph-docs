@@ -49,7 +49,7 @@
         "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
         "message": "Kinds cannot specialize sortal types (i.e., types that already set or inherit an identity principle).",
         "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
-        "sourceShape": "nb002a8aa2b744efeb5d3de1fc6d5085cb35",
+        "sourceShape": "ne3afbdec67bb45feaa20fa2cab6808c8b35",
         "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
       },
       {
@@ -57,7 +57,7 @@
         "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
         "message": "Rigid and semi-rigid types can't specialize anti-rigid types.",
         "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
-        "sourceShape": "nb002a8aa2b744efeb5d3de1fc6d5085cb1",
+        "sourceShape": "ne3afbdec67bb45feaa20fa2cab6808c8b1",
         "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
       }
     ],
@@ -97,6 +97,18 @@
       "https://purl.org/nemo/gufo-examples/endurant-types-invalid#"
     ],
     "upstream": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#"
+  },
+  "isolation": {
+    "passed": true,
+    "projectorModuleFileIoTokens": [],
+    "requestFields": [
+      "instanceSource",
+      "modelSource",
+      "options"
+    ],
+    "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+    "upstreamPathsInRequests": [],
+    "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
   },
   "lint": [],
   "ontographFindings": [
@@ -194,6 +206,13 @@
   },
   "passed": true,
   "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+  "renameMutation": {
+    "newIriPresent": true,
+    "oldIriAbsent": true,
+    "passed": true,
+    "renamed": "Manager->Boss",
+    "sameTripleCount": true
+  },
   "rulesReject": true,
   "shaclSignatureComparison": {
     "extraInScope": [],
@@ -205,9 +224,5 @@
     "passed": true
   },
   "status": "rejected",
-  "unsupportedFindings": 0,
-  "isolation": {
-    "passed": true,
-    "note": "The projector ran in an empty per-call directory. Upstream Turtle was read only after projection, for comparison."
-  }
+  "unsupportedFindings": 0
 }

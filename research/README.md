@@ -6,7 +6,7 @@ directly in this repository. Product documentation elsewhere on the site is
 generated from the ontograph repository's `website/` folder, and the
 `research/` subtree is reserved from that generator.
 
-## What the page shows (updated 27 November 2026)
+## What the page shows (updated 3 December 2026)
 
 `index.html` leads with the product frame: OntoGraph productises OntoUML into
 one engine you load models (cartridges) into, feed data, and query. The
@@ -20,7 +20,8 @@ acceptance suite for that semantic core.
 
 The page then takes three things in order: how each of the nine examples
 played out, what we found (including Tonto 0.9.4 as a cross-check and the
-three questions pending NEMO review), and how we executed it (architecture, a
+three modelling questions decided by Max Barrass's
+owner decision), and how we executed it (architecture, a
 walkthrough of example 01 from Tonto into a query on the projected graph, and
 the dual-verdict format on example 05). The recorded evidence stays beneath:
 UFO-rule findings, gufoshapes in pySHACL and Apache Jena 6.2.0, Pellet
@@ -49,6 +50,11 @@ does not do yet stated.
   `python -m pip install -r requirements.txt && python check.py` inside it.
   `independent-review.json` states honestly that there is no independent
   human ontologist review yet.
+- `nine-1/` publishes the NINE-1 claim (ontograph #3811, gate C7-N): the
+  claim wording, its profile, the expected results frozen before the run, the
+  C2-N, C3-N/C4-N and C6-N gate evidence and the check scripts, copied from the
+  private ontograph repository. No engine source is published. See
+  `nine-1/README.md`.
 - `gufo-examples-check/` holds the earlier Turtle round-trip check (upstream
   inputs, regenerated outputs, pinned gUFO and gufoshapes, `expected.json`,
   `check.py`), and `downloads/gufo-examples-check.zip` is that bundle as a ZIP.
@@ -62,8 +68,11 @@ does not do yet stated.
 
 ## Status and provenance
 
-- The recorded OntoUML-to-gUFO projection run finished at 27 November 2026,
-  07:05:47 Australia/Sydney, and is published in `ontouml-to-gufo-check/`.
+- The OntoUML-to-gUFO bundle in `ontouml-to-gufo-check/` was regenerated
+  from the installed NINE-1 run (ontograph #3810), completed at 3 December
+  2026, 02:01:08 Australia/Sydney: a release binary installed outside the
+  source checkout. Its outputs are byte-identical to the earlier recorded run
+  of 27 November 2026, 07:05:47 Australia/Sydney.
 - The recorded Turtle round-trip run is from 9 October 2026 and lives in
   `../evidence/gufo-nine-examples-2026-10-09/`.
 - Every review record here is either an automated agent review or a
