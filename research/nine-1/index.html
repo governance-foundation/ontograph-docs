@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NINE-1 claim · OntoGraph research</title>
+<meta name="description" content="The NINE-1 claim: for the nine gUFO usage examples at gUFO f412254, modelled in OntoUML under profile NINE-1, a named OntoGraph build generates gUFO that passes the recorded checks. Profile-only, no round trip, Windows only, not reviewed or endorsed by the gUFO authors.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/nine-1/">
+<link rel="icon" href="../brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<meta name="theme-color" content="#18362f">
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OntoGraph">
+<meta property="og:title" content="NINE-1 claim · OntoGraph research">
+<meta property="og:description" content="Profile-qualified OntoUML-to-gUFO claim for the nine gUFO usage examples: named build, pins, tools, explained differences and limits.">
+<meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/nine-1/">
+<meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
+<meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NINE-1 claim · OntoGraph research">
+<meta name="twitter:description" content="Profile-qualified OntoUML-to-gUFO claim for the nine gUFO usage examples, with pins, limits and the check bundle.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../">
+<img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary">
+<a href="../">Research overview</a>
+<a href="../#results">Results</a>
+<a href="../ontouml-to-gufo-check/README.md">Check bundle</a>
+<a href="profile/nine-1-profile.md">Profile</a>
+<a href="README.md">Evidence files</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="eyebrow">OntoGraph research · NINE-1 · published 3 December 2026</div>
+<h1 id="title">The NINE-1 claim,<br>and nothing wider.</h1>
+<p class="lead">This page is the formal NINE-1 claim. The nine examples, the models, the results table and the questions for review stay on the <a href="../">research overview</a>.</p>
+</section>
+<section class="section" id="claim" aria-labelledby="claim-title">
+<div class="section-heading">
+<h2 id="claim-title">The NINE-1 claim, and nothing wider</h2>
+<p>For the nine gUFO usage examples at gUFO commit <code>f412254</code>, modelled in OntoUML under profile NINE-1 (v2), the OntoGraph build named below generates gUFO that conforms to the gufoshapes shipped in that pin under pySHACL and Apache Jena, is consistent under Pellet, meets the expectations frozen before the run apart from five typed, mechanically re-checked explained differences, and rejects both invalid examples for the expected UFO reasons. Differences from the upstream Turtle are classified and listed.</p>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="NINE-1 claim: build, pins and tools">
+<table class="stack">
+<caption>NINE-1 claim, published 3 December 2026 (ontograph #3811, gate C7-N)</caption>
+<tbody>
+<tr><th scope="row">Profile</th><td><a href="profile/nine-1-profile.md">NINE-1</a>, machine-readable as <a href="profile/nine-1-profile.v2.json">nine-1-profile.v2.json</a>: 16 class stereotypes, 16 relation stereotypes and the generalization-set forms the nine models use. Expected results frozen before the run: <a href="profile/nine-1-expectations.v1.json">nine-1-expectations.v1.json</a>.</td></tr>
+<tr><th scope="row">Build</th><td>Release binary <code>ontograph.exe</code>, SHA-256 <code>4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef</code>, built with <code>cargo install --locked</code> (rustc 1.98.1, x86_64-pc-windows-msvc) from ontograph commit <code>f68dea2f5</code>, whose engine source is identical to the C2-N build <code>136a04f43</code>. Installed and run outside the source checkout on Windows; run completed 3 December 2026, 02:01:08 Australia/Sydney.</td></tr>
+<tr><th scope="row">Pins</th><td>gUFO <code>f4122544133544eb4c6c467ba316302ab20b754a</code> (<code>gufo.ttl</code> SHA-256 <code>0eb67c08…f8dcc66</code>); gufoshapes from <code>examples/common/gufoshapes.ttl</code> at that pin (SHA-256 <code>84b56419…b100033</code>); OntoUML exchange schema v1.0.2.</td></tr>
+<tr><th scope="row">Tools</th><td>pySHACL 0.40.2 with rdflib 7.6.0; Apache Jena 6.2.0 on Java 21.0.7; Pellet via owlready2 0.51 on Java 25.0.1; OntoGraph's full-OWL Pellet bridge on Java 17.0.6.</td></tr>
+<tr><th scope="row">Gates</th><td>C0-N, C1-N, C2-N, C3-N, C4-N and C6-N passed; C5-N (round trip) not claimed; C7-N is this publication. Evidence: <a href="evidence/c2-n/README.md">C2-N</a>, <a href="evidence/c3-c4-n/README.md">C3-N and C4-N</a>, <a href="evidence/c6-n/README.md">C6-N</a>; overview in <a href="README.md">nine-1/README.md</a>.</td></tr>
+<tr><th scope="row">Explained differences</th><td>NINE1-C4-E1 (invalid 01: OntoGraph's kind disjointness axiom makes Manager unsatisfiable; the graph stays consistent), NINE1-C3-E2 and C3-E3 (invalid 07: Elephant is in our model but not in the upstream excerpt; upstream states one Lion/Hyena disjointness one way), NINE1-C4-E4 and C4-E5 (5 entailments and 17 query rows name individuals found only in the upstream Turtle). No expectation was changed.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout scope-note">
+<strong>Limits of this claim</strong>
+<p>It is profile-only: it covers these nine models and the constructs in the NINE-1 profile, and is not a claim of comprehensive OntoUML semantics. It is one direction, OntoUML to gUFO; there is no round trip (planned as NINE-2). The installed run is Windows only. It has not been reviewed or endorsed by the gUFO authors (Giancarlo Guizzardi, NEMO/UFES). Sign-off is Max Barrass's recorded owner decision; there is no external reviewer. The OntoGraph engine is not public, so the portable bundle re-checks the published outputs, not the projection.</p>
+</div>
+
+<p><a class="text-link" href="../downloads/ontouml-to-gufo-check.zip">ontouml-to-gufo-check.zip (196 KB) →</a></p>
+<p class="small">The bundle contains the nine models, the projected gUFO, classified diffs, expected results and a <code>check.py</code> that does not need the OntoGraph runtime: <code>python -m pip install -r requirements.txt && python check.py</code>. You can also browse <a href="../ontouml-to-gufo-check/README.md">the bundle README</a>, <a href="../ontouml-to-gufo-check/check.py">check.py</a> and <a href="../ontouml-to-gufo-check/SHA256SUMS">SHA256SUMS</a>. Results for each example stay on the <a href="../#results">research page</a>.</p>
+</section>
+</main>
+<footer>
+<a class="brand" href="../../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<p>The NINE-1 claim: profile, named build, pins, tools, explained differences, limits, and the portable check bundle.</p>
+<p class="small"><a href="../">Research overview</a> · <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · Updated 3 December 2026.</p>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>

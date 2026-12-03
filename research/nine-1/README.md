@@ -1,7 +1,9 @@
 # NINE-1: the published claim, its profile and its evidence
 
-This folder publishes the NINE-1 claim (ontograph #3811, gate C7-N) with the
-profile, the frozen expectations and the gate evidence it rests on. The files
+The formal NINE-1 claim is the page at
+https://governance-foundation.github.io/ontograph-docs/research/nine-1/
+(`index.html` in this folder). This folder also holds the
+profile, the frozen expectations and the gate evidence the claim rests on. The files
 are copied byte for byte from the private ontograph repository at commit
 `8d4ce28b7029bc1729083649f70ff44629a2cd35` (develop after the C6-N merge).
 They are data, documentation and check scripts. No engine source is published;
