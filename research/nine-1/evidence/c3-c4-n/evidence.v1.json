@@ -1,0 +1,964 @@
+{
+  "build": {
+    "binarySha256": "sha256:c210683e5301fd92bd633dc6e80e28ca0bb6bac9b0f05199694c2bd21986f748",
+    "cargo": "cargo build -p ontograph-cli -j 1 (debug profile)",
+    "engineSourceClean": true,
+    "sourceCommit": "e96be56224588e4aed71255463de87991b03d811"
+  },
+  "cases": [
+    {
+      "caseRef": "01-endurant-types",
+      "differences": [
+        {
+          "caseRef": "01-endurant-types",
+          "check": "entailments.outOfScope",
+          "explainedBy": "NINE1-C4-E4",
+          "value": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/endurant-types#Organization",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types#AcmeUniversity"
+          }
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "entailments.outOfScope",
+          "explainedBy": "NINE1-C4-E4",
+          "value": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/endurant-types#Student",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Bob"
+          }
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "entailments.outOfScope",
+          "explainedBy": "NINE1-C4-E4",
+          "value": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/endurant-types#Carol",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Alice"
+          }
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#ActiveAgent\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#AcmeUniversity\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#ActiveAgent\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Adult\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Child\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Bob\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Employee\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Person\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Bob\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Person\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}"
+          ]
+        },
+        {
+          "caseRef": "01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#University\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#AcmeUniversity\"}"
+          ]
+        }
+      ],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 6,
+          "held": 3,
+          "outOfScope": 3,
+          "run": 3
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 29,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 8
+          },
+          "feature-facts": {
+            "expected": 0,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "02-objects-and-parts",
+      "differences": [
+        {
+          "caseRef": "02-objects-and-parts",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car002\"}"
+          ]
+        },
+        {
+          "caseRef": "02-objects-and-parts",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Wheel\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontLeftWheel\"}"
+          ]
+        },
+        {
+          "caseRef": "02-objects-and-parts",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Wheel\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontRightWheel\"}"
+          ]
+        },
+        {
+          "caseRef": "02-objects-and-parts",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "feature-facts",
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#isFleetMemberOf\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car002\", \"value\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#CityWheelsFleet\"}"
+          ]
+        },
+        {
+          "caseRef": "02-objects-and-parts",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "feature-facts",
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#isWheelOf\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontLeftWheel\", \"value\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001\"}"
+          ]
+        },
+        {
+          "caseRef": "02-objects-and-parts",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "feature-facts",
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#isWheelOf\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontRightWheel\", \"value\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001\"}"
+          ]
+        }
+      ],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 3,
+          "held": 3,
+          "outOfScope": 0,
+          "run": 3
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 22,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 3
+          },
+          "feature-facts": {
+            "expected": 13,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 3
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "03-qualities",
+      "differences": [],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 3,
+          "held": 3,
+          "outOfScope": 0,
+          "run": 3
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 13,
+            "explainedByClassifiedDifference": 3,
+            "extra": 3,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          },
+          "feature-facts": {
+            "expected": 5,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          },
+          "reified-rgb-values": {
+            "expected": 1,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "04-relators",
+      "differences": [],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 4,
+          "held": 4,
+          "outOfScope": 0,
+          "run": 4
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 17,
+            "explainedByClassifiedDifference": 6,
+            "extra": 6,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          },
+          "feature-facts": {
+            "expected": 20,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "05-events",
+      "differences": [],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 4,
+          "held": 4,
+          "outOfScope": 0,
+          "run": 4
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 14,
+            "explainedByClassifiedDifference": 2,
+            "extra": 1,
+            "missingInScope": 1,
+            "outOfScopeMissing": 0
+          },
+          "feature-facts": {
+            "expected": 18,
+            "explainedByClassifiedDifference": 1,
+            "extra": 0,
+            "missingInScope": 1,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "06-situations",
+      "differences": [],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 4,
+          "held": 4,
+          "outOfScope": 0,
+          "run": 4
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 26,
+            "explainedByClassifiedDifference": 1,
+            "extra": 1,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          },
+          "feature-facts": {
+            "expected": 39,
+            "explainedByClassifiedDifference": 1,
+            "extra": 0,
+            "missingInScope": 1,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "07-higher-order-types",
+      "differences": [],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "projected",
+        "entailments": {
+          "expected": 4,
+          "held": 4,
+          "outOfScope": 0,
+          "run": 4
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 0,
+          "jenaConforms": true,
+          "pyshaclConforms": true,
+          "pyshaclResults": 0,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 11,
+            "explainedByClassifiedDifference": 3,
+            "extra": 3,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          },
+          "feature-facts": {
+            "expected": 4,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [],
+          "findings": 0,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "invalid-01-endurant-types",
+      "differences": [
+        {
+          "caseRef": "invalid-01-endurant-types",
+          "check": "pellet.unsatisfiable.extra",
+          "explainedBy": "NINE1-C4-E1",
+          "value": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager"
+        },
+        {
+          "caseRef": "invalid-01-endurant-types",
+          "check": "entailments.outOfScope",
+          "explainedBy": "NINE1-C4-E4",
+          "value": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana"
+          }
+        },
+        {
+          "caseRef": "invalid-01-endurant-types",
+          "check": "entailments.outOfScope",
+          "explainedBy": "NINE1-C4-E4",
+          "value": {
+            "expected": true,
+            "object": "http://purl.org/nemo/gufo#FunctionalComplex",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana"
+          }
+        },
+        {
+          "caseRef": "invalid-01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Employee\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana\"}"
+          ]
+        },
+        {
+          "caseRef": "invalid-01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana\"}"
+          ]
+        },
+        {
+          "caseRef": "invalid-01-endurant-types",
+          "check": "queries.outOfScopeMissing",
+          "explainedBy": "NINE1-C4-E5",
+          "value": [
+            "classifications",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Person\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana\"}"
+          ]
+        }
+      ],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "rejected",
+        "entailments": {
+          "expected": 3,
+          "held": 1,
+          "outOfScope": 2,
+          "run": 1
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 2,
+          "jenaConforms": false,
+          "pyshaclConforms": false,
+          "pyshaclResults": 2,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": [
+            "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager"
+          ]
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 7,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 3
+          },
+          "feature-facts": {
+            "expected": 0,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID"
+          ],
+          "findings": 2,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "invalid-07-higher-order-types",
+      "differences": [
+        {
+          "caseRef": "invalid-07-higher-order-types",
+          "check": "gufoshapes.extra",
+          "explainedBy": "NINE1-C3-E2",
+          "value": {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant and https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": null,
+            "value": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          }
+        },
+        {
+          "caseRef": "invalid-07-higher-order-types",
+          "check": "gufoshapes.extra",
+          "explainedBy": "NINE1-C3-E2",
+          "value": {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger and https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant of the partitioning type https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": null,
+            "value": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          }
+        },
+        {
+          "caseRef": "invalid-07-higher-order-types",
+          "check": "gufoshapes.missing",
+          "explainedBy": "NINE1-C3-E3",
+          "value": {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Lion and https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Hyena of the partitioning type https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": null,
+            "value": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          }
+        }
+      ],
+      "observed": {
+        "differenceBaseline": true,
+        "enforcedStatus": "rejected",
+        "entailments": {
+          "expected": 4,
+          "held": 4,
+          "outOfScope": 0,
+          "run": 4
+        },
+        "gufoshapes": {
+          "enginesAgree": true,
+          "expectedResults": 5,
+          "jenaConforms": false,
+          "pyshaclConforms": false,
+          "pyshaclResults": 6,
+          "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+        },
+        "outputIsC2Output": true,
+        "pellet": {
+          "consistent": true,
+          "unsatisfiable": []
+        },
+        "profileOutsideFindings": 0,
+        "queries": {
+          "classifications": {
+            "expected": 7,
+            "explainedByClassifiedDifference": 3,
+            "extra": 3,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          },
+          "feature-facts": {
+            "expected": 1,
+            "explainedByClassifiedDifference": 0,
+            "extra": 0,
+            "missingInScope": 0,
+            "outOfScopeMissing": 0
+          }
+        },
+        "ufoRules": {
+          "errorRuleIds": [
+            "OG-UFO-PARTITION-DISJOINT"
+          ],
+          "findings": 1,
+          "implementedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-GENERALIZATION-CYCLE",
+            "OG-UFO-INSTANTIATION-GENSET",
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-RIGID-UNDER-ANTIRIGID",
+            "OG-UFO-SORTAL-IDENTITY",
+            "OG-UFO-STEREOTYPE-NATURE"
+          ]
+        }
+      },
+      "passed": true
+    }
+  ],
+  "epic": 3801,
+  "explanations": [
+    {
+      "appliedTo": 1,
+      "caseRef": "invalid-01-endurant-types",
+      "check": "pellet.unsatisfiable.extra",
+      "decidedUnder": "decided under Max's standing instruction 2026-12-02",
+      "fallback": "If Max prefers, a later profile version freezes the OntoGraph-output Pellet result for invalid-01 with fresh evidence.",
+      "id": "NINE1-C4-E1",
+      "reason": "KIND-DISJOINTNESS-AXIOM",
+      "text": "OntoGraph projects the UFO axiom that kinds are pairwise disjoint as owl:AllDisjointClasses over the model's kinds. The invalid model makes Manager a kind under Employee (a role of the kind Person), so Manager is disjoint from a superclass and Pellet reports it unsatisfiable. The upstream invalid excerpt omits the disjointness axiom, hence no unsatisfiable class there. Re-verified: removing that axiom from OntoGraph's output gives exactly the frozen Pellet result. Not an engine defect; the invalid output is only produced with rules off (rules enforced reject it)."
+    },
+    {
+      "appliedTo": 2,
+      "caseRef": "invalid-07-higher-order-types",
+      "check": "gufoshapes.extra",
+      "decidedUnder": "decided under Max's standing instruction 2026-12-02",
+      "fallback": "Drop Elephant from the model in a later profile version if Max wants an exact result set.",
+      "id": "NINE1-C3-E2",
+      "reason": "TERM-NOT-IN-UPSTREAM",
+      "text": "Extra partition-disjointness results name Elephant, a partition member in OntoGraph's model that the minimal upstream invalid excerpt does not contain. They report the same pitfall (Tiger is not declared disjoint) for that member."
+    },
+    {
+      "appliedTo": 1,
+      "caseRef": "invalid-07-higher-order-types",
+      "check": "gufoshapes.missing",
+      "decidedUnder": "decided under Max's standing instruction 2026-12-02",
+      "fallback": "Report the shape directionality upstream when publishing resumes; no engine change.",
+      "id": "NINE1-C3-E3",
+      "reason": "UPSTREAM-ONE-WAY-DISJOINTWITH",
+      "text": "The upstream excerpt states Hyena owl:disjointWith Lion in one direction; gufoshapes checks the declaration in one direction and reports Lion/Hyena although OWL disjointness is symmetric. OntoGraph declares the pair disjoint (owl:AllDisjointClasses), so the result does not arise. The pitfall (Tiger) is reported in both directions as expected."
+    },
+    {
+      "appliedTo": 5,
+      "caseRef": "*",
+      "check": "entailments.outOfScope",
+      "decidedUnder": "decided under Max's standing instruction 2026-12-02",
+      "fallback": "As NINE1-J4.",
+      "id": "NINE1-C4-E4",
+      "reason": "INSTANCE-NOT-IN-PROSE",
+      "text": "Claim limit NINE1-J4: the entailment names an individual that appears only in the upstream Turtle."
+    },
+    {
+      "appliedTo": 17,
+      "caseRef": "*",
+      "check": "queries.outOfScopeMissing",
+      "decidedUnder": "decided under Max's standing instruction 2026-12-02",
+      "fallback": "As NINE1-J4.",
+      "id": "NINE1-C4-E5",
+      "reason": "INSTANCE-NOT-IN-PROSE",
+      "text": "Claim limit NINE1-J4: the expected query row names an individual that appears only in the upstream Turtle."
+    }
+  ],
+  "gates": {
+    "C3N": {
+      "explainedDifferences": 3,
+      "status": "passed"
+    },
+    "C4N": {
+      "explainedDifferences": 23,
+      "status": "passed"
+    }
+  },
+  "inputs": {
+    "c2Evidence": {
+      "path": "docs/acceptance/nine-1/c2-n/evidence.v1.json",
+      "sha256": "sha256:acbae0d5d9f32bc5af76b79d7c7ee848a1edf446d9c8bc528205d9d18b244872"
+    },
+    "expectations": {
+      "path": "specs/ontouml/nine-1-expectations.v1.json",
+      "sha256": "sha256:8149fc8ada9bc161cfb554b5b89b6cdc4d0126b02cf6099de5b64d17cfe7d42b"
+    },
+    "profile": {
+      "path": "specs/ontouml/nine-1-profile.v2.json",
+      "sha256": "sha256:840ee11638edc1328d8930bced3477c1f840129b7ca930d1fddd2bc10e94a37b"
+    },
+    "runner": {
+      "path": "scripts/run_gufo_examples_ontouml.py",
+      "sha256": "sha256:25eea1a22cc8e73dd9a2d98989999070aea779a386d6670bc59645da697aaee8"
+    }
+  },
+  "issue": 3809,
+  "passed": true,
+  "profile": "NINE-1",
+  "schemaVersion": "ontograph.nine1.c3c4n-check.v1",
+  "statement": "C3-N and C4-N: the #3808 outputs checked mechanically against the frozen C1-N expectations. Written by scripts/check_nine1_c3c4.py. Derived from the published gUFO examples; not reviewed by Giancarlo Guizzardi or NEMO. Sign-off is Max Barrass's recorded owner decision; there is no external reviewer.",
+  "supplementary": {
+    "expectedRules": [
+      "OG-UFO-INSTANTIATION-GENSET",
+      "OG-UFO-PARTITION-DISJOINT"
+    ],
+    "fixture": {
+      "path": "fixtures/ontouml-ufo-rules/table3-instantiation/invalid-07-with-instantiation/model.json",
+      "sha256": "sha256:d73d72dbecca0e21cf6d42fd7f59e70067634305fdad38f98950128374ea651c"
+    },
+    "observed": {
+      "errorRuleIds": [
+        "OG-UFO-INSTANTIATION-GENSET",
+        "OG-UFO-PARTITION-DISJOINT"
+      ],
+      "findings": 2,
+      "implementedRules": [
+        "OG-UFO-CATEGORIZER-TYPE",
+        "OG-UFO-GENERALIZATION-CYCLE",
+        "OG-UFO-INSTANTIATION-GENSET",
+        "OG-UFO-KIND-SUPERTYPE",
+        "OG-UFO-NATURE-COMPATIBLE",
+        "OG-UFO-NONSORTAL-UNDER-SORTAL",
+        "OG-UFO-PARTITION-DISJOINT",
+        "OG-UFO-RIGID-UNDER-ANTIRIGID",
+        "OG-UFO-SORTAL-IDENTITY",
+        "OG-UFO-STEREOTYPE-NATURE"
+      ]
+    },
+    "passed": true
+  },
+  "tenRules": [
+    "OG-UFO-CATEGORIZER-TYPE",
+    "OG-UFO-GENERALIZATION-CYCLE",
+    "OG-UFO-INSTANTIATION-GENSET",
+    "OG-UFO-KIND-SUPERTYPE",
+    "OG-UFO-NATURE-COMPATIBLE",
+    "OG-UFO-NONSORTAL-UNDER-SORTAL",
+    "OG-UFO-PARTITION-DISJOINT",
+    "OG-UFO-RIGID-UNDER-ANTIRIGID",
+    "OG-UFO-SORTAL-IDENTITY",
+    "OG-UFO-STEREOTYPE-NATURE"
+  ],
+  "tools": {
+    "fullOwlJava": "java version \"17.0.6\" 2023-01-17 LTS",
+    "jena": "Apache Jena 6.2.0 (fixtures/gufo-interoperability/shacl-sparql/apache-jena-6.2.0.tool-pin.json)",
+    "jenaJava": "java version \"21.0.7\" 2025-04-15 LTS",
+    "owlready2": "0.51",
+    "owlreadyJava": "openjdk version \"25.0.1\" 2025-10-21 LTS",
+    "pyshacl": "0.40.2",
+    "rdflib": "7.6.0"
+  }
+}

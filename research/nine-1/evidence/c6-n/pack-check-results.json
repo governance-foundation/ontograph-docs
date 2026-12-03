@@ -1,0 +1,166 @@
+{
+  "extensions": [
+    {
+      "extensionConforms": true,
+      "extensionViolations": [],
+      "gufoshapesConforms": true,
+      "gufoshapesViolations": [],
+      "id": "05-events-ordering-ext",
+      "matchesExpected": true
+    },
+    {
+      "extensionConforms": false,
+      "extensionViolations": [
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/events#SemiFinal2",
+          "message": "https://ontograph.dev/examples/gufo-examples/events#SemiFinal2 occurs before https://ontograph.dev/examples/gufo-examples/events#Final2026, but its dates do not: it begins or ends (2026-07-21) after https://ontograph.dev/examples/gufo-examples/events#Final2026 begins (2026-07-19).",
+          "resultPath": null,
+          "sourceShape": "https://ontograph.dev/ns/gufo-ext-shapes#BeforeDatesShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/events#Final2026"
+        }
+      ],
+      "gufoshapesConforms": true,
+      "gufoshapesViolations": [],
+      "id": "invalid-05-events-ordering-ext",
+      "matchesExpected": true
+    }
+  ],
+  "problems": [],
+  "results": [
+    {
+      "conforms": true,
+      "id": "01-endurant-types",
+      "matchesExpected": true,
+      "triplesOutput": 62,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": true,
+      "id": "02-objects-and-parts",
+      "matchesExpected": true,
+      "triplesOutput": 147,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": true,
+      "id": "03-qualities",
+      "matchesExpected": true,
+      "triplesOutput": 140,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": true,
+      "id": "04-relators",
+      "matchesExpected": true,
+      "triplesOutput": 116,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": true,
+      "id": "05-events",
+      "matchesExpected": true,
+      "triplesOutput": 86,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": true,
+      "id": "06-situations",
+      "matchesExpected": true,
+      "triplesOutput": 136,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": true,
+      "id": "07-higher-order-types",
+      "matchesExpected": true,
+      "triplesOutput": 64,
+      "ufoFindings": [],
+      "violations": []
+    },
+    {
+      "conforms": false,
+      "id": "invalid-01-endurant-types",
+      "matchesExpected": true,
+      "triplesOutput": 61,
+      "ufoFindings": [
+        "OG-UFO-KIND-SUPERTYPE",
+        "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      ],
+      "violations": [
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+          "message": "Rigid and semi-rigid types can't specialize anti-rigid types.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "n282bca3ab8064df89286ebd00c6badaab1",
+          "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+          "message": "Kinds cannot specialize sortal types (i.e., types that already set or inherit an identity principle).",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "n282bca3ab8064df89286ebd00c6badaab35",
+          "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
+        }
+      ]
+    },
+    {
+      "conforms": false,
+      "id": "invalid-07-higher-order-types",
+      "matchesExpected": true,
+      "triplesOutput": 73,
+      "ufoFindings": [
+        "OG-UFO-PARTITION-DISJOINT"
+      ],
+      "violations": [
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": null,
+          "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": null,
+          "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": null,
+          "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": null,
+          "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": null,
+          "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": null,
+          "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        }
+      ]
+    }
+  ]
+}

@@ -41,6 +41,7 @@
 <a href="#findings">Findings</a>
 <a href="#how-it-works">How it works</a>
 <a href="#existing-demos">Shared workspace</a>
+<a href="#nine-1-claim">Claim</a>
 <a href="#results">Results</a>
 <a href="#differences">Differences</a>
 <a href="#check">Check it yourself</a>
@@ -58,7 +59,7 @@
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="title">
-<div class="eyebrow">OntoGraph research · gUFO usage examples · updated 29 November 2026</div>
+<div class="eyebrow">OntoGraph research · gUFO usage examples · updated 3 December 2026</div>
 <h1 id="title">One engine for OntoUML:<br>load models, feed data, and query.</h1>
 <p class="lead">OntoGraph productises OntoUML into a single engine: you load many models, as cartridges, feed them instance data, and query the result. The nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> are the acceptance suite for that semantic core — proof that the engine stays faithful to UFO, OntoUML and gUFO. <code>ontograph-dsl-tonto</code>, OntoGraph's own module, translates Tonto, NEMO's text DSL for OntoUML, to and from the engine's OntoUML model. Tonto 0.9.4's grammar and verdicts serve only as a cross-check, and no model is changed to satisfy them.</p>
 <div class="callout direction">
@@ -81,7 +82,7 @@
 <div class="section-heading">
 <span class="section-number">01 / The nine examples</span>
 <h2 id="examples-title">How each example played out</h2>
-<p>Each case started from the example prose, as an OntoUML model we authored, plus an OntoGraph instance file. The upstream Turtle at gUFO commit <code>f412254</code> was a comparison target only. The numbers are from the retained run of 27 November 2026, 07:05:47 Australia/Sydney; the table immediately below is the recorded evidence.</p>
+<p>Each case started from the example prose, as an OntoUML model we authored, plus an OntoGraph instance file. The upstream Turtle at gUFO commit <code>f412254</code> was a comparison target only. The numbers are from the installed NINE-1 run of 3 December 2026, 02:01:08 Australia/Sydney, whose outputs are byte-identical to the earlier retained run of 27 November 2026; the <a href="#results">results table</a> is the recorded evidence, and the <a href="#nine-1-claim">NINE-1 claim</a> states exactly what it supports.</p>
 </div>
 <div class="example-play">
 <p><strong>1. Endurant types</strong> — valid. No UFO-rule findings. gufoshapes conforms in pySHACL and Jena 6.2.0; Pellet is consistent. Tonto 0.9.4 accepts this model. Used below as the worked walkthrough of a Tonto input into OntoGraph.</p>
@@ -753,11 +754,36 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 <p class="small">Recorded 29 Nov 2026 with the OntoGraph binary built from <code>develop@c15bf4f2c</code>. Commands and outputs are published; the runtime code is not.</p>
 </section>
 
+<section class="section" id="nine-1-claim" aria-labelledby="claim-title">
+<div class="section-heading">
+<span class="section-number">06 / Claim</span>
+<h2 id="claim-title">The NINE-1 claim, and nothing wider</h2>
+<p>For the nine gUFO usage examples at gUFO commit <code>f412254</code>, modelled in OntoUML under profile NINE-1 (v2), the OntoGraph build named below generates gUFO that conforms to the gufoshapes shipped in that pin under pySHACL and Apache Jena, is consistent under Pellet, meets the expectations frozen before the run apart from five typed, mechanically re-checked explained differences, and rejects both invalid examples for the expected UFO reasons. Differences from the upstream Turtle are classified and listed.</p>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="NINE-1 claim: build, pins and tools">
+<table class="stack">
+<caption>NINE-1 claim, published 3 December 2026 (ontograph #3811, gate C7-N)</caption>
+<tbody>
+<tr><th scope="row">Profile</th><td><a href="nine-1/profile/nine-1-profile.md">NINE-1</a>, machine-readable as <a href="nine-1/profile/nine-1-profile.v2.json">nine-1-profile.v2.json</a>: 16 class stereotypes, 16 relation stereotypes and the generalization-set forms the nine models use. Expected results frozen before the run: <a href="nine-1/profile/nine-1-expectations.v1.json">nine-1-expectations.v1.json</a>.</td></tr>
+<tr><th scope="row">Build</th><td>Release binary <code>ontograph.exe</code>, SHA-256 <code>4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef</code>, built with <code>cargo install --locked</code> (rustc 1.98.1, x86_64-pc-windows-msvc) from ontograph commit <code>f68dea2f5</code>, whose engine source is identical to the C2-N build <code>136a04f43</code>. Installed and run outside the source checkout on Windows; run completed 3 December 2026, 02:01:08 Australia/Sydney.</td></tr>
+<tr><th scope="row">Pins</th><td>gUFO <code>f4122544133544eb4c6c467ba316302ab20b754a</code> (<code>gufo.ttl</code> SHA-256 <code>0eb67c08…f8dcc66</code>); gufoshapes from <code>examples/common/gufoshapes.ttl</code> at that pin (SHA-256 <code>84b56419…b100033</code>); OntoUML exchange schema v1.0.2.</td></tr>
+<tr><th scope="row">Tools</th><td>pySHACL 0.40.2 with rdflib 7.6.0; Apache Jena 6.2.0 on Java 21.0.7; Pellet via owlready2 0.51 on Java 25.0.1; OntoGraph's full-OWL Pellet bridge on Java 17.0.6.</td></tr>
+<tr><th scope="row">Gates</th><td>C0-N, C1-N, C2-N, C3-N, C4-N and C6-N passed; C5-N (round trip) not claimed; C7-N is this publication. Evidence: <a href="nine-1/evidence/c2-n/README.md">C2-N</a>, <a href="nine-1/evidence/c3-c4-n/README.md">C3-N and C4-N</a>, <a href="nine-1/evidence/c6-n/README.md">C6-N</a>; overview in <a href="nine-1/README.md">nine-1/README.md</a>.</td></tr>
+<tr><th scope="row">Explained differences</th><td>NINE1-C4-E1 (invalid 01: OntoGraph's kind disjointness axiom makes Manager unsatisfiable; the graph stays consistent), NINE1-C3-E2 and C3-E3 (invalid 07: Elephant is in our model but not in the upstream excerpt; upstream states one Lion/Hyena disjointness one way), NINE1-C4-E4 and C4-E5 (5 entailments and 17 query rows name individuals found only in the upstream Turtle). No expectation was changed.</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout scope-note">
+<strong>Limits of this claim</strong>
+<p>It is profile-only: it covers these nine models and the constructs in the NINE-1 profile, and is not a claim of comprehensive OntoUML semantics. It is one direction, OntoUML to gUFO; there is no round trip (planned as NINE-2). The installed run is Windows only. It has not been reviewed or endorsed by the gUFO authors (Giancarlo Guizzardi, NEMO/UFES). Sign-off is Max Barrass's recorded owner decision; there is no external reviewer. The OntoGraph engine is not public, so the portable bundle re-checks the published outputs, not the projection.</p>
+</div>
+</section>
+
 <section class="section" id="results" aria-labelledby="results-title">
 <div class="section-heading">
-<span class="section-number">06 / Results</span>
+<span class="section-number">07 / Results</span>
 <h2 id="results-title">Results for each example</h2>
-<p>All numbers below come from the retained run completed at 27 November 2026, 07:05:47 Australia/Sydney, published in the <a href="ontouml-to-gufo-check/README.md">check bundle</a>. For each case: OntoGraph's UFO-rule findings, gufoshapes on the projected output (pySHACL and Apache Jena 6.2.0), Pellet consistency, and the classified comparison with the upstream Turtle. The short account of each case is in <a href="#examples">How each example played out</a>.</p>
+<p>All numbers below come from the installed NINE-1 run completed at 3 December 2026, 02:01:08 Australia/Sydney (ontograph #3810), published in the <a href="ontouml-to-gufo-check/README.md">check bundle</a>. Every output is byte-identical to the earlier retained run of 27 November 2026. For each case: OntoGraph's UFO-rule findings, gufoshapes on the projected output (pySHACL and Apache Jena 6.2.0), Pellet consistency, and the classified comparison with the upstream Turtle. The short account of each case is in <a href="#examples">How each example played out</a>.</p>
 </div>
 <dl class="stats" aria-label="Headline results">
 <div><dt>Valid examples, no UFO findings, gufoshapes conform</dt><dd>7 / 7</dd><dd class="stat-note">pySHACL and Apache Jena 6.2.0 agree</dd></div>
@@ -765,14 +791,14 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 <div><dt>Unclassified differences vs upstream Turtle</dt><dd>0</dd><dd class="stat-note">every difference has a recorded reason</dd></div>
 <div><dt>OWL 2 DL consistency (Pellet)</dt><dd>9 / 9</dd><dd class="stat-note">including both invalid models, as with the upstream files</dd></div>
 </dl>
-<p><a class="text-link" href="downloads/ontouml-to-gufo-check.zip">Download the check bundle (ZIP, 190 KB) →</a></p>
+<p><a class="text-link" href="downloads/ontouml-to-gufo-check.zip">Download the check bundle (ZIP, 196 KB) →</a></p>
 <div class="callout scope-note">
 <strong>What this tests, and what it doesn't</strong>
 <p>These results show a genuine OntoUML-to-gUFO projection: OntoUML JSON, then UFO rules, then gUFO. They do not show that OntoGraph merely admits and regenerates the upstream Turtle. That earlier check, from 9 October 2026, preserved 808 of 808 assertions and is documented separately in <a href="#turtle-round-trip">the Turtle round-trip section</a>. It is not the headline result on this page. No human ontologist has reviewed the models or these results yet. See <a href="#provenance">how this was checked</a>.</p>
 </div>
 <div class="table-wrap" tabindex="0" role="region" aria-label="OntoUML-to-gUFO results for each gUFO example, horizontally scrollable">
 <table class="results stack">
-<caption>gUFO commit <code>f412254</code> · gufoshapes from <code>examples/common/gufoshapes.ttl</code> at that pin · recorded 27 November 2026, 07:05:47 Australia/Sydney</caption>
+<caption>gUFO commit <code>f412254</code> · gufoshapes from <code>examples/common/gufoshapes.ttl</code> at that pin · recorded 3 December 2026, 02:01:08 Australia/Sydney (installed run; outputs identical to 27 November)</caption>
 <thead>
 <tr>
 <th scope="col">Example</th>
@@ -869,12 +895,12 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 </tbody>
 </table>
 </div>
-<p class="source-note">Published evidence: <a href="ontouml-to-gufo-check/README.md">bundle README</a> · <a href="ontouml-to-gufo-check/cases.v1.json">case catalogue</a> (models and instance files are beside it) · <a href="ontouml-to-gufo-check/outputs/01-endurant-types.ttl">sample gUFO output</a> · <a href="ontouml-to-gufo-check/reviewed-differences.v1.json">reviewed content differences</a> · <a href="ontouml-to-gufo-check/findings/invalid-01-endurant-types.json">UFO-rule findings</a> · <a href="ontouml-to-gufo-check/oracles/01-endurant-types.json">oracles</a> · <a href="ontouml-to-gufo-check/run/summary.json">run summary</a> · <a href="ontouml-to-gufo-check/independent-review.json">provenance record</a>. The recorded oracles hold 30 entailment checks and 19 queries across the nine examples, and all of them matched in the retained run. Pellet is not part of the portable re-check.</p>
+<p class="source-note">Published evidence: <a href="ontouml-to-gufo-check/README.md">bundle README</a> · <a href="ontouml-to-gufo-check/cases.v1.json">case catalogue</a> (models and instance files are beside it) · <a href="ontouml-to-gufo-check/outputs/01-endurant-types.ttl">sample gUFO output</a> · <a href="ontouml-to-gufo-check/reviewed-differences.v1.json">reviewed content differences</a> · <a href="ontouml-to-gufo-check/findings/invalid-01-endurant-types.json">UFO-rule findings</a> · <a href="ontouml-to-gufo-check/oracles/01-endurant-types.json">oracles</a> · <a href="ontouml-to-gufo-check/run/summary.json">run summary</a> · <a href="ontouml-to-gufo-check/independent-review.json">provenance record</a>. The recorded oracles hold 30 entailment checks and 19 queries across the nine examples, and all of them matched in the retained run. Against the expectations frozen for NINE-1, the entailments and query rows in scope hold; those naming individuals found only in the upstream Turtle are out of scope (NINE1-J4). Pellet is not part of the portable re-check.</p>
 </section>
 
 <section class="section" id="differences" aria-labelledby="differences-title">
 <div class="section-heading">
-<span class="section-number">07 / Differences</span>
+<span class="section-number">08 / Differences</span>
 <h2 id="differences-title">Differences from the upstream Turtle</h2>
 <p>Because the models were authored from the example prose, the projected gUFO is not identical to the published Turtle. Every unmatched triple in the retained run was classified. The ordinary categories are annotations and ontology headers, individuals that appear only in the Turtle and not in the prose, extra axioms that OntoGraph derives from UFO, equivalent OWL forms, and stereotypes that OntoUML requires and upstream sometimes leaves untyped. The genuine content differences are recorded in <a href="ontouml-to-gufo-check/reviewed-differences.v1.json">reviewed-differences.v1.json</a>. They have had a self-review only; there is no external reviewer, and each is decided by Max Barrass's recorded owner decision (ontograph #3806). They are not corrections of the upstream examples.</p>
 </div>
@@ -891,7 +917,7 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 
 <section class="section reproduce" id="check" aria-labelledby="check-title">
 <div class="section-heading">
-<span class="section-number">08 / Check it yourself</span>
+<span class="section-number">09 / Check it yourself</span>
 <h2 id="check-title">Re-run the checks in one command</h2>
 <p>The bundle contains the nine OntoUML models and instance files, OntoGraph's gUFO output for each, the upstream Turtle for comparison, classified diffs, recorded findings and oracles, gUFO and gufoshapes at the pinned commit, the expected results and a short Python script. It doesn't need OntoGraph.</p>
 </div>
@@ -905,8 +931,8 @@ All expectations reproduced.</code></pre>
 <article>
 <span class="small-label">Download</span>
 <h3>Check bundle</h3>
-<p><a href="downloads/ontouml-to-gufo-check.zip">ontouml-to-gufo-check.zip</a> (190 KB). You can also browse the files: <a href="ontouml-to-gufo-check/README.md">README</a>, <a href="ontouml-to-gufo-check/check.py">check.py</a>, <a href="ontouml-to-gufo-check/expected.json">expected.json</a>, <a href="ontouml-to-gufo-check/SHA256SUMS">SHA256SUMS</a>, <a href="ontouml-to-gufo-check/NOTICE.md">notices</a>, <a href="ontouml-to-gufo-check/independent-review.json">provenance</a>.</p>
-<p class="small">The portable re-check was run on 27 November 2026 with rdflib 7.6.0 and pySHACL 0.40.2, on Python 3.14 (Windows), and reproduced the recorded pySHACL verdicts.</p>
+<p><a href="downloads/ontouml-to-gufo-check.zip">ontouml-to-gufo-check.zip</a> (196 KB). You can also browse the files: <a href="ontouml-to-gufo-check/README.md">README</a>, <a href="ontouml-to-gufo-check/check.py">check.py</a>, <a href="ontouml-to-gufo-check/expected.json">expected.json</a>, <a href="ontouml-to-gufo-check/SHA256SUMS">SHA256SUMS</a>, <a href="ontouml-to-gufo-check/NOTICE.md">notices</a>, <a href="ontouml-to-gufo-check/independent-review.json">provenance</a>.</p>
+<p class="small">The bundle was regenerated from the installed NINE-1 run on 3 December 2026 and its <code>check.py</code> re-run with rdflib 7.6.0 and pySHACL 0.40.2 on Windows: all expectations reproduced. It contains no OntoGraph engine source.</p>
 </article>
 <article>
 <span class="small-label">Not covered by the bundle</span>
@@ -918,7 +944,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="tonto" aria-labelledby="tonto-title">
 <div class="section-heading">
-<span class="section-number">09 / Tonto 0.9.4</span>
+<span class="section-number">10 / Tonto 0.9.4</span>
 <h2 id="tonto-title">A cross-check, not a modelling authority</h2>
 <p>Each conversion by <code>ontograph-dsl-tonto</code> reports dual verdicts: Tonto 0.9.4's verdict, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
 </div>
@@ -934,7 +960,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="extension" aria-labelledby="extension-title">
 <div class="section-heading">
-<span class="section-number">10 / Extension</span>
+<span class="section-number">11 / Extension</span>
 <h2 id="extension-title">Temporal order on example 05, not an acceptance case</h2>
 <p>Separately from the acceptance suite, an OntoGraph extension of example 05 records that the semi-final is before the final. gUFO has no <code>before</code> property, so the extension uses <code>ogx:before</code> (<code>https://ontograph.dev/ns/gufo-ext#before</code>). These two cases are not compared with the upstream Turtle and are not part of the nine-example acceptance result.</p>
 </div>
@@ -955,7 +981,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="turtle-round-trip" aria-labelledby="turtle-title">
 <div class="section-heading">
-<span class="section-number">11 / Earlier Turtle check</span>
+<span class="section-number">12 / Earlier Turtle check</span>
 <h2 id="turtle-title">A separate Turtle admit-and-regenerate result, not the headline</h2>
 <p>On 9 October 2026 we ran the nine upstream Turtle files themselves through OntoGraph: admit, store, and regenerate. Every assertion came back unchanged (808 / 808), the seven valid files still conformed to gufoshapes, and the two invalid files failed with exactly 2 and 5 violations, matching the upstream files. OWL 2 DL consistency was 9 / 9, including both invalid files. That result is a Turtle round-trip. It is not evidence that OntoGraph projects OntoUML into gUFO, and it is not the result this page now leads with.</p>
 </div>
@@ -964,13 +990,14 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="provenance" aria-labelledby="provenance-title">
 <div class="section-heading">
-<span class="section-number">12 / How this was checked</span>
+<span class="section-number">13 / How this was checked</span>
 <h2 id="provenance-title">Who checked what</h2>
 </div>
 <ul class="plain-list">
-<li><strong>Recorded projection run (27 November 2026, 07:05:47 Australia/Sydney).</strong> An OntoGraph binary with SHA-256 <code>485faa176b2edec1000eedb9fbec0f9c51c354e787fe71d86610d867c12bbc3e</code>, built from commit <code>a0f9f3e30</code> and later merged to <code>develop</code> as <code>ec03a119d</code>, projected all nine OntoUML models. SHACL used pySHACL 0.40.2 and Apache Jena 6.2.0 (Java 21.0.7), which agreed in every case. OWL used Pellet via owlready2 0.51. The published run record is <a href="ontouml-to-gufo-check/run/summary.json">run/summary.json</a>.</li>
+<li><strong>Installed NINE-1 run (3 December 2026, 02:01:08 Australia/Sydney; ontograph #3810).</strong> A release binary with SHA-256 <code>4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef</code>, built with <code>cargo install --locked</code> from commit <code>f68dea2f5</code> (engine source identical to <code>136a04f43</code>), was installed outside the source checkout and run from a kit outside the checkout. Its nine outputs are byte-identical to the run below and to the C2-N regeneration, and its comparison with the frozen expectations is identical to the C3-N and C4-N evidence. The published <a href="ontouml-to-gufo-check/run/summary.json">run/summary.json</a> is now the record of this run.</li>
+<li><strong>Recorded projection run (27 November 2026, 07:05:47 Australia/Sydney).</strong> An OntoGraph binary with SHA-256 <code>485faa176b2edec1000eedb9fbec0f9c51c354e787fe71d86610d867c12bbc3e</code>, built from commit <code>a0f9f3e30</code> and later merged to <code>develop</code> as <code>ec03a119d</code>, projected all nine OntoUML models. SHACL used pySHACL 0.40.2 and Apache Jena 6.2.0 (Java 21.0.7), which agreed in every case. OWL used Pellet via owlready2 0.51. Its outputs are the ones published; its run record was superseded by the installed run above.</li>
 <li><strong>Provenance record.</strong> <a href="ontouml-to-gufo-check/independent-review.json">independent-review.json</a> states, honestly, that this is a self-review. It is not an independent review, and no human ontologist has reviewed the models or the results. The October 2026 <a href="downloads/organisation-independent-review.json">organisation-independent-review.json</a> is an automated agent review of the earlier organisational demonstration and Turtle work. It does not cover this projection.</li>
-<li><strong>Portable re-check (27 November 2026).</strong> The bundle above reproduced the pySHACL verdicts, finding counts and file hashes with RDFLib 7.6.0 and pySHACL 0.40.2.</li>
+<li><strong>Portable re-check (27 November and 3 December 2026).</strong> The bundle above reproduced the pySHACL verdicts, finding counts and file hashes with RDFLib 7.6.0 and pySHACL 0.40.2, first for the 27 November run and again after it was regenerated from the installed run.</li>
 <li><strong>Authoring.</strong> The OntoUML models were authored with an AI assistant from the example prose on 25 November 2026, and have not yet had human ontologist review. The case catalogue records that the upstream Turtle was read during authoring of examples 04, 05 and 06. In every case the Turtle was not used as the projector input.</li>
 <li><strong>Not yet done.</strong> No independent human ontologist has reviewed these models or results. The OntoGraph runtime is not public, so a third party cannot regenerate the outputs from the models with this engine.</li>
 </ul>
@@ -979,10 +1006,11 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="limits" aria-labelledby="limits-title">
 <div class="section-heading">
-<span class="section-number">13 / Limits</span>
+<span class="section-number">14 / Limits</span>
 <h2 id="limits-title">What this edition does not claim</h2>
 </div>
 <ul class="plain-list">
+<li>The NINE-1 claim is profile-only (the nine models and the NINE-1 constructs), one direction with no round trip, and Windows only. It is not a claim of comprehensive OntoUML, and it has not been reviewed or endorsed by the gUFO authors. See <a href="#nine-1-claim">the claim</a>.</li>
 <li>The OntoGraph engine is private. The portable bundle checks published outputs against gufoshapes; it does not rerun the projection.</li>
 <li>There is no independent human ontologist review yet. Self-review of the classified differences is not a substitute for one.</li>
 <li>No claim is made of parity with the official OntoUML validator, the OntoUML server, or the Visual Paradigm plugin's "Export to gUFO".</li>
@@ -992,7 +1020,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="questions" aria-labelledby="questions-title">
 <div class="section-heading">
-<span class="section-number">14 / Questions</span>
+<span class="section-number">15 / Questions</span>
 <h2 id="questions-title">Where a review would help most</h2>
 </div>
 <div class="feedback">
@@ -1010,7 +1038,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section own-case" id="own-case" aria-labelledby="own-case-title">
 <div class="section-heading">
-<span class="section-number">15 / OntoGraph's own worked case</span>
+<span class="section-number">16 / OntoGraph's own worked case</span>
 <h2 id="own-case-title">Research appointments: revised model</h2>
 <p>Separately from the gUFO usage examples, we built a small case of our own about people, organisations and research appointments, to test how OntoGraph keeps identities connected across views. The first version had known modelling problems. This revision (v2, 29 November 2026) fixes them in the model and in OntoGraph's source-composition projection, and the five scenarios were rerun, plus two edge-case scenarios. It has had a self-review only; no human ontologist has reviewed it.</p>
 </div>

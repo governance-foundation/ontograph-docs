@@ -1,9 +1,4 @@
 {
-  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
-  "status": "rejected",
-  "ruleEnforcement": "enforced",
-  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
-  "profileRef": "ontograph.gufo.ontouml-examples.v1",
   "baseIri": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#",
   "findings": [
     {
@@ -31,12 +26,17 @@
       "sourceRef": "generalization:manager--employee"
     }
   ],
-  "modelDigest": "sha256:a33e5aec04d622dc39c548911ac9dacda2977fa84d5ad24f9f8ef6502d8be8d5",
-  "instanceDigest": "sha256:0284624e4963e7f25ef181419306fbef8156e4cbf611b33ad8dd28810f16da65",
   "graphDigest": null,
-  "tripleCount": 0,
+  "instanceDigest": "sha256:0284624e4963e7f25ef181419306fbef8156e4cbf611b33ad8dd28810f16da65",
   "limits": [
     "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
     "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification."
-  ]
+  ],
+  "modelDigest": "sha256:84639caba6e9eda958316617220929f583ca5f7e0a8436d9e58787102d64aae6",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0
 }
