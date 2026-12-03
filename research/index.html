@@ -5,8 +5,8 @@
 <script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
 <meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OntoGraph: one engine for OntoUML · gUFO examples research</title>
-<meta name="description" content="OntoGraph productises OntoUML into one engine you load models into, feed data, and query. The nine gUFO usage examples are the acceptance suite for that semantic core. Today the engine loads OntoUML, applies UFO rules, projects gUFO, and answers checks and queries; a grounded AI-context utility is the product direction.">
+<title>OntoGraph research · nine gUFO examples under NINE-1</title>
+<meta name="description" content="OntoGraph is an engine for OntoUML: load models, feed data, and query. For the nine gUFO usage examples under the NINE-1 profile, the recorded run projects OntoUML to gUFO that passes the published checks. The gUFO authors have not reviewed or endorsed this work.">
 <link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/">
 <link rel="icon" href="brand/favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -16,8 +16,8 @@
 <link rel="preload" href="fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="OntoGraph">
-<meta property="og:title" content="OntoGraph: one engine for OntoUML">
-<meta property="og:description" content="One engine for OntoUML: load models, feed data, and query. The nine gUFO examples are the acceptance suite. Grounded AI context is the product direction, not a shipped assistant.">
+<meta property="og:title" content="OntoGraph research · NINE-1 on the nine gUFO examples">
+<meta property="og:description" content="OntoGraph is an engine for OntoUML. For the nine gUFO examples under NINE-1, the recorded run projects OntoUML to gUFO that passes the published checks.">
 <meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/">
 <meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -25,8 +25,8 @@
 <meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
 <meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="OntoGraph: one engine for OntoUML">
-<meta name="twitter:description" content="One engine for OntoUML: load models, feed data, and query. The nine gUFO examples prove the semantic core. Grounded AI context is the product direction.">
+<meta name="twitter:title" content="OntoGraph research · NINE-1 on the nine gUFO examples">
+<meta name="twitter:description" content="OntoGraph is an engine for OntoUML. For the nine gUFO examples under NINE-1, the recorded run projects OntoUML to gUFO that passes the published checks.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -40,17 +40,14 @@
 <a href="#model-diagrams">Models</a>
 <a href="#findings">Findings</a>
 <a href="#how-it-works">How it works</a>
-<a href="#existing-demos">Shared workspace</a>
 <a href="#results">Results</a>
 <a href="#differences">Differences</a>
 <a href="#check">Check it yourself</a>
-<a href="#tonto">Tonto</a>
-<a href="#extension">Extension</a>
-<a href="#turtle-round-trip">Turtle check</a>
+<a href="#own-examples">Own examples</a>
 <a href="#provenance">Provenance</a>
 <a href="#limits">Limits</a>
 <a href="#questions">Questions</a>
-<a href="#own-case">Own case</a>
+<a href="nine-1/">NINE-1</a>
 <a href="../docs/model-catalog.html">Model catalog</a>
 <a href="../docs/intro.html">Documentation ↗</a>
 </nav>
@@ -60,11 +57,7 @@
 <section class="hero" aria-labelledby="title">
 <div class="eyebrow">OntoGraph research · gUFO usage examples · updated 3 December 2026</div>
 <h1 id="title">One engine for OntoUML:<br>load models, feed data, and query.</h1>
-<p class="lead">OntoGraph productises OntoUML into a single engine: you load many models, as cartridges, feed them instance data, and query the result. The nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> are the acceptance suite for that semantic core — proof that the engine stays faithful to UFO, OntoUML and gUFO. <code>ontograph-dsl-tonto</code>, OntoGraph's own module, translates Tonto, NEMO's text DSL for OntoUML, to and from the engine's OntoUML model. Tonto 0.9.4's grammar and verdicts serve only as a cross-check, and no model is changed to satisfy them.</p>
-<div class="callout direction">
-<strong>Product direction</strong>
-<p>The aim is a utility that drives grounded context for AI and can act as a second brain: many OntoUML models and their data, queried as a stable semantic core. This edition does not ship an AI assistant or a prompt layer. What the engine already does today is load OntoUML (from authored JSON or from Tonto), apply UFO rules, project gUFO, merge instance data, store the result, and answer checks and queries against it.</p>
-</div>
+<p class="lead">OntoGraph is an engine for OntoUML: you load models, feed them instance data, and query the result. For the nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> under the <a href="nine-1/">NINE-1</a> profile, the recorded run shows that OntoGraph projects OntoUML to gUFO that passes the published checks. That is the claim this page supports — nothing wider. The gUFO authors have not reviewed or endorsed this work. <code>ontograph-dsl-tonto</code> translates Tonto to and from OntoGraph's OntoUML model; Tonto 0.9.4 is a cross-check only, and no model is changed to satisfy it.</p>
 <p>This page is written so the acceptance evidence can be read in one pass. It takes three things in order:</p>
 <ol class="summary-steps">
 <li><strong>How each of the nine examples played out.</strong> Seven valid models project with no UFO-rule findings and conform to gufoshapes in both pySHACL and Apache Jena 6.2.0. The two invalid variants are caught by OntoGraph's rules and by gufoshapes. Pellet finds all nine consistent, including the invalid ones.</li>
@@ -73,7 +66,7 @@
 </ol>
 <div class="hero-actions">
 <a class="button" href="#examples">How each example played out <span aria-hidden="true">↓</span></a>
-<a class="text-link" href="#how-it-works">Architecture and walkthrough →</a>
+<a class="text-link" href="nine-1/">NINE-1 claim →</a>
 </div>
 </section>
 
@@ -475,8 +468,7 @@
 <li><strong>Example 05:</strong> is an «event» class <code>MatchParticipation</code> an acceptable encoding of the reified participation? <a href="#q-match-participation">Full question</a>. Decided by Max Barrass's recorded owner decision (ontograph #3806): accepted.</li>
 <li><strong>Example 05:</strong> was the upstream range <code>:Match</code> of <code>:participatedInMatch</code> intended? <a href="#q-participated-in-match">Full question</a>. Not put to NEMO; OntoGraph's projection is accepted by Max Barrass's recorded owner decision (ontograph #3806) whatever the answer.</li>
 </ol>
-<p>OntoGraph's own <code>ontograph-dsl-tonto</code> translates Tonto to and from OntoGraph's OntoUML model and records dual verdicts. Tonto 0.9.4's grammar and verdicts were a cross-check only, not a modelling authority, and no model was changed to satisfy them. Tonto 0.9.4 diverges from published OntoUML/UFO in rejecting «event» specialising «event» (example 05) and in being unable to accept an optional same-type sub-collection (example 02). It reads a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when only a generalisation-set categorizer is written.</p>
-<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016). We had earlier read <code>isDisjoint</code> as merely leaving disjointness unasserted, and we have withdrawn that objection. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B. OntoGraph's own UFO rules now check the Table 3 combinations from the 2016 paper too, as <code>OG-UFO-INSTANTIATION-GENSET</code>.</p>
+<p>Tonto 0.9.4 was a cross-check only, not a modelling authority, and no model was changed to satisfy it. Full dual-verdict notes, known divergences and where Tonto is right are on the <a href="tonto/">Tonto cross-check page</a>.</p>
 </section>
 
 <section class="section" id="how-it-works" aria-labelledby="how-title">
@@ -596,7 +588,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 :Alice    rdf:type :Agent          expected true   entailed true
 :Student  rdf:type gufo:Sortal     expected true   entailed true
 :Alice    rdf:type :Organization   expected false  entailed false</code></pre>
-<p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The acceptance evidence for these nine examples is the projection oracles above. A shared workspace with three of them loaded, fed data and queried together is shown in <a href="#existing-demos">a later section</a>.</p>
+<p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The acceptance evidence for these nine examples is the projection oracles above. A shared workspace with three of them loaded, fed data and queried together is shown on the <a href="shared-workspace/">shared-workspace page</a>.</p>
 
 <h3>Dual verdicts, on example 05</h3>
 <p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalisation set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are locked by tests on the 05-events model. This is not a fresh capture of the binary.</p>
@@ -622,136 +614,21 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 <p>The portable re-check of the published outputs is in <a href="#check">Check it yourself</a>. It does not rerun OntoGraph, Jena or Pellet.</p>
 </section>
 
-<section class="section" id="existing-demos" aria-labelledby="demos-title">
+<section class="section" id="own-examples" aria-labelledby="own-examples-title">
 <div class="section-heading">
-<span class="section-number">05 / Shared workspace</span>
-<h2 id="demos-title">Existing demonstrations, and a shared-workspace query</h2>
-<p>There is already executable demonstration material for one model at a time. Since OntoGraph <code>develop@c15bf4f2c</code>, several of these nine models can also be loaded into <em>one</em> workspace, fed instance data, and indexed, searched and queried together. The run below is real: every command and output is copied from it.</p>
+<span class="section-number">05 / Our own examples</span>
+<h2 id="own-examples-title">Our own examples</h2>
+<p>Separate from the nine gUFO usage examples and the NINE-1 claim.</p>
 </div>
-<p>The organisational appointment journey — this site's <a href="#own-case">own worked case</a> and <a href="explorer/">viewpoint explorer</a>, and the product repository's giancarlo-demonstration and research-demonstration runners — loads <em>one</em> OntoUML model, feeds instance data through the source-composition profile, and runs typed SPARQL checks (appointments, qualities, participations) plus OWL and SHACL. The OntoUML canon first-run kit pins <em>one</em> rule cartridge (<code>ontouml-canon</code>) to a workspace and imports one model for validation and review. The walkthrough earlier on this page projects one Tonto input (example 01) to gUFO and shows retained query answers on that graph.</p>
-
-<h3>One engine, three models: the recorded run</h3>
-<div class="arch" role="img" aria-labelledby="mm-title" aria-describedby="mm-desc">
-<p class="small" id="mm-title">Three gUFO examples in one OntoGraph workspace</p>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" aria-hidden="true">
-<defs><marker id="mm-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker></defs>
-<rect x="0" y="0" width="900" height="380" fill="#fbfaf6"/>
-<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
-<text x="16" y="26" text-anchor="start" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Models and data in</text>
-<rect x="16" y="40" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="61" fill="#18362f" font-size="13">01 Endurant types</text><text x="111" y="78" fill="#53675f" font-size="11">.tonto → tonto-import</text>
-<rect x="16" y="104" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="125" fill="#18362f" font-size="13">02 Objects and parts</text><text x="111" y="142" fill="#53675f" font-size="11">authored OntoUML JSON</text>
-<rect x="16" y="168" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="189" fill="#18362f" font-size="13">05 Events</text><text x="111" y="206" fill="#53675f" font-size="11">authored OntoUML JSON</text>
-<rect x="16" y="252" width="190" height="62" rx="5" fill="#fff" stroke="#18362f" stroke-dasharray="4 3"/><text x="111" y="275" fill="#18362f" font-size="13">Instance files</text><text x="111" y="292" fill="#53675f" font-size="11">individuals · links · values</text><text x="111" y="306" fill="#53675f" font-size="11">not part of the OntoUML model</text>
-<line x1="206" y1="65" x2="252" y2="120" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<line x1="206" y1="129" x2="252" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<line x1="206" y1="193" x2="252" y2="138" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<rect x="258" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="343" y="120" fill="#18362f" font-size="13">ontouml-import</text><text x="343" y="137" fill="#53675f" font-size="11">validate, stage one record</text><text x="343" y="152" fill="#53675f" font-size="11">per model (noncanonical)</text>
-<line x1="428" y1="129" x2="474" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<path d="M206,283 H454 V200 H545 V168" fill="none" stroke="#18362f" stroke-dasharray="4 3" marker-end="url(#mm-arrow)"/>
-<rect x="480" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="565" y="120" fill="#18362f" font-size="13">ontouml-load</text><text x="565" y="137" fill="#53675f" font-size="11">model + --instances feeds</text><text x="565" y="152" fill="#53675f" font-size="11">extracted, evidence-grounded</text>
-<line x1="650" y1="129" x2="690" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<rect x="696" y="40" width="190" height="186" rx="5" fill="#edf1e9" stroke="#18362f"/>
-<text x="791" y="62" fill="#18362f" font-size="13">One canonical graph</text>
-<rect x="710" y="74" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="96" fill="#18362f" font-size="11">package 01 · source · artifacts</text>
-<rect x="710" y="114" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="136" fill="#18362f" font-size="11">package 02 · source · artifacts</text>
-<rect x="710" y="154" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="176" fill="#18362f" font-size="11">package 05 · source · artifacts</text>
-<text x="791" y="210" fill="#53675f" font-size="11">shared terms, e.g. stereotype kind</text>
-<line x1="791" y1="226" x2="791" y2="262" stroke="#18362f" marker-end="url(#mm-arrow)"/>
-<rect x="480" y="268" width="406" height="84" rx="5" fill="#fff" stroke="#18362f"/>
-<text x="683" y="290" fill="#18362f" font-size="13">status · build-index · search</text>
-<text x="683" y="307" fill="#18362f" font-size="13">query-id / type / traverse / neighborhood / filter</text>
-<text x="683" y="326" fill="#53675f" font-size="11">one query surface across all loaded models;</text>
-<text x="683" y="341" fill="#53675f" font-size="11">per-model provenance kept on every record</text>
-</g>
-</svg>
-<p class="arch-legend" id="mm-desc">Example 01 comes in as Tonto and is lowered by ontograph-dsl-tonto; examples 02 and 05 are authored OntoUML JSON. Each is imported as a staged record, then loaded with its instance data into one canonical graph, where each model keeps its own package, source and artifacts. The existing status, index, search and query commands then work across all of them.</p>
-</div>
-
-<p>These are the commands, in order, as run from the product repository root (exit code shown only where it is not 0). Example 01 is loaded from the Tonto file, not from authored JSON.</p>
-<pre class="command" tabindex="0"><code>ontograph tonto-import fixtures/tonto-dsl/gufo-examples/01-endurant-types.tonto --output demo/01-endurant-types.model.json
-ontograph init demo/workspace
-ontograph ontouml-import demo/workspace demo/01-endurant-types.model.json --serialization-profile ontouml-schema@1.0.2
-ontograph ontouml-import demo/workspace fixtures/gufo-examples-ontouml/02-objects-and-parts/model.json --serialization-profile ontouml-schema@1.0.2
-ontograph ontouml-import demo/workspace fixtures/gufo-examples-ontouml/05-events/model.json --serialization-profile ontouml-schema@1.0.2
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-examples-01-endurant-types --instances fixtures/workspace-multi-model/01-endurant-types-tonto.instances.json
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/gufo-examples-ontouml/02-objects-and-parts/instances.json
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-events --instances fixtures/gufo-examples-ontouml/05-events/instances.json
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json
-ontograph ontouml-load demo/workspace ontouml-import:project-gufo-examples-01-endurant-types --instances fixtures/gufo-examples-ontouml/01-endurant-types/instances.json   # exit 66: intended refusal, this instance file is for a different model, so nothing is written
-ontograph status demo/workspace
-ontograph build-index demo/workspace
-ontograph search demo/workspace stereotype:kind
-ontograph --json query-filter demo/workspace assertions objectRef ontouml-stereotype:kind
-ontograph --json query-filter demo/workspace assertions predicate rdf:type
-ontograph --json query-filter demo/workspace assertions subjectRef ontouml:project-gufo-example-events:individual:jordan-lee
-ontograph --json query-type demo/workspace Package
-ontograph --json query-id demo/workspace assertion:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013
-ontograph --json query-traverse demo/workspace assertion:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013
-ontograph --json query-neighborhood demo/workspace assertion:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013 1</code></pre>
-
-<p><code>ontouml-load</code> turns a staged import record into records of the workspace's canonical graph. Each model gets its own package, source and model artifact; each class, generalisation, relation, attribute and name becomes an assertion, and each instance file adds its own artifact plus assertions for individuals, their classes, links and values. Every assertion carries one evidence record that points at the source element or instance record it came from. The assertions are <em>extracted</em>, not accepted: no proposal, review, decision or promotion is created, and the instance data is never written into the OntoUML model.</p>
-<pre class="command" tabindex="0"><code>ontouml load ontouml-import:project-gufo-example-events: model loaded (42 assertions added), package=package:ontouml-project-gufo-example-events
-  instances fixtures/gufo-examples-ontouml/05-events/instances.json: loaded individuals=12 links=17 values=1 assertions_added=42 artifact=artifact:ontouml-project-gufo-example-events-instances-f635bfa16d32
-workspace models=3 objects=430
-  package:ontouml-project-gufo-examples-01-endurant-types (gufo-examples-01-endurant-types): 54 assertions
-  package:ontouml-project-gufo-example-objects-and-parts (gUFO example 2: objects and parts): 70 assertions
-  package:ontouml-project-gufo-example-events (gUFO example 05: events): 84 assertions
-boundary: assertions are extracted, not accepted; no proposal, review, decision or promotion is created</code></pre>
-
-<p>Data can be fed into a model that is already loaded. The second feed for example 02 adds a car and its engine and links the car to a fleet loaded by the first feed. Feeding the same file again changes nothing, and an instance file written for a different model is refused with nothing written:</p>
-<pre class="command" tabindex="0"><code>ontouml load ontouml-import:project-gufo-example-objects-and-parts: model unchanged (0 assertions added), package=package:ontouml-project-gufo-example-objects-and-parts
-  instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json: loaded individuals=2 links=2 values=0 assertions_added=6 artifact=artifact:ontouml-project-gufo-example-objects-and-parts-instances-b1baaddee264
-  instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json: unchanged individuals=2 links=2 values=0 assertions_added=0 artifact=artifact:ontouml-project-gufo-example-objects-and-parts-instances-b1baaddee264
-
-error[ONTOGRAPH_VALIDATION] category=validation exit_code=66
-instance file fixtures/gufo-examples-ontouml/01-endurant-types/instances.json is for project:gufo-example-endurant-types, not the loaded model project:gufo-examples-01-endurant-types</code></pre>
-<p>That refusal is real and expected: the upstream instance file for example 01 names the hand-authored model, <code>project:gufo-example-endurant-types</code>, while the Tonto lowering produces <code>project:gufo-examples-01-endurant-types</code>. The run therefore feeds example 01 from its own instance file, with the same three individuals.</p>
-
-<div class="table-wrap" tabindex="0" role="region" aria-label="Models loaded into the shared workspace">
-<table class="results">
-<caption>The shared workspace after loading and feeding</caption>
-<thead><tr><th scope="col">Model</th><th scope="col">Package</th><th scope="col">Assertions</th><th scope="col">Instance classifications</th></tr></thead>
-<tbody>
-<tr><th scope="row">01 Endurant types (via Tonto)</th><td><code>package:ontouml-project-gufo-examples-01-endurant-types</code></td><td>54</td><td>10</td></tr>
-<tr><th scope="row">02 Objects and parts</th><td><code>package:ontouml-project-gufo-example-objects-and-parts</code></td><td>76</td><td>13</td></tr>
-<tr><th scope="row">05 Events</th><td><code>package:ontouml-project-gufo-example-events</code></td><td>84</td><td>12</td></tr>
-</tbody>
-</table>
-</div>
-<pre class="command" tabindex="0"><code>workspace status demo/workspace: status=usable, graph_loaded=true, objects=443, sources=3, artifacts=7, evidence=214, assertions=214, provenance_gaps=1, semantic_gaps=0, caveat_refs=1, blockers=0, manual_review=false, validation_artifact=true, exports=0, artifacts=0, commits=0, branches=0, active_versions=0, promotions=0
-built search index demo/workspace/indexes/search-index.json: entries=443, digest=sha256:851994143d6c72eacc33913838ecdb3bf3b6f9ea6bf7eef3d9814fd856318b79</code></pre>
-<p class="small"><code>provenance_gaps=1</code> is one declared record, <code>gap:ontograph-ontouml-loader-self-declared</code>: the canonical graph requires every record to cite a provenance, and nothing upstream vouches for the loader's own system actor or for the three Source records it creates from the staged imports, so <code>ontouml-load</code> cites this declared gap for them instead of leaving them uncited. <code>caveat_refs=1</code> counts that same gap (no record carries other caveats), and every assertion still has its own evidence record. It is not a validation error: <code>blockers=0</code>.</p>
-
-<h3>Queries across the three models</h3>
-<p>One search over the shared index finds every class stereotyped kind, in all three models:</p>
-<pre class="command" tabindex="0"><code>search demo/workspace: 7 results: assertion:ontouml-project-gufo-example-events:class:club:stereotype, assertion:ontouml-project-gufo-example-events:class:player:stereotype, assertion:ontouml-project-gufo-example-objects-and-parts:class:car:stereotype, assertion:ontouml-project-gufo-example-objects-and-parts:class:engine:stereotype, assertion:ontouml-project-gufo-example-objects-and-parts:class:wheel:stereotype, assertion:ontouml-project-gufo-examples-01-endurant-types:class:organization:stereotype, assertion:ontouml-project-gufo-examples-01-endurant-types:class:person:stereotype</code></pre>
-<p>The same question through the query engine (<code>query-filter … assertions objectRef ontouml-stereotype:kind</code>) returns 7 records, grouped here by model:</p>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Kinds across models">
-<table class="results"><thead><tr><th scope="col">Model</th><th scope="col">Classes stereotyped kind</th></tr></thead>
-<tbody>
-<tr><th scope="row">01 Endurant types (via Tonto)</th><td>01:class:organization, 01:class:person</td></tr>
-<tr><th scope="row">02 Objects and parts</th><td>02:class:car, 02:class:engine, 02:class:wheel</td></tr>
-<tr><th scope="row">05 Events</th><td>05:class:club, 05:class:player</td></tr>
-</tbody></table>
-</div>
-<p><code>query-filter … assertions predicate rdf:type</code> returns all 35 instance classifications at once, from all three models. Everything recorded about one individual is one filter on its term; for Jordan Lee from example 05:</p>
-<pre class="command" tabindex="0"><code>ontouml:name                               &quot;JordanLee&quot;
-rdf:type                                   05:class:player
-05:relation:participated-in-match          05:individual:semi-final-1
-05:relation:participant-of                 05:individual:jordan-lee-participation-in-final</code></pre>
-<p><code>query-type … Package</code> lists the 3 model packages; <code>query-id</code> and <code>query-traverse</code> read one assertion and its edges, and a depth-1 <code>query-neighborhood</code> on the link "Jordan Lee participant-of his participation in the final" returns:</p>
-<pre class="command" tabindex="0"><code>evidenceRefs -&gt; evidence:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013
-objectRef    -&gt; 05:individual:jordan-lee-participation-in-final
-scopeRefs    -&gt; package:ontouml-project-gufo-example-events
-subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
-
-<div class="callout scope-note">
-<strong>What this does not do yet</strong>
-<p>The models coexist; they are not aligned. Nothing states that a person in example 01 and a player in example 05 are the same individual, and instance links stay inside one model, so cross-model answers come from shared terms (such as the stereotype <code>kind</code>) and from one index, not from cross-model links. Classes and individuals are terms inside assertions rather than records of their own, so <code>query-id</code> and <code>query-neighborhood</code> start from an assertion, and neighbourhoods deeper than 1 fan out through the package and evidence records. A changed model is refused rather than re-loaded in place; it goes into a fresh workspace. N-ary relations would be listed as not loaded (these three models have none). The shared graph is OntoGraph's canonical graph, not gUFO: the gUFO projection and its checks above remain one model per request.</p>
-</div>
-<p class="small">Recorded 29 Nov 2026 with the OntoGraph binary built from <code>develop@c15bf4f2c</code>. Commands and outputs are published; the runtime code is not.</p>
+<ul class="plain-list">
+<li><a href="shared-workspace/">Shared-workspace demo</a> — three of the nine models loaded, fed and queried together in one workspace.</li>
+<li><a href="appointments/">Research appointments case</a> — OntoGraph's own revised appointments model and seven recorded scenarios (self-review only).</li>
+</ul>
 </section>
+
+<p class="source-note" id="existing-demos">The shared-workspace demonstration now lives on <a href="shared-workspace/">its own page</a>.</p>
+<script>if (location.hash === '#existing-demos') location.replace('shared-workspace/');</script>
+
 
 
 <p class="source-note" id="nine-1-claim">The formal NINE-1 claim — its profile, named build, tool pins, explained differences, limits and the check bundle — is on <a href="nine-1/">its own page</a>.</p>
@@ -773,7 +650,7 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 <p><a class="text-link" href="downloads/ontouml-to-gufo-check.zip">Download the check bundle (ZIP, 196 KB) →</a></p>
 <div class="callout scope-note">
 <strong>What this tests, and what it doesn't</strong>
-<p>These results show a genuine OntoUML-to-gUFO projection: OntoUML JSON, then UFO rules, then gUFO. They do not show that OntoGraph merely admits and regenerates the upstream Turtle. That earlier check, from 9 October 2026, preserved 808 of 808 assertions and is documented separately in <a href="#turtle-round-trip">the Turtle round-trip section</a>. It is not the headline result on this page. No human ontologist has reviewed the models or these results yet. See <a href="#provenance">how this was checked</a>.</p>
+<p>These results show a genuine OntoUML-to-gUFO projection: OntoUML JSON, then UFO rules, then gUFO. They do not show that OntoGraph merely admits and regenerates the upstream Turtle. That earlier check, from 9 October 2026, preserved 808 of 808 assertions and is documented separately on the <a href="turtle-check/">Turtle round-trip page</a>. It is not the headline result on this page. No human ontologist has reviewed the models or these results yet. See <a href="#provenance">how this was checked</a>.</p>
 </div>
 <div class="table-wrap" tabindex="0" role="region" aria-label="OntoUML-to-gUFO results for each gUFO example, horizontally scrollable">
 <table class="results stack">
@@ -921,55 +798,32 @@ All expectations reproduced.</code></pre>
 </div>
 </section>
 
-<section class="section" id="tonto" aria-labelledby="tonto-title">
+<section class="section" id="cross-checks" aria-labelledby="cross-checks-title">
 <div class="section-heading">
-<span class="section-number">09 / Tonto 0.9.4</span>
-<h2 id="tonto-title">A cross-check, not a modelling authority</h2>
-<p>Each conversion by <code>ontograph-dsl-tonto</code> reports dual verdicts: Tonto 0.9.4's verdict, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
+<span class="section-number">09 / Cross-checks</span>
+<h2 id="cross-checks-title">Short cross-checks, full notes elsewhere</h2>
+<p>Tonto 0.9.4 and an OntoGraph-only extension of example 05 are recorded cross-checks; neither widens the NINE-1 claim.</p>
 </div>
-<p>Places where Tonto 0.9.4 diverges from published OntoUML/UFO include:</p>
 <ul class="plain-list">
-<li><strong>«event» specialising «event».</strong> Tonto rejects this, so it rejects example 05 (SemiFinal and Final under Match). Published OntoUML allows an «event» class to specialise an «event» class, and that is how the upstream example is written.</li>
-<li><strong>An optional same-type sub-collection.</strong> Tonto's <code>sub-collection-multiplicity</code> and <code>parthood-descends-forever</code> rules cannot both be satisfied for a collective with an optional sub-collection of its own type, so a fleet-within-a-fleet as in example 02 cannot pass <code>tonto check</code>.</li>
-<li><strong>A partition is not read from a generalization set's categorizer.</strong> Tonto detects a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when the categorizer is written only as a generalization-set categorizer.</li>
+<li><a href="tonto/">Tonto 0.9.4</a> — dual verdicts and known divergences from published OntoUML/UFO; a cross-check only, and no model was changed to satisfy it.</li>
+<li><a href="extension/">Example 05 ordering extension</a> — temporal order with <code>ogx:before</code>; not an acceptance case.</li>
+<li><a href="turtle-check/">Earlier Turtle round-trip</a> — 808/808 assertions preserved on the upstream Turtle files (9 October 2026). A separate check, not the headline OntoUML-to-gUFO result.</li>
 </ul>
-<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016): a generalization set that is not disjoint is an overlapping one, and combining that with an «instantiation» upper bound of 1 is invalid. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B: <code>gufo:Participation</code> has exactly one participant.</p>
-<p>OntoGraph's own UFO rules now check the Table 3 combinations from the 2016 paper as <code>OG-UFO-INSTANTIATION-GENSET</code>. When a model states an «instantiation» from a base type to a higher-order type, a generalization set of that base type categorized by that type must be disjoint if the upper bound is 1, and must not be complete if the lower bound is 0. None of the nine models states an «instantiation» relation, so the rule reports nothing on them, and invalid 07 is still rejected by <code>OG-UFO-PARTITION-DISJOINT</code>. Once the «instantiation» with upper bound 1 is stated, OntoGraph also rejects invalid 07 under the new rule, on the same Table 3 ground as Tonto.</p>
 </section>
 
-<section class="section" id="extension" aria-labelledby="extension-title">
-<div class="section-heading">
-<span class="section-number">10 / Extension</span>
-<h2 id="extension-title">Temporal order on example 05, not an acceptance case</h2>
-<p>Separately from the acceptance suite, an OntoGraph extension of example 05 records that the semi-final is before the final. gUFO has no <code>before</code> property, so the extension uses <code>ogx:before</code> (<code>https://ontograph.dev/ns/gufo-ext#before</code>). These two cases are not compared with the upstream Turtle and are not part of the nine-example acceptance result.</p>
-</div>
-<div class="table-wrap" tabindex="0" role="region" aria-label="OntoGraph ordering extension of example 05, horizontally scrollable">
-<table class="stack">
-<caption>Retained extension run, 27 November 2026, same binary as the acceptance run</caption>
-<thead>
-<tr><th scope="col">Case</th><th scope="col">Expected</th><th scope="col">gufoshapes</th><th scope="col"><code>ogx:before</code> shapes</th><th scope="col">Pellet</th></tr>
-</thead>
-<tbody>
-<tr><th scope="row">05-events-ordering-ext</th><td data-label="Expected">Valid</td><td data-label="gufoshapes"><span class="badge recorded">Conforms</span></td><td data-label="ogx:before shapes"><span class="badge recorded">Conforms</span></td><td data-label="Pellet">Consistent</td></tr>
-<tr><th scope="row">invalid-05-events-ordering-ext</th><td data-label="Expected">Invalid</td><td data-label="gufoshapes"><span class="badge recorded">Conforms</span></td><td data-label="ogx:before shapes"><span class="badge fail">1 violation</span><p class="violation">SemiFinal2 is declared before Final2026, but its dates begin or end on 2026-07-21, after the final begins on 2026-07-19.</p></td><td data-label="Pellet">Consistent</td></tr>
-</tbody>
-</table>
-</div>
-<p class="source-note">Models, outputs and shapes: <a href="ontouml-to-gufo-check/extensions/README.md">extensions/</a> · <a href="ontouml-to-gufo-check/vendor/ontograph-temporal-shapes.ttl">ontograph-temporal-shapes.ttl</a>. Jena 6.2.0 agreed with pySHACL on the extension shapes. In the valid case, the acceptance example 05 projection is preserved.</p>
-</section>
+<p class="source-note" id="tonto">The full Tonto 0.9.4 cross-check notes now live on <a href="tonto/">their own page</a>.</p>
+<script>if (location.hash === '#tonto') location.replace('tonto/');</script>
 
-<section class="section" id="turtle-round-trip" aria-labelledby="turtle-title">
-<div class="section-heading">
-<span class="section-number">11 / Earlier Turtle check</span>
-<h2 id="turtle-title">A separate Turtle admit-and-regenerate result, not the headline</h2>
-<p>On 9 October 2026 we ran the nine upstream Turtle files themselves through OntoGraph: admit, store, and regenerate. Every assertion came back unchanged (808 / 808), the seven valid files still conformed to gufoshapes, and the two invalid files failed with exactly 2 and 5 violations, matching the upstream files. OWL 2 DL consistency was 9 / 9, including both invalid files. That result is a Turtle round-trip. It is not evidence that OntoGraph projects OntoUML into gUFO, and it is not the result this page now leads with.</p>
-</div>
-<p>The portable re-check for that earlier run is unchanged: <a href="downloads/gufo-examples-check.zip">gufo-examples-check.zip</a> (76 KB), with <a href="gufo-examples-check/README.md">README</a>, <a href="gufo-examples-check/check.py">check.py</a> and <a href="gufo-examples-check/expected.json">expected.json</a>. Recorded evidence remains under <a href="../evidence/gufo-nine-examples-2026-10-09/verification.json">the 9 October 2026 verification</a>. That bundle uses gufoshapes from the separate gufoshapes repository at commit <code>b95e14b</code>. The OntoUML-to-gUFO bundle uses <code>examples/common/gufoshapes.ttl</code> from the gUFO pin <code>f412254</code>, which is the file the retained projection run used.</p>
-</section>
+<p class="source-note" id="extension">The example 05 ordering extension now lives on <a href="extension/">its own page</a>.</p>
+<script>if (location.hash === '#extension') location.replace('extension/');</script>
+
+<p class="source-note" id="turtle-round-trip">The earlier Turtle admit-and-regenerate result (808/808) now lives on <a href="turtle-check/">its own page</a>.</p>
+<script>if (location.hash === '#turtle-round-trip') location.replace('turtle-check/');</script>
+
 
 <section class="section" id="provenance" aria-labelledby="provenance-title">
 <div class="section-heading">
-<span class="section-number">12 / How this was checked</span>
+<span class="section-number">10 / How this was checked</span>
 <h2 id="provenance-title">Who checked what</h2>
 </div>
 <ul class="plain-list">
@@ -985,7 +839,7 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="limits" aria-labelledby="limits-title">
 <div class="section-heading">
-<span class="section-number">13 / Limits</span>
+<span class="section-number">11 / Limits</span>
 <h2 id="limits-title">What this edition does not claim</h2>
 </div>
 <ul class="plain-list">
@@ -999,13 +853,13 @@ All expectations reproduced.</code></pre>
 
 <section class="section" id="questions" aria-labelledby="questions-title">
 <div class="section-heading">
-<span class="section-number">14 / Questions</span>
+<span class="section-number">12 / Questions</span>
 <h2 id="questions-title">Where a review would help most</h2>
 </div>
 <div class="feedback">
 <ol>
 <li><strong>The three modelling questions on the examples (decided by Max Barrass's owner decision):</strong> the <a href="#q-invalid-07">invalid-07 encoding</a>, the <a href="#q-match-participation"><code>MatchParticipation</code> class</a> and the <a href="#q-participated-in-match">range of <code>:participatedInMatch</code></a>, set out in full under <a href="#differences">differences</a>.</li>
-<li><strong>Time-qualified role instantiation.</strong> When role membership is founded by a «relator», should a gUFO projection scope it through the relator's <code>gufo:hasBeginPointInXSDDateTimeStamp</code> and <code>gufo:hasEndPointInXSDDateTimeStamp</code>, reify it as a <code>gufo:TemporaryInstantiationSituation</code>, or leave it to application-level temporal queries? Today OntoGraph puts the begin and end points on the appointment relator and keeps role membership in its own records with <code>comp:begin</code>/<code>comp:end</code> (see <a href="#own-case">the appointment case</a>).</li>
+<li><strong>Time-qualified role instantiation.</strong> When role membership is founded by a «relator», should a gUFO projection scope it through the relator's <code>gufo:hasBeginPointInXSDDateTimeStamp</code> and <code>gufo:hasEndPointInXSDDateTimeStamp</code>, reify it as a <code>gufo:TemporaryInstantiationSituation</code>, or leave it to application-level temporal queries? Today OntoGraph puts the begin and end points on the appointment relator and keeps role membership in its own records with <code>comp:begin</code>/<code>comp:end</code> (see <a href="appointments/">the appointment case</a>).</li>
 <li><strong>Existential dependence under incomplete graphs.</strong> How should a UFO-grounded pipeline handle a partial snapshot, such as an Appointment relator whose HostInstitution isn't recorded, when OWL's open-world entailment and closed-world SHACL validation give different answers? In the appointment case, Pellet stays consistent while OntoGraph's generated SHACL reports a violation.</li>
 </ol>
 </div>
@@ -1015,65 +869,14 @@ All expectations reproduced.</code></pre>
 </div>
 </section>
 
-<section class="section own-case" id="own-case" aria-labelledby="own-case-title">
-<div class="section-heading">
-<span class="section-number">15 / OntoGraph's own worked case</span>
-<h2 id="own-case-title">Research appointments: revised model</h2>
-<p>Separately from the gUFO usage examples, we built a small case of our own about people, organisations and research appointments, to test how OntoGraph keeps identities connected across views. The first version had known modelling problems. This revision (v2, 29 November 2026) fixes them in the model and in OntoGraph's source-composition projection, and the five scenarios were rerun, plus two edge-case scenarios. It has had a self-review only; no human ontologist has reviewed it.</p>
-</div>
-<div class="callout">
-<strong>What was fixed</strong>
-<ul>
-<li><strong>Relator pattern.</strong> The «relator» Appointment now mediates the «role» Researcher (specialising Person) and a new «role» HostInstitution (specialising Organization), following gUFO's <a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">relators example</a>. In OWL and SHACL these role ends use the roles' kinds, Person and Organization, so the graph never types anyone as a Researcher for all time: Pellet confirms that neither "person A is a Researcher" nor "the institute is a HostInstitution" is entailed. When a person is a Researcher is carried by membership records grounded in each appointment.</li>
-<li><strong>gUFO typing.</strong> Appointment is now a <code>gufo:Kind</code> and a subclass of <code>gufo:Relator</code>, as in OntoGraph's projection of the examples. The same fix types a «quality» class as a <code>gufo:Kind</code> under <code>gufo:Quality</code>. There is no <code>gufo:EndurantType</code> typing any more.</li>
-<li><strong>Time.</strong> Each appointment's start and end use gUFO's own <code>gufo:hasBeginPointInXSDDateTimeStamp</code> and <code>gufo:hasEndPointInXSDDateTimeStamp</code>. In gUFO <code>f412254</code> their domain is <code>gufo:ConcreteIndividual</code>, which includes a relator. Membership and participation records keep OntoGraph's <code>comp:begin</code>/<code>comp:end</code>, because those records are not gUFO concrete individuals, and gUFO's properties would make them so.</li>
-<li><strong>Realistic data.</strong> Two multi-year appointments at one institute: 1 March 2023 to 1 March 2026 (AEDT) and 1 July 2024 to 1 July 2027 (AEST), with a seminar on 15 September 2025. The leap-day, +14:00 and two-to-three-hour intervals moved to a <a href="downloads/organisation-v2/instances.edge-cases.json">separate edge-case fixture</a>, run as two extra scenarios.</li>
-<li><strong>Seminar and Mass.</strong> Seminar stays as an «event» in which researchers participate. Mass is dropped, because it served no purpose in the case.</li>
-<li><strong>Targeted SHACL.</strong> The generated shapes now require each appointment's researcher mediation to reach at least one Person and its host-institution mediation to reach at least one Organization. Both relations are subproperties of <code>gufo:mediates</code>. The generic UFO minimum of two mediated entities is kept, and when the host institution is removed both checks fail.</li>
-</ul>
-</div>
-<div class="callout scope-note">
-<strong>What remains</strong>
-<ul>
-<li>SHACL checks who sits in each mediation position by kind (Person, Organization), not whether they hold the role at a given time. That is answered by the membership records at the time you ask about, as the "active memberships" column shows.</li>
-<li>The participation end is likewise lowered to Person, so the graph doesn't record that someone took part in the seminar <em>as</em> a Researcher. Nothing checks that a participation falls inside an appointment.</li>
-<li>Both mediations are "at least one", not exactly one, and no maximum is generated.</li>
-<li>Membership and participation records use OntoGraph's composition vocabulary, not gUFO. The case is synthetic.</li>
-</ul>
-</div>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Recorded results for the revised case, horizontally scrollable">
-<table><caption>Recorded results for the revised case (v2): seven scenarios, each run twice with identical results</caption>
-<thead><tr><th scope="col">Scenario</th><th scope="col">Source check</th><th scope="col">Active memberships</th><th scope="col">Appointment links</th><th scope="col">Generated SHACL (Jena and pySHACL)</th><th scope="col">gufoshapes</th><th scope="col">OWL (Pellet)</th></tr></thead>
-<tbody>
-<tr><th scope="row">Valid, 15 Sep 2025 15:00 AEST</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Missing host institution, closed world</th><td>Invalid</td><td>2</td><td>1</td><td>Nonconformant</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Missing host institution, open world</th><td>Unknown</td><td>2</td><td>1</td><td>Nonconformant</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">End boundary, 1 Mar 2026 00:00 AEDT</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Empty role</th><td>Selected checks satisfied</td><td>0</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Edge case: leap day across +00:00 and +14:00</th><td>Selected checks satisfied</td><td>2</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
-<tr><th scope="row">Edge case: end boundary, 29 Feb 2024 12:00 UTC</th><td>Selected checks satisfied</td><td>1</td><td>2</td><td>Conforms</td><td>Conforms</td><td>Consistent</td></tr>
-</tbody></table></div>
-<p class="small"><strong>Why the missing-host scenarios differ.</strong> In both, OntoGraph's generated SHACL fails in Jena and pySHACL, while gufoshapes conforms and Pellet stays consistent. Pellet reasons under OWL's open-world assumption: gUFO requires a relator to mediate at least two endurants, and an unrecorded second endurant is assumed to exist rather than treated as a contradiction. gufoshapes conforms for a different reason: at gUFO <code>f412254</code> it has shapes for types only, none for relators or mediation. The generated shapes check the graph as given, so a missing host-institution mediation is a violation, even in the open-world source scenario.</p>
-<p class="small">Every scenario matched the expected answers in the fixture's <a href="downloads/organisation-v2/expectations.json">expectations</a> file. They were calculated from the source facts, not from runtime output. The file is marked frozen before execution, was committed with the model in <code>42442aa16</code> (the commit the run's binary was built from), and the run recorded its SHA-256, which matches the published file. Like the model, it was written with an AI assistant and has not been checked by a human ontologist. The expectations cover the source outcome, active memberships, query rows, SHACL verdict, Pellet consistency and the three entailment checks. Run on 29 November 2026 with the OntoGraph binary built from <code>42442aa16</code>: Jena 6.2.0 for SHACL and SPARQL, Pellet for OWL, and a pySHACL 0.40.2 cross-check that agreed with Jena in every case. gufoshapes was run with gUFO <code>f412254</code>. Published files: <a href="downloads/organisation-v2/model.json">model</a>, <a href="downloads/organisation-v2/instances.json">data</a>, <a href="downloads/organisation-v2/results.json">results</a>, <a href="downloads/organisation-v2/pyshacl-crosscheck.json">pySHACL cross-check</a>, and the <a href="downloads/organisation-v2/valid-generated.ttl">generated graph</a> and <a href="downloads/organisation-v2/valid-generated-shapes.ttl">shapes</a> for the valid scenario. The first version's results remain in <a href="downloads/organisation-results.json">organisation-results.json</a>.</p>
-<div class="package-grid">
-<article>
-<span class="small-label">Inspect</span>
-<h3>Viewpoint explorer</h3>
-<p>The <a href="explorer/">viewpoint explorer</a> follows one identity across the conceptual, organisational and OWL/gUFO views. It shows the gUFO typing recorded for each element in the first version of the case, from October 2026, and has not been regenerated for the revised model.</p>
-</article>
-<article>
-<span class="small-label">Earlier material, October 2026</span>
-<h3>Note and archive</h3>
-<p>The <a href="downloads/technical-note.pdf">six-page technical note (PDF)</a> predates this page. It presents the appointment case first, and its pages still carry a "Review candidate" header. The <a href="downloads/semantic-viewpoints-reproduction-v1.1.zip">reproduction archive (ZIP, 5 MB)</a> needs the OntoGraph runtime. See its <a href="downloads/reproduction-README.txt">instructions</a>, <a href="downloads/prerequisites.json">prerequisites</a>, <a href="downloads/package_verify.py">verifier</a> and <a href="downloads/semantic-viewpoints-reproduction-v1.1.checksum.json">checksums</a>.</p>
-<p class="small">Recorded results: <a href="downloads/organisation-results.json">organisational results</a> and <a href="downloads/organisation-independent-review.json">automated agent review of that earlier work</a>. File hashes are in the <a href="evidence-index.json">evidence index</a>.</p>
-</article>
-</div>
-</section>
+<p class="source-note" id="own-case">The research appointments case now lives on <a href="appointments/">its own page</a>.</p>
+<script>if (location.hash === '#own-case') location.replace('appointments/');</script>
+
 </main>
 <footer>
 <a class="brand" href="../"><img class="brand-mark brand-mark-light" src="brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
 <p>OntoUML-to-gUFO results on the gUFO usage examples, with the evidence to check them.</p>
-<p class="small"><a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · <a href="../docs/concepts/gufo-nine-examples.html">Evidence catalogue</a> · <a href="../docs/published-limitations.html">Published limitations</a> · Updated 29 November 2026.</p>
+<p class="small"><a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> · <a href="../docs/concepts/gufo-nine-examples.html">Evidence catalogue</a> · <a href="../docs/published-limitations.html">Published limitations</a> · Updated 3 December 2026.</p>
 </footer>
 <script src="theme.js"></script>
 <script src="classdiag.js" defer></script>

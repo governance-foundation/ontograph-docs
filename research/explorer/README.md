@@ -2,7 +2,7 @@
 
 > **Status, 24 November 2026.** This explorer shows OntoGraph's own appointment
 > case, which is **modelling under revision**. Its known issues are listed on the
-> [research overview](../#own-case). The case was checked only by automated agent
+> [appointments case](../appointments/). The case was checked only by automated agent
 > review, and no human ontologist has reviewed it. On 24 November 2026:
 > `aside#inspector` became a `section` so that it isn't a complementary
 > landmark nested in `main`; the OWL / gUFO view now shows the gUFO typing
