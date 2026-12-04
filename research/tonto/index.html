@@ -46,13 +46,12 @@
 <section class="hero" aria-labelledby="title">
 <div class="eyebrow">OntoGraph research · Tonto cross-check</div>
 <h1 id="title">Tonto 0.9.4 is a cross-check,<br>not a modelling authority.</h1>
-<p class="lead">Full notes on how OntoGraph's <code>ontograph-dsl-tonto</code> records dual verdicts against Tonto 0.9.4. No model was changed to satisfy Tonto. Overview: <a href="../">research page</a>.</p>
+<p class="lead">Tonto is a textual notation for OntoUML. This page shows how OntoGraph's <code>ontograph-dsl-tonto</code> library records both Tonto 0.9.4's verdict and OntoGraph's where they differ, and the path from a model to a query. No model was changed to satisfy Tonto. Overview: <a href="../">research page</a>.</p>
 </section>
 <section class="section" id="tonto" aria-labelledby="tonto-title">
 <div class="section-heading">
-<span class="section-number">09 / Tonto 0.9.4</span>
 <h2 id="tonto-title">A cross-check, not a modelling authority</h2>
-<p>Each conversion by <code>ontograph-dsl-tonto</code> reports dual verdicts: Tonto 0.9.4's verdict, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs, run with the same binary as the retained acceptance run, produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
+<p>Each conversion by <code>ontograph-dsl-tonto</code> reports dual verdicts: Tonto 0.9.4's verdict, and OntoGraph's correction where Tonto diverges from published OntoUML/UFO. A Tonto round-trip of the nine projected graphs produced identical gUFO on all nine cases. That test needs the private runtime and is not in the portable bundle.</p>
 </div>
 <p>Places where Tonto 0.9.4 diverges from published OntoUML/UFO include:</p>
 <ul class="plain-list">
@@ -65,12 +64,12 @@
 </section>
 <section class="section" id="how-it-works" aria-labelledby="how-title">
 <div class="section-heading">
-<h2 id="how-title">Engine, cartridges, and a model Tonto gives us</h2>
-<p>OntoGraph is the engine. A cartridge, in this setting, is a model you load into it — an OntoUML project, with optional instance data — so several can sit in one workspace and be queried together. <code>ontograph-dsl-tonto</code> is not a second engine: it is OntoGraph's own library that translates a <code>.tonto</code> file into that same OntoUML project, and an OntoUML project back into Tonto; the project reaches OntoGraph unchanged. This is the design for DSLs in general: each DSL gets its own <code>ontograph-dsl-*</code> library that translates to and from it, and that DSL's quirks are encoded inside its library, so they never enter the canonical OntoUML model. <code>ontograph-dsl-tonto</code> is the only one today; others are planned.</p>
+<h2 id="how-title">From a model to a query</h2>
+<p>OntoGraph loads an OntoUML model, with optional instance data, applies UFO rules, projects gUFO, and answers checks and queries on the result. <code>ontograph-dsl-tonto</code> is OntoGraph's own library that translates a <code>.tonto</code> file into that same OntoUML project, and an OntoUML project back into Tonto; the project reaches OntoGraph unchanged. Each notation OntoGraph supports gets its own <code>ontograph-dsl-*</code> library that translates to and from it, and the notation's quirks stay inside that library, so they never enter the OntoUML model. <code>ontograph-dsl-tonto</code> is the only one today; others are planned.</p>
 </div>
 
 <div class="arch" role="img" aria-labelledby="arch-title" aria-describedby="arch-desc">
-<p class="small" id="arch-title">Architecture of the acceptance path</p>
+<p class="small" id="arch-title">Architecture: from a model to checked gUFO</p>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" aria-hidden="true">
 <defs>
 <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker>
@@ -131,12 +130,12 @@
 <text x="702" y="436" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">frozen oracles</text>
 <text x="16" y="480" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">The upstream Turtle is comparison only. It is not an input to the projector.</text>
 </svg>
-<p class="arch-legend" id="arch-desc">Two ways in — authored OntoUML JSON from the example prose, or a Tonto file lowered by ontograph-dsl-tonto — meet as an OntoUML model. OntoGraph imports and normalises it, evaluates UFO rules, projects gUFO (merging the instance file), and stores the result so it can be queried. The projected Turtle is then checked with pySHACL, Jena, Pellet, a classified comparison with the upstream Turtle, and the frozen oracles.</p>
+<p class="arch-legend" id="arch-desc">Two ways in — authored OntoUML JSON from the example prose, or a Tonto file lowered by ontograph-dsl-tonto — meet as an OntoUML model. OntoGraph imports and normalises it, evaluates UFO rules, projects gUFO (merging the instance file), and stores the result so it can be queried. The projected Turtle is then checked with pySHACL, Jena, Pellet, a classified comparison with the published Turtle, and the recorded oracles.</p>
 </div>
 
 <div class="walkthrough">
 <h3>A worked path: example 01, from Tonto into a query</h3>
-<p>Example 01 is a case Tonto 0.9.4 accepts. The Tonto below is the published fixture for that example (an excerpt of the types and generalisation sets). Instance data is supplied separately, because OntoUML has no instance level.</p>
+<p>Example 01 is a case Tonto 0.9.4 accepts. The Tonto below is our Tonto file for that example (an excerpt of the types and generalisation sets). Instance data is supplied separately: an OntoUML model describes types, and individuals come from a separate instance file.</p>
 <pre class="command" tabindex="0"><code>ontology gufo-examples-01-endurant-types
 
 category Agent of functional-complexes
@@ -155,11 +154,11 @@ disjoint genset AgentKinds {
     general Agent
     specifics Person, Organization
 }</code></pre>
-<p>The installed CLI lowers that file to an OntoUML project, then projects it to gUFO. These are the real command names and flags:</p>
+<p>OntoGraph's command line lowers that file to an OntoUML project, then projects it to gUFO. The command names and flags are:</p>
 <pre class="command" tabindex="0"><code>ontograph --json tonto-import 01-endurant-types.tonto --output model.json
 
 ontograph --json tonto-gufo-project request.json</code></pre>
-<p><code>tonto-import</code> also accepts <code>--project-id</code>, <code>--namespace</code> and <code>--created</code>. <code>tonto-gufo-project</code> takes one request file, with the Tonto text as <code>modelSource</code>, the instance file as <code>instanceSource</code>, and the same projector options used for the acceptance suite:</p>
+<p><code>tonto-import</code> also accepts <code>--project-id</code>, <code>--namespace</code> and <code>--created</code>. <code>tonto-gufo-project</code> takes one request file, with the Tonto text as <code>modelSource</code>, the instance file as <code>instanceSource</code>, and the same projector options used for the nine examples:</p>
 <pre class="command" tabindex="0"><code>{
   "modelSource": "…contents of 01-endurant-types.tonto…",
   "instanceSource": "…contents of instances.json…",
@@ -170,8 +169,8 @@ ontograph --json tonto-gufo-project request.json</code></pre>
   },
   "lowering": { "projectId": "…optional; pins the OntoUML project id…" }
 }</code></pre>
-<p>The same projector is also available as <code>ontograph --json ontouml-gufo-project request.json</code> when the model is already OntoUML JSON. A test of the installed CLI locks that the two paths produce identical Turtle and the same graph digest for example 01. A Tonto round-trip of all nine examples, run with the same binary as the retained acceptance run, likewise produced identical gUFO on every case.</p>
-<p>The query answers below are from that retained run (27 November 2026, 07:05:47 Australia/Sydney; Pellet via owlready2 0.51). They are entailment checks on the projected graph of example 01. Because the Tonto path yields the same graph, they are the answers on the model Tonto gives us. The binary was not re-run for this page.</p>
+<p>The same projector is also available as <code>ontograph --json ontouml-gufo-project request.json</code> when the model is already OntoUML JSON. The two paths produce identical Turtle and the same graph digest for example 01, and a Tonto round-trip of all nine examples likewise produced identical gUFO on every case.</p>
+<p>The query answers below are entailment checks on the projected graph of example 01, under Pellet (via owlready2 0.51). Because the Tonto path yields the same graph, they are the answers on the model Tonto gives us.</p>
 <pre class="command" tabindex="0"><code># Pellet entailments on the projected graph of example 01
 # prefixes: : = https://purl.org/nemo/gufo-examples/endurant-types#
 #           gufo: = http://purl.org/nemo/gufo#
@@ -179,10 +178,10 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 :Alice    rdf:type :Agent          expected true   entailed true
 :Student  rdf:type gufo:Sortal     expected true   entailed true
 :Alice    rdf:type :Organization   expected false  entailed false</code></pre>
-<p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The acceptance evidence for these nine examples is the projection oracles above. A shared workspace with three of them loaded, fed data and queried together is shown on the <a href="../shared-workspace/">shared-workspace page</a>.</p>
+<p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The evidence for the nine examples is the recorded oracles described on the research page. A shared workspace with three of them loaded, fed data and queried together is shown on the <a href="../shared-workspace/">shared-workspace page</a>.</p>
 
 <h3>Dual verdicts, on example 05</h3>
-<p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalisation set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are locked by tests on the 05-events model. This is not a fresh capture of the binary.</p>
+<p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalisation set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are the expected output for the 05-events model, as fixed in OntoGraph's tests.</p>
 <pre class="command" tabindex="0"><code>info TONTO-CORRECTION: [event-specializes-event] event SemiFinal specializes event Match: Tonto 0.9.4 verdict: error stereotype-cannot-specialize, and genset-stereotype-cannot-specialize through MatchSpecializations; OntoGraph verdict: accepted, written unchanged (gUFO usage examples, examples/05-events (nemo-ufes/gufo f412254); …)
 
 {
