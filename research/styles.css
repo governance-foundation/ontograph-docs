@@ -884,6 +884,12 @@ html[data-theme=dark] .model-diagrams details pre{background:#edf1e9;color:#1836
 .cd-name{font-family:Gelasio,Georgia,serif;font-size:14px;fill:var(--cd-ink)}
 .cd-line{fill:none;stroke:var(--cd-ink);stroke-width:1.1}
 .cd-generalization .cd-line{stroke-width:1.2}
+.cd-generalization-set .cd-line{stroke-width:1.2}
+.cd-categorizer .cd-line,.cd-attribute .cd-line{stroke-dasharray:5 4}
+.cd-compartment{stroke:var(--cd-ink);stroke-width:1}
+.cd-member{font-size:11px;fill:var(--cd-ink)}
+.cd-junction{pointer-events:none}
+.cd-junction-dot{fill:var(--cd-ink)}
 .cd-gen-head{fill:var(--cd-paper);stroke:var(--cd-ink);stroke-width:1.2}
 .cd-diamond{fill:var(--cd-paper);stroke:var(--cd-ink);stroke-width:1.1}
 .cd-diamond.cd-filled{fill:var(--cd-ink)}

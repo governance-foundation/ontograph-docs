@@ -1,5 +1,5 @@
 {
- "format": "ontograph.research.class-diagram-layout.v1",
+ "format": "ontograph.research.class-diagram-layout.v2",
  "slug": "06-situations",
  "model": "../ontouml-to-gufo-check/models/06-situations/model.json",
  "model_sha256": "d2db21b156e8deee39ee140bd0fc3cbb57656e1d0da19ccd9184fb534ed143a8",
@@ -73,6 +73,7 @@
    "h": 52
   }
  },
+ "junctions": {},
  "edges": [
   {
    "id": "generalization:overweight-person--patient",

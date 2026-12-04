@@ -1,64 +1,72 @@
 {
- "format": "ontograph.research.class-diagram-layout.v1",
+ "format": "ontograph.research.class-diagram-layout.v2",
  "slug": "05-events",
  "model": "../ontouml-to-gufo-check/models/05-events/model.json",
  "model_sha256": "f1715e1e149573b81f6b18e329c9e310b1ff3253391eb5ba7b54567876cfefdd",
- "width": 710,
- "height": 813,
+ "width": 724,
+ "height": 796,
  "nodes": {
   "class:tournament": {
-   "x": 297,
+   "x": 82,
    "y": 28,
    "w": 120,
    "h": 52
   },
   "class:match": {
-   "x": 277,
+   "x": 349,
    "y": 128,
    "w": 120,
    "h": 52
   },
   "class:semi-final": {
-   "x": 379,
-   "y": 232,
+   "x": 576,
+   "y": 396,
    "w": 120,
    "h": 52
   },
   "class:final": {
-   "x": 411,
-   "y": 436,
+   "x": 556,
+   "y": 616,
    "w": 120,
    "h": 52
   },
   "class:opening-ceremony": {
-   "x": 514,
+   "x": 47,
    "y": 128,
    "w": 149,
    "h": 52
   },
   "class:player": {
-   "x": 161,
-   "y": 556,
+   "x": 317,
+   "y": 516,
    "w": 120,
    "h": 52
   },
   "class:club": {
-   "x": 562,
-   "y": 332,
+   "x": 28,
+   "y": 296,
    "w": 120,
    "h": 52
   },
   "class:match-participation": {
-   "x": 165,
-   "y": 332,
+   "x": 321,
+   "y": 296,
    "w": 152,
    "h": 52
   },
   "class:knee-injury": {
-   "x": 227,
-   "y": 733,
+   "x": 386,
+   "y": 716,
    "w": 120,
    "h": 52
+  }
+ },
+ "junctions": {
+  "generalization-set:match-kinds": {
+   "x": 564,
+   "y": 325.3,
+   "w": 8,
+   "h": 8
   }
  },
  "edges": [
@@ -66,23 +74,23 @@
    "id": "generalization:semi-final--match",
    "kind": "generalization",
    "source": "class:semi-final",
-   "target": "class:match",
+   "target": "generalization-set:match-kinds",
    "points": [
     [
-     439,
-     232
+     636,
+     396
     ],
     [
-     439,
-     212
+     636,
+     376
     ],
     [
-     377,
-     212
+     569,
+     376
     ],
     [
-     377,
-     180
+     569,
+     333.3
     ]
    ],
    "labels": {}
@@ -91,26 +99,66 @@
    "id": "generalization:final--match",
    "kind": "generalization",
    "source": "class:final",
-   "target": "class:match",
+   "target": "generalization-set:match-kinds",
    "points": [
     [
-     451,
-     436
+     596,
+     616
     ],
     [
-     451,
-     416
+     596,
+     596
     ],
     [
-     357,
-     416
+     554,
+     596
     ],
     [
-     357,
-     180
+     554,
+     376
+    ],
+    [
+     567,
+     376
+    ],
+    [
+     567,
+     333.3
     ]
    ],
    "labels": {}
+  },
+  {
+   "id": "gset:generalization-set:match-kinds",
+   "kind": "generalization-set",
+   "source": "generalization-set:match-kinds",
+   "target": "class:match",
+   "points": [
+    [
+     568,
+     325.3
+    ],
+    [
+     568,
+     200
+    ],
+    [
+     445,
+     200
+    ],
+    [
+     445,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 514,
+     "y": 232,
+     "w": 107,
+     "h": 16
+    }
+   }
   },
   {
    "id": "relation:match-part-of",
@@ -119,11 +167,19 @@
    "target": "class:tournament",
    "points": [
     [
-     337,
+     409,
      128
     ],
     [
-     337,
+     409,
+     108
+    ],
+    [
+     162,
+     108
+    ],
+    [
+     162,
      80
     ]
    ],
@@ -136,19 +192,11 @@
    "target": "class:tournament",
    "points": [
     [
-     589,
+     122,
      128
     ],
     [
-     589,
-     108
-    ],
-    [
-     377,
-     108
-    ],
-    [
-     377,
+     122,
      80
     ]
    ],
@@ -161,26 +209,18 @@
    "target": "class:semi-final",
    "points": [
     [
-     491,
-     436
+     636,
+     616
     ],
     [
-     491,
-     404
-    ],
-    [
-     439,
-     404
-    ],
-    [
-     439,
-     284
+     636,
+     448
     ]
    ],
    "labels": {
     "name": {
-     "x": 378,
-     "y": 350,
+     "x": 575,
+     "y": 524,
      "w": 121,
      "h": 16
     }
@@ -193,34 +233,34 @@
    "target": "class:match",
    "points": [
     [
-     201,
-     556
-    ],
-    [
-     201,
+     357,
      516
     ],
     [
-     79,
-     516
+     357,
+     476
     ],
     [
-     79,
-     200
+     235,
+     476
     ],
     [
-     297,
-     200
+     235,
+     212
     ],
     [
-     297,
+     373,
+     212
+    ],
+    [
+     373,
      180
     ]
    ],
    "labels": {
     "name": {
-     "x": 28,
-     "y": 343.5,
+     "x": 184,
+     "y": 307.5,
      "w": 101,
      "h": 29
     }
@@ -233,26 +273,18 @@
    "target": "class:match",
    "points": [
     [
-     241,
-     332
+     397,
+     296
     ],
     [
-     241,
-     212
-    ],
-    [
-     317,
-     212
-    ],
-    [
-     317,
+     397,
      180
     ]
    ],
    "labels": {
     "name": {
-     "x": 198,
-     "y": 250,
+     "x": 354,
+     "y": 232,
      "w": 85,
      "h": 16
     }
@@ -265,24 +297,24 @@
    "target": "class:match-participation",
    "points": [
     [
-     241,
-     556
+     397,
+     516
     ],
     [
-     241,
-     384
+     397,
+     348
     ]
    ],
    "labels": {
     "name": {
-     "x": 202,
-     "y": 454,
+     "x": 358,
+     "y": 414,
      "w": 77,
      "h": 16
     },
     "property:participant-of:source": {
-     "x": 246,
-     "y": 536,
+     "x": 402,
+     "y": 496,
      "w": 11,
      "h": 16
     }
@@ -295,26 +327,26 @@
    "target": "class:player",
    "points": [
     [
-     267,
-     733
+     426,
+     716
     ],
     [
-     267,
-     713
+     426,
+     696
     ],
     [
-     221,
-     713
+     377,
+     696
     ],
     [
-     221,
-     608
+     377,
+     568
     ]
    ],
    "labels": {
     "name": {
-     "x": 173,
-     "y": 656,
+     "x": 329,
+     "y": 627.5,
      "w": 95,
      "h": 29
     }
@@ -327,34 +359,34 @@
    "target": "class:match",
    "points": [
     [
-     307,
-     733
+     466,
+     716
     ],
     [
-     307,
-     713
+     466,
+     696
     ],
     [
-     334,
-     713
+     493,
+     696
     ],
     [
-     334,
-     416
+     493,
+     212
     ],
     [
-     337,
-     416
+     421,
+     212
     ],
     [
-     337,
+     421,
      180
     ]
    ],
    "labels": {
     "name": {
-     "x": 293,
-     "y": 454,
+     "x": 452,
+     "y": 414,
      "w": 82,
      "h": 16
     }
@@ -367,26 +399,26 @@
    "target": "class:opening-ceremony",
    "points": [
     [
-     602,
-     332
+     68,
+     296
     ],
     [
-     602,
-     312
+     68,
+     212
     ],
     [
-     564,
-     312
+     97,
+     212
     ],
     [
-     564,
+     97,
      180
     ]
    ],
    "labels": {
     "name": {
-     "x": 535,
-     "y": 250,
+     "x": 39,
+     "y": 232,
      "w": 57,
      "h": 16
     }
@@ -399,26 +431,26 @@
    "target": "class:opening-ceremony",
    "points": [
     [
-     642,
-     332
+     108,
+     296
     ],
     [
-     642,
-     212
+     108,
+     276
     ],
     [
-     613,
-     212
+     146,
+     276
     ],
     [
-     613,
+     146,
      180
     ]
    ],
    "labels": {
     "name": {
-     "x": 606,
-     "y": 250,
+     "x": 110,
+     "y": 232,
      "w": 71,
      "h": 16
     }

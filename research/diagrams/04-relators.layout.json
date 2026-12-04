@@ -1,5 +1,5 @@
 {
- "format": "ontograph.research.class-diagram-layout.v1",
+ "format": "ontograph.research.class-diagram-layout.v2",
  "slug": "04-relators",
  "model": "../ontouml-to-gufo-check/models/04-relators/model.json",
  "model_sha256": "577d24c9769b091efefd218e49332599d5636b8f4a22bdb466a5a7b4c0ec80d7",
@@ -67,6 +67,7 @@
    "h": 52
   }
  },
+ "junctions": {},
  "edges": [
   {
    "id": "generalization:employee--person",

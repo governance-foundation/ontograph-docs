@@ -1,29 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 300" width="488" height="300" role="img" aria-labelledby="t-07-higher-order-types d-07-higher-order-types">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 603 444" width="603" height="444" role="img" aria-labelledby="t-07-higher-order-types d-07-higher-order-types">
 <title id="t-07-higher-order-types">7. Higher-order types</title>
-<desc id="d-07-higher-order-types">Class diagram of 7. Higher-order types, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal.</desc>
+<desc id="d-07-higher-order-types">Class diagram of 7. Higher-order types, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal. Attributes (class: name : type): AnimalSpecies: hasConservationStatus : ConservationStatus. Enumeration literals: ConservationStatus: Endangered, Vulnerable, LeastConcern. Generalization sets: Animal by species {disjoint, complete}: Lion, Hyena, Elephant specialise Animal, categorized by AnimalSpecies.</desc>
 <rect width="100%" height="100%" fill="#fbfaf6"/>
 <defs><marker id="gen-07-higher-order-types" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker></defs>
 <g transform="translate(0,0)">
-<polyline class="edge generalization" points="88.0,128.0 88.0,108.0 214.0,108.0 214.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-07-higher-order-types)"/>
-<polyline class="edge generalization" points="244.0,128.0 244.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-07-higher-order-types)"/>
-<polyline class="edge generalization" points="400.0,128.0 400.0,108.0 274.0,108.0 274.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-07-higher-order-types)"/>
-<rect class="class" x="184.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="244.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
-<text x="244.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Animal</text>
-<rect class="class" x="28.0" y="220.0" width="124.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="90.0" y="240.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«type»</text>
-<text x="90.0" y="258.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">AnimalSpecies</text>
-<rect class="class" x="28.0" y="128.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="88.0" y="148.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
-<text x="88.0" y="166.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Lion</text>
-<rect class="class" x="184.0" y="128.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="244.0" y="148.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
-<text x="244.0" y="166.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Hyena</text>
-<rect class="class" x="340.0" y="128.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="400.0" y="148.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
-<text x="400.0" y="166.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Elephant</text>
-<rect class="class" x="192.0" y="220.0" width="153.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
-<text x="268.5" y="240.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«enumeration»</text>
-<text x="268.5" y="258.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">ConservationStatus</text>
+<polyline class="edge generalization" points="88.0,364.0 88.0,344.0 242.0,344.0 242.0,316.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="244.0,364.0 244.0,316.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="400.0,364.0 400.0,344.0 246.0,344.0 246.0,316.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization-set" points="243.0,308.0 243.0,288.0 227.0,288.0 227.0,105.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-07-higher-order-types)"/>
+<polyline class="edge categorizer" points="245.0,308.0 245.0,288.0 342.0,288.0 342.0,133.0 407.0,133.0 407.0,105.0" fill="none" stroke="#18362f" stroke-width="1.1" stroke-dasharray="5 4"/>
+<polyline class="edge attribute" points="491.0,153.0 491.0,105.0" fill="none" stroke="#18362f" stroke-width="1.1" stroke-dasharray="5 4"/>
+<circle class="junction" cx="244.0" cy="312.0" r="3.5" fill="#18362f"/>
+<g class="label"><rect x="178.0" y="192.0" width="98.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="227.0" y="203.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">Animal by species</text><text x="227.0" y="216.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">{disjoint, complete}</text></g>
+<g class="label"><rect x="306.0" y="198.5" width="72.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="342.0" y="210.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«categorizer»</text></g>
+<rect class="class" x="167.0" y="53.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="227.0" y="73.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="227.0" y="91.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Animal</text>
+<rect class="class" x="323.0" y="28.0" width="252.0" height="77.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="449.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«type»</text>
+<text x="449.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">AnimalSpecies</text>
+<line class="compartment" x1="323.0" y1="80.0" x2="575.0" y2="80.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="333.0" y="98.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">hasConservationStatus : ConservationStatus</text>
+<rect class="class" x="28.0" y="364.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="88.0" y="384.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
+<text x="88.0" y="402.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Lion</text>
+<rect class="class" x="184.0" y="364.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="244.0" y="384.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
+<text x="244.0" y="402.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Hyena</text>
+<rect class="class" x="340.0" y="364.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="400.0" y="384.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
+<text x="400.0" y="402.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Elephant</text>
+<rect class="class" x="414.0" y="153.0" width="153.0" height="107.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="490.5" y="173.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«enumeration»</text>
+<text x="490.5" y="191.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">ConservationStatus</text>
+<line class="compartment" x1="414.0" y1="205.0" x2="567.0" y2="205.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="424.0" y="223.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">Endangered</text>
+<text class="member" x="424.0" y="238.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">Vulnerable</text>
+<text class="member" x="424.0" y="253.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">LeastConcern</text>
 </g>
 </svg>

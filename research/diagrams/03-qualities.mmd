@@ -11,14 +11,28 @@ classDiagram
   nonNegativeInteger : <<datatype>>
   class Mass["Mass"]
   Mass : <<quality>>
+  Mass : +double massInGrams
   class ShirtSize["ShirtSize"]
   ShirtSize : <<enumeration>>
+  ShirtSize : S
+  ShirtSize : M
+  ShirtSize : L
+  ShirtSize : XL
   class Size["Size"]
   Size : <<quality>>
+  Size : +ShirtSize hasSizeValue
   class ColorValueInRGB["ColorValueInRGB"]
   ColorValueInRGB : <<datatype>>
+  ColorValueInRGB : +nonNegativeInteger hasRedValueComponent
+  ColorValueInRGB : +nonNegativeInteger hasGreenValueComponent
+  ColorValueInRGB : +nonNegativeInteger hasBlueValueComponent
   class Color["Color"]
   Color : <<quality>>
+  Color : +ColorValueInRGB hasColorValueInRGB
   Mass -- "1" Gemstone : characterization
   Size -- TShirt : characterization
   Color -- Painting : characterization
+  Mass ..> double
+  Size ..> ShirtSize
+  ColorValueInRGB ..> nonNegativeInteger
+  Color ..> ColorValueInRGB

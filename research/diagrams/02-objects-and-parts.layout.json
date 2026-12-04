@@ -1,5 +1,5 @@
 {
- "format": "ontograph.research.class-diagram-layout.v1",
+ "format": "ontograph.research.class-diagram-layout.v2",
  "slug": "02-objects-and-parts",
  "model": "../ontouml-to-gufo-check/models/02-objects-and-parts/model.json",
  "model_sha256": "508b3523ce5430e8b52f79523150969e14f0f391e42827a96f10b62a87a2205f",
@@ -55,6 +55,7 @@
    "h": 52
   }
  },
+ "junctions": {},
  "edges": [
   {
    "id": "relation:is-engine-of",
