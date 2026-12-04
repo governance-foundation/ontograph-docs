@@ -130,7 +130,10 @@ boundary: assertions are extracted, not accepted; no proposal, review, decision 
 
 error[ONTOGRAPH_VALIDATION] category=validation exit_code=66
 instance file fixtures/gufo-examples-ontouml/01-endurant-types/instances.json is for project:gufo-example-endurant-types, not the loaded model project:gufo-examples-01-endurant-types</code></pre>
-<p>That refusal is real and expected: the upstream instance file for example 01 names the hand-authored model, <code>project:gufo-example-endurant-types</code>, while the Tonto lowering produces <code>project:gufo-examples-01-endurant-types</code>. The run therefore feeds example 01 from its own instance file, with the same three individuals.</p>
+<div class="callout scope-note">
+<strong>Why example 01 is fed from its own instance file</strong>
+<p>The refusal above is real and expected: the upstream instance file for example 01 names the hand-authored model, <code>project:gufo-example-endurant-types</code>, while the Tonto lowering produces <code>project:gufo-examples-01-endurant-types</code>. The run therefore feeds example 01 from its own instance file, with the same three individuals.</p>
+</div>
 
 <div class="table-wrap" tabindex="0" role="region" aria-label="Models loaded into the shared workspace">
 <table class="results">

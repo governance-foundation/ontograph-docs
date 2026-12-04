@@ -156,7 +156,8 @@
     this.slug = slug;
     this.figure = card.querySelector('figure');
     this.img = this.figure.querySelector('img');
-    this.base = 'diagrams/';
+    var script = document.currentScript || document.querySelector('script[src*="classdiag.js"]');
+    this.base = new URL('diagrams/', script ? script.src : document.baseURI).href;
   }
 
   Diagram.prototype.load = function () {
