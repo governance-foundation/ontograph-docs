@@ -52,6 +52,23 @@
 <div class="section-heading">
 <h2 id="extension-title">Temporal order on example 5</h2>
 <p>An extension of example 5 records that the semi-final is before the final. gUFO has no <code>before</code> property, so the extension uses <code>ogx:before</code> (<code>https://ontograph.dev/ns/gufo-ext#before</code>), with its own shapes. These two cases are not part of the nine-example results.</p>
+<p>The shape, from <a href="../ontouml-to-gufo-check/vendor/ontograph-temporal-shapes.ttl">ontograph-temporal-shapes.ttl</a>, targets <code>gufo:Event</code> and reports a violation when a <code>ogx:before</code> link is declared but the subject’s begin or end date is after the object’s begin date:</p>
+<pre class="command" tabindex="0"><code>ogxs:BeforeDatesShape
+    a sh:NodeShape ;
+    sh:targetClass gufo:Event ;
+    sh:sparql [
+        sh:select """
+            SELECT DISTINCT $this ?value ?point ?begin
+            WHERE {
+                $this ?p ?value .
+                ?p rdfs:subPropertyOf* ogx:before .
+                ?value gufo:hasBeginPointInXSDDate ?begin .
+                $this gufo:hasBeginPointInXSDDate|gufo:hasEndPointInXSDDate ?point .
+                FILTER (?point &gt; ?begin)
+            }
+        """
+    ] .</code></pre>
+<p>In both cases Final2026 has <code>gufo:hasBeginPointInXSDDate "2026-07-19"</code>. In the valid case SemiFinal2 begins and ends on 2026-07-15, before that date, and the shapes conform. In the invalid case SemiFinal2 begins and ends on 2026-07-21, after the final has begun, and the shapes report one violation.</p>
 </div>
 <div class="table-wrap" tabindex="0" role="region" aria-label="OntoGraph ordering extension of example 5, horizontally scrollable">
 <table class="stack">

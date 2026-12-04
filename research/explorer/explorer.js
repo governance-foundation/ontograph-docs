@@ -174,7 +174,7 @@ async function load() {
   } catch (error) {
     dataVerified = false; $('#loading').hidden = true; $('#application').hidden = true; $('#load-error').hidden = false;
     $('#error-detail').textContent = error instanceof Error ? error.message : 'Unknown artifact verification failure';
-    $('#mode-note').replaceChildren(element('strong', 'Data verification failed — no view is available.'));
+    $('#mode-note').replaceChildren(element('strong', 'Data verification failed — no view is available.')); $('#mode-note').hidden = false;
   }
 }
 function readState() {
@@ -208,6 +208,7 @@ function renderMode() {
   const p = paragraph(data.recording ? 'Immutable recorded product outcomes are shown separately from the unchanged proposed source claims. There is no live connection and no accepted canonical revision.' : 'These views illustrate the reviewed source case. Generated identities and outcomes are proposed until exact-byte product execution and independent review are recorded. There is no live connection.');
   const ref = paragraph('Bound source dossier: ', 'small'); ref.append(code(data.manifest.sourceCommit), ' · ', link('Source and checksum manifest', 'data/manifest.json'));
   note.replaceChildren(heading, p, ref);
+  note.hidden = false;
 }
 function viewRows(view = state.view) { const dto = data.viewpoints[view]; return [...dto.entities, ...dto.relations]; }
 function identity(id) { return data.dossier.identityMap.find(row => row.id === id); }

@@ -18,7 +18,7 @@
   <a class="skip" href="#explorer">Skip to explorer</a>
   <header class="masthead">
     <a class="brand" href="../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32"> OntoGraph <span>Research</span></a>
-    <nav aria-label="Research navigation"><a href="../">Research overview</a><a href="../../docs/model-catalog">Model catalog</a><a href="#limitations">Scope &amp; limitations</a><a href="data/manifest.json">Data manifest</a></nav>
+    <nav aria-label="Primary"><a href="../">Research overview</a><a href="../#claim">The claim</a><a href="../appointments/">Appointments case</a><a href="../details/">Limits</a></nav>
 <button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
   </header>
   <main>
@@ -27,13 +27,13 @@
       <h1 id="page-title">One case,<br><em>three viewpoints.</em></h1>
       <p class="lead">Follow a person, an appointment or a modelling commitment across views. Inspect what the source says, how it maps, and where interpretation remains open.</p>
       <p class="boundary">The case preserves the difference between a person and a role, an appointment and a bare relationship, and recorded membership and organisational authority.</p>
-      <p class="boundary">This explorer shows OntoGraph's own appointment case, not the gUFO usage examples. Its model has <a href="../appointments/">known issues</a>, so the results here describe the current version, which will change. For the results on the gUFO examples, see the <a href="../#nine-examples">research overview</a>.</p>
-      <div id="mode-note" class="callout"><strong>Loading the evidence boundary…</strong></div>
+      <p class="boundary">This explorer shows the first (superseded) version of OntoGraph's own appointments case, not the gUFO usage examples and not the revised model. The revised model is on the <a href="../appointments/">appointments</a> page. For the results on the gUFO examples, see the <a href="../">research overview</a>.</p>
+      <div id="mode-note" class="callout" hidden></div>
     </section>
 
     <section id="explorer" class="workspace" aria-label="Viewpoint explorer" tabindex="-1">
       <div id="load-error" class="error" role="alert" hidden><h2>Explorer data could not be verified</h2><p id="error-detail"></p><p>No partial or unverified view is shown.</p><button id="retry" type="button">Retry data loading</button></div>
-      <p id="loading" role="status">Verifying the source dossier and its artifact checksums…</p>
+      <p id="loading" role="status" hidden>Verifying the source dossier and its artifact checksums…</p>
       <div id="application" hidden>
         <div class="view-tabs" role="tablist" aria-label="Case viewpoint">
           <button id="tab-conceptual" role="tab" type="button" aria-controls="view-panel" aria-selected="false" tabindex="-1" data-view="conceptual"><span>01</span> Conceptual</button>
@@ -72,12 +72,16 @@
       <div class="scope-grid">
         <article><h3>Source identity ≠ acceptance</h3><p>Distinct source identifiers remain connected across views. Null canonical references mean no accepted canonical object is demonstrated. Equal labels and values imply neither identity nor inequality.</p></article>
         <article><h3>A projection has a purpose</h3><p>OWL/gUFO presents selected meaning. Explicit temporal facts also use composition vocabulary. Modal identity, anti-rigidity, rights and duties are not proved by a class label or a diagram.</p></article>
-        <article><h3>Validation is specific</h3><p>The two mediation relations each declare a minimum of one participant. Generic SHACL’s minimum of two total <code>gufo:mediates</code> values does not independently enforce those typed minima.</p></article>
+        <article><h3>Validation is specific</h3><p>The two mediation relations each declare a minimum of one participant. Generic SHACL’s minimum of two total <code>gufo:mediates</code> values does not independently enforce those typed minima. Two Person individuals mediated by one Appointment would satisfy that generic minimum of two while still lacking an Organization.</p></article>
       </div>
       <p class="small">This browser reads packaged research data only. Selection and rendering create no Assertion, Evidence, Review, Decision or Promotion. No live service, command execution, storage access, product release or publication authority is supplied.</p>
     </section>
   </main>
-  <footer><a href="../">← Research overview</a><p>Traceable source. Purpose-specific views. Explicit open questions.</p><p class="small">Checked by automated agent review only; no human ontologist has reviewed this case yet. <a href="data/case/LICENSE.md">Source license status</a> · <a href="README.md">Method and verification</a></p></footer>
+  <footer>
+    <a class="brand" href="../../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+    <p>Viewpoint explorer for the first version of the appointments case.</p>
+    <p class="small"><a href="../">Research overview</a> · <a href="../appointments/">Appointments case</a> · <a href="data/case/LICENSE.md">Source license status</a> · <a href="README.md">Method and verification</a></p>
+  </footer>
 <script src="../theme.js"></script>
 </body>
 </html>
