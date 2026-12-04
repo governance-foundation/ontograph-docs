@@ -57,7 +57,7 @@
 <p class="diagram-desc" id="dd-01-endurant-types">The «category» Agent generalises the «kind»s Person and Organization, the «roleMixin» Customer and the «phaseMixin»s ActiveAgent and InactiveAgent. Person is specialised by the «phase»s Child and Adult and the «role»s Student and Employee; Organization by the «subkind» University.</p>
 <figure aria-labelledby="dt-01-endurant-types" aria-describedby="dd-01-endurant-types">
 <img src="../diagrams/01-endurant-types.svg" alt="Class diagram of 1. Endurant types, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent.">
-<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1. Endurant types</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the three disjoint generalisation sets (Agent kinds, Person age phases, Agent activity) and the instance file.</figcaption>
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1. Endurant types</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the three disjoint generalization sets (Agent kinds, Person age phases, Agent activity) and the instance file.</figcaption>
 </figure>
 <details>
 <summary>Mermaid source</summary>
@@ -226,7 +226,7 @@
 <p class="diagram-desc" id="dd-05-events">Match and OpeningCeremony are parts of the «event» Tournament; SemiFinal and Final specialise Match, and Final has a «historicalDependence» on SemiFinal. The «kind» Player participates in Match directly and through MatchParticipation, an «event» part of Match; the «mode» KneeInjury characterises Player and is manifested in a Match; the «kind» Club is related to OpeningCeremony by «creation» and «termination».</p>
 <figure aria-labelledby="dt-05-events" aria-describedby="dd-05-events">
 <img src="../diagrams/05-events.svg" alt="Class diagram of 5. Events, drawn from the authored OntoUML JSON. Classes: Tournament (event); Match (event); SemiFinal (event); Final (event); OpeningCeremony (event); Player (kind); Club (kind); MatchParticipation (event); KneeInjury (mode). Generalisations: SemiFinal specialises Match; Final specialises Match. Relations: association between Match and Tournament; association between OpeningCeremony and Tournament; historicalDependence between Final and SemiFinal; participation between Player and Match; participational between MatchParticipation and Match; participation between Player and MatchParticipation; characterization between KneeInjury and Player; manifestation between KneeInjury and Match; creation between Club and OpeningCeremony; termination between Club and OpeningCeremony.">
-<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html">5. Events</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the generalisation set of match kinds (disjoint, not complete) and the instance file.</figcaption>
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html">5. Events</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the generalization set of match kinds (disjoint, not complete) and the instance file.</figcaption>
 </figure>
 <details>
 <summary>Mermaid source</summary>
@@ -306,10 +306,10 @@
 </div>
 <div class="diagram-card" id="diagram-07-higher-order-types" data-classdiag="07-higher-order-types">
 <h3 class="diagram-title" id="dt-07-higher-order-types">Example 07 — Higher-order types</h3>
-<p class="diagram-desc" id="dd-07-higher-order-types">Lion, Hyena and Elephant are «subkind»s of the «kind» Animal. Generalisation sets and attributes are not drawn, so the higher-order «type» AnimalSpecies, which categorises that set, and the «enumeration» ConservationStatus appear unconnected.</p>
+<p class="diagram-desc" id="dd-07-higher-order-types">Lion, Hyena and Elephant are «subkind»s of the «kind» Animal. Generalization sets and attributes are not drawn, so the higher-order «type» AnimalSpecies, which categorises that set, and the «enumeration» ConservationStatus appear unconnected.</p>
 <figure aria-labelledby="dt-07-higher-order-types" aria-describedby="dd-07-higher-order-types">
 <img src="../diagrams/07-higher-order-types.svg" alt="Class diagram of 7. Higher-order types, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal.">
-<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7. Higher-order types</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the generalisation set “Animal by species” (disjoint and complete, with AnimalSpecies as its categorizer), the literals of ConservationStatus (Endangered, Vulnerable, LeastConcern) and the hasConservationStatus property.</figcaption>
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7. Higher-order types</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the generalization set “Animal by species” (disjoint and complete, with AnimalSpecies as its categorizer), the literals of ConservationStatus (Endangered, Vulnerable, LeastConcern) and the hasConservationStatus property.</figcaption>
 </figure>
 <details>
 <summary>Mermaid source</summary>
@@ -337,7 +337,7 @@
 <p class="diagram-desc" id="dd-invalid-01-endurant-types">The endurant-types model with one addition: the «kind» Manager specialises the «role» Employee. This is the specialisation behind the two UFO-rule errors reported for this variant above.</p>
 <figure aria-labelledby="dt-invalid-01-endurant-types" aria-describedby="dd-invalid-01-endurant-types">
 <img src="../diagrams/invalid-01-endurant-types.svg" alt="Class diagram of 1, invalid variant, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin); Manager (kind). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent; Manager specialises Employee.">
-<figcaption><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl">1, the upstream invalid Turtle file</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the three disjoint generalisation sets and the instance file. The only change from example 1 is the specialisation of Employee by Manager.</figcaption>
+<figcaption><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl">1, the upstream invalid Turtle file</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the three disjoint generalization sets and the instance file. The only change from example 1 is the specialisation of Employee by Manager.</figcaption>
 </figure>
 <details>
 <summary>Mermaid source</summary>
@@ -382,10 +382,10 @@
 </div>
 <div class="diagram-card" id="diagram-invalid-07-higher-order-types" data-classdiag="invalid-07-higher-order-types">
 <h3 class="diagram-title" id="dt-invalid-07-higher-order-types">Example 07, invalid variant — Higher-order types</h3>
-<p class="diagram-desc" id="dd-invalid-07-higher-order-types">The higher-order model with Tiger added as a fourth «subkind» of Animal, in a second generalisation set (not drawn) that is not declared disjoint from Lion, Hyena and Elephant — the case reported for this variant above.</p>
+<p class="diagram-desc" id="dd-invalid-07-higher-order-types">The higher-order model with Tiger added as a fourth «subkind» of Animal, in a second generalization set (not drawn) that is not declared disjoint from Lion, Hyena and Elephant — the case reported for this variant above.</p>
 <figure aria-labelledby="dt-invalid-07-higher-order-types" aria-describedby="dd-invalid-07-higher-order-types">
 <img src="../diagrams/invalid-07-higher-order-types.svg" alt="Class diagram of 7, invalid variant, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration); Tiger (subkind). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal; Tiger specialises Animal.">
-<figcaption><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl">7, the upstream invalid Turtle file</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the two generalisation sets. “Animal by species” is disjoint and complete; the added set “Tiger added later” contains only Tiger, is neither, and shares the AnimalSpecies categorizer. That second set is the mistake this variant shows.</figcaption>
+<figcaption><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl">7, the upstream invalid Turtle file</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the two generalization sets. “Animal by species” is disjoint and complete; the added set “Tiger added later” contains only Tiger, is neither, and shares the AnimalSpecies categorizer. That second set is the mistake this variant shows.</figcaption>
 </figure>
 <details>
 <summary>Mermaid source</summary>
