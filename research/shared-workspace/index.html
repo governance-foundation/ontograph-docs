@@ -46,15 +46,13 @@
 <section class="hero" aria-labelledby="title">
 <div class="eyebrow">OntoGraph research · Shared workspace</div>
 <h1 id="title">Three models in one workspace.</h1>
-<p class="lead">A recorded demonstration: examples 01 (through Tonto), 02 and 05 loaded with instance data into one OntoGraph workspace. Not part of the NINE-1 acceptance claim. Back to the <a href="../">research overview</a>.</p>
+<p class="lead">A recorded demonstration: examples 01 (written in Tonto, a textual notation for OntoUML), 02 and 05 loaded with instance data into one OntoGraph workspace. It is separate from the claim on the research page. Back to the <a href="../">research overview</a>.</p>
 </section>
 <section class="section" id="existing-demos" aria-labelledby="demos-title">
 <div class="section-heading">
-<span class="section-number">05 / Shared workspace</span>
-<h2 id="demos-title">Existing demonstrations, and a shared-workspace query</h2>
-<p>There is already executable demonstration material for one model at a time. Since OntoGraph <code>develop@c15bf4f2c</code>, several of these nine models can also be loaded into <em>one</em> workspace, fed instance data, and indexed, searched and queried together. The run below is real: every command and output is copied from it.</p>
+<h2 id="demos-title">Three models in one workspace</h2>
+<p>Several of the nine models can be loaded into <em>one</em> workspace, fed instance data, and indexed, searched and queried together. The run below is a recording: every command and output is copied from it.</p>
 </div>
-<p>The organisational appointment journey — this site's <a href="../appointments/">own worked case</a> and <a href="../explorer/">viewpoint explorer</a>, and the product repository's giancarlo-demonstration and research-demonstration runners — loads <em>one</em> OntoUML model, feeds instance data through the source-composition profile, and runs typed SPARQL checks (appointments, qualities, participations) plus OWL and SHACL. The OntoUML canon first-run kit pins <em>one</em> rule cartridge (<code>ontouml-canon</code>) to a workspace and imports one model for validation and review. The walkthrough earlier on this page projects one Tonto input (example 01) to gUFO and shows retained query answers on that graph.</p>
 
 <h3>One engine, three models: the recorded run</h3>
 <div class="arch" role="img" aria-labelledby="mm-title" aria-describedby="mm-desc">
@@ -93,7 +91,7 @@
 <p class="arch-legend" id="mm-desc">Example 01 comes in as Tonto and is lowered by ontograph-dsl-tonto; examples 02 and 05 are authored OntoUML JSON. Each is imported as a staged record, then loaded with its instance data into one canonical graph, where each model keeps its own package, source and artifacts. The existing status, index, search and query commands then work across all of them.</p>
 </div>
 
-<p>These are the commands, in order, as run from the product repository root (exit code shown only where it is not 0). Example 01 is loaded from the Tonto file, not from authored JSON.</p>
+<p>These are the commands, in order (exit code shown only where it is not 0). Example 01 is loaded from the Tonto file, not from authored JSON.</p>
 <pre class="command" tabindex="0"><code>ontograph tonto-import fixtures/tonto-dsl/gufo-examples/01-endurant-types.tonto --output demo/01-endurant-types.model.json
 ontograph init demo/workspace
 ontograph ontouml-import demo/workspace demo/01-endurant-types.model.json --serialization-profile ontouml-schema@1.0.2
@@ -176,7 +174,7 @@ subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
 <strong>What this does not do yet</strong>
 <p>The models coexist; they are not aligned. Nothing states that a person in example 01 and a player in example 05 are the same individual, and instance links stay inside one model, so cross-model answers come from shared terms (such as the stereotype <code>kind</code>) and from one index, not from cross-model links. Classes and individuals are terms inside assertions rather than records of their own, so <code>query-id</code> and <code>query-neighborhood</code> start from an assertion, and neighbourhoods deeper than 1 fan out through the package and evidence records. A changed model is refused rather than re-loaded in place; it goes into a fresh workspace. N-ary relations would be listed as not loaded (these three models have none). The shared graph is OntoGraph's canonical graph, not gUFO: the gUFO projection and its checks above remain one model per request.</p>
 </div>
-<p class="small">Recorded 29 Nov 2026 with the OntoGraph binary built from <code>develop@c15bf4f2c</code>. Commands and outputs are published; the runtime code is not.</p>
+<p class="small">Commands and outputs are published; the runtime code is not.</p>
 </section>
 </main>
 <footer>
