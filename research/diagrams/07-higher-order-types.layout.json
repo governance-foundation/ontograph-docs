@@ -1,46 +1,54 @@
 {
- "format": "ontograph.research.class-diagram-layout.v1",
+ "format": "ontograph.research.class-diagram-layout.v2",
  "slug": "07-higher-order-types",
  "model": "../ontouml-to-gufo-check/models/07-higher-order-types/model.json",
  "model_sha256": "74794e9878042f8d72f807a593db7653d8ecf6ce0c2a8c37f8e1ec159ddcfdb6",
- "width": 488,
- "height": 300,
+ "width": 603,
+ "height": 444,
  "nodes": {
   "class:animal": {
-   "x": 184,
-   "y": 28,
+   "x": 167,
+   "y": 53,
    "w": 120,
    "h": 52
   },
+  "class:animal-species": {
+   "x": 323,
+   "y": 28,
+   "w": 252,
+   "h": 77
+  },
   "class:lion": {
    "x": 28,
-   "y": 128,
+   "y": 364,
    "w": 120,
    "h": 52
   },
   "class:hyena": {
    "x": 184,
-   "y": 128,
+   "y": 364,
    "w": 120,
    "h": 52
   },
   "class:elephant": {
    "x": 340,
-   "y": 128,
+   "y": 364,
    "w": 120,
    "h": 52
   },
-  "class:animal-species": {
-   "x": 28,
-   "y": 220,
-   "w": 124,
-   "h": 52
-  },
   "class:conservation-status": {
-   "x": 192,
-   "y": 220,
+   "x": 414,
+   "y": 153,
    "w": 153,
-   "h": 52
+   "h": 107
+  }
+ },
+ "junctions": {
+  "generalization-set:animal-species": {
+   "x": 240,
+   "y": 308,
+   "w": 8,
+   "h": 8
   }
  },
  "edges": [
@@ -48,23 +56,23 @@
    "id": "generalization:lion--animal",
    "kind": "generalization",
    "source": "class:lion",
-   "target": "class:animal",
+   "target": "generalization-set:animal-species",
    "points": [
     [
      88,
-     128
+     364
     ],
     [
      88,
-     108
+     344
     ],
     [
-     214,
-     108
+     242,
+     344
     ],
     [
-     214,
-     80
+     242,
+     316
     ]
    ],
    "labels": {}
@@ -73,15 +81,15 @@
    "id": "generalization:hyena--animal",
    "kind": "generalization",
    "source": "class:hyena",
-   "target": "class:animal",
+   "target": "generalization-set:animal-species",
    "points": [
     [
      244,
-     128
+     364
     ],
     [
      244,
-     80
+     316
     ]
    ],
    "labels": {}
@@ -90,23 +98,112 @@
    "id": "generalization:elephant--animal",
    "kind": "generalization",
    "source": "class:elephant",
-   "target": "class:animal",
+   "target": "generalization-set:animal-species",
    "points": [
     [
      400,
-     128
+     364
     ],
     [
      400,
-     108
+     344
     ],
     [
-     274,
-     108
+     246,
+     344
     ],
     [
-     274,
-     80
+     246,
+     316
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "gset:generalization-set:animal-species",
+   "kind": "generalization-set",
+   "source": "generalization-set:animal-species",
+   "target": "class:animal",
+   "points": [
+    [
+     243,
+     308
+    ],
+    [
+     243,
+     288
+    ],
+    [
+     227,
+     288
+    ],
+    [
+     227,
+     105
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 178,
+     "y": 192,
+     "w": 98,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "categorizer:generalization-set:animal-species",
+   "kind": "categorizer",
+   "source": "generalization-set:animal-species",
+   "target": "class:animal-species",
+   "points": [
+    [
+     245,
+     308
+    ],
+    [
+     245,
+     288
+    ],
+    [
+     342,
+     288
+    ],
+    [
+     342,
+     133
+    ],
+    [
+     407,
+     133
+    ],
+    [
+     407,
+     105
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 306,
+     "y": 198.5,
+     "w": 72,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "attribute:class:animal-species>class:conservation-status",
+   "kind": "attribute",
+   "source": "class:conservation-status",
+   "target": "class:animal-species",
+   "points": [
+    [
+     491,
+     153
+    ],
+    [
+     491,
+     105
     ]
    ],
    "labels": {}

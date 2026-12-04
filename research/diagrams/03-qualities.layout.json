@@ -1,73 +1,142 @@
 {
- "format": "ontograph.research.class-diagram-layout.v1",
+ "format": "ontograph.research.class-diagram-layout.v2",
  "slug": "03-qualities",
  "model": "../ontouml-to-gufo-check/models/03-qualities/model.json",
  "model_sha256": "5696d582456f70ae085e5ab9f0cb9fbd29c2339e08fe73af8a4a4a41ed93afd6",
- "width": 656,
- "height": 397,
+ "width": 691,
+ "height": 565,
  "nodes": {
   "class:gemstone": {
-   "x": 28,
+   "x": 36,
    "y": 28,
    "w": 120,
    "h": 52
   },
   "class:tshirt": {
-   "x": 188,
+   "x": 217,
    "y": 28,
    "w": 120,
    "h": 52
   },
   "class:painting": {
-   "x": 348,
+   "x": 467,
    "y": 28,
    "w": 120,
+   "h": 52
+  },
+  "class:double": {
+   "x": 36,
+   "y": 350,
+   "w": 120,
+   "h": 52
+  },
+  "class:non-negative-integer": {
+   "x": 449,
+   "y": 485,
+   "w": 156,
    "h": 52
   },
   "class:mass": {
    "x": 28,
    "y": 225,
-   "w": 120,
-   "h": 52
-  },
-  "class:size": {
-   "x": 188,
-   "y": 205,
-   "w": 120,
-   "h": 52
-  },
-  "class:color": {
-   "x": 348,
-   "y": 205,
-   "w": 120,
-   "h": 52
-  },
-  "class:double": {
-   "x": 508,
-   "y": 28,
-   "w": 120,
-   "h": 52
-  },
-  "class:non-negative-integer": {
-   "x": 28,
-   "y": 317,
-   "w": 156,
-   "h": 52
+   "w": 136,
+   "h": 77
   },
   "class:shirt-size": {
-   "x": 224,
-   "y": 317,
+   "x": 217,
+   "y": 330,
    "w": 120,
-   "h": 52
+   "h": 122
+  },
+  "class:size": {
+   "x": 204,
+   "y": 205,
+   "w": 146,
+   "h": 77
   },
   "class:color-value-in-rgb": {
-   "x": 384,
-   "y": 317,
-   "w": 144,
-   "h": 52
+   "x": 390,
+   "y": 330,
+   "w": 273,
+   "h": 107
+  },
+  "class:color": {
+   "x": 413,
+   "y": 205,
+   "w": 227,
+   "h": 77
   }
  },
+ "junctions": {},
  "edges": [
+  {
+   "id": "attribute:class:mass>class:double",
+   "kind": "attribute",
+   "source": "class:double",
+   "target": "class:mass",
+   "points": [
+    [
+     96,
+     350
+    ],
+    [
+     96,
+     302
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "attribute:class:size>class:shirt-size",
+   "kind": "attribute",
+   "source": "class:shirt-size",
+   "target": "class:size",
+   "points": [
+    [
+     277,
+     330
+    ],
+    [
+     277,
+     282
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "attribute:class:color-value-in-rgb>class:non-negative-integer",
+   "kind": "attribute",
+   "source": "class:non-negative-integer",
+   "target": "class:color-value-in-rgb",
+   "points": [
+    [
+     527,
+     485
+    ],
+    [
+     527,
+     437
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "attribute:class:color>class:color-value-in-rgb",
+   "kind": "attribute",
+   "source": "class:color-value-in-rgb",
+   "target": "class:color",
+   "points": [
+    [
+     527,
+     330
+    ],
+    [
+     527,
+     282
+    ]
+   ],
+   "labels": {}
+  },
   {
    "id": "relation:mass-of",
    "kind": "relation",
@@ -75,23 +144,23 @@
    "target": "class:gemstone",
    "points": [
     [
-     88,
+     96,
      225
     ],
     [
-     88,
+     96,
      80
     ]
    ],
    "labels": {
     "name": {
-     "x": 40,
+     "x": 48,
      "y": 148,
      "w": 95,
      "h": 29
     },
     "property:mass-of:target": {
-     "x": 93,
+     "x": 101,
      "y": 84,
      "w": 11,
      "h": 16
@@ -105,17 +174,17 @@
    "target": "class:tshirt",
    "points": [
     [
-     248,
+     277,
      205
     ],
     [
-     248,
+     277,
      80
     ]
    ],
    "labels": {
     "name": {
-     "x": 200,
+     "x": 229,
      "y": 128,
      "w": 95,
      "h": 29
@@ -129,17 +198,17 @@
    "target": "class:painting",
    "points": [
     [
-     408,
+     527,
      205
     ],
     [
-     408,
+     527,
      80
     ]
    ],
    "labels": {
     "name": {
-     "x": 360,
+     "x": 479,
      "y": 128,
      "w": 95,
      "h": 29

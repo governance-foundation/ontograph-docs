@@ -34,3 +34,6 @@ classDiagram
   ActiveAgent --|> Agent
   InactiveAgent --|> Agent
   Manager --|> Employee
+  %% generalization set Agent kinds {disjoint}: Person, Organization specialise Agent
+  %% generalization set Person age phases {disjoint}: Child, Adult specialise Person
+  %% generalization set Agent activity {disjoint}: ActiveAgent, InactiveAgent specialise Agent

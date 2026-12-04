@@ -39,12 +39,13 @@
 
   /* Same reading of the OntoUML JSON as the generator. */
   function parse(model) {
-    var els = {}, classes = [], gens = [], rels = [];
+    var els = {}, classes = [], gens = [], gsets = [], rels = [];
     (model.elements || []).forEach(function (e) { if (e.id) els[e.id] = e; });
     Object.keys(els).forEach(function (id) {
       var e = els[id];
       if (e.type === 'Class') classes.push(e);
       else if (e.type === 'Generalization') gens.push(e);
+      else if (e.type === 'GeneralizationSet') gsets.push(e);
       else if (e.type === 'BinaryRelation') {
         var ends = (e.properties || []).map(function (pid) { return els[pid]; }).filter(Boolean).map(function (p) {
           return { id: p.id, name: labelOf(p.name), type: p.propertyType, card: p.cardinality, agg: p.aggregationKind || 'NONE' };
@@ -54,7 +55,7 @@
         }
       }
     });
-    return { classes: classes, gens: gens, rels: rels };
+    return { classes: classes, gens: gens, gsets: gsets, rels: rels, els: els };
   }
   function relLines(rel) {
     var s = rel.stereotype, n = rel.name;
@@ -65,6 +66,52 @@
   function wholeEnd(rel) {
     for (var i = 0; i < 2; i++) if (rel.ends[i].agg === 'COMPOSITE' || rel.ends[i].agg === 'SHARED') return i;
     return -1;
+  }
+
+  /* Attribute and literal lines per class, and (owner, type) attribute links; same reading as the generator. */
+  function membersOf(m) {
+    var ids = {}, lines = {}, links = [];
+    m.classes.forEach(function (c) { ids[c.id] = true; });
+    m.classes.forEach(function (c) {
+      var out = [];
+      (c.properties || []).forEach(function (pid) {
+        var p = m.els[pid];
+        if (!p || !labelOf(p.name)) return;
+        var t = m.els[p.propertyType], tname = t ? labelOf(t.name) : '';
+        out.push(labelOf(p.name) + (tname ? ' : ' + tname : '') + (p.cardinality ? ' [' + p.cardinality + ']' : ''));
+        if (ids[p.propertyType] && p.propertyType !== c.id && !links.some(function (l) { return l[0] === c.id && l[1] === p.propertyType; })) links.push([c.id, p.propertyType]);
+      });
+      (c.literals || []).forEach(function (lid) {
+        var l = m.els[lid];
+        if (l && labelOf(l.name)) out.push(labelOf(l.name));
+      });
+      lines[c.id] = out;
+    });
+    return { lines: lines, links: links };
+  }
+  function gsetConstraint(gs) {
+    var parts = [];
+    if (gs.isDisjoint === true) parts.push('disjoint'); else if (gs.isDisjoint === false) parts.push('overlapping');
+    if (gs.isComplete === true) parts.push('complete'); else if (gs.isComplete === false) parts.push('incomplete');
+    return parts.length ? '{' + parts.join(', ') + '}' : '';
+  }
+  function gsetLines(gs) {
+    var out = [];
+    if (labelOf(gs.name)) out.push(labelOf(gs.name));
+    if (gsetConstraint(gs)) out.push(gsetConstraint(gs));
+    return out;
+  }
+  /* Generalization sets whose members are all drawn and share one general. */
+  function drawnGsets(m) {
+    var ids = {}, byId = {}, out = [];
+    m.classes.forEach(function (c) { ids[c.id] = true; });
+    m.gens.forEach(function (g) { byId[g.id] = g; });
+    m.gsets.forEach(function (gs) {
+      var members = (gs.generalizations || []).map(function (i) { return byId[i]; }).filter(Boolean);
+      if (!members.length || members.some(function (g) { return !ids[g.specific] || !ids[g.general]; })) return;
+      out.push({ gs: gs, members: members, general: members[0].general });
+    });
+    return out;
   }
 
   function sha256hex(buf) {
@@ -138,14 +185,24 @@
     var m = this.model, lay = this.lay, ids = {};
     m.classes.forEach(function (c) { ids[c.id] = true; if (!lay.nodes[c.id]) throw new Error('no layout for ' + c.id); });
     if (Object.keys(lay.nodes).length !== m.classes.length) throw new Error('node count');
-    var rel = {}, gen = {};
-    m.rels.forEach(function (r) { if (ids[r.ends[0].type] && ids[r.ends[1].type]) rel[r.id] = r; });
-    m.gens.forEach(function (g) { if (ids[g.specific] && ids[g.general]) gen[g.id] = g; });
+    var rel = {}, gen = {}, sets = {}, attr = {}, expected = 0, jun = lay.junctions || {};
+    this.mem = membersOf(m);
+    m.rels.forEach(function (r) { if (ids[r.ends[0].type] && ids[r.ends[1].type]) { rel[r.id] = r; expected++; } });
+    m.gens.forEach(function (g) { if (ids[g.specific] && ids[g.general]) { gen[g.id] = g; expected++; } });
+    drawnGsets(m).forEach(function (s) { sets[s.gs.id] = s; expected += 1 + (ids[s.gs.categorizer] ? 1 : 0); });
+    this.mem.links.forEach(function (l) { attr['attribute:' + l[0] + '>' + l[1]] = l; expected++; });
+    if (Object.keys(jun).length !== Object.keys(sets).length) throw new Error('junction count');
+    Object.keys(jun).forEach(function (id) { if (!sets[id]) throw new Error('unknown junction ' + id); });
+    if (lay.edges.length !== expected) throw new Error('edge count');
     lay.edges.forEach(function (e) {
-      if (!(e.kind === 'relation' ? rel[e.id] : gen[e.id])) throw new Error('unknown edge ' + e.id);
+      var ok = e.kind === 'relation' ? rel[e.id] : e.kind === 'generalization' ? gen[e.id]
+        : e.kind === 'generalization-set' ? sets[e.id.slice(5)] : e.kind === 'categorizer' ? sets[e.id.slice(12)]
+        : e.kind === 'attribute' ? attr[e.id] : null;
+      if (!ok) throw new Error('unknown edge ' + e.id);
     });
     this.relById = rel;
     this.genById = gen;
+    this.setById = sets;
   };
 
   Diagram.prototype.render = function () {
@@ -203,16 +260,35 @@
       } else {
         t2 = el('text', { 'class': 'cd-name', 'text-anchor': 'middle', x: n.w / 2, y: 32 }, g); t2.textContent = name;
       }
+      var mlines = self.mem.lines[c.id] || [];
+      if (mlines.length) {
+        el('line', { 'class': 'cd-compartment', x1: 0, y1: 52, x2: n.w, y2: 52 }, g);
+        mlines.forEach(function (line, i) {
+          var tm = el('text', { 'class': 'cd-member', x: 10, y: 70 + 15 * i }, g); tm.textContent = line;
+        });
+      }
       self.nodes[c.id] = { id: c.id, cls: c, g: g, rect: rect, x: n.x, y: n.y, w: n.w, h: n.h, x0: n.x, y0: n.y };
       self.incident[c.id] = [];
       self.placeNode(self.nodes[c.id]);
+    });
+    Object.keys(lay.junctions || {}).forEach(function (jid) {
+      var j = lay.junctions[jid];
+      var g = el('g', { 'class': 'cd-junction' }, self.gNodes);
+      el('circle', { 'class': 'cd-junction-dot', cx: j.w / 2, cy: j.h / 2, r: 3.5 }, g);
+      self.nodes[jid] = { id: jid, junction: true, g: g, x: j.x, y: j.y, w: j.w, h: j.h, x0: j.x, y0: j.y };
+      self.incident[jid] = [];
+      self.placeNode(self.nodes[jid]);
     });
     lay.edges.forEach(function (e) {
       var ed = { id: e.id, kind: e.kind, source: e.source, target: e.target, points0: e.points.map(function (p) { return p.slice(); }), labels0: e.labels };
       ed.g = el('g', { 'class': 'cd-edge cd-' + e.kind }, self.gEdges);
       ed.line = el('polyline', { 'class': 'cd-line' }, ed.g);
-      if (e.kind === 'generalization') ed.line.setAttribute('marker-end', 'url(#' + mid + ')');
-      else {
+      if (e.kind === 'generalization' || e.kind === 'generalization-set') {
+        if (!(lay.junctions && lay.junctions[e.target])) ed.line.setAttribute('marker-end', 'url(#' + mid + ')');
+        if (e.kind === 'generalization-set' && e.labels.name) ed.lab = { name: self.makeLabel(gsetLines(self.setById[e.id.slice(5)].gs), 'cd-label', ed) };
+      } else if (e.kind === 'categorizer' || e.kind === 'attribute') {
+        if (e.labels.name) ed.lab = { name: self.makeLabel(['\u00abcategorizer\u00bb'], 'cd-label', ed) };
+      } else {
         ed.rel = self.relById[e.id];
         var w = wholeEnd(ed.rel);
         if (w >= 0) ed.diamond = el('polygon', { 'class': ed.rel.ends[w].agg === 'COMPOSITE' ? 'cd-diamond cd-filled' : 'cd-diamond' }, ed.g);
@@ -341,11 +417,15 @@
     });
     if (!on) return;
     this.nodes[id].g.classList.add('is-on');
-    this.incident[id].forEach(function (ed) {
+    var mark = function (ed) {
       ed.g.classList.add('is-on');
       if (ed.lab) for (var k in ed.lab) ed.lab[k].g.classList.add('is-on');
       self.nodes[ed.source].g.classList.add('is-on');
       self.nodes[ed.target].g.classList.add('is-on');
+    };
+    this.incident[id].forEach(function (ed) {
+      mark(ed);
+      [ed.source, ed.target].forEach(function (j) { if (self.nodes[j].junction) self.incident[j].forEach(mark); });
     });
   };
   Diagram.prototype.select = function (id) {
@@ -383,6 +463,24 @@
     var sub = this.model.gens.filter(function (g) { return g.general === id && names[g.specific]; }).map(function (g) { return names[g.specific]; });
     if (sup.length) { html('dt', {}, 'Specialises', dl); html('dd', {}, sup.join(', '), dl); }
     if (sub.length) { html('dt', {}, 'Specialised by', dl); html('dd', {}, sub.join(', '), dl); }
+    var mlines = this.mem.lines[id] || [];
+    if (mlines.length) {
+      html('dt', {}, c.stereotype === 'enumeration' ? 'Literals' : 'Attributes', dl);
+      var mdd = html('dd', {}, null, dl), mul = html('ul', {}, null, mdd);
+      mlines.forEach(function (line) { html('li', {}, line, mul); });
+    }
+    var inSets = drawnGsets(this.model).filter(function (s) {
+      return s.general === id || s.members.some(function (g) { return g.specific === id; });
+    });
+    if (inSets.length) {
+      html('dt', {}, 'Generalization sets', dl);
+      var sdd = html('dd', {}, null, dl), sul = html('ul', {}, null, sdd);
+      inSets.forEach(function (s) {
+        var text = (gsetLines(s.gs).join(' ') || 'unnamed set') + ': ' + s.members.map(function (g) { return names[g.specific]; }).join(', ') + ' specialise ' + names[s.general];
+        if (names[s.gs.categorizer]) text += '; categorizer ' + names[s.gs.categorizer];
+        html('li', {}, text + '.', sul);
+      });
+    }
     var rels = this.incident[id].filter(function (ed) { return ed.kind === 'relation'; });
     html('dt', {}, 'Relations', dl);
     var dd = html('dd', {}, null, dl);
@@ -416,6 +514,7 @@
     var self = this, svg = this.svg, pointers = {}, drag = null, pinch = null;
     Object.keys(this.nodes).forEach(function (id) {
       var n = self.nodes[id];
+      if (n.junction) return;
       n.g.addEventListener('pointerenter', function () { if (!drag && !self.selected) self.highlight(id, true); });
       n.g.addEventListener('pointerleave', function () { if (!drag && !self.selected) self.highlight(id, false); });
       n.g.addEventListener('focus', function () { if (!self.selected) self.highlight(id, true); });

@@ -12,6 +12,11 @@ Each case writes a static SVG (inlined on the research page via `<img>`), a
 Mermaid `classDiagram` source (`.mmd`), and the layout the SVG was drawn from
 (`.layout.json`: box positions, edge routes and label boxes from ELK, plus the
 SHA-256 of the model it was laid out for).
+Generalization sets are drawn as a junction where their generalizations meet, labelled
+with the set's name and constraint (`disjoint` or `overlapping`, `complete` or
+`incomplete`, each only when the model states it). Attributes and enumeration literals
+are listed in a compartment below the class name; dashed lines join a class to the type
+of its attributes and a generalization set to its categorizer.
 
 On the research page, `../classdiag.js` draws each diagram interactively (zoom,
 pan, move classes, details per class) from the published `model.json` and this
