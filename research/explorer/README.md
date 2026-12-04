@@ -47,12 +47,3 @@ The recorded overlay under `data/recorded/` carries the full results, the
 valid-case composition report and the generated graph, each with byte hashes. It
 supplies neither a canonical revision nor a live connection. If it is omitted,
 fixture mode is explicit and no actual outcome is shown.
-
-## Development checks
-
-`check.cjs` is a development-only browser harness that needs Node, Playwright
-and its Chromium browser, and a served copy of the pages. It exercises
-desktop and mobile selection, tab keyboard controls, cross-view absence, source
-and type tracing, filter recovery, browser history, unknown IDs, digest failure
-and retry, and missing-manifest failure. These are author checks, not
-accessibility certification.

@@ -7,7 +7,7 @@
     "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
     "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification."
   ],
-  "modelDigest": "sha256:548b807952bbd12481226acda6201f930dd57160092424dad0e6cd9fea074297",
+  "modelDigest": "sha256:74794e9878042f8d72f807a593db7653d8ecf6ce0c2a8c37f8e1ec159ddcfdb6",
   "profileRef": "ontograph.gufo.ontouml-examples.v1",
   "ruleEnforcement": "enforced",
   "ruleSet": "ontograph.ontouml.ufo-rules.v1",

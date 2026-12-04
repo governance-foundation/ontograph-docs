@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "04-relators",
  "model": "../ontouml-to-gufo-check/models/04-relators/model.json",
- "model_sha256": "6cda73a3f0193375955d654445fe73459c70b9d464ff5958faa8fa201a31a01d",
+ "model_sha256": "577d24c9769b091efefd218e49332599d5636b8f4a22bdb466a5a7b4c0ec80d7",
  "width": 1087,
  "height": 804,
  "nodes": {

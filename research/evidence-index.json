@@ -5,8 +5,8 @@
       "id": "downloads/license-notices.txt",
       "path": "downloads/license-notices.txt",
       "mediaType": "text/plain",
-      "bytes": 3341,
-      "sha256": "a1c2f10212fce0ee4a31b78671c0ac9eadbb464a7ea233feeea5b5304bdab78c",
+      "bytes": 3179,
+      "sha256": "18f54c585d626daa27b06e500338abd8e56be565c778d54f8e0170d82a066a2b",
       "sourceRef": "https://github.com/governance-foundation/ontograph/blob/17326955910581892fba0363b7447fb17faeeee7/docs/acceptance/research-demonstration/package/v1.1/semantic-viewpoints-reproduction-v1.1.zip",
       "licenseRef": "downloads/license-notices.txt",
       "containerMember": "LICENSE-NOTICES.md"
@@ -52,8 +52,8 @@
       "id": "downloads/reproduction-README.txt",
       "path": "downloads/reproduction-README.txt",
       "mediaType": "text/plain",
-      "bytes": 5632,
-      "sha256": "e7cc68f421f104e3826632a37546607dbbc058058880ef6d5729309c80dfa30e",
+      "bytes": 2803,
+      "sha256": "31e0dcf6f86df6521e940ce10bb4af10f809879ef90e68fcbf26edba992dd8e3",
       "sourceRef": "https://github.com/governance-foundation/ontograph/blob/17326955910581892fba0363b7447fb17faeeee7/docs/acceptance/research-demonstration/package/v1.1/semantic-viewpoints-reproduction-v1.1.zip",
       "licenseRef": "downloads/license-notices.txt",
       "containerMember": "README.md"
@@ -126,7 +126,7 @@
       "path": "explorer/data/manifest.json",
       "mediaType": "application/json",
       "bytes": 9189,
-      "sha256": "ea160422266d11766dad37bb368da27361db98f432686723dc379dc066bcaf98",
+      "sha256": "feb267aadf2a72c1dcfb08ea33f1e0a01cfaa7847762cb9681b65ce1ed11ef6e",
       "sourceRef": "research/explorer/data/manifest.json (this repository, branch feature/research-gufo-examples-results)",
       "licenseRef": "downloads/license-notices.txt",
       "note": "sources.json and LICENSE.md hashes changed (recipient name removed from historical paths). The explorer review receipt in downloads/reviews/explorer predates this change."
@@ -544,7 +544,7 @@
       "path": "ontouml-to-gufo-check/expected.json",
       "mediaType": "application/json",
       "bytes": 28392,
-      "sha256": "d0505a49475859baeccfd49a6171be0d689073e6cf264de70d5ac28ba365c337"
+      "sha256": "9e6dbf5beafb3fb1f915359e3d0e3d805794d3a3cd88c3371428064bd0ef8584"
     },
     {
       "id": "ontouml-to-gufo-check/extensions.v1.json",
@@ -564,8 +564,8 @@
       "id": "ontouml-to-gufo-check/extensions/05-events-ordering-ext/model.json",
       "path": "ontouml-to-gufo-check/extensions/05-events-ordering-ext/model.json",
       "mediaType": "application/json",
-      "bytes": 26438,
-      "sha256": "31a627cef8af52f722ff08dc22340ca64b4d2bac2542b8351174a35b36946c5f"
+      "bytes": 26361,
+      "sha256": "7ec6eb75c8d36e4c79f0ca14b09c92c9034f468c139a5693a4ad877a80007559"
     },
     {
       "id": "ontouml-to-gufo-check/extensions/05-events-ordering-ext/output.ttl",
@@ -592,8 +592,8 @@
       "id": "ontouml-to-gufo-check/extensions/invalid-05-events-ordering-ext/model.json",
       "path": "ontouml-to-gufo-check/extensions/invalid-05-events-ordering-ext/model.json",
       "mediaType": "application/json",
-      "bytes": 26438,
-      "sha256": "31a627cef8af52f722ff08dc22340ca64b4d2bac2542b8351174a35b36946c5f"
+      "bytes": 26361,
+      "sha256": "7ec6eb75c8d36e4c79f0ca14b09c92c9034f468c139a5693a4ad877a80007559"
     },
     {
       "id": "ontouml-to-gufo-check/extensions/invalid-05-events-ordering-ext/output.ttl",
@@ -711,8 +711,8 @@
       "id": "ontouml-to-gufo-check/models/01-endurant-types/model.json",
       "path": "ontouml-to-gufo-check/models/01-endurant-types/model.json",
       "mediaType": "application/json",
-      "bytes": 12953,
-      "sha256": "36a734a67d04fcd1647f23ebccddec48c0b9be9b5fcde7cab39c642ab07f7c38"
+      "bytes": 12876,
+      "sha256": "67ebdfaee5ae0b9be2661d176ef57cd21f5b3eee9a2d39e89bc6353213904c7e"
     },
     {
       "id": "ontouml-to-gufo-check/models/02-objects-and-parts/instances.json",
@@ -725,8 +725,8 @@
       "id": "ontouml-to-gufo-check/models/02-objects-and-parts/model.json",
       "path": "ontouml-to-gufo-check/models/02-objects-and-parts/model.json",
       "mediaType": "application/json",
-      "bytes": 19815,
-      "sha256": "928ea8e3f37414b703f4965b92e713e527f1b6f4c5e33ac55f5785d553d19969"
+      "bytes": 19738,
+      "sha256": "508b3523ce5430e8b52f79523150969e14f0f391e42827a96f10b62a87a2205f"
     },
     {
       "id": "ontouml-to-gufo-check/models/03-qualities/instances.json",
@@ -739,8 +739,8 @@
       "id": "ontouml-to-gufo-check/models/03-qualities/model.json",
       "path": "ontouml-to-gufo-check/models/03-qualities/model.json",
       "mediaType": "application/json",
-      "bytes": 17207,
-      "sha256": "74bc7829a3cef65c2910a2d4f9eb1dafa5116199e474bdc763345c9e1c9953ab"
+      "bytes": 17130,
+      "sha256": "5696d582456f70ae085e5ab9f0cb9fbd29c2339e08fe73af8a4a4a41ed93afd6"
     },
     {
       "id": "ontouml-to-gufo-check/models/04-relators/instances.json",
@@ -753,8 +753,8 @@
       "id": "ontouml-to-gufo-check/models/04-relators/model.json",
       "path": "ontouml-to-gufo-check/models/04-relators/model.json",
       "mediaType": "application/json",
-      "bytes": 37476,
-      "sha256": "72f34ce968380e0e4a4f09178b301fd0bbf3a5fd8ee63a717dc589ed9a815b6f"
+      "bytes": 37399,
+      "sha256": "577d24c9769b091efefd218e49332599d5636b8f4a22bdb466a5a7b4c0ec80d7"
     },
     {
       "id": "ontouml-to-gufo-check/models/05-events/instances.json",
@@ -767,8 +767,8 @@
       "id": "ontouml-to-gufo-check/models/05-events/model.json",
       "path": "ontouml-to-gufo-check/models/05-events/model.json",
       "mediaType": "application/json",
-      "bytes": 24588,
-      "sha256": "1abcc40cf18e51fc29658192ecb132bf50c2d30453a598ef54b0e5cdd1d38f57"
+      "bytes": 24511,
+      "sha256": "f1715e1e149573b81f6b18e329c9e310b1ff3253391eb5ba7b54567876cfefdd"
     },
     {
       "id": "ontouml-to-gufo-check/models/06-situations/instances.json",
@@ -781,8 +781,8 @@
       "id": "ontouml-to-gufo-check/models/06-situations/model.json",
       "path": "ontouml-to-gufo-check/models/06-situations/model.json",
       "mediaType": "application/json",
-      "bytes": 15019,
-      "sha256": "d826ed8aae6a05ce00df86891482c5c6d2b3f7d87021f6ee731b48c76c37b3b8"
+      "bytes": 14942,
+      "sha256": "d2db21b156e8deee39ee140bd0fc3cbb57656e1d0da19ccd9184fb534ed143a8"
     },
     {
       "id": "ontouml-to-gufo-check/models/07-higher-order-types/instances.json",
@@ -795,8 +795,8 @@
       "id": "ontouml-to-gufo-check/models/07-higher-order-types/model.json",
       "path": "ontouml-to-gufo-check/models/07-higher-order-types/model.json",
       "mediaType": "application/json",
-      "bytes": 8012,
-      "sha256": "548b807952bbd12481226acda6201f930dd57160092424dad0e6cd9fea074297"
+      "bytes": 7935,
+      "sha256": "74794e9878042f8d72f807a593db7653d8ecf6ce0c2a8c37f8e1ec159ddcfdb6"
     },
     {
       "id": "ontouml-to-gufo-check/models/invalid-01-endurant-types/instances.json",
@@ -809,8 +809,8 @@
       "id": "ontouml-to-gufo-check/models/invalid-01-endurant-types/model.json",
       "path": "ontouml-to-gufo-check/models/invalid-01-endurant-types/model.json",
       "mediaType": "application/json",
-      "bytes": 13947,
-      "sha256": "84639caba6e9eda958316617220929f583ca5f7e0a8436d9e58787102d64aae6"
+      "bytes": 13870,
+      "sha256": "7ce30153dd136dc96b6bbfa92d42f8e54651cacd344c7ccc53efebd2962dbb16"
     },
     {
       "id": "ontouml-to-gufo-check/models/invalid-07-higher-order-types/instances.json",
@@ -823,8 +823,8 @@
       "id": "ontouml-to-gufo-check/models/invalid-07-higher-order-types/model.json",
       "path": "ontouml-to-gufo-check/models/invalid-07-higher-order-types/model.json",
       "mediaType": "application/json",
-      "bytes": 9553,
-      "sha256": "8e613b9de0f635f58c72067b0f8b9acf19d2b6df308fd574f413298a3c1957c0"
+      "bytes": 9476,
+      "sha256": "4e89c795854b1a1e2352fde9b814efca5e082cb1e4cacd974a212c84aaec086a"
     },
     {
       "id": "ontouml-to-gufo-check/NOTICE.md",
@@ -1048,7 +1048,7 @@
       "path": "ontouml-to-gufo-check/run/01-endurant-types/findings.json",
       "mediaType": "application/json",
       "bytes": 873,
-      "sha256": "59fef5987be4e1384b9cf60df43d4c631b4c95bb7b7beb6a6d91b730597d8cc0"
+      "sha256": "d5b07401d376d604d825c2c2ebf186206ac602c5375b50c11feceab25b9221ff"
     },
     {
       "id": "ontouml-to-gufo-check/run/01-endurant-types/result.json",
@@ -1062,7 +1062,7 @@
       "path": "ontouml-to-gufo-check/run/02-objects-and-parts/findings.json",
       "mediaType": "application/json",
       "bytes": 877,
-      "sha256": "cb5601994a24d3bf77a840d108e03220d07ef28289c4ad74161b7c03d6ed9c28"
+      "sha256": "d237c4f0762b52e8f20c07c29f7d9fd2a2845c67239f248b53a69fc61e99d7f3"
     },
     {
       "id": "ontouml-to-gufo-check/run/02-objects-and-parts/result.json",
@@ -1076,7 +1076,7 @@
       "path": "ontouml-to-gufo-check/run/03-qualities/findings.json",
       "mediaType": "application/json",
       "bytes": 869,
-      "sha256": "64b48f792a5e2ef26af1c9d9768aabf51b3eae6ab5ab06b29b5252042e901c40"
+      "sha256": "8f4bcad97a1e8903875d5ccebf4a9b932e65a9b00ff0c70b5dbe0d29f8d18b6c"
     },
     {
       "id": "ontouml-to-gufo-check/run/03-qualities/result.json",
@@ -1090,7 +1090,7 @@
       "path": "ontouml-to-gufo-check/run/04-relators/findings.json",
       "mediaType": "application/json",
       "bytes": 868,
-      "sha256": "99a08c150ec926133ac72ab22af54d623dce7f9afff37780b51e1ab5fd64ba05"
+      "sha256": "dd595f22c60d5b649182b186a730aff44a82860ce5a8a6135d618cdb6c925132"
     },
     {
       "id": "ontouml-to-gufo-check/run/04-relators/result.json",
@@ -1104,7 +1104,7 @@
       "path": "ontouml-to-gufo-check/run/05-events/findings.json",
       "mediaType": "application/json",
       "bytes": 865,
-      "sha256": "e3784f70c3499bb5e7cd72b5e3a8b48513ac598dd431f4c10ce8610f8273bba5"
+      "sha256": "6d0097581067d987b8dd80b03e0421bbe9e185ed7cb810bbdfd24b9ec49046bc"
     },
     {
       "id": "ontouml-to-gufo-check/run/05-events/result.json",
@@ -1118,7 +1118,7 @@
       "path": "ontouml-to-gufo-check/run/06-situations/findings.json",
       "mediaType": "application/json",
       "bytes": 870,
-      "sha256": "8cbac801c0ddeac078638799b851d03b04794b420ab1bf6623eb726f94762444"
+      "sha256": "fd2cc958352d59802308220aa2b372bd987f60d3b30e0ce0eb9aa4bf9018c3d7"
     },
     {
       "id": "ontouml-to-gufo-check/run/06-situations/result.json",
@@ -1132,7 +1132,7 @@
       "path": "ontouml-to-gufo-check/run/07-higher-order-types/findings.json",
       "mediaType": "application/json",
       "bytes": 877,
-      "sha256": "616720e5dbb18576a3a79b12dae745cae23b7fa9812c6b6dd8d8fc9eb13dbca8"
+      "sha256": "11775c036437606e1b379b925084adc7d2379d83ace1bbeeddabeb984f745254"
     },
     {
       "id": "ontouml-to-gufo-check/run/07-higher-order-types/result.json",
@@ -1153,7 +1153,7 @@
       "path": "ontouml-to-gufo-check/run/invalid-01-endurant-types/findings.json",
       "mediaType": "application/json",
       "bytes": 2027,
-      "sha256": "d692b794bb004242ac1bf54a97135df35117b77f20594f921052ac6931e7c71d"
+      "sha256": "1dcfa694865fb48c86d22a88c8939bcb0ded8240e78652198cd75cea6fd01d6a"
     },
     {
       "id": "ontouml-to-gufo-check/run/invalid-01-endurant-types/result.json",
@@ -1167,7 +1167,7 @@
       "path": "ontouml-to-gufo-check/run/invalid-07-higher-order-types/findings.json",
       "mediaType": "application/json",
       "bytes": 1695,
-      "sha256": "8b3ef49dcf1dbf0231752d2ea932e7cc9ca6d30564f329c0f318d20fa4bda8f9"
+      "sha256": "2bd24bef8ac55a21dc72e0acf503feb7057de280f367f3f05d65f70b0f36b02f"
     },
     {
       "id": "ontouml-to-gufo-check/run/invalid-07-higher-order-types/result.json",
@@ -1195,7 +1195,7 @@
       "path": "ontouml-to-gufo-check/SHA256SUMS",
       "mediaType": "application/octet-stream",
       "bytes": 11770,
-      "sha256": "462385968d5ee765af1b5cd9b30d79ed27a36481265bd90ffeba34f36c066edd"
+      "sha256": "ea04a6126b006f21d9cb317c352c0e4effc8da4107ff959ea2dec951836ab848"
     },
     {
       "id": "ontouml-to-gufo-check/tonto-reviewed-differences.v1.json",
@@ -1229,8 +1229,8 @@
       "id": "downloads/ontouml-to-gufo-check.zip",
       "path": "downloads/ontouml-to-gufo-check.zip",
       "mediaType": "application/zip",
-      "bytes": 199559,
-      "sha256": "b46c8e58951ce679105961942e720ea5e835c97b7aea35817a910664c6b2d759"
+      "bytes": 199013,
+      "sha256": "502d6fe5f5864bde5513f22d64e04495dd2422a0330a8ed7692ed3b8ea73c2bf"
     },
     {
       "id": "nine-1/index.html",

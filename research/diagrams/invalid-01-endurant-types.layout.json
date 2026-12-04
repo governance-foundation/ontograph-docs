@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "invalid-01-endurant-types",
  "model": "../ontouml-to-gufo-check/models/invalid-01-endurant-types/model.json",
- "model_sha256": "a33e5aec04d622dc39c548911ac9dacda2977fa84d5ad24f9f8ef6502d8be8d5",
+ "model_sha256": "7ce30153dd136dc96b6bbfa92d42f8e54651cacd344c7ccc53efebd2962dbb16",
  "width": 968,
  "height": 416,
  "nodes": {

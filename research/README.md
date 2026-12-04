@@ -59,7 +59,3 @@ self-hosts Latin subsets of Gelasio (headings, wordmark) and Inter (body) under
 the SIL Open Font License; see `fonts/OFL-*.txt`. The class diagrams in
 `diagrams/` are generated and keep their own system fonts.
 
-## Preview
-
-The pages are static and have no build step. Serve the repository root with any
-static file server and open `/research/`.

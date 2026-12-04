@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "07-higher-order-types",
  "model": "../ontouml-to-gufo-check/models/07-higher-order-types/model.json",
- "model_sha256": "1afc227db95d278baf60f40648bb578b453bb1ade8655095f7a36981facb6bee",
+ "model_sha256": "74794e9878042f8d72f807a593db7653d8ecf6ce0c2a8c37f8e1ec159ddcfdb6",
  "width": 488,
  "height": 300,
  "nodes": {

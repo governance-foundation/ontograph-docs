@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "06-situations",
  "model": "../ontouml-to-gufo-check/models/06-situations/model.json",
- "model_sha256": "8f71f87a58c0b4e01773dad181b2ba308c0fa4c1fd7f5674fcdd71c82062fcb5",
+ "model_sha256": "d2db21b156e8deee39ee140bd0fc3cbb57656e1d0da19ccd9184fb534ed143a8",
  "width": 813,
  "height": 496,
  "nodes": {

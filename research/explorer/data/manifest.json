@@ -18,8 +18,8 @@
     {
       "id": "README",
       "path": "data/case/README.md",
-      "bytes": 5040,
-      "sha256": "6aec51b4eee7d9793b17d9893db93a09b0a6e2c590803a003955ac6c5e40416d",
+      "bytes": 4280,
+      "sha256": "6b775248f625d0b0ca921ae52b1644dc23117923fd1fc3483b5f97e4ce42d416",
       "sourcePath": "docs/research-demonstration/case/README.md",
       "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
       "licenseStatus": "UNLICENSED"

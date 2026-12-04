@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "02-objects-and-parts",
  "model": "../ontouml-to-gufo-check/models/02-objects-and-parts/model.json",
- "model_sha256": "163e48a1d8ffe08b21ebefccbdac58d29ef6d8efc3542a21f7b74ee79b29230e",
+ "model_sha256": "508b3523ce5430e8b52f79523150969e14f0f391e42827a96f10b62a87a2205f",
  "width": 870,
  "height": 542,
  "nodes": {
