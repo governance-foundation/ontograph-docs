@@ -64,9 +64,12 @@
 <h2 id="examples-title">How each example played out</h2>
 <p>We modelled each example from its published text, as an OntoUML model plus an instance file. OntoGraph projected those models to gUFO. The published Turtle, at gUFO commit <code>f412254</code>, is a comparison target only — not an input to the projector. For all seven valid examples OntoGraph reports no UFO-rule findings, gufoshapes conforms under pySHACL and Jena, and Pellet is consistent; each entry below adds only what is specific to its example. The <a href="#results">results table</a> is the recorded evidence. Each heading links to the upstream example; “class diagram” jumps to our model of it.</p>
 </div>
-<ol class="played-out">
+<ul class="played-out">
 <li>
 <p><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html"><strong>1. Endurant types</strong></a> (People &amp; Organizations) — <a href="#diagram-01-endurant-types">class diagram</a>. Kind, SubKind, Phase, Role, Category, RoleMixin and PhaseMixin. We modelled Agent as a category over Person and Organization, with the phases, roles and mixins from the example. Some individuals appear only in the published Turtle; checks that name them are not run.</p>
+</li>
+<li>
+<p><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl"><strong>1 invalid. Endurant types, invalid variant</strong></a> (Manager) — <a href="#diagram-invalid-01-endurant-types">class diagram</a>. A Kind (Manager) placed under a Role (Employee): a rigid type under an anti-rigid one. OntoGraph reports two UFO-rule errors for that placement. gufoshapes reports the same two violations. Pellet finds the published excerpt satisfiable. On our output the graph is consistent but Manager is unsatisfiable, because we state that kinds are pairwise disjoint. See <a href="#gap-discovery">Gap discovery</a>.</p>
 </li>
 <li>
 <p><a href="https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html"><strong>2. Objects and their parts</strong></a> (Car fleet) — <a href="#diagram-02-objects-and-parts">class diagram</a>. FunctionalComplex, Collection, Quantity and their part-whole properties. Some individuals appear only in the published Turtle; checks that name them are not run.</p>
@@ -87,12 +90,9 @@
 <p><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html"><strong>7. Higher-order types</strong></a> (Wildlife classification) — <a href="#diagram-07-higher-order-types">class diagram</a>. The powertype pattern, <code>gufo:partitions</code>: we state it as a disjoint, complete generalisation set categorised by AnimalSpecies. None of the differences change a result.</p>
 </li>
 <li>
-<p><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl"><strong>1. Endurant types, invalid variant</strong></a> (Manager) — <a href="#diagram-invalid-01-endurant-types">class diagram</a>. A Kind (Manager) placed under a Role (Employee): a rigid type under an anti-rigid one. OntoGraph reports two UFO-rule errors for that placement. gufoshapes reports the same two violations. Pellet finds the published excerpt satisfiable. On our output the graph is consistent but Manager is unsatisfiable, because we state that kinds are pairwise disjoint. See <a href="#gap-discovery">Gap discovery</a>.</p>
+<p><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl"><strong>7 invalid. Higher-order types, invalid variant</strong></a> (Tiger) — <a href="#diagram-invalid-07-higher-order-types">class diagram</a>. A new species (Tiger) added without its disjointness declaration. OntoGraph reports one UFO-rule error: Tiger is in the AnimalSpecies partition without being declared disjoint from the other members. gufoshapes reports six violations, not five, because our invalid model includes Elephant and the published excerpt does not. Both report the same mistake: Tiger is not declared disjoint. See <a href="#gap-discovery">Gap discovery</a>.</p>
 </li>
-<li>
-<p><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl"><strong>7. Higher-order types, invalid variant</strong></a> (Tiger) — <a href="#diagram-invalid-07-higher-order-types">class diagram</a>. A new species (Tiger) added without its disjointness declaration. OntoGraph reports one UFO-rule error: Tiger is in the AnimalSpecies partition without being declared disjoint from the other members. gufoshapes reports six violations, not five, because our invalid model includes Elephant and the published excerpt does not. Both report the same mistake: Tiger is not declared disjoint. See <a href="#gap-discovery">Gap discovery</a>.</p>
-</li>
-</ol>
+</ul>
 </section>
 <section class="section model-diagrams" id="model-diagrams" aria-labelledby="diagrams-title">
 <div class="section-heading">
@@ -468,8 +468,181 @@
 <section class="section" id="how-it-works" aria-labelledby="how-title">
 <div class="section-heading">
 <h2 id="how-title">From a model to a query</h2>
-<p>OntoGraph loads an OntoUML model, with optional instance data, applies UFO rules, projects gUFO, and answers checks and queries on the result. A model can also be written in Tonto, a textual notation for OntoUML, and translated into the same OntoUML model first. The projector always runs on the model, never on the published Turtle. The <a href="tonto/">Tonto cross-check page</a> has the architecture diagram, a worked path for example 01 with its commands and query answers, and the points where Tonto and OntoGraph disagree.</p>
+<p>OntoGraph loads an OntoUML model, with optional instance data, applies UFO rules, projects gUFO, and answers checks and queries on the result. A model can also be written in Tonto, a textual notation for OntoUML, and translated into the same OntoUML model first. The projector always runs on the model, never on the published Turtle.</p>
 </div>
+
+<div class="arch" role="img" aria-labelledby="arch-title" aria-describedby="arch-desc">
+<p class="small" id="arch-title">Architecture: from a model to checked gUFO</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" aria-hidden="true">
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker>
+</defs>
+<rect x="0" y="0" width="900" height="500" fill="#fbfaf6"/>
+<text x="16" y="28" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Inputs</text>
+<rect x="16" y="44" width="200" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="116" y="68" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Example prose</text>
+<text x="116" y="86" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">gUFO usage examples</text>
+<line x1="216" y1="72" x2="250" y2="72" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="44" width="220" height="56" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="368" y="68" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Authored OntoUML JSON</text>
+<text x="368" y="86" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">model + instance file</text>
+
+<rect x="16" y="120" width="200" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="116" y="144" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Tonto source</text>
+<text x="116" y="162" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">.tonto  (0.9.4 grammar)</text>
+<line x1="216" y1="148" x2="250" y2="148" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="120" width="220" height="56" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="368" y="140" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">ontograph-dsl-tonto</text>
+<text x="368" y="156" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">parse · lower · corrections</text>
+<text x="368" y="170" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">dual verdicts, model unchanged</text>
+<line x1="478" y1="148" x2="512" y2="148" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="520" y="120" width="200" height="56" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="620" y="144" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">OntoUML model</text>
+<text x="620" y="162" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">same project as authored JSON</text>
+
+<path d="M478,72 H620 V112" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+<path d="M620,176 V214 H150 V244" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+
+<text x="16" y="236" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">OntoGraph engine</text>
+<rect x="16" y="252" width="170" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="101" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Import /</text>
+<text x="101" y="294" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">normalisation</text>
+<line x1="186" y1="284" x2="214" y2="284" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="222" y="252" width="160" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="302" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">UFO rule engine</text>
+<text x="302" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">findings can block</text>
+<line x1="382" y1="284" x2="410" y2="284" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="418" y="252" width="200" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="518" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">gUFO projector</text>
+<text x="518" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">+ instance file merge</text>
+<line x1="618" y1="284" x2="646" y2="284" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="654" y="252" width="230" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="769" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Storage / query</text>
+<text x="769" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">workspace, query engine</text>
+
+<text x="16" y="348" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Outputs and checks</text>
+<path d="M518,316 V344 H368 V364" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="372" width="220" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="368" y="396" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">gUFO Turtle</text>
+<text x="368" y="414" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">projected output</text>
+<line x1="478" y1="400" x2="512" y2="400" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="520" y="364" width="364" height="80" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="702" y="386" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Checks on the output</text>
+<text x="702" y="404" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">pySHACL  ·  Apache Jena 6.2.0 (gufo-shacl-sparql)</text>
+<text x="702" y="420" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">Pellet  ·  upstream Turtle comparison</text>
+<text x="702" y="436" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">frozen oracles</text>
+<text x="16" y="480" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">The upstream Turtle is comparison only. It is not an input to the projector.</text>
+</svg>
+<p class="arch-legend" id="arch-desc">Two ways in — authored OntoUML JSON from the example prose, or a Tonto file lowered by ontograph-dsl-tonto — meet as an OntoUML model. OntoGraph imports and normalises it, evaluates UFO rules, projects gUFO (merging the instance file), and stores the result so it can be queried. The projected Turtle is then checked with pySHACL, Jena, Pellet, a classified comparison with the published Turtle, and the recorded oracles.</p>
+</div>
+
+<div class="walkthrough">
+<h3>A worked path: example 01, from Tonto into a query</h3>
+<p>Example 01 is a case Tonto 0.9.4 accepts. The Tonto below is our Tonto file for that example (an excerpt of the types and generalisation sets). Instance data is supplied separately: an OntoUML model describes types, and individuals come from a separate instance file.</p>
+<pre class="command" tabindex="0"><code>ontology gufo-examples-01-endurant-types
+
+category Agent of functional-complexes
+kind Person specializes Agent
+kind Organization specializes Agent
+subkind University specializes Organization
+phase Child specializes Person
+phase Adult specializes Person
+role Student specializes Person
+role Employee specializes Person
+roleMixin Customer of functional-complexes specializes Agent
+phaseMixin ActiveAgent of functional-complexes specializes Agent
+phaseMixin InactiveAgent of functional-complexes specializes Agent
+
+disjoint genset AgentKinds {
+    general Agent
+    specifics Person, Organization
+}</code></pre>
+<p>OntoGraph's command line lowers that file to an OntoUML project, then projects it to gUFO. The command names and flags are:</p>
+<pre class="command" tabindex="0"><code>ontograph --json tonto-import 01-endurant-types.tonto --output model.json
+
+ontograph --json tonto-gufo-project request.json</code></pre>
+<p><code>tonto-import</code> also accepts <code>--project-id</code>, <code>--namespace</code> and <code>--created</code>. <code>tonto-gufo-project</code> takes one request file, with the Tonto text as <code>modelSource</code>, the instance file as <code>instanceSource</code>, and the same projector options used for the nine examples:</p>
+<pre class="command" tabindex="0"><code>{
+  "modelSource": "…contents of 01-endurant-types.tonto…",
+  "instanceSource": "…contents of instances.json…",
+  "options": {
+    "profileRef": "ontograph.gufo.ontouml-examples.v1",
+    "iriPolicy": "name",
+    "enforceRules": true
+  },
+  "lowering": { "projectId": "…optional; pins the OntoUML project id…" }
+}</code></pre>
+<p>The same projector is also available as <code>ontograph --json ontouml-gufo-project request.json</code> when the model is already OntoUML JSON. The two paths produce identical Turtle and the same graph digest for example 01, and a Tonto round-trip of all nine examples likewise produced identical gUFO on every case.</p>
+<p>The query answers below are entailment checks on the projected graph of example 01, under Pellet (via owlready2 0.51). Because the Tonto path yields the same graph, they are the answers on the model Tonto gives us.</p>
+<pre class="command" tabindex="0"><code># Pellet entailments on the projected graph of example 01
+# prefixes: : = https://purl.org/nemo/gufo-examples/endurant-types#
+#           gufo: = http://purl.org/nemo/gufo#
+
+:Alice    rdf:type :Agent          expected true   entailed true
+:Student  rdf:type gufo:Sortal     expected true   entailed true
+:Alice    rdf:type :Organization   expected false  entailed false</code></pre>
+<p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The evidence for the nine examples is the recorded oracles described on the research page. A shared workspace with three of them loaded, fed data and queried together is shown on the <a href="shared-workspace/">shared-workspace page</a>.</p>
+
+<h3>Dual verdicts, on example 05</h3>
+<p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalisation set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are the expected output for the 05-events model, as fixed in OntoGraph's tests.</p>
+<pre class="command" tabindex="0"><code>info TONTO-CORRECTION: [event-specializes-event] event SemiFinal specializes event Match: Tonto 0.9.4 verdict: error stereotype-cannot-specialize, and genset-stereotype-cannot-specialize through MatchSpecializations; OntoGraph verdict: accepted, written unchanged (gUFO usage examples, examples/05-events (nemo-ufes/gufo f412254); …)
+
+{
+  "schemaVersion": "ontograph.dsl-tonto.correction-verdict.v1",
+  "correction": "event-specializes-event",
+  "status": "settled",
+  "subject": "event SemiFinal specializes event Match",
+  "tonto": {
+    "version": "0.9.4",
+    "severity": "error",
+    "rules": ["stereotype-cannot-specialize", "genset-stereotype-cannot-specialize"]
+  },
+  "ontograph": {
+    "outcome": "accepted",
+    "severity": "info"
+  }
+}</code></pre>
+<p>A second verdict of the same correction is reported for Final under Match. The written Tonto still contains <code>event SemiFinal specializes Match</code>. The model is not rewritten to satisfy the Tonto 0.9.4 check.</p>
+</div>
+
+<h3>Three models in one workspace</h3>
+<p>Examples 01 (written in Tonto), 02 and 05 can be loaded with their instance data into one workspace and queried together. The recorded run is on the <a href="shared-workspace/">shared-workspace page</a>.</p>
+<div class="arch" role="img" aria-labelledby="mm-title" aria-describedby="mm-desc">
+<p class="small" id="mm-title">Three gUFO examples in one OntoGraph workspace</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" aria-hidden="true">
+<defs><marker id="mm-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker></defs>
+<rect x="0" y="0" width="900" height="380" fill="#fbfaf6"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="16" y="26" text-anchor="start" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Models and data in</text>
+<rect x="16" y="40" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="61" fill="#18362f" font-size="13">01 Endurant types</text><text x="111" y="78" fill="#53675f" font-size="11">.tonto → tonto-import</text>
+<rect x="16" y="104" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="125" fill="#18362f" font-size="13">02 Objects and parts</text><text x="111" y="142" fill="#53675f" font-size="11">authored OntoUML JSON</text>
+<rect x="16" y="168" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="189" fill="#18362f" font-size="13">05 Events</text><text x="111" y="206" fill="#53675f" font-size="11">authored OntoUML JSON</text>
+<rect x="16" y="252" width="190" height="62" rx="5" fill="#fff" stroke="#18362f" stroke-dasharray="4 3"/><text x="111" y="275" fill="#18362f" font-size="13">Instance files</text><text x="111" y="292" fill="#53675f" font-size="11">individuals · links · values</text><text x="111" y="306" fill="#53675f" font-size="11">not part of the OntoUML model</text>
+<line x1="206" y1="65" x2="252" y2="120" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<line x1="206" y1="129" x2="252" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<line x1="206" y1="193" x2="252" y2="138" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="258" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="343" y="120" fill="#18362f" font-size="13">ontouml-import</text><text x="343" y="137" fill="#53675f" font-size="11">validate, stage one record</text><text x="343" y="152" fill="#53675f" font-size="11">per model (noncanonical)</text>
+<line x1="428" y1="129" x2="474" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<path d="M206,283 H454 V200 H545 V168" fill="none" stroke="#18362f" stroke-dasharray="4 3" marker-end="url(#mm-arrow)"/>
+<rect x="480" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="565" y="120" fill="#18362f" font-size="13">ontouml-load</text><text x="565" y="137" fill="#53675f" font-size="11">model + --instances feeds</text><text x="565" y="152" fill="#53675f" font-size="11">extracted, evidence-grounded</text>
+<line x1="650" y1="129" x2="690" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="696" y="40" width="190" height="186" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="791" y="62" fill="#18362f" font-size="13">One canonical graph</text>
+<rect x="710" y="74" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="96" fill="#18362f" font-size="11">package 01 · source · artifacts</text>
+<rect x="710" y="114" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="136" fill="#18362f" font-size="11">package 02 · source · artifacts</text>
+<rect x="710" y="154" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="176" fill="#18362f" font-size="11">package 05 · source · artifacts</text>
+<text x="791" y="210" fill="#53675f" font-size="11">shared terms, e.g. stereotype kind</text>
+<line x1="791" y1="226" x2="791" y2="262" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="480" y="268" width="406" height="84" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="683" y="290" fill="#18362f" font-size="13">status · build-index · search</text>
+<text x="683" y="307" fill="#18362f" font-size="13">query-id / type / traverse / neighborhood / filter</text>
+<text x="683" y="326" fill="#53675f" font-size="11">one query surface across all loaded models;</text>
+<text x="683" y="341" fill="#53675f" font-size="11">per-model provenance kept on every record</text>
+</g>
+</svg>
+<p class="arch-legend" id="mm-desc">Example 01 comes in as Tonto and is lowered by ontograph-dsl-tonto; examples 02 and 05 are authored OntoUML JSON. Each is imported as a staged record, then loaded with its instance data into one canonical graph, where each model keeps its own package, source and artifacts. The existing status, index, search and query commands then work across all of them.</p>
+</div>
+<p>Where Tonto and OntoGraph disagree, both verdicts are recorded. The notes are on the <a href="tonto/">Tonto cross-check</a> page.</p>
 </section>
 <section class="section" id="results" aria-labelledby="results-title">
 <div class="section-heading">
