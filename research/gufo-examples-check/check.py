@@ -13,7 +13,7 @@ For each of the nine example files this script checks that:
      angle brackets the recorded (Apache Jena) run put around IRIs.
 
 It does not run an OWL 2 DL reasoner (that needs Java and Pellet) and does
-not run OntoGraph itself. Usage:  python check.py  [--json results.json]
+not run OntoGraph itself. Usage:  check.py  [--json results.json]
 Exit code 0 means every expectation was reproduced.
 """
 import argparse, hashlib, json, sys
@@ -26,7 +26,7 @@ try:
     from rdflib.compare import isomorphic
     from rdflib.namespace import RDF, SH
 except ImportError:
-    sys.exit("Missing dependencies. Run:  python -m pip install -r requirements.txt")
+    sys.exit("Missing dependencies: rdflib and pyshacl are required (see requirements.txt).")
 
 HERE = Path(__file__).resolve().parent
 

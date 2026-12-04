@@ -6,8 +6,8 @@
   },
   "authoringMethod": "Hand transcription of the prose and pitfall sections of each upstream examples/<case>/index.html into OntoUML; upstream ontology.ttl / invalid-example.ttl were not used as inputs.",
   "signOff": {
-    "rule": "Sign-off is Max Barrass's recorded owner decision only; there is no external, second or independent reviewer.",
-    "note": "Models are OntoGraph-authored from the upstream example prose; not reviewed by NEMO."
+    "rule": "There has been no independent review of these models.",
+    "note": "Models are written from the upstream example prose with an AI assistant. They have not been reviewed or endorsed by the gUFO authors."
   },
   "cases": [
     {
@@ -25,8 +25,7 @@
           "Step by step",
           "Instantiating it"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": false
       }
     },
@@ -47,8 +46,7 @@
           "The mistake to avoid",
           "Mixing and splitting"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": false
       }
     },
@@ -67,8 +65,7 @@
           "Step by step",
           "Choosing a pattern"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": false
       }
     },
@@ -86,8 +83,7 @@
           "The domain",
           "Step by step"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": true
       }
     },
@@ -105,8 +101,7 @@
           "The domain",
           "Step by step"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": true
       }
     },
@@ -125,8 +120,7 @@
           "The common shape",
           "Step by step"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": true
       }
     },
@@ -146,8 +140,7 @@
           "Conservation status",
           "Individuals stay one level down"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": false
       }
     },
@@ -165,8 +158,7 @@
           "Step by step",
           "Common pitfall: a rigid type \"under\" a role"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": false
       }
     },
@@ -184,8 +176,7 @@
           "gufo:partitions",
           "Common pitfall: a new partition member, minus the disjointness"
         ],
-        "author": "OntoGraph (automated agent)",
-        "authoredOn": "2026-11-25",
+        "author": "OntoGraph (AI-assisted)",
         "readUpstreamTurtle": false
       }
     }

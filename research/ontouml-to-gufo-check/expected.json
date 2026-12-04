@@ -493,7 +493,7 @@
       "upstreamPage": "https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl"
     }
   ],
-  "description": "Expected results for the portable re-check of OntoGraph's OntoUML-to-gUFO projection of the nine gUFO usage examples. Numbers come from the installed run of 2026-12-03T02:01:08+11:00 (NINE-1 C6-N, ontograph #3810). The portable script does not run OntoGraph, Jena, or Pellet.",
+  "description": "Expected results for the portable re-check of OntoGraph's OntoUML-to-gUFO projection of the nine gUFO usage examples. Numbers come from the retained installed run. The portable script does not run OntoGraph, Jena, or Pellet.",
   "extensions": {
     "cases": [
       {
@@ -566,7 +566,7 @@
     "gufoPin": "f4122544133544eb4c6c467ba316302ab20b754a",
     "gufoshapes": {
       "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
-      "note": "This is gufoshapes as shipped inside the gUFO pin, not the separate nemo-ufes/gufoshapes repository pin used in the October 2026 Turtle round-trip check.",
+      "note": "This is gufoshapes as shipped inside the gUFO pin, not the separate nemo-ufes/gufoshapes repository pin used in the Turtle round-trip check.",
       "pathInPin": "examples/common/gufoshapes.ttl",
       "sha256": "84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
       "sourceRepository": "https://github.com/nemo-ufes/gufo"
