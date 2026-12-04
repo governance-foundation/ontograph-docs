@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "03-qualities",
  "model": "../ontouml-to-gufo-check/models/03-qualities/model.json",
- "model_sha256": "95514ad8a20368c5704701362232dd47723679cb5ea7c1c0897e38e856b192e8",
+ "model_sha256": "5696d582456f70ae085e5ab9f0cb9fbd29c2339e08fe73af8a4a4a41ed93afd6",
  "width": 656,
  "height": 397,
  "nodes": {

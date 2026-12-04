@@ -55,7 +55,7 @@
 <p class="lead">OntoGraph is an engine for OntoUML. We modelled each of the nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> in OntoUML and had OntoGraph generate gUFO from the models. Below is what each example shows, how we modelled it, what the engine produced, and where the output differs from the published Turtle.</p>
 <div class="callout" id="claim">
 <strong>What we claim</strong>
-<p>For these nine examples only: the seven valid ones conform to gufoshapes (the SHACL shapes for gUFO) under pySHACL and Apache Jena and are consistent under Pellet, and the two invalid ones are flagged for the mistake each was written to show. It is one direction, OntoUML to gUFO; a round trip is planned, not claimed. Our output is not identical to the published Turtle: every difference is classified, and the ones that matter are under <a href="#gap-discovery">Gap discovery</a>. The gUFO authors have not reviewed or endorsed this work.</p>
+<p>For these nine examples only: the seven valid ones conform to gufoshapes (the SHACL shapes for gUFO) under pySHACL and Apache Jena and are consistent under Pellet, and the two invalid ones are flagged for the mistake each was written to show. It is one direction, OntoUML to gUFO; a round trip is planned, not claimed. Our output is not identical to the published Turtle: every difference is classified, and the ones that matter are under <a href="#gap-discovery">Gap discovery</a>. The gUFO authors have not reviewed or endorsed this work. The limits of this claim are set out on the <a href="details/#limits">Limits</a> page.</p>
 </div>
 </section>
 <section class="section" id="examples" aria-labelledby="examples-title">
@@ -797,7 +797,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 <li><a href="shared-workspace/">Three models in one workspace</a></li>
 <li><a href="appointments/">Our own appointments case</a></li>
 <li><a href="details/">Limits and how this was checked</a></li>
-<li><a href="downloads/ontouml-to-gufo-check.zip">Evidence files</a> (ZIP, 200 KB)</li>
+<li><a href="downloads/ontouml-to-gufo-check.zip">Evidence files</a> (ZIP, 199 KB)</li>
 </ul>
 <p class="small" id="how-we-checked">How we checked: gUFO and gufoshapes at commit <code>f412254</code> · pySHACL 0.40.2 · Apache Jena 6.2.0 · Pellet via owlready2 0.51 · run on Windows.</p>
 </section>

@@ -2,7 +2,7 @@
  "format": "ontograph.research.class-diagram-layout.v1",
  "slug": "05-events",
  "model": "../ontouml-to-gufo-check/models/05-events/model.json",
- "model_sha256": "858a08275dd53f829d2590faf4da04bd6d7d012d6861aa9ee00b3647c1d6b95b",
+ "model_sha256": "f1715e1e149573b81f6b18e329c9e310b1ff3253391eb5ba7b54567876cfefdd",
  "width": 710,
  "height": 813,
  "nodes": {

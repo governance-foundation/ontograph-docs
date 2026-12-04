@@ -1,26 +1,48 @@
-# Reproduce the semantic viewpoints research package
+# Semantic viewpoints research package
 
-This archive contains the exact inputs, independently specified expectations, mappings, recorded results and runnable methods for three separate demonstrations. It is a review candidate; inspection or successful reproduction grants neither canonical acceptance nor site publication authority. Product code/data remain UNLICENSED; the preparation of this archive creates no general reuse grant. See LICENSE-NOTICES.md before distribution.
+This archive holds the inputs, independently specified expectations, mappings
+and recorded results for three demonstrations. Product code and data remain
+UNLICENSED; preparing this archive creates no general reuse grant. See
+LICENSE-NOTICES.md.
 
-Use Windows with Python 3.14.6 and RDFLib 7.6.0, assertions enabled. Separately install the complete lawful OntoGraph product package from runtime source `1c3e2f7d4f1957cf6061b7f03386e3adaf9758e5`, including all files in its release-manifest.json. Its ontograph.exe SHA-256 must be `688c5fc66d6b61963877fe5bd29324938f3cb03216eec58e0994137e0ee34a9d`. An executable alone is insufficient. Install the exact Java 17 OWL runtime, owned OWL provider and Java 21.0.7 / Apache Jena 6.2.0 provider matching prerequisites/tool-identities.json. Provider distributions, executables and credentials are excluded. The prerequisite list and file digests describe existing separately obtained dependencies; this archive does not install, download or license them.
+The recorded run used Windows, Python 3.14.6 and RDFLib 7.6.0. The OntoGraph
+binary used was built from source `1c3e2f7d4f1957cf6061b7f03386e3adaf9758e5`;
+its SHA-256 is
+`688c5fc66d6b61963877fe5bd29324938f3cb03216eec58e0994137e0ee34a9d`. The Java 17
+OWL runtime, the OWL provider, and Java 21.0.7 with Apache Jena 6.2.0 match
+prerequisites/tool-identities.json. Provider distributions are not included.
 
-Obtain the ZIP and its external SHA-256 from the reviewed download index. Run the supplied standalone package_verify.py from beside the ZIP to verify its external digest, complete member allowlist and per-file hashes before extracting. Replace the uppercase placeholders below with actual installed paths and the published digest. EXTRACTED_ROOT and FRESH_WORK must be new absolute paths outside any Git checkout, separate from each other and from the installed package. Never reuse a prior evidence directory.
+The package contains a standalone verifier (`package_verify.py`) that checks
+the archive digest, member allowlist and per-file hashes, and a journey script
+that records the three demonstrations below. Those scripts are part of the
+archive record; the research pages do not ask a reader to run them.
 
-```powershell
-python package_verify.py --archive REPRODUCTION_ZIP --sha256 ARCHIVE_SHA256 --extract EXTRACTED_ROOT
-python EXTRACTED_ROOT/scripts/research-demonstration/package_journey.py --root EXTRACTED_ROOT --binary INSTALLED_PACKAGE/ontograph.exe --java JAVA17/bin/java.exe --tools OWNED_OWL_PROVIDER --jena-home APACHE_JENA_6_2_0 --jena-java JAVA21/bin/java.exe --work-dir FRESH_WORK
-```
+The three recorded demonstrations are:
 
-The standalone verifier beside the ZIP must match the checksum in the same reviewed index. If extracting with another trusted ZIP utility, run `python scripts/research-demonstration/package_verify.py --root EXTRACTED_ROOT` before the journey. The journey verifies every allowlisted package file and every release-manifest file before launching any lane, plus all pinned provider files and executable digests. It copies the complete validated package into three fresh input roots so their scratch and mutation checks cannot interfere. No source checkout or undeclared local file is consulted. The archive itself remains unchanged.
+1. General non-gUFO OWL import, export, reimport and reexport. Four commands
+   completed with exit code 0. 22 source triples = 18 preserved + four omitted
+   restriction triples; the exported subset is RDF-isomorphic to its oracle,
+   the full source differs, and the export and reexport graphs and bytes agree.
+   No OWL reasoning or canonical lift occurs in this lane.
+2. Organisational OntoUML-grounded composition and a separate gUFO projection.
+   One complete pass covers all five cases, checking typed queries, recorded
+   source and mapping outcomes, OWL checks, finite-graph SHACL, reload, and
+   input/canonical nonmutation. Per-relation mediation minimums remain a
+   disclosed validation gap.
+3. All nine pinned gUFO source-admission cases: `passedCases=9`,
+   `selectedCases=9`, 808 source assertions; seven valid and two expected-
+   invalid examples. OWL consistency, 35 positive/forbidden entailment claims,
+   exact upstream SHACL signatures, 19 typed queries with reload,
+   source-assisted reimport, and expected pin and candidate-drift rejections
+   are checked separately. Expected nonzero drift rejections are successful
+   tests of fail-closed behaviour.
 
-The complete command runs these real operations:
+The recorded journey result is `journey-results.json`, with lane-specific
+receipts. RDF structure, OWL consistency and entailment, SHACL diagnostics and
+typed answers each have distinct scope; none of them proves conceptual
+correctness. There is no release, deployment or endorsement claim.
 
-1. General non-gUFO OWL import/export/reimport/reexport. Expect four exit-zero commands, 22 source triples = 18 preserved + four omitted restriction triples; exported subset is RDF-isomorphic to its oracle, full source differs, export/reexport graphs and bytes agree. No OWL reasoning or canonical lift occurs in this lane.
-2. Organisational OntoUML-grounded composition and separate gUFO projection. One complete fresh pass executes all five cases, checking typed queries, recorded source/mapping outcomes, OWL checks, finite-graph SHACL, reload and input/canonical nonmutation. Author evidence retains two passes; independent package reproduction uses `--repeats 1`. Per-relation mediation minimums remain a disclosed validation gap.
-3. All nine pinned gUFO source-admission cases. Expect `passedCases=9`, `selectedCases=9`, 808 source assertions; seven positive and two expected-invalid examples. OWL consistency, 35 positive/forbidden entailment claims, exact upstream SHACL signatures, 19 typed queries with reload, source-assisted reimport and expected pin/candidate-drift rejections are checked separately. Expected nonzero drift rejections are successful tests of fail-closed behavior.
-
-Success prints “Complete three-lane journey passed” and writes FRESH_WORK/journey-results.json, lane-specific receipts and private raw local observations. Raw observations may contain your host paths and are not public distribution material. A failed lane retains its evidence and exits nonzero; use a new directory after fixing the declared prerequisite or runner problem. Do not rewrite expectations to match a failure.
-
-Recorded evidence is context, never a replacement for running the three lanes. Original author counters remain historical, successor independent receipts remain separate, and a new independent package reviewer must bind the exact archive SHA-256. RDF structure, OWL consistency/entailment, SHACL diagnostics and typed answers each have distinct scope; none proves conceptual correctness or full C0–C7 acceptance. Runtime source identity has partial compiler-input coverage. There is no release, deployment, second-backend qualification, arbitrary OWL inverse or expert endorsement claim.
-
-Archive manifest/index intentionally exclude their own recursive hashes; the reviewed external archive digest binds both. Every other file is listed with exact SHA-256 and byte count. ZIP member names are portable relative POSIX paths; duplicate/case-colliding, absolute/traversing, symlink, missing, extra and changed-byte entries are rejected. Timestamps, permissions and member order are fixed for deterministic assembly. The source repository delivery PR records the exact producer candidate and independent acceptance separately from this package's baseline source/runtime identities.
+The archive manifest and index deliberately omit their own recursive hashes.
+Every other file is listed with its SHA-256 and byte count. ZIP member names
+are portable relative POSIX paths; duplicate, case-colliding, absolute,
+traversing, symlink, missing, extra and changed-byte entries are rejected.
