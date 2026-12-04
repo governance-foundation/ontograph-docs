@@ -1,0 +1,162 @@
+@prefix ns1: <http://purl.org/nemo/gufo#> .
+@prefix ns2: <https://purl.org/nemo/gufo-examples/objects-and-parts#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns2: a owl:Ontology ;
+    owl:imports ns1: .
+
+ns2:Car001Engine a ns2:Engine ;
+    rdfs:label "Car001Engine"@en ;
+    ns2:isEngineOf ns2:Car001 .
+
+ns2:Car002BenzenePortion a ns2:QuantityOfBenzene ;
+    rdfs:label "Car002BenzenePortion"@en ;
+    ns2:isBenzenePortionOf ns2:Car002DistillatePortion .
+
+ns2:Car002EthanolPortion a ns2:QuantityOfEthanol ;
+    rdfs:label "Car002EthanolPortion"@en ;
+    ns2:isEthanolPortionOf ns2:Car002FuelTankContents .
+
+ns2:isEngineOf a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isEngineOf"@en ;
+    rdfs:domain ns2:Engine ;
+    rdfs:range ns2:Car ;
+    rdfs:subPropertyOf ns1:isComponentOf .
+
+ns2:isFleetMemberOf a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isFleetMemberOf"@en ;
+    rdfs:domain ns2:Car ;
+    rdfs:range ns2:Fleet ;
+    rdfs:subPropertyOf ns1:isCollectionMemberOf .
+
+ns2:isWheelOf a owl:AsymmetricProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isWheelOf"@en ;
+    rdfs:domain ns2:Wheel ;
+    rdfs:range ns2:Car ;
+    rdfs:subPropertyOf ns1:isComponentOf .
+
+ns2:Car001 a ns2:Car ;
+    rdfs:label "Car001"@en ;
+    ns2:isFleetMemberOf ns2:CityWheelsFleet,
+        ns2:ElectricSubfleet .
+
+ns2:Car002DistillatePortion a ns2:QuantityOfPetroleumDistillate ;
+    rdfs:label "Car002DistillatePortion"@en ;
+    ns2:isDistillatePortionOf ns2:Car002FuelTankContents .
+
+ns2:DepotSupplyAfterTuesday a ns2:QuantityOfGasoline ;
+    rdfs:label "DepotSupplyAfterTuesday"@en ;
+    ns1:historicallyDependsOn ns2:DepotSupplyBeforeTuesday,
+        ns2:TuesdayDeliveryLot .
+
+ns2:DepotSupplyBeforeTuesday a ns2:QuantityOfGasoline ;
+    rdfs:label "DepotSupplyBeforeTuesday"@en .
+
+ns2:ElectricSubfleet a ns2:Fleet ;
+    rdfs:label "ElectricSubfleet"@en ;
+    ns1:isSubCollectionOf ns2:CityWheelsFleet .
+
+ns2:TuesdayDeliveryLot a ns2:QuantityOfGasoline ;
+    rdfs:label "TuesdayDeliveryLot"@en .
+
+ns2:isBenzenePortionOf a owl:AsymmetricProperty,
+        owl:FunctionalProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isBenzenePortionOf"@en ;
+    rdfs:domain ns2:QuantityOfBenzene ;
+    rdfs:range ns2:QuantityOfPetroleumDistillate ;
+    rdfs:subPropertyOf ns1:isSubQuantityOf .
+
+ns2:isDistillatePortionOf a owl:AsymmetricProperty,
+        owl:FunctionalProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isDistillatePortionOf"@en ;
+    rdfs:domain ns2:QuantityOfPetroleumDistillate ;
+    rdfs:range ns2:QuantityOfGasoline ;
+    rdfs:subPropertyOf ns1:isSubQuantityOf .
+
+ns2:isEthanolPortionOf a owl:AsymmetricProperty,
+        owl:FunctionalProperty,
+        owl:IrreflexiveProperty,
+        owl:ObjectProperty ;
+    rdfs:label "isEthanolPortionOf"@en ;
+    rdfs:domain ns2:QuantityOfEthanol ;
+    rdfs:range ns2:QuantityOfGasoline ;
+    rdfs:subPropertyOf ns1:isSubQuantityOf .
+
+ns2:Car002FuelTankContents a ns2:QuantityOfGasoline ;
+    rdfs:label "Car002FuelTankContents"@en ;
+    ns1:historicallyDependsOn ns2:DepotSupplyAfterTuesday .
+
+ns2:CityWheelsFleet a ns2:Fleet ;
+    rdfs:label "CityWheelsFleet"@en .
+
+ns2:Wheel a ns1:Kind,
+        owl:Class ;
+    rdfs:label "Wheel"@en ;
+    rdfs:subClassOf ns1:FunctionalComplex .
+
+ns2:Engine a ns1:Kind,
+        owl:Class ;
+    rdfs:label "Engine"@en ;
+    rdfs:subClassOf ns1:FunctionalComplex .
+
+ns2:Fleet a ns1:Kind,
+        owl:Class ;
+    rdfs:label "Fleet"@en ;
+    rdfs:subClassOf ns1:VariableCollection .
+
+ns2:QuantityOfBenzene a ns1:Kind,
+        owl:Class ;
+    rdfs:label "QuantityOfBenzene"@en ;
+    rdfs:subClassOf ns1:Quantity .
+
+ns2:QuantityOfEthanol a ns1:Kind,
+        owl:Class ;
+    rdfs:label "QuantityOfEthanol"@en ;
+    rdfs:subClassOf ns1:Quantity .
+
+ns2:Car a ns1:Kind,
+        owl:Class ;
+    rdfs:label "Car"@en ;
+    rdfs:subClassOf ns1:FunctionalComplex .
+
+ns2:QuantityOfPetroleumDistillate a ns1:Kind,
+        owl:Class ;
+    rdfs:label "QuantityOfPetroleumDistillate"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass ns2:QuantityOfBenzene ;
+            owl:onProperty [ owl:inverseOf ns2:isBenzenePortionOf ] ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        ns1:Quantity .
+
+ns2:QuantityOfGasoline a ns1:Kind,
+        owl:Class ;
+    rdfs:label "QuantityOfGasoline"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass ns2:QuantityOfEthanol ;
+            owl:onProperty [ owl:inverseOf ns2:isEthanolPortionOf ] ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass ns2:QuantityOfPetroleumDistillate ;
+            owl:onProperty [ owl:inverseOf ns2:isDistillatePortionOf ] ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        ns1:Quantity .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns2:QuantityOfGasoline ns2:QuantityOfEthanol ns2:QuantityOfPetroleumDistillate ns2:QuantityOfBenzene ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns2:Car ns2:Engine ns2:Wheel ) .
+

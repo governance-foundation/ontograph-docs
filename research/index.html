@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The nine gUFO examples in OntoUML · OntoGraph research</title>
+<meta name="description" content="The nine gUFO usage examples, modelled in OntoUML and projected to gUFO. For these nine examples only: the seven valid ones conform to gufoshapes and are consistent under Pellet, and the two invalid ones are flagged for the mistake each was written to show. One direction, OntoUML to gUFO; a round trip is planned, not claimed. The gUFO authors have not reviewed or endorsed this work.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/">
+<link rel="icon" href="brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<meta name="theme-color" content="#18362f">
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OntoGraph">
+<meta property="og:title" content="The nine gUFO examples in OntoUML">
+<meta property="og:description" content="For the nine gUFO usage examples only: seven valid models conform to gufoshapes and are consistent under Pellet; two invalid ones are flagged for the mistake each was written to show. One direction, OntoUML to gUFO; a round trip is planned, not claimed. The gUFO authors have not reviewed or endorsed this work.">
+<meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/">
+<meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
+<meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The nine gUFO examples in OntoUML">
+<meta name="twitter:description" content="For the nine gUFO usage examples only: seven valid models conform to gufoshapes and are consistent under Pellet; two invalid ones are flagged for the mistake each was written to show. One direction, OntoUML to gUFO; a round trip is planned, not claimed. The gUFO authors have not reviewed or endorsed this work.">
+<link rel="stylesheet" href="styles.css">
+<script src="classdiag.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../">
+<img class="brand-mark brand-mark-light" src="brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary">
+<a href="#examples">How each example played out</a>
+<a href="#model-diagrams">Class diagrams</a>
+<a href="#findings">What we found</a>
+<a href="#how-it-works">Model to query</a>
+<a href="#results">Results</a>
+<a href="#gap-discovery">Gap discovery</a>
+<a href="#questions">Questions</a>
+<a href="#more">More</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="eyebrow">OntoGraph research · gUFO usage examples</div>
+<h1 id="title">The nine gUFO examples,<br>modelled in OntoUML and projected to gUFO.</h1>
+<p class="lead">OntoGraph is an engine for OntoUML. We modelled each of the nine <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a> in OntoUML and had OntoGraph generate gUFO from the models. Below is what each example shows, how we modelled it, what the engine produced, and where the output differs from the published Turtle.</p>
+<div class="callout" id="claim">
+<strong>What we claim</strong>
+<p>For these nine examples only: the seven valid ones conform to gufoshapes (the SHACL shapes for gUFO) under pySHACL and Apache Jena and are consistent under Pellet, and the two invalid ones are flagged for the mistake each was written to show. It is one direction, OntoUML to gUFO; a round trip is planned, not claimed. Our output is not identical to the published Turtle: every difference is classified, and the ones that matter are under <a href="#gap-discovery">Gap discovery</a>. The gUFO authors have not reviewed or endorsed this work. The limits of this claim are set out on the <a href="details/#limits">Limits</a> page.</p>
+</div>
+</section>
+<section class="section" id="examples" aria-labelledby="examples-title">
+<div id="nine-examples"></div>
+<div class="section-heading">
+<h2 id="examples-title">How each example played out</h2>
+<p>We modelled each example from its published text, as an OntoUML model plus an instance file. OntoGraph projected those models to gUFO. The published Turtle, at gUFO commit <code>f412254</code>, is a comparison target only — not an input to the projector. For all seven valid examples OntoGraph reports no UFO-rule findings, gufoshapes conforms under pySHACL and Jena, and Pellet is consistent; each entry below adds only what is specific to its example. The <a href="#results">results table</a> is the recorded evidence. Each heading links to the upstream example; “class diagram” jumps to our model of it.</p>
+</div>
+<ul class="played-out">
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html"><strong>1. Endurant types</strong></a> (People &amp; Organizations) — <a href="#diagram-01-endurant-types">class diagram</a>. Kind, SubKind, Phase, Role, Category, RoleMixin and PhaseMixin. We modelled Agent as a category over Person and Organization, with the phases, roles and mixins from the example. Some individuals appear only in the published Turtle; checks that name them are not run.</p>
+</li>
+<li>
+<p><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl"><strong>1 invalid. Endurant types, invalid variant</strong></a> (Manager) — <a href="#diagram-invalid-01-endurant-types">class diagram</a>. A Kind (Manager) placed under a Role (Employee): a rigid type under an anti-rigid one. OntoGraph reports two UFO-rule errors for that placement. gufoshapes reports the same two violations. Pellet finds the published excerpt satisfiable. On our output the graph is consistent but Manager is unsatisfiable, because we state that kinds are pairwise disjoint. See <a href="#gap-discovery">Gap discovery</a>.</p>
+</li>
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html"><strong>2. Objects and their parts</strong></a> (Car fleet) — <a href="#diagram-02-objects-and-parts">class diagram</a>. FunctionalComplex, Collection, Quantity and their part-whole properties. In our OntoUML models these are a «kind» (restricted to functional complexes), a «collective» and a «quantity»; the projection gives them gufo:FunctionalComplex, gufo:VariableCollection (for Fleet) and gufo:Quantity as superclasses. Some individuals appear only in the published Turtle; checks that name them are not run.</p>
+</li>
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/03-qualities/index.html"><strong>3. Qualities and quality values</strong></a> (Retail products) — <a href="#diagram-03-qualities">class diagram</a>. Basic, enumerated and multidimensional quality values. None of the differences from the published Turtle change a result.</p>
+</li>
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html"><strong>4. Relators and extrinsic aspects</strong></a> (Employment &amp; marriage) — <a href="#diagram-04-relators">class diagram</a>. Reifying a relationship into rights and duties, and deriving a shortcut property. None of the differences change a result.</p>
+</li>
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html"><strong>5. Events</strong></a> (Football tournament) — <a href="#diagram-05-events">class diagram</a>. Participation, historical dependence, event parthood, creation, termination and aspect manifestation. We model the reified participation as an «event» class MatchParticipation and project <code>gufo:participatedIn</code>, not <code>:participatedInMatch</code>. See <a href="#questions">Questions</a>.</p>
+</li>
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/06-situations/index.html"><strong>6. Situations</strong></a> (Patient health record) — <a href="#diagram-06-situations">class diagram</a>. All five <code>gufo:Situation</code> subclasses, tracking change over time. In our model the situations are individuals in the instance file, so the class diagram does not draw them. A begin time for the sepsis alert exists only in the published Turtle; the example text does not state it, so we left it out.</p>
+</li>
+<li>
+<p><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html"><strong>7. Higher-order types</strong></a> (Wildlife classification) — <a href="#diagram-07-higher-order-types">class diagram</a>. The powertype pattern, <code>gufo:partitions</code>: we state it as a disjoint, complete generalization set categorised by AnimalSpecies. None of the differences change a result.</p>
+</li>
+<li>
+<p><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl"><strong>7 invalid. Higher-order types, invalid variant</strong></a> (Tiger) — <a href="#diagram-invalid-07-higher-order-types">class diagram</a>. A new species (Tiger) added without its disjointness declaration. OntoGraph reports one UFO-rule error: Tiger is in the AnimalSpecies partition without being declared disjoint from the other members. gufoshapes reports six violations, not five, because our invalid model includes Elephant and the published excerpt does not. Both report the same mistake: Tiger is not declared disjoint. See <a href="#gap-discovery">Gap discovery</a>.</p>
+</li>
+</ul>
+</section>
+<section class="section model-diagrams" id="model-diagrams" aria-labelledby="diagrams-title">
+<div class="section-heading">
+<h2 id="diagrams-title">Class diagrams of the nine models</h2>
+<p>Each diagram is drawn from our OntoUML model of the example. Classes show their OntoUML stereotype, with attributes or enumeration literals in a compartment below the name; hollow triangles are generalisations; a dot where generalisations meet is a generalization set, labelled with its name and constraint; dashed lines join a class to the type of its attributes and a generalization set to its categorizer; diamonds mark composition or collection wholes. Under each diagram, a note says what is not drawn. They are a reading aid, not figures from the published examples.</p>
+</div>
+<div class="diagram-card" id="diagram-01-endurant-types" data-classdiag="01-endurant-types">
+<h3 class="diagram-title" id="dt-01-endurant-types">Example 01 — Endurant types</h3>
+<p class="diagram-desc" id="dd-01-endurant-types">The «category» Agent generalises the «kind» classes Person and Organization (the generalization set “Agent kinds”, disjoint), the «roleMixin» Customer and the «phaseMixin» classes ActiveAgent and InactiveAgent (“Agent activity”, disjoint). Person is specialised by the «phase» classes Child and Adult (“Person age phases”, disjoint) and the «role» classes Student and Employee; Organization by the «subkind» University.</p>
+<figure aria-labelledby="dt-01-endurant-types" aria-describedby="dd-01-endurant-types">
+<img src="diagrams/01-endurant-types.svg" alt="Class diagram of 1. Endurant types, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent. Generalization sets: Agent kinds {disjoint}: Person, Organization specialise Agent; Person age phases {disjoint}: Child, Adult specialise Person; Agent activity {disjoint}: ActiveAgent, InactiveAgent specialise Agent.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1. Endurant types</a>. Class diagram of our OntoUML model: classes, generalisations, generalization sets and relations. Each generalization set is drawn as a dot where its generalizations meet, labelled with its name and constraint; the three sets here are declared disjoint, and the model does not state whether they are complete. Not drawn: the instance file.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Agent["Agent"]
+  Agent : &lt;&lt;category&gt;&gt;
+  class Person["Person"]
+  Person : &lt;&lt;kind&gt;&gt;
+  class Organization["Organization"]
+  Organization : &lt;&lt;kind&gt;&gt;
+  class University["University"]
+  University : &lt;&lt;subkind&gt;&gt;
+  class Child["Child"]
+  Child : &lt;&lt;phase&gt;&gt;
+  class Adult["Adult"]
+  Adult : &lt;&lt;phase&gt;&gt;
+  class Student["Student"]
+  Student : &lt;&lt;role&gt;&gt;
+  class Employee["Employee"]
+  Employee : &lt;&lt;role&gt;&gt;
+  class Customer["Customer"]
+  Customer : &lt;&lt;roleMixin&gt;&gt;
+  class ActiveAgent["ActiveAgent"]
+  ActiveAgent : &lt;&lt;phaseMixin&gt;&gt;
+  class InactiveAgent["InactiveAgent"]
+  InactiveAgent : &lt;&lt;phaseMixin&gt;&gt;
+  Person --|&gt; Agent
+  Organization --|&gt; Agent
+  University --|&gt; Organization
+  Child --|&gt; Person
+  Adult --|&gt; Person
+  Student --|&gt; Person
+  Employee --|&gt; Person
+  Customer --|&gt; Agent
+  ActiveAgent --|&gt; Agent
+  InactiveAgent --|&gt; Agent
+  %% generalization set Agent kinds {disjoint}: Person, Organization specialise Agent
+  %% generalization set Person age phases {disjoint}: Child, Adult specialise Person
+  %% generalization set Agent activity {disjoint}: ActiveAgent, InactiveAgent specialise Agent</code></pre>
+<p class="small"><a href="diagrams/01-endurant-types.mmd">diagrams/01-endurant-types.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-02-objects-and-parts" data-classdiag="02-objects-and-parts">
+<h3 class="diagram-title" id="dt-02-objects-and-parts">Example 02 — Objects and their parts</h3>
+<p class="diagram-desc" id="dd-02-objects-and-parts">Parthood among objects and quantities: Engine and Wheel are components of Car, Car is a member of the «collective» Fleet, and a Fleet can be a sub-collection of a Fleet. QuantityOfEthanol and QuantityOfPetroleumDistillate are sub-quantities of QuantityOfGasoline, and QuantityOfBenzene of QuantityOfPetroleumDistillate; QuantityOfGasoline also has a «historicalDependence» on itself. In gUFO’s terms, Car, Engine and Wheel are FunctionalComplexes, Fleet is a Collection and the four quantities are Quantities.</p>
+<figure aria-labelledby="dt-02-objects-and-parts" aria-describedby="dd-02-objects-and-parts">
+<img src="diagrams/02-objects-and-parts.svg" alt="Class diagram of 2. Objects and their parts, drawn from the authored OntoUML JSON. Classes: Car (kind); Engine (kind); Wheel (kind); Fleet (collective); QuantityOfGasoline (quantity); QuantityOfEthanol (quantity); QuantityOfPetroleumDistillate (quantity); QuantityOfBenzene (quantity). Relations: componentOf between Engine and Car; componentOf between Wheel and Car; memberOf between Car and Fleet; subCollectionOf between Fleet and Fleet; subQuantityOf between QuantityOfEthanol and QuantityOfGasoline; subQuantityOf between QuantityOfPetroleumDistillate and QuantityOfGasoline; subQuantityOf between QuantityOfBenzene and QuantityOfPetroleumDistillate; historicalDependence between QuantityOfGasoline and QuantityOfGasoline.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html">2. Objects and their parts</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the instance file.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Car["Car"]
+  Car : &lt;&lt;kind&gt;&gt;
+  class Engine["Engine"]
+  Engine : &lt;&lt;kind&gt;&gt;
+  class Wheel["Wheel"]
+  Wheel : &lt;&lt;kind&gt;&gt;
+  class Fleet["Fleet"]
+  Fleet : &lt;&lt;collective&gt;&gt;
+  class QuantityOfGasoline["QuantityOfGasoline"]
+  QuantityOfGasoline : &lt;&lt;quantity&gt;&gt;
+  class QuantityOfEthanol["QuantityOfEthanol"]
+  QuantityOfEthanol : &lt;&lt;quantity&gt;&gt;
+  class QuantityOfPetroleumDistillate["QuantityOfPetroleumDistillate"]
+  QuantityOfPetroleumDistillate : &lt;&lt;quantity&gt;&gt;
+  class QuantityOfBenzene["QuantityOfBenzene"]
+  QuantityOfBenzene : &lt;&lt;quantity&gt;&gt;
+  Engine *-- Car : componentOf
+  Wheel *-- Car : componentOf
+  Car *-- Fleet : memberOf
+  Fleet *-- Fleet : subCollectionOf
+  QuantityOfEthanol "1" *-- "0..1" QuantityOfGasoline : subQuantityOf
+  QuantityOfPetroleumDistillate "1" *-- "0..1" QuantityOfGasoline : subQuantityOf
+  QuantityOfBenzene "1" *-- "0..1" QuantityOfPetroleumDistillate : subQuantityOf
+  QuantityOfGasoline -- QuantityOfGasoline : historicalDependence</code></pre>
+<p class="small"><a href="diagrams/02-objects-and-parts.mmd">diagrams/02-objects-and-parts.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-03-qualities" data-classdiag="03-qualities">
+<h3 class="diagram-title" id="dt-03-qualities">Example 03 — Qualities and quality values</h3>
+<p class="diagram-desc" id="dd-03-qualities">Three «quality» types each characterise a «kind»: Mass (Gemstone), Size (TShirt) and Color (Painting). Each quality has one attribute, shown in its attribute compartment and tied by a dashed line to the type of its value: Mass.massInGrams is a double, Size.hasSizeValue is the «enumeration» ShirtSize (S, M, L, XL), and Color.hasColorValueInRGB is the «datatype» ColorValueInRGB, whose three components are nonNegativeInteger.</p>
+<figure aria-labelledby="dt-03-qualities" aria-describedby="dd-03-qualities">
+<img src="diagrams/03-qualities.svg" alt="Class diagram of 3. Qualities and quality values, drawn from the authored OntoUML JSON. Classes: Gemstone (kind); TShirt (kind); Painting (kind); double (datatype); nonNegativeInteger (datatype); Mass (quality); ShirtSize (enumeration); Size (quality); ColorValueInRGB (datatype); Color (quality). Relations: characterization between Mass and Gemstone; characterization between Size and TShirt; characterization between Color and Painting. Attributes (class: name : type): Mass: massInGrams : double | Size: hasSizeValue : ShirtSize | ColorValueInRGB: hasRedValueComponent : nonNegativeInteger; hasGreenValueComponent : nonNegativeInteger; hasBlueValueComponent : nonNegativeInteger | Color: hasColorValueInRGB : ColorValueInRGB. Enumeration literals: ShirtSize: S, M, L, XL.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/03-qualities/index.html">3. Qualities and quality values</a>. Class diagram of our OntoUML model: classes, generalisations, attributes and relations. Attributes are listed in each class’s compartment, and a dashed line joins a class to the type of its attributes. Not drawn: the instance file.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Gemstone["Gemstone"]
+  Gemstone : &lt;&lt;kind&gt;&gt;
+  class TShirt["TShirt"]
+  TShirt : &lt;&lt;kind&gt;&gt;
+  class Painting["Painting"]
+  Painting : &lt;&lt;kind&gt;&gt;
+  class double["double"]
+  double : &lt;&lt;datatype&gt;&gt;
+  class nonNegativeInteger["nonNegativeInteger"]
+  nonNegativeInteger : &lt;&lt;datatype&gt;&gt;
+  class Mass["Mass"]
+  Mass : &lt;&lt;quality&gt;&gt;
+  Mass : +double massInGrams
+  class ShirtSize["ShirtSize"]
+  ShirtSize : &lt;&lt;enumeration&gt;&gt;
+  ShirtSize : S
+  ShirtSize : M
+  ShirtSize : L
+  ShirtSize : XL
+  class Size["Size"]
+  Size : &lt;&lt;quality&gt;&gt;
+  Size : +ShirtSize hasSizeValue
+  class ColorValueInRGB["ColorValueInRGB"]
+  ColorValueInRGB : &lt;&lt;datatype&gt;&gt;
+  ColorValueInRGB : +nonNegativeInteger hasRedValueComponent
+  ColorValueInRGB : +nonNegativeInteger hasGreenValueComponent
+  ColorValueInRGB : +nonNegativeInteger hasBlueValueComponent
+  class Color["Color"]
+  Color : &lt;&lt;quality&gt;&gt;
+  Color : +ColorValueInRGB hasColorValueInRGB
+  Mass -- "1" Gemstone : characterization
+  Size -- TShirt : characterization
+  Color -- Painting : characterization
+  Mass ..&gt; double
+  Size ..&gt; ShirtSize
+  ColorValueInRGB ..&gt; nonNegativeInteger
+  Color ..&gt; ColorValueInRGB</code></pre>
+<p class="small"><a href="diagrams/03-qualities.mmd">diagrams/03-qualities.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-04-relators" data-classdiag="04-relators">
+<h3 class="diagram-title" id="dt-04-relators">Example 04 — Relators and extrinsic aspects</h3>
+<p class="diagram-desc" id="dd-04-relators">The «relator» Employment mediates the «role» classes Employee (of Person) and Employer (of Organization), which are also linked by the «material» relation employedBy. Four «mode» classes are parts of Employment — RightToSalary, DutyToPaySalary, DutyToWork and RightToLabor — each characterising one role and externally dependent on the other. Marriage is a second «relator», mediating Person.</p>
+<figure aria-labelledby="dt-04-relators" aria-describedby="dd-04-relators">
+<img src="diagrams/04-relators.svg" alt="Class diagram of 4. Relators and extrinsic aspects, drawn from the authored OntoUML JSON. Classes: Person (kind); Organization (kind); Employee (role); Employer (role); Employment (relator); RightToSalary (mode); DutyToPaySalary (mode); DutyToWork (mode); RightToLabor (mode); Marriage (relator). Generalisations: Employee specialises Person; Employer specialises Organization. Relations: mediation between Employment and Employee; mediation between Employment and Employer; characterization between RightToSalary and Employee; externalDependence between RightToSalary and Employer; association between RightToSalary and Employment; characterization between DutyToPaySalary and Employer; externalDependence between DutyToPaySalary and Employee; association between DutyToPaySalary and Employment; characterization between DutyToWork and Employee; externalDependence between DutyToWork and Employer; association between DutyToWork and Employment; characterization between RightToLabor and Employer; externalDependence between RightToLabor and Employee; association between RightToLabor and Employment; material between Employee and Employer; mediation between Marriage and Person.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">4. Relators and extrinsic aspects</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the instance file.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Person["Person"]
+  Person : &lt;&lt;kind&gt;&gt;
+  class Organization["Organization"]
+  Organization : &lt;&lt;kind&gt;&gt;
+  class Employee["Employee"]
+  Employee : &lt;&lt;role&gt;&gt;
+  class Employer["Employer"]
+  Employer : &lt;&lt;role&gt;&gt;
+  class Employment["Employment"]
+  Employment : &lt;&lt;relator&gt;&gt;
+  class RightToSalary["RightToSalary"]
+  RightToSalary : &lt;&lt;mode&gt;&gt;
+  class DutyToPaySalary["DutyToPaySalary"]
+  DutyToPaySalary : &lt;&lt;mode&gt;&gt;
+  class DutyToWork["DutyToWork"]
+  DutyToWork : &lt;&lt;mode&gt;&gt;
+  class RightToLabor["RightToLabor"]
+  RightToLabor : &lt;&lt;mode&gt;&gt;
+  class Marriage["Marriage"]
+  Marriage : &lt;&lt;relator&gt;&gt;
+  Employee --|&gt; Person
+  Employer --|&gt; Organization
+  Employment -- Employee : mediation
+  Employment -- Employer : mediation
+  RightToSalary -- Employee : characterization
+  RightToSalary -- Employer : externalDependence
+  RightToSalary *-- Employment
+  DutyToPaySalary -- Employer : characterization
+  DutyToPaySalary -- Employee : externalDependence
+  DutyToPaySalary *-- Employment
+  DutyToWork -- Employee : characterization
+  DutyToWork -- Employer : externalDependence
+  DutyToWork *-- Employment
+  RightToLabor -- Employer : characterization
+  RightToLabor -- Employee : externalDependence
+  RightToLabor *-- Employment
+  Employee -- Employer : material
+  Marriage -- "1..*" Person : mediation</code></pre>
+<p class="small"><a href="diagrams/04-relators.mmd">diagrams/04-relators.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-05-events" data-classdiag="05-events">
+<h3 class="diagram-title" id="dt-05-events">Example 05 — Events</h3>
+<p class="diagram-desc" id="dd-05-events">Match and OpeningCeremony are parts of the «event» Tournament; SemiFinal and Final specialise Match (a generalization set that is disjoint and not complete), and Final has a «historicalDependence» on SemiFinal. The «kind» Player participates in Match directly and through MatchParticipation, an «event» part of Match; the «mode» KneeInjury characterises Player and is manifested in a Match; the «kind» Club is related to OpeningCeremony by «creation» and «termination».</p>
+<figure aria-labelledby="dt-05-events" aria-describedby="dd-05-events">
+<img src="diagrams/05-events.svg" alt="Class diagram of 5. Events, drawn from the authored OntoUML JSON. Classes: Tournament (event); Match (event); SemiFinal (event); Final (event); OpeningCeremony (event); Player (kind); Club (kind); MatchParticipation (event); KneeInjury (mode). Generalisations: SemiFinal specialises Match; Final specialises Match. Relations: association between Match and Tournament; association between OpeningCeremony and Tournament; historicalDependence between Final and SemiFinal; participation between Player and Match; participational between MatchParticipation and Match; participation between Player and MatchParticipation; characterization between KneeInjury and Player; manifestation between KneeInjury and Match; creation between Club and OpeningCeremony; termination between Club and OpeningCeremony. Generalization sets: {disjoint, incomplete}: SemiFinal, Final specialise Match.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html">5. Events</a>. Class diagram of our OntoUML model: classes, generalisations, a generalization set and relations. The set of SemiFinal and Final is labelled {disjoint, incomplete}. Not drawn: the instance file.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Tournament["Tournament"]
+  Tournament : &lt;&lt;event&gt;&gt;
+  class Match["Match"]
+  Match : &lt;&lt;event&gt;&gt;
+  class SemiFinal["SemiFinal"]
+  SemiFinal : &lt;&lt;event&gt;&gt;
+  class Final["Final"]
+  Final : &lt;&lt;event&gt;&gt;
+  class OpeningCeremony["OpeningCeremony"]
+  OpeningCeremony : &lt;&lt;event&gt;&gt;
+  class Player["Player"]
+  Player : &lt;&lt;kind&gt;&gt;
+  class Club["Club"]
+  Club : &lt;&lt;kind&gt;&gt;
+  class MatchParticipation["MatchParticipation"]
+  MatchParticipation : &lt;&lt;event&gt;&gt;
+  class KneeInjury["KneeInjury"]
+  KneeInjury : &lt;&lt;mode&gt;&gt;
+  SemiFinal --|&gt; Match
+  Final --|&gt; Match
+  Match *-- Tournament
+  OpeningCeremony *-- Tournament
+  Final -- SemiFinal : historicalDependence
+  Player -- Match : participation
+  MatchParticipation *-- Match : participational
+  Player "1" -- MatchParticipation : participation
+  KneeInjury -- Player : characterization
+  KneeInjury -- Match : manifestation
+  Club -- OpeningCeremony : creation
+  Club -- OpeningCeremony : termination
+  %% generalization set {disjoint, incomplete}: SemiFinal, Final specialise Match</code></pre>
+<p class="small"><a href="diagrams/05-events.mmd">diagrams/05-events.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-06-situations" data-classdiag="06-situations">
+<h3 class="diagram-title" id="dt-06-situations">Example 06 — Situations</h3>
+<p class="diagram-desc" id="dd-06-situations">The «kind» Patient has the «phase» classes OverweightPerson and FebrilePatient, the «quality» Weight, the component Heart, and the «comparative» relation heavierThan between patients. HeartTransplantSurgery and SepsisAlert («event»), DentalCrown («kind»), PorcelainQuantity and CompositeResinQuantity («quantity», gUFO’s Quantity) and the «datatype» double appear without drawn relations. The situations themselves are individuals in the instance file and are not drawn.</p>
+<figure aria-labelledby="dt-06-situations" aria-describedby="dd-06-situations">
+<img src="diagrams/06-situations.svg" alt="Class diagram of 6. Situations, drawn from the authored OntoUML JSON. Classes: Patient (kind); OverweightPerson (phase); FebrilePatient (phase); Weight (quality); double (datatype); Heart (kind); HeartTransplantSurgery (event); DentalCrown (kind); PorcelainQuantity (quantity); CompositeResinQuantity (quantity); SepsisAlert (event). Generalisations: OverweightPerson specialises Patient; FebrilePatient specialises Patient. Relations: characterization between Weight and Patient; componentOf between Heart and Patient; comparative between Patient and Patient.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/06-situations/index.html">6. Situations</a>. Class diagram of our OntoUML model: classes, generalisations and relations. Not drawn: the situations. In our model they are individuals in the instance file (nine, in five kinds: quality-value attributions, temporary instantiation, parthood, constitution and a relationship), not classes.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Patient["Patient"]
+  Patient : &lt;&lt;kind&gt;&gt;
+  class OverweightPerson["OverweightPerson"]
+  OverweightPerson : &lt;&lt;phase&gt;&gt;
+  class FebrilePatient["FebrilePatient"]
+  FebrilePatient : &lt;&lt;phase&gt;&gt;
+  class Weight["Weight"]
+  Weight : &lt;&lt;quality&gt;&gt;
+  class double["double"]
+  double : &lt;&lt;datatype&gt;&gt;
+  class Heart["Heart"]
+  Heart : &lt;&lt;kind&gt;&gt;
+  class HeartTransplantSurgery["HeartTransplantSurgery"]
+  HeartTransplantSurgery : &lt;&lt;event&gt;&gt;
+  class DentalCrown["DentalCrown"]
+  DentalCrown : &lt;&lt;kind&gt;&gt;
+  class PorcelainQuantity["PorcelainQuantity"]
+  PorcelainQuantity : &lt;&lt;quantity&gt;&gt;
+  class CompositeResinQuantity["CompositeResinQuantity"]
+  CompositeResinQuantity : &lt;&lt;quantity&gt;&gt;
+  class SepsisAlert["SepsisAlert"]
+  SepsisAlert : &lt;&lt;event&gt;&gt;
+  OverweightPerson --|&gt; Patient
+  FebrilePatient --|&gt; Patient
+  Weight -- Patient : characterization
+  Heart *-- Patient : componentOf
+  Patient -- Patient : comparative</code></pre>
+<p class="small"><a href="diagrams/06-situations.mmd">diagrams/06-situations.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-07-higher-order-types" data-classdiag="07-higher-order-types">
+<h3 class="diagram-title" id="dt-07-higher-order-types">Example 07 — Higher-order types</h3>
+<p class="diagram-desc" id="dd-07-higher-order-types">Lion, Hyena and Elephant are «subkind» classes of the «kind» Animal, in the generalization set “Animal by species” (disjoint, complete), whose categorizer is the higher-order «type» AnimalSpecies. AnimalSpecies has the attribute hasConservationStatus, whose type is the «enumeration» ConservationStatus (Endangered, Vulnerable, LeastConcern).</p>
+<figure aria-labelledby="dt-07-higher-order-types" aria-describedby="dd-07-higher-order-types">
+<img src="diagrams/07-higher-order-types.svg" alt="Class diagram of 7. Higher-order types, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal. Attributes (class: name : type): AnimalSpecies: hasConservationStatus : ConservationStatus. Enumeration literals: ConservationStatus: Endangered, Vulnerable, LeastConcern. Generalization sets: Animal by species {disjoint, complete}: Lion, Hyena, Elephant specialise Animal, categorized by AnimalSpecies.">
+<figcaption><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7. Higher-order types</a>. Class diagram of our OntoUML model: classes, generalisations, a generalization set and attributes. The set “Animal by species” is labelled {disjoint, complete}; a dashed «categorizer» line joins it to AnimalSpecies, and a dashed line joins AnimalSpecies to the type of its attribute, with the literals of ConservationStatus listed in its compartment. Not drawn: the instance file.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Animal["Animal"]
+  Animal : &lt;&lt;kind&gt;&gt;
+  class AnimalSpecies["AnimalSpecies"]
+  AnimalSpecies : &lt;&lt;type&gt;&gt;
+  AnimalSpecies : +ConservationStatus hasConservationStatus
+  class Lion["Lion"]
+  Lion : &lt;&lt;subkind&gt;&gt;
+  class Hyena["Hyena"]
+  Hyena : &lt;&lt;subkind&gt;&gt;
+  class Elephant["Elephant"]
+  Elephant : &lt;&lt;subkind&gt;&gt;
+  class ConservationStatus["ConservationStatus"]
+  ConservationStatus : &lt;&lt;enumeration&gt;&gt;
+  ConservationStatus : Endangered
+  ConservationStatus : Vulnerable
+  ConservationStatus : LeastConcern
+  Lion --|&gt; Animal
+  Hyena --|&gt; Animal
+  Elephant --|&gt; Animal
+  AnimalSpecies ..&gt; ConservationStatus
+  %% generalization set Animal by species {disjoint, complete}: Lion, Hyena, Elephant specialise Animal (categorizer AnimalSpecies)</code></pre>
+<p class="small"><a href="diagrams/07-higher-order-types.mmd">diagrams/07-higher-order-types.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-invalid-01-endurant-types" data-classdiag="invalid-01-endurant-types">
+<h3 class="diagram-title" id="dt-invalid-01-endurant-types">Example 01, invalid variant — Endurant types</h3>
+<p class="diagram-desc" id="dd-invalid-01-endurant-types">The endurant-types model with one addition: the «kind» Manager specialises the «role» Employee. This is the specialisation behind the two UFO-rule errors reported for this variant above.</p>
+<figure aria-labelledby="dt-invalid-01-endurant-types" aria-describedby="dd-invalid-01-endurant-types">
+<img src="diagrams/invalid-01-endurant-types.svg" alt="Class diagram of 1, invalid variant, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin); Manager (kind). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent; Manager specialises Employee. Generalization sets: Agent kinds {disjoint}: Person, Organization specialise Agent; Person age phases {disjoint}: Child, Adult specialise Person; Agent activity {disjoint}: ActiveAgent, InactiveAgent specialise Agent.">
+<figcaption><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl">1, the upstream invalid Turtle file</a>. Class diagram of our OntoUML model: classes, generalisations, generalization sets and relations. The three generalization sets are drawn as in example 1. Not drawn: the instance file. The only change from example 1 is the specialisation of Employee by Manager.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Agent["Agent"]
+  Agent : &lt;&lt;category&gt;&gt;
+  class Person["Person"]
+  Person : &lt;&lt;kind&gt;&gt;
+  class Organization["Organization"]
+  Organization : &lt;&lt;kind&gt;&gt;
+  class University["University"]
+  University : &lt;&lt;subkind&gt;&gt;
+  class Child["Child"]
+  Child : &lt;&lt;phase&gt;&gt;
+  class Adult["Adult"]
+  Adult : &lt;&lt;phase&gt;&gt;
+  class Student["Student"]
+  Student : &lt;&lt;role&gt;&gt;
+  class Employee["Employee"]
+  Employee : &lt;&lt;role&gt;&gt;
+  class Customer["Customer"]
+  Customer : &lt;&lt;roleMixin&gt;&gt;
+  class ActiveAgent["ActiveAgent"]
+  ActiveAgent : &lt;&lt;phaseMixin&gt;&gt;
+  class InactiveAgent["InactiveAgent"]
+  InactiveAgent : &lt;&lt;phaseMixin&gt;&gt;
+  class Manager["Manager"]
+  Manager : &lt;&lt;kind&gt;&gt;
+  Person --|&gt; Agent
+  Organization --|&gt; Agent
+  University --|&gt; Organization
+  Child --|&gt; Person
+  Adult --|&gt; Person
+  Student --|&gt; Person
+  Employee --|&gt; Person
+  Customer --|&gt; Agent
+  ActiveAgent --|&gt; Agent
+  InactiveAgent --|&gt; Agent
+  Manager --|&gt; Employee
+  %% generalization set Agent kinds {disjoint}: Person, Organization specialise Agent
+  %% generalization set Person age phases {disjoint}: Child, Adult specialise Person
+  %% generalization set Agent activity {disjoint}: ActiveAgent, InactiveAgent specialise Agent</code></pre>
+<p class="small"><a href="diagrams/invalid-01-endurant-types.mmd">diagrams/invalid-01-endurant-types.mmd</a></p>
+</details>
+</div>
+<div class="diagram-card" id="diagram-invalid-07-higher-order-types" data-classdiag="invalid-07-higher-order-types">
+<h3 class="diagram-title" id="dt-invalid-07-higher-order-types">Example 07, invalid variant — Higher-order types</h3>
+<p class="diagram-desc" id="dd-invalid-07-higher-order-types">The higher-order model with Tiger added as a fourth «subkind» of Animal, in a second generalization set that is not declared disjoint from Lion, Hyena and Elephant — the case reported for this variant above.</p>
+<figure aria-labelledby="dt-invalid-07-higher-order-types" aria-describedby="dd-invalid-07-higher-order-types">
+<img src="diagrams/invalid-07-higher-order-types.svg" alt="Class diagram of 7, invalid variant, drawn from the authored OntoUML JSON. Classes: Animal (kind); AnimalSpecies (type); Lion (subkind); Hyena (subkind); Elephant (subkind); ConservationStatus (enumeration); Tiger (subkind). Generalisations: Lion specialises Animal; Hyena specialises Animal; Elephant specialises Animal; Tiger specialises Animal. Attributes (class: name : type): AnimalSpecies: hasConservationStatus : ConservationStatus. Enumeration literals: ConservationStatus: Endangered, Vulnerable, LeastConcern. Generalization sets: Animal by species {disjoint, complete}: Lion, Hyena, Elephant specialise Animal, categorized by AnimalSpecies; Tiger added later {overlapping, incomplete}: Tiger specialise Animal, categorized by AnimalSpecies.">
+<figcaption><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl">7, the upstream invalid Turtle file</a>. Class diagram of our OntoUML model: classes, generalisations, generalization sets and attributes. Both generalization sets are drawn with their constraints: “Animal by species” {disjoint, complete}, and the added “Tiger added later” {overlapping, incomplete}, which contains only Tiger and shares the AnimalSpecies categorizer. That second set is the mistake this variant shows.</figcaption>
+</figure>
+<details>
+<summary>Mermaid source</summary>
+<pre class="command" tabindex="0"><code>classDiagram
+  class Animal["Animal"]
+  Animal : &lt;&lt;kind&gt;&gt;
+  class AnimalSpecies["AnimalSpecies"]
+  AnimalSpecies : &lt;&lt;type&gt;&gt;
+  AnimalSpecies : +ConservationStatus hasConservationStatus
+  class Lion["Lion"]
+  Lion : &lt;&lt;subkind&gt;&gt;
+  class Hyena["Hyena"]
+  Hyena : &lt;&lt;subkind&gt;&gt;
+  class Elephant["Elephant"]
+  Elephant : &lt;&lt;subkind&gt;&gt;
+  class ConservationStatus["ConservationStatus"]
+  ConservationStatus : &lt;&lt;enumeration&gt;&gt;
+  ConservationStatus : Endangered
+  ConservationStatus : Vulnerable
+  ConservationStatus : LeastConcern
+  class Tiger["Tiger"]
+  Tiger : &lt;&lt;subkind&gt;&gt;
+  Lion --|&gt; Animal
+  Hyena --|&gt; Animal
+  Elephant --|&gt; Animal
+  Tiger --|&gt; Animal
+  AnimalSpecies ..&gt; ConservationStatus
+  %% generalization set Animal by species {disjoint, complete}: Lion, Hyena, Elephant specialise Animal (categorizer AnimalSpecies)
+  %% generalization set Tiger added later {overlapping, incomplete}: Tiger specialise Animal (categorizer AnimalSpecies)</code></pre>
+<p class="small"><a href="diagrams/invalid-07-higher-order-types.mmd">diagrams/invalid-07-higher-order-types.mmd</a></p>
+</details>
+</div>
+</section>
+<section class="section" id="findings" aria-labelledby="findings-title">
+<div class="section-heading">
+<h2 id="findings-title">What we found</h2>
+<p>Every unmatched triple against the published Turtle is classified (0 unclassified on all nine cases). Most differences are annotations and ontology headers, individuals that appear only in the Turtle, extra axioms OntoGraph derives from UFO, equivalent OWL forms, or stereotypes OntoUML requires and the published files sometimes leave untyped. The differences that change a result, or that we would value a view on, are under <a href="#gap-discovery">Gap discovery</a> and <a href="#questions">Questions</a>.</p>
+</div>
+</section>
+<section class="section" id="how-it-works" aria-labelledby="how-title">
+<div class="section-heading">
+<h2 id="how-title">From a model to a query</h2>
+<p>OntoGraph loads an OntoUML model, with optional instance data, applies UFO rules, projects gUFO, and answers checks and queries on the result. A model can also be written in Tonto, a textual notation for OntoUML, and translated into the same OntoUML model first. The projector always runs on the model, never on the published Turtle.</p>
+</div>
+
+<div class="arch" role="img" aria-labelledby="arch-title" aria-describedby="arch-desc">
+<p class="small" id="arch-title">Architecture: from a model to checked gUFO</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" aria-hidden="true">
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker>
+</defs>
+<rect x="0" y="0" width="900" height="500" fill="#fbfaf6"/>
+<text x="16" y="28" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Inputs</text>
+<rect x="16" y="44" width="200" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="116" y="68" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Example prose</text>
+<text x="116" y="86" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">gUFO usage examples</text>
+<line x1="216" y1="72" x2="250" y2="72" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="44" width="220" height="56" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="368" y="68" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Authored OntoUML JSON</text>
+<text x="368" y="86" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">model + instance file</text>
+
+<rect x="16" y="120" width="200" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="116" y="144" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Tonto source</text>
+<text x="116" y="162" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">.tonto  (0.9.4 grammar)</text>
+<line x1="216" y1="148" x2="250" y2="148" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="120" width="220" height="56" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="368" y="140" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">ontograph-dsl-tonto</text>
+<text x="368" y="156" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">parse · lower · corrections</text>
+<text x="368" y="170" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">dual verdicts, model unchanged</text>
+<line x1="478" y1="148" x2="512" y2="148" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="520" y="120" width="200" height="56" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="620" y="144" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">OntoUML model</text>
+<text x="620" y="162" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">same project as authored JSON</text>
+
+<path d="M478,72 H620 V112" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+<path d="M620,176 V214 H150 V244" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+
+<text x="16" y="236" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">OntoGraph engine</text>
+<rect x="16" y="252" width="170" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="101" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Import /</text>
+<text x="101" y="294" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">normalisation</text>
+<line x1="186" y1="284" x2="214" y2="284" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="222" y="252" width="160" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="302" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">UFO rule engine</text>
+<text x="302" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">findings can block</text>
+<line x1="382" y1="284" x2="410" y2="284" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="418" y="252" width="200" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="518" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">gUFO projector</text>
+<text x="518" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">+ instance file merge</text>
+<line x1="618" y1="284" x2="646" y2="284" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="654" y="252" width="230" height="64" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="769" y="276" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Storage / query</text>
+<text x="769" y="294" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">workspace, query engine</text>
+
+<text x="16" y="348" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Outputs and checks</text>
+<path d="M518,316 V344 H368 V364" fill="none" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="258" y="372" width="220" height="56" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="368" y="396" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">gUFO Turtle</text>
+<text x="368" y="414" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="11">projected output</text>
+<line x1="478" y1="400" x2="512" y2="400" stroke="#18362f" marker-end="url(#arrow)"/>
+<rect x="520" y="364" width="364" height="80" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="702" y="386" text-anchor="middle" fill="#18362f" font-family="Segoe UI, Arial, sans-serif" font-size="13">Checks on the output</text>
+<text x="702" y="404" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">pySHACL  ·  Apache Jena 6.2.0 (gufo-shacl-sparql)</text>
+<text x="702" y="420" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">Pellet  ·  upstream Turtle comparison</text>
+<text x="702" y="436" text-anchor="middle" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">frozen oracles</text>
+<text x="16" y="480" fill="#53675f" font-family="Segoe UI, Arial, sans-serif" font-size="12">The upstream Turtle is comparison only. It is not an input to the projector.</text>
+</svg>
+<p class="arch-legend" id="arch-desc">Two ways in — authored OntoUML JSON from the example prose, or a Tonto file lowered by ontograph-dsl-tonto — meet as an OntoUML model. OntoGraph imports and normalises it, evaluates UFO rules, projects gUFO (merging the instance file), and stores the result so it can be queried. The projected Turtle is then checked with pySHACL, Jena, Pellet, a classified comparison with the published Turtle, and the recorded oracles.</p>
+</div>
+
+<div class="walkthrough">
+<h3>A worked path: example 01, from Tonto into a query</h3>
+<p>Example 01 is a case Tonto 0.9.4 accepts. The Tonto below is our Tonto file for that example (an excerpt of the types and generalization sets). Instance data is supplied separately: an OntoUML model describes types, and individuals come from a separate instance file.</p>
+<pre class="command" tabindex="0"><code>ontology gufo-examples-01-endurant-types
+
+category Agent of functional-complexes
+kind Person specializes Agent
+kind Organization specializes Agent
+subkind University specializes Organization
+phase Child specializes Person
+phase Adult specializes Person
+role Student specializes Person
+role Employee specializes Person
+roleMixin Customer of functional-complexes specializes Agent
+phaseMixin ActiveAgent of functional-complexes specializes Agent
+phaseMixin InactiveAgent of functional-complexes specializes Agent
+
+disjoint genset AgentKinds {
+    general Agent
+    specifics Person, Organization
+}</code></pre>
+<p>OntoGraph's command line lowers that file to an OntoUML project, then projects it to gUFO. The command names and flags are:</p>
+<pre class="command" tabindex="0"><code>ontograph --json tonto-import 01-endurant-types.tonto --output model.json
+
+ontograph --json tonto-gufo-project request.json</code></pre>
+<p><code>tonto-import</code> also accepts <code>--project-id</code>, <code>--namespace</code> and <code>--created</code>. <code>tonto-gufo-project</code> takes one request file, with the Tonto text as <code>modelSource</code>, the instance file as <code>instanceSource</code>, and the same projector options used for the nine examples:</p>
+<pre class="command" tabindex="0"><code>{
+  "modelSource": "…contents of 01-endurant-types.tonto…",
+  "instanceSource": "…contents of instances.json…",
+  "options": {
+    "profileRef": "ontograph.gufo.ontouml-examples.v1",
+    "iriPolicy": "name",
+    "enforceRules": true
+  },
+  "lowering": { "projectId": "…optional; pins the OntoUML project id…" }
+}</code></pre>
+<p>The same projector is also available as <code>ontograph --json ontouml-gufo-project request.json</code> when the model is already OntoUML JSON. The two paths produce identical Turtle and the same graph digest for example 01, and a Tonto round-trip of all nine examples likewise produced identical gUFO on every case.</p>
+<p>The query answers below are entailment checks on the projected graph of example 01, under Pellet (via owlready2 0.51). Because the Tonto path yields the same graph, they are the answers on the model Tonto gives us.</p>
+<pre class="command" tabindex="0"><code># Pellet entailments on the projected graph of example 01
+# prefixes: : = https://purl.org/nemo/gufo-examples/endurant-types#
+#           gufo: = http://purl.org/nemo/gufo#
+
+:Alice    rdf:type :Agent          expected true   entailed true
+:Student  rdf:type gufo:Sortal     expected true   entailed true
+:Alice    rdf:type :Organization   expected false  entailed false</code></pre>
+<p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The evidence for the nine examples is the recorded oracles described on the research page. A shared workspace with three of them loaded, fed data and queried together is shown on the <a href="shared-workspace/">shared-workspace page</a>.</p>
+
+<h3>Dual verdicts, on example 05</h3>
+<p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalization set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are the expected output for the 05-events model, as fixed in OntoGraph's tests.</p>
+<pre class="command" tabindex="0"><code>info TONTO-CORRECTION: [event-specializes-event] event SemiFinal specializes event Match: Tonto 0.9.4 verdict: error stereotype-cannot-specialize, and genset-stereotype-cannot-specialize through MatchSpecializations; OntoGraph verdict: accepted, written unchanged (gUFO usage examples, examples/05-events (nemo-ufes/gufo f412254); …)
+
+{
+  "schemaVersion": "ontograph.dsl-tonto.correction-verdict.v1",
+  "correction": "event-specializes-event",
+  "status": "settled",
+  "subject": "event SemiFinal specializes event Match",
+  "tonto": {
+    "version": "0.9.4",
+    "severity": "error",
+    "rules": ["stereotype-cannot-specialize", "genset-stereotype-cannot-specialize"]
+  },
+  "ontograph": {
+    "outcome": "accepted",
+    "severity": "info"
+  }
+}</code></pre>
+<p>A second verdict of the same correction is reported for Final under Match. The written Tonto still contains <code>event SemiFinal specializes Match</code>. The model is not rewritten to satisfy the Tonto 0.9.4 check.</p>
+</div>
+
+<h3>Three models in one workspace</h3>
+<p>Examples 01 (written in Tonto), 02 and 05 can be loaded with their instance data into one workspace and queried together. The recorded run is on the <a href="shared-workspace/">shared-workspace page</a>.</p>
+<div class="arch" role="img" aria-labelledby="mm-title" aria-describedby="mm-desc">
+<p class="small" id="mm-title">Three gUFO examples in one OntoGraph workspace</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" aria-hidden="true">
+<defs><marker id="mm-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker></defs>
+<rect x="0" y="0" width="900" height="380" fill="#fbfaf6"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="16" y="26" text-anchor="start" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Models and data in</text>
+<rect x="16" y="40" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="61" fill="#18362f" font-size="13">01 Endurant types</text><text x="111" y="78" fill="#53675f" font-size="11">.tonto → tonto-import</text>
+<rect x="16" y="104" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="125" fill="#18362f" font-size="13">02 Objects and parts</text><text x="111" y="142" fill="#53675f" font-size="11">authored OntoUML JSON</text>
+<rect x="16" y="168" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="189" fill="#18362f" font-size="13">05 Events</text><text x="111" y="206" fill="#53675f" font-size="11">authored OntoUML JSON</text>
+<rect x="16" y="252" width="190" height="62" rx="5" fill="#fff" stroke="#18362f" stroke-dasharray="4 3"/><text x="111" y="275" fill="#18362f" font-size="13">Instance files</text><text x="111" y="292" fill="#53675f" font-size="11">individuals · links · values</text><text x="111" y="306" fill="#53675f" font-size="11">not part of the OntoUML model</text>
+<line x1="206" y1="65" x2="252" y2="120" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<line x1="206" y1="129" x2="252" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<line x1="206" y1="193" x2="252" y2="138" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="258" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="343" y="120" fill="#18362f" font-size="13">ontouml-import</text><text x="343" y="137" fill="#53675f" font-size="11">validate, stage one record</text><text x="343" y="152" fill="#53675f" font-size="11">per model (noncanonical)</text>
+<line x1="428" y1="129" x2="474" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<path d="M206,283 H454 V200 H545 V168" fill="none" stroke="#18362f" stroke-dasharray="4 3" marker-end="url(#mm-arrow)"/>
+<rect x="480" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="565" y="120" fill="#18362f" font-size="13">ontouml-load</text><text x="565" y="137" fill="#53675f" font-size="11">model + --instances feeds</text><text x="565" y="152" fill="#53675f" font-size="11">extracted, evidence-grounded</text>
+<line x1="650" y1="129" x2="690" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="696" y="40" width="190" height="186" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="791" y="62" fill="#18362f" font-size="13">One canonical graph</text>
+<rect x="710" y="74" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="96" fill="#18362f" font-size="11">package 01 · source · artifacts</text>
+<rect x="710" y="114" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="136" fill="#18362f" font-size="11">package 02 · source · artifacts</text>
+<rect x="710" y="154" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="176" fill="#18362f" font-size="11">package 05 · source · artifacts</text>
+<text x="791" y="210" fill="#53675f" font-size="11">shared terms, e.g. stereotype kind</text>
+<line x1="791" y1="226" x2="791" y2="262" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="480" y="268" width="406" height="84" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="683" y="290" fill="#18362f" font-size="13">status · build-index · search</text>
+<text x="683" y="307" fill="#18362f" font-size="13">query-id / type / traverse / neighborhood / filter</text>
+<text x="683" y="326" fill="#53675f" font-size="11">one query surface across all loaded models;</text>
+<text x="683" y="341" fill="#53675f" font-size="11">per-model provenance kept on every record</text>
+</g>
+</svg>
+<p class="arch-legend" id="mm-desc">Example 01 comes in as Tonto and is lowered by ontograph-dsl-tonto; examples 02 and 05 are authored OntoUML JSON. Each is imported as a staged record, then loaded with its instance data into one canonical graph, where each model keeps its own package, source and artifacts. The existing status, index, search and query commands then work across all of them.</p>
+</div>
+<p>Where Tonto and OntoGraph disagree, both verdicts are recorded. The notes are on the <a href="tonto/">Tonto cross-check</a> page.</p>
+</section>
+<section class="section" id="results" aria-labelledby="results-title">
+<div class="section-heading">
+<h2 id="results-title">Results for each example</h2>
+<p>For each case: OntoGraph’s UFO-rule findings, gufoshapes on the projected output (pySHACL and Apache Jena 6.2.0), Pellet consistency, and the classified comparison with the published Turtle. The short account of each case is in <a href="#examples">How each example played out</a>.</p>
+</div>
+<dl class="stats" aria-label="Headline results">
+<div><dt>Valid examples, no UFO findings, gufoshapes conform</dt><dd>7 / 7</dd><dd class="stat-note">pySHACL and Apache Jena 6.2.0 agree</dd></div>
+<div><dt>Invalid examples caught</dt><dd>2 / 2</dd><dd class="stat-note">OntoGraph rules and gufoshapes; 2 and 6 violations</dd></div>
+<div><dt>Unclassified differences vs upstream Turtle</dt><dd>0</dd><dd class="stat-note">every difference has a recorded reason</dd></div>
+<div><dt>OWL 2 DL consistency (Pellet)</dt><dd>9 / 9</dd><dd class="stat-note">including both invalid models, as with the upstream files; Manager is unsatisfiable in invalid 1 (see <a href="#gap-discovery">Gap discovery</a>)</dd></div>
+</dl>
+<div class="callout scope-note">
+<strong>What this tests, and what it doesn’t</strong>
+<p>These results show an OntoUML-to-gUFO projection: OntoUML, then UFO rules, then gUFO. They do not show that OntoGraph merely admits and regenerates the published Turtle. That earlier check, which preserved 808 of 808 assertions, is on the <a href="turtle-check/">Turtle check</a> page. It is not the headline result here.</p>
+</div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="OntoUML-to-gUFO results for each gUFO example, horizontally scrollable">
+<table class="results stack">
+<caption>gUFO commit <code>f412254</code> · gufoshapes from <code>examples/common/gufoshapes.ttl</code> at that pin</caption>
+<thead>
+<tr>
+<th scope="col">Example</th>
+<th scope="col">Expected</th>
+<th scope="col">UFO rule findings</th>
+<th scope="col">pySHACL</th>
+<th scope="col">Jena 6.2.0</th>
+<th scope="col">Pellet</th>
+<th scope="col">Classified diffs vs upstream Turtle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html">1. Endurant types</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">57 matched, 5 extra, 32 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html">2. Objects and their parts</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">95 matched, 52 extra, 58 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/03-qualities/index.html">3. Qualities and quality values</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">81 matched, 59 extra, 44 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/04-relators/index.html">4. Relators and extrinsic aspects</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">80 matched, 36 extra, 24 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/05-events/index.html">5. Events</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">61 matched, 25 extra, 28 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/06-situations/index.html">6. Situations</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">97 matched, 39 extra, 40 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html">7. Higher-order types</a></th>
+<td data-label="Expected">Valid</td>
+<td data-label="UFO rule findings">0</td>
+<td data-label="pySHACL"><span class="badge recorded">Conforms</span></td>
+<td data-label="Jena 6.2.0"><span class="badge recorded">Conforms</span></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">56 matched, 8 extra, 10 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl">1. Endurant types, invalid variant</a></th>
+<td data-label="Expected">Invalid</td>
+<td data-label="UFO rule findings">2 errors<p class="violation"><code>OG-UFO-KIND-SUPERTYPE</code>: «kind» Manager specialises sortal «role» Employee. <code>OG-UFO-RIGID-UNDER-ANTIRIGID</code>: a rigid «kind» specialises an anti-rigid «role».</p></td>
+<td data-label="pySHACL"><span class="badge fail">2 violations</span><p class="violation">Both violations are on <code>:Manager rdfs:subClassOf :Employee</code>: gufoshapes says a Kind cannot specialise a sortal type (a type that already sets or inherits an identity principle), and that rigid and semi-rigid types cannot specialise anti-rigid types.</p></td>
+<td data-label="Jena 6.2.0"><span class="badge fail">2 violations</span><p class="violation">Agrees with pySHACL.</p></td>
+<td data-label="Pellet">Consistent<p class="violation">Manager is unsatisfiable in our output, not in the published excerpt (see <a href="#gap-discovery">Gap discovery</a>).</p></td>
+<td data-label="Classified diffs vs upstream Turtle">14 matched, 47 extra, 6 missing, 0 unclassified</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl">7. Higher-order types, invalid variant</a></th>
+<td data-label="Expected">Invalid</td>
+<td data-label="UFO rule findings">1 error<p class="violation"><code>OG-UFO-PARTITION-DISJOINT</code>: Tiger is an instance of the partitioning type AnimalSpecies but is not declared disjoint from the other members.</p></td>
+<td data-label="pySHACL"><span class="badge fail">6 violations</span><p class="violation">gufoshapes reports one violation per ordered pair of species not declared disjoint: Tiger with Lion, Hyena and Elephant, in both directions. There are six rather than the five in the upstream invalid file because OntoGraph's invalid case extends the full valid model, which already includes Elephant. The upstream invalid file is a minimal excerpt without Elephant.</p></td>
+<td data-label="Jena 6.2.0"><span class="badge fail">6 violations</span><p class="violation">Agrees with pySHACL.</p></td>
+<td data-label="Pellet">Consistent</td>
+<td data-label="Classified diffs vs upstream Turtle">21 matched, 52 extra, 4 missing, 0 unclassified</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="source-note"><strong>Reading “missing” and “extra”.</strong> Each classified difference is a triple found in only one of the two files. <em>Missing</em> triples are in the published Turtle but not in our output: mostly labels and comments, the ontology header (title, comment, imports) and individuals that appear only in the published Turtle and not in the example text; the rest are axioms written in a different form or entailed by our output together with gUFO, and a few reviewed modelling differences (examples 5 and 6; see <a href="#questions">Questions</a>). <em>Extra</em> triples are in our output but not in the published Turtle: our labels, the ontology header, axioms derived from UFO rules or OntoUML cardinalities (such as disjointness and multiplicity restrictions), the kind and subkind typing that OntoUML requires, equivalent forms of the same axiom, reviewed modelling differences in example 5 and invalid 7 and, for the two invalid variants, terms the minimal published invalid excerpt does not contain. Every difference has one of these recorded reasons; none is unclassified.</p>
+<p class="source-note">All 30 entailment checks in the recorded oracles matched. Of the 19 queries, 11 return exactly the oracle’s rows for the individuals in our instance files; the other 8 differ, and every one of those differences is among the classified differences above (typing that OntoUML requires and the published Turtle omits, <code>gufo:participatedIn</code> in place of <code>:participatedInMatch</code> in example 5, and the sepsis alert’s begin time in example 6). Five further entailment checks, and some rows of six queries, name individuals found only in the published Turtle; those are not run.</p>
+</section>
+<section class="section" id="gap-discovery" aria-labelledby="gap-title">
+<div class="section-heading">
+<h2 id="gap-title">Gap discovery</h2>
+<p>Four places where our output and the published Turtle differ in a way that matters.</p>
+</div>
+<ol>
+<li><p><strong>Manager (invalid 1).</strong> In our output Pellet finds Manager unsatisfiable, because we state that kinds are pairwise disjoint and Manager is a kind under a role of Person; the published excerpt has no such axiom and stays satisfiable. Is stating kind disjointness appropriate in a projection?</p></li>
+<li><p><strong>Elephant (invalid 7).</strong> Our invalid model includes Elephant and the published excerpt does not, so gufoshapes reports six violations for ours and five for theirs. Both report the same mistake: Tiger is not declared disjoint.</p></li>
+<li><p><strong>Lion and Hyena (invalid 7).</strong> The published file states <code>Hyena owl:disjointWith Lion</code> one way, and gufoshapes still reports the Lion/Hyena pair, although OWL disjointness is symmetric; we declare it both ways, so that report does not arise. Is that report intended?</p></li>
+<li><p><strong>Individuals only in the published Turtle.</strong> Some individuals in examples 1, 2 and invalid 1 do not appear in the example text, so our instance files omit them and checks that name them are not run.</p></li>
+</ol>
+</section>
+<section class="section" id="questions" aria-labelledby="questions-title">
+<div class="section-heading">
+<h2 id="questions-title">Questions</h2>
+</div>
+<ol>
+<li id="q-invalid-07"><p><strong>Invalid 7.</strong> We encode the mistake as a second, non-disjoint generalization set {Tiger} sharing the AnimalSpecies categorizer. Is that a faithful encoding, and should the model also state an «instantiation» from Animal to AnimalSpecies with upper bound 1?</p></li>
+<li id="q-match-participation"><p><strong>Example 5.</strong> An OntoUML model describes types; individuals come from our separate instance file. So the reified participation of the example, an individual in the published Turtle, is modelled as an «event» class MatchParticipation. Is that an acceptable encoding?</p></li>
+<li id="q-participated-in-match"><p><strong>Example 5.</strong> In the published Turtle <code>:participatedInMatch</code> has range <code>:Match</code>, which under OWL also makes the participation a Match. We project <code>gufo:participatedIn</code> instead. Was the range intended?</p></li>
+</ol>
+<div class="related">
+<h3>Related work</h3>
+<p>This work builds on UFO (Guizzardi, 2005; Guizzardi et al., 2022) and on OntoUML as the language for UFO-compliant models. The target is gUFO (Almeida, Guizzardi, Sales and Fonseca, <a href="https://arxiv.org/abs/2603.20948">gUFO: A Gentle Foundational Ontology for Semantic Web Knowledge Graphs</a>, arXiv:2603.20948), validated with <a href="https://github.com/nemo-ufes/gufoshapes">gufoshapes</a>.</p>
+</div>
+</section>
+<section class="section" id="more" aria-labelledby="more-title">
+<div class="section-heading">
+<h2 id="more-title">More</h2>
+</div>
+<ul class="more-links">
+<li><a href="tonto/">Tonto cross-check and the path from model to query</a></li>
+<li><a href="extension/">Example 5 ordering extension</a></li>
+<li><a href="turtle-check/">Earlier Turtle check</a> (808 of 808 assertions preserved)</li>
+<li><a href="shared-workspace/">Three models in one workspace</a></li>
+<li><a href="appointments/">Our own appointments case</a></li>
+<li><a href="details/">Limits and how this was checked</a></li>
+<li><a href="downloads/ontouml-to-gufo-check.zip">Evidence files</a> (ZIP, 199 KB)</li>
+</ul>
+<p class="small" id="how-we-checked">How we checked: gUFO and gufoshapes at commit <code>f412254</code> · pySHACL 0.40.2 · Apache Jena 6.2.0 · Pellet via owlready2 0.51 · run on Windows.</p>
+</section>
+</main>
+<footer>
+<a class="brand" href="../"><img class="brand-mark brand-mark-light" src="brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<p>OntoUML-to-gUFO results on the gUFO usage examples.</p>
+<p class="small"><a href="./">Research overview</a> · <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a></p>
+</footer>
+<script src="theme.js"></script>
+<script>(function(){var h=location.hash.slice(1);if(!h)return;var m={'nine-1-claim':'#claim','nine-examples':'#examples','differences':'#gap-discovery','limits':'details/#limits','provenance':'details/#provenance','existing-demos':'shared-workspace/','tonto':'tonto/','extension':'extension/','turtle-round-trip':'turtle-check/','own-case':'appointments/','own-examples':'#more','cross-checks':'#more','check':'#more'};var t=m[h];if(t)location.replace(t)})();</script>
+</body>
+</html>
