@@ -59,7 +59,7 @@
 <li><strong>An optional same-type sub-collection.</strong> Tonto's <code>sub-collection-multiplicity</code> and <code>parthood-descends-forever</code> rules cannot both be satisfied for a collective with an optional sub-collection of its own type, so a fleet-within-a-fleet as in example 02 cannot pass <code>tonto check</code>.</li>
 <li><strong>A partition is not read from a generalization set's categorizer.</strong> Tonto detects a partition only from <code>@instantiation</code> and <code>(instanceOf …)</code>, so it can miss the invalid-07 pitfall when the categorizer is written only as a generalization-set categorizer.</li>
 </ul>
-<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016): a generalization set that is not disjoint is an overlapping one, and combining that with an «instantiation» upper bound of 1 is invalid. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B: <code>gufo:Participation</code> has exactly one participant.</p>
+<p>Tonto's rejection of invalid 07 under <code>genset-contradicts-instantiation</code> matches UML 2.5.1 and Carvalho, Almeida and Guizzardi (CAiSE 2016): a generalization set that is not disjoint is an overlapping one, and combining that with an «instantiation» upper bound of 1 is invalid. The OntoUML models state no «instantiation»; when <code>ontograph-dsl-tonto</code> writes the Tonto file it restates the AnimalSpecies categorizer as an <code>@instantiation</code> with upper bound 1, because Tonto reads a partition only from that form. Tonto is also right to require a single participant on a «participational» portion, in line with UFO-B: <code>gufo:Participation</code> has exactly one participant.</p>
 <p>OntoGraph's own UFO rules now check the Table 3 combinations from the 2016 paper as <code>OG-UFO-INSTANTIATION-GENSET</code>. When a model states an «instantiation» from a base type to a higher-order type, a generalization set of that base type categorized by that type must be disjoint if the upper bound is 1, and must not be complete if the lower bound is 0. None of the nine models states an «instantiation» relation, so the rule reports nothing on them, and invalid 07 is still rejected by <code>OG-UFO-PARTITION-DISJOINT</code>. Once the «instantiation» with upper bound 1 is stated, OntoGraph also rejects invalid 07 under the new rule, on the same Table 3 ground as Tonto.</p>
 </section>
 <section class="section" id="how-it-works" aria-labelledby="how-title">
@@ -135,7 +135,7 @@
 
 <div class="walkthrough">
 <h3>A worked path: example 01, from Tonto into a query</h3>
-<p>Example 01 is a case Tonto 0.9.4 accepts. The Tonto below is our Tonto file for that example (an excerpt of the types and generalisation sets). Instance data is supplied separately: an OntoUML model describes types, and individuals come from a separate instance file.</p>
+<p>Example 01 is a case Tonto 0.9.4 accepts. The Tonto below is our Tonto file for that example (an excerpt of the types and generalization sets). Instance data is supplied separately: an OntoUML model describes types, and individuals come from a separate instance file.</p>
 <pre class="command" tabindex="0"><code>ontology gufo-examples-01-endurant-types
 
 category Agent of functional-complexes
@@ -181,7 +181,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
 <p>The engine also has a general query surface on a stored workspace — <code>query-id</code>, <code>query-type</code>, <code>query-traverse</code>, <code>search</code>, and <code>gufo-shacl-sparql</code> for a read-only SPARQL SELECT through Jena. The evidence for the nine examples is the recorded oracles described on the research page. A shared workspace with three of them loaded, fed data and queried together is shown on the <a href="../shared-workspace/">shared-workspace page</a>.</p>
 
 <h3>Dual verdicts, on example 05</h3>
-<p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalisation set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are the expected output for the 05-events model, as fixed in OntoGraph's tests.</p>
+<p>Tonto 0.9.4 rejects <code>event SemiFinal specializes Match</code> and the matching generalization set, <code>MatchSpecializations</code>. OntoGraph keeps both. The JSON reports from <code>tonto-import</code>, <code>tonto-export</code> and <code>tonto-gufo-project</code> each include a <code>corrections</code> array with both verdicts. The diagnostic line and the JSON fields below are the expected output for the 05-events model, as fixed in OntoGraph's tests.</p>
 <pre class="command" tabindex="0"><code>info TONTO-CORRECTION: [event-specializes-event] event SemiFinal specializes event Match: Tonto 0.9.4 verdict: error stereotype-cannot-specialize, and genset-stereotype-cannot-specialize through MatchSpecializations; OntoGraph verdict: accepted, written unchanged (gUFO usage examples, examples/05-events (nemo-ufes/gufo f412254); …)
 
 {
