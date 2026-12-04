@@ -17,7 +17,7 @@ This script does not run OntoGraph, Apache Jena, or Pellet. It checks that:
 Violation messages are compared after removing the angle brackets that Apache
 Jena sometimes puts around IRIs.
 
-Usage:  python check.py  [--json results.json]
+Usage:  check.py  [--json results.json]
 Exit code 0 means every expectation was reproduced.
 """
 from __future__ import annotations
@@ -34,7 +34,7 @@ try:
     import pyshacl
     from rdflib.namespace import RDF, SH
 except ImportError:
-    sys.exit("Missing dependencies. Run:  python -m pip install -r requirements.txt")
+    sys.exit("Missing dependencies: rdflib and pyshacl are required (see requirements.txt).")
 
 HERE = Path(__file__).resolve().parent
 

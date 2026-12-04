@@ -5,18 +5,12 @@ the [gUFO usage examples](https://nemo-ufes.github.io/gufo/examples/) (seven
 example ontologies plus the two deliberately invalid variants for examples 1
 and 7) without installing OntoGraph.
 
-## Run it
+## What the script does
 
-Python 3.9 or later:
-
-```sh
-python -m pip install -r requirements.txt
-python check.py
-```
-
-The script exits with status 0 and prints `All expectations reproduced.` when
-every expectation in `expected.json` holds. `python check.py --json results.json`
-also writes the per-example results.
+`check.py` needs rdflib and pySHACL (see `requirements.txt`). It exits with
+status 0 and prints `All expectations reproduced.` when every expectation in
+`expected.json` holds. With `--json results.json` it also writes the
+per-example results.
 
 ## What it checks
 
@@ -43,8 +37,7 @@ has 2 violations and `07-higher-order-types-invalid` has 5.
   the examples' own test harness in the gUFO repository (owlready2 + Pellet).
 - **OntoGraph itself.** The outputs here were produced by the OntoGraph runtime
   (source commit `1c3e2f7d4f1957cf6061b7f03386e3adaf9758e5`, binary SHA-256
-  `688c5fc66d6b61963877fe5bd29324938f3cb03216eec58e0994137e0ee34a9d`) on
-  9 October 2026. That runtime is not publicly distributed yet, so this bundle
+  `688c5fc66d6b61963877fe5bd29324938f3cb03216eec58e0994137e0ee34a9d`). That runtime is not publicly distributed yet, so this bundle
   checks the published outputs and doesn't regenerate them.
 - **An OntoUML-to-gUFO transformation.** The inputs are gUFO Turtle files. This
   tests that OntoGraph admits and regenerates them without semantic loss. It

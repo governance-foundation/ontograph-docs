@@ -41,8 +41,7 @@ claim on the main page.
   same bundle as a ZIP.
 - `gufo-examples-check/` holds the earlier Turtle round-trip check, and
   `downloads/gufo-examples-check.zip` is that bundle as a ZIP.
-- `nine-1/` holds the profile, expected results and evidence files the claim
-  rests on. No engine source is published.
+- No engine source is published.
 - `diagrams/` holds the class diagrams (static SVG, Mermaid source and layout),
   generated from `ontouml-to-gufo-check/models/` by a generator kept in the
   private product repository.

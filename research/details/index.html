@@ -54,8 +54,8 @@
 </div>
 <ul class="plain-list">
 <li><strong>Scope.</strong> The claim covers the nine examples only: our nine models, one direction (OntoUML to gUFO), no round trip, run on Windows. It is not a claim of comprehensive OntoUML, and it has not been reviewed or endorsed by the gUFO authors. See <a href="../#claim">the claim</a>.</li>
-<li><strong>Who wrote the models.</strong> The OntoUML models are our own reading of the example text, written with an AI assistant. They have not been checked by an independent ontologist.</li>
-<li><strong>The published Turtle.</strong> We consulted the published Turtle while modelling examples 4, 5 and 6. In every case it was not used as the projector’s input.</li>
+<li><strong>Who wrote the models.</strong> The OntoUML models are our own reading of the example text, written with an AI assistant. No independent ontologist has checked them.</li>
+<li><strong>The published Turtle.</strong> We read the published Turtle while modelling examples 4, 5 and 6. It was not an input to the projector in any example.</li>
 <li><strong>The engine is private.</strong> The evidence files check published outputs against gufoshapes; they do not rerun the projection. A third party cannot regenerate the outputs from the models with this engine.</li>
 <li><strong>Other tools.</strong> No claim is made of parity with the OntoUML server or the Visual Paradigm plugin’s “Export to gUFO”. Tonto 0.9.4 was a cross-check only, and no model was changed to satisfy it; see the <a href="../tonto/">Tonto cross-check</a>.</li>
 <li><strong>Negative cases.</strong> The two invalid cases are the pitfalls that ship with the upstream examples. Relators, qualities, events and situations have no negative case here. The ordering extension of example 5 is ours and is labelled as such.</li>
@@ -79,7 +79,7 @@
 <li><strong>Projection.</strong> OntoGraph projected all nine OntoUML models to gUFO. The outputs are published, for example <a href="../ontouml-to-gufo-check/outputs/01-endurant-types.ttl">example 1</a>, with the oracles (<a href="../ontouml-to-gufo-check/oracles/01-endurant-types.json">example 1</a>) and the UFO-rule findings (<a href="../ontouml-to-gufo-check/findings/invalid-01-endurant-types.json">invalid 1</a>).</li>
 <li><strong>SHACL.</strong> pySHACL 0.40.2 and Apache Jena 6.2.0 (Java 21.0.7) agreed in every case. The shapes are gufoshapes from <code>examples/common/gufoshapes.ttl</code> at gUFO commit <code>f412254</code>.</li>
 <li><strong>OWL.</strong> Pellet via owlready2 0.51. Pellet is not part of the portable re-check.</li>
-<li><strong>Portable re-check.</strong> The <a href="../downloads/ontouml-to-gufo-check.zip">evidence files</a> (ZIP, 196 KB) reproduce the pySHACL verdicts, finding counts and file hashes with RDFLib 7.6.0 and pySHACL 0.40.2.</li>
+<li><strong>Portable re-check.</strong> The <a href="../downloads/ontouml-to-gufo-check.zip">evidence files</a> (ZIP, 200 KB) reproduce the pySHACL verdicts, finding counts and file hashes with RDFLib 7.6.0 and pySHACL 0.40.2.</li>
 <li><strong>Attribution.</strong> The upstream examples, gUFO and gufoshapes are by the gUFO authors (UFES) and are used under CC BY 4.0 at gUFO <code>f412254</code>. See the licences for <a href="../ontouml-to-gufo-check/LICENSE-gufo-CC-BY-4.0.txt">gUFO</a> and <a href="../ontouml-to-gufo-check/LICENSE-gufoshapes-CC-BY-4.0.txt">gufoshapes</a>.</li>
 </ul>
 </section>

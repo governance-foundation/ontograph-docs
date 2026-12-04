@@ -1,6 +1,6 @@
 {
   "schemaVersion": "ontograph.gufo-examples-check.expected.v1",
-  "description": "Expected results for the portable re-check of OntoGraph on the gUFO usage examples. Expected values come from the recorded OntoGraph run of 9 October 2026 (oracle.json per case).",
+  "description": "Expected results for the portable re-check of OntoGraph on the gUFO usage examples. Expected values come from the recorded OntoGraph run (oracle.json per case).",
   "gufo": {
     "repository": "https://github.com/nemo-ufes/gufo",
     "commit": "f4122544133544eb4c6c467ba316302ab20b754a",

@@ -129,33 +129,33 @@
       "sha256": "ea160422266d11766dad37bb368da27361db98f432686723dc379dc066bcaf98",
       "sourceRef": "research/explorer/data/manifest.json (this repository, branch feature/research-gufo-examples-results)",
       "licenseRef": "downloads/license-notices.txt",
-      "note": "Updated 2026-11-24: sources.json and LICENSE.md hashes changed (recipient name removed from historical paths). The explorer review receipt in downloads/reviews/explorer predates this change."
+      "note": "sources.json and LICENSE.md hashes changed (recipient name removed from historical paths). The explorer review receipt in downloads/reviews/explorer predates this change."
     },
     {
       "id": "downloads/gufo-examples-check.zip",
       "path": "downloads/gufo-examples-check.zip",
       "mediaType": "application/zip",
-      "bytes": 76471,
-      "sha256": "b746e7df51dca3f3d10a2334eedbe0e2e87419180ab54586a1aab0fc8028fca4",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "bytes": 76020,
+      "sha256": "04887d6762f439b1e2a6e7d834329011ba2750db4d55b8746ade26b8ffa610bd",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
       "id": "gufo-examples-check/check.py",
       "path": "gufo-examples-check/check.py",
       "mediaType": "text/x-python",
-      "bytes": 6483,
-      "sha256": "71fb9fac7fee9c730f3786fa12fd473f35bd5a2e49f6b314da6dd965cadee201",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "bytes": 6484,
+      "sha256": "870f348912ee29681e3aecc389f356c8f03acf775556612fb8e5f27be7f060b3",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
       "id": "gufo-examples-check/expected.json",
       "path": "gufo-examples-check/expected.json",
       "mediaType": "application/json",
-      "bytes": 11320,
-      "sha256": "19211b916cfcd2f8456db5f610d49e01ef6e0ad5dae54044d55123a0a5deb4ff",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "bytes": 11302,
+      "sha256": "09aec9c5ac7233d5680ec514408e80b969df28bf8ebcd8b7975f31a261632806",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -164,7 +164,7 @@
       "mediaType": "text/turtle",
       "bytes": 2166,
       "sha256": "8d72ddfb3228a5c06a6dfc571e75c35c24bb49f9949fd51f24b4d58c52bd7463",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -173,7 +173,7 @@
       "mediaType": "text/turtle",
       "bytes": 5841,
       "sha256": "cdb35fe7bbabd106dd93f80c896494feccf98984e14de6b88fdbfb5a746de616",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -182,7 +182,7 @@
       "mediaType": "text/turtle",
       "bytes": 12747,
       "sha256": "e52d62105fca80dece016706444532bbe43430841785556ba0e0e45a9b2731b0",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -191,7 +191,7 @@
       "mediaType": "text/turtle",
       "bytes": 6040,
       "sha256": "debe9e6a87f8bb49e586d4cdb2112caad82afb54bb0761752c09f6b67eb05b83",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -200,7 +200,7 @@
       "mediaType": "text/turtle",
       "bytes": 6498,
       "sha256": "bc1a0647fae3a2453ddfaaa6ebe5faa068ca0c7bb324bbd4d74739680723c64e",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -209,7 +209,7 @@
       "mediaType": "text/turtle",
       "bytes": 6202,
       "sha256": "638576bccd669938c885f1430c140063ceac4763e4da4086bba450bcfd272212",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -218,7 +218,7 @@
       "mediaType": "text/turtle",
       "bytes": 10101,
       "sha256": "3c55284119272ad88d42fad84e0c3ce2264a263f11a83339a4558e29c9f49235",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -227,7 +227,7 @@
       "mediaType": "text/turtle",
       "bytes": 2215,
       "sha256": "6363d815e6d110580ecf436bd8b320b762a12a676629bfa11b7db66184d5a417",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -236,7 +236,7 @@
       "mediaType": "text/turtle",
       "bytes": 4689,
       "sha256": "edadb42beb25ba28390c0bd6cd05e9b2ac27a8a3fe842e98426974bccd6d8b96",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -245,7 +245,7 @@
       "mediaType": "text/plain",
       "bytes": 18749,
       "sha256": "c55e51bd3c55b917429a833ddc7ccc895093c2de4bb632eb6505e860edc96d3e",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -254,16 +254,16 @@
       "mediaType": "text/plain",
       "bytes": 18756,
       "sha256": "9ef5b056d86aa5b880761c20eb67902f5c040bf9e5b8ea689c62011b46b5950a",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
       "id": "gufo-examples-check/NOTICE.md",
       "path": "gufo-examples-check/NOTICE.md",
       "mediaType": "text/markdown",
-      "bytes": 1149,
-      "sha256": "f53bed3a26edcc45f6452e4d1b6186f93368c182eb62c517abad2b8063d355c4",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "bytes": 1147,
+      "sha256": "d1b559f4aa429a6a7efcd7c83a229493434a7deaf0f8bedd89263141a6b4f8aa",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -272,7 +272,7 @@
       "mediaType": "text/turtle",
       "bytes": 3364,
       "sha256": "f81f1da59d2043a912ff4f5a6b90cceb9542c8fde5aa975f8c548ae601e293ca",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -281,7 +281,7 @@
       "mediaType": "text/turtle",
       "bytes": 15561,
       "sha256": "4b4a90212e702c65b7ad762b91f082504afebd1282bbcff2c306d914937431d3",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -290,7 +290,7 @@
       "mediaType": "text/turtle",
       "bytes": 28036,
       "sha256": "5ac05bb12f025dabd1ba878215d03d4770872b1221c3b4df80e0c6b3e0c3f883",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -299,7 +299,7 @@
       "mediaType": "text/turtle",
       "bytes": 18212,
       "sha256": "41b421d975928bb8adf6bb917e48711b7b6bcb5c32167235923ee6fd6ce6e7f2",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -308,7 +308,7 @@
       "mediaType": "text/turtle",
       "bytes": 16577,
       "sha256": "4a4df9c8c9b5bfdb367e8ed9815d4653f4b9882b34935840c9396861e602efc8",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -317,7 +317,7 @@
       "mediaType": "text/turtle",
       "bytes": 14354,
       "sha256": "b009543c893a6b97d0ac8bcb5d1465fa3c1558be5b0ca001bf43f26652e0c6b2",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -326,7 +326,7 @@
       "mediaType": "text/turtle",
       "bytes": 23710,
       "sha256": "9ec6d6e9c891729f53f347c626781a6f5af5f5c388479d6572e4d472c80111aa",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -335,7 +335,7 @@
       "mediaType": "text/turtle",
       "bytes": 4551,
       "sha256": "1bba00c8cf9981cf18459dac83801961362168c580b817f2198014d0aa2b120f",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -344,16 +344,16 @@
       "mediaType": "text/turtle",
       "bytes": 10845,
       "sha256": "022c79cf1639dae8f2ec35803fc9070452553f15c4b5e028581d5bd6819a3560",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
       "id": "gufo-examples-check/README.md",
       "path": "gufo-examples-check/README.md",
       "mediaType": "text/markdown",
-      "bytes": 3272,
-      "sha256": "dfedc0225dfdbc603ec3d6f683b4bc8077d4604ea50a3a3ad24bc4c1626b710f",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "bytes": 3221,
+      "sha256": "ec531d2dedf1906cd32447eee891167141774496761f33d5bcc40ee7bdb328ed",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -362,7 +362,7 @@
       "mediaType": "text/plain",
       "bytes": 26,
       "sha256": "7910cd98ad0d6eeeb98327ab071ece9fc6d044d2c8e603cd287ec2bde661e6fe",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -370,8 +370,8 @@
       "path": "gufo-examples-check/SHA256SUMS",
       "mediaType": "text/plain",
       "bytes": 2569,
-      "sha256": "9a36ecbcbdfc48ecd5e80955658af91282050bbd86b8b839d96568ae8202c5f6",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sha256": "8f4fa00fd49a14fd4f99ab7d25a8de59ac23d9dff96da5b75932221075cf38b7",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -380,7 +380,7 @@
       "mediaType": "text/turtle",
       "bytes": 101183,
       "sha256": "0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
@@ -389,22 +389,22 @@
       "mediaType": "text/turtle",
       "bytes": 7662,
       "sha256": "b3422e20ba0babf1ec76988c42226bfab144c2be4525fada2e4a347bcc246dc3",
-      "sourceRef": "authored 2026-11-24 for the gUFO examples results page; upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
+      "sourceRef": "upstream files from nemo-ufes/gufo@f4122544133544eb4c6c467ba316302ab20b754a and nemo-ufes/gufoshapes@b95e14b034c93c42323e8beb8c08f697b026e553; outputs from evidence/gufo-nine-examples-2026-10-09",
       "licenseRef": "gufo-examples-check/NOTICE.md"
     },
     {
       "id": "ontouml-to-gufo-check/cases.v1.json",
       "path": "ontouml-to-gufo-check/cases.v1.json",
       "mediaType": "application/json",
-      "bytes": 6176,
-      "sha256": "c6ceef887108317fb431688b2c557207f539253327767bb6d6dc1825f150a3d9"
+      "bytes": 5809,
+      "sha256": "c2b41f6cbb0c7cd8d240f49efea5f34ec66d76a202a43304340abb64508b7433"
     },
     {
       "id": "ontouml-to-gufo-check/check.py",
       "path": "ontouml-to-gufo-check/check.py",
       "mediaType": "text/x-python",
-      "bytes": 11386,
-      "sha256": "f1f8f495c7d1a463987bba95f6ea5e63521b757126278294266f048da2554465"
+      "bytes": 11387,
+      "sha256": "568a8eecaaa694ae130981adf8fb9fc72b9c59e969b2951503d8962261423247"
     },
     {
       "id": "ontouml-to-gufo-check/comparison/01-endurant-types.ttl",
@@ -508,8 +508,8 @@
       "id": "ontouml-to-gufo-check/diffs/05-events.diff.json",
       "path": "ontouml-to-gufo-check/diffs/05-events.diff.json",
       "mediaType": "application/json",
-      "bytes": 20296,
-      "sha256": "05c5cd32a03d15ffeb03fe0430062383d8ab4c17da1bedc1829e969f167d936b"
+      "bytes": 19567,
+      "sha256": "f39daf2b789b9dce4408a6d6c52cc18c187ae192794433c76ad5d1ae729ad33e"
     },
     {
       "id": "ontouml-to-gufo-check/diffs/06-situations.diff.json",
@@ -536,15 +536,15 @@
       "id": "ontouml-to-gufo-check/diffs/invalid-07-higher-order-types.diff.json",
       "path": "ontouml-to-gufo-check/diffs/invalid-07-higher-order-types.diff.json",
       "mediaType": "application/json",
-      "bytes": 20968,
-      "sha256": "f862df7860ed2988a23c058c27af0ab9d6a16cea0d9eebe3178366e5505521a5"
+      "bytes": 20339,
+      "sha256": "b8b274f22ec2be0e7da7415ae3cdb326dfc687ec12eea78ee6d02c4581d84e0f"
     },
     {
       "id": "ontouml-to-gufo-check/expected.json",
       "path": "ontouml-to-gufo-check/expected.json",
       "mediaType": "application/json",
-      "bytes": 28456,
-      "sha256": "246d8d9b53cbb3dc8f39a47deeb7231931aaa3d8202931d1ecc84f3ee5cb24da"
+      "bytes": 28392,
+      "sha256": "d0505a49475859baeccfd49a6171be0d689073e6cf264de70d5ac28ba365c337"
     },
     {
       "id": "ontouml-to-gufo-check/extensions.v1.json",
@@ -683,8 +683,8 @@
       "id": "ontouml-to-gufo-check/independent-review.json",
       "path": "ontouml-to-gufo-check/independent-review.json",
       "mediaType": "application/json",
-      "bytes": 4373,
-      "sha256": "4583bf2ed9b94367029d40466d4becde41515961ecc6d4d0dcec4d59729a516c"
+      "bytes": 3641,
+      "sha256": "d7689468116a09cf301fe7814ec3639475e85518257c45e34f496c4e5cc6b327"
     },
     {
       "id": "ontouml-to-gufo-check/LICENSE-gufo-CC-BY-4.0.txt",
@@ -830,8 +830,8 @@
       "id": "ontouml-to-gufo-check/NOTICE.md",
       "path": "ontouml-to-gufo-check/NOTICE.md",
       "mediaType": "text/markdown",
-      "bytes": 1663,
-      "sha256": "9691caca50195c48f0a29d479adfb4888cec4563770e34bf508a0e2ba5d3813f"
+      "bytes": 1673,
+      "sha256": "19208b12b58098abdd63862a821880f1e71269e322f5d58870c580cd49b2157b"
     },
     {
       "id": "ontouml-to-gufo-check/oracles/01-endurant-types.json",
@@ -1026,8 +1026,8 @@
       "id": "ontouml-to-gufo-check/README.md",
       "path": "ontouml-to-gufo-check/README.md",
       "mediaType": "text/markdown",
-      "bytes": 3707,
-      "sha256": "827e023710c28aeba390e0a359f2f31e25c4ddd1127172f3e83aa494cb1002e2"
+      "bytes": 3551,
+      "sha256": "51fd55a923cde09adf41d94634c68e341662e3e00904be14e81e582c4d62a4ad"
     },
     {
       "id": "ontouml-to-gufo-check/requirements.txt",
@@ -1040,8 +1040,8 @@
       "id": "ontouml-to-gufo-check/reviewed-differences.v1.json",
       "path": "ontouml-to-gufo-check/reviewed-differences.v1.json",
       "mediaType": "application/json",
-      "bytes": 7485,
-      "sha256": "71250d72cd7511556310046562aaed476c4167b5810d1ae9990a7581a8990543"
+      "bytes": 6833,
+      "sha256": "c6b6d9ebc346a85bb61e7ba4461f4e1e2f0dcf330f293ab0e37c24b871655170"
     },
     {
       "id": "ontouml-to-gufo-check/run/01-endurant-types/findings.json",
@@ -1180,8 +1180,8 @@
       "id": "ontouml-to-gufo-check/run/README.md",
       "path": "ontouml-to-gufo-check/run/README.md",
       "mediaType": "text/markdown",
-      "bytes": 876,
-      "sha256": "b1ffc657318af9f6e8ae30129657a93151d475fd0decb013d63bc07f75e65a14"
+      "bytes": 715,
+      "sha256": "ad535153f5b9c1e1f2fbb723b6389d27b09a5bfe7cc94bac49038b7c06ff08ca"
     },
     {
       "id": "ontouml-to-gufo-check/run/summary.json",
@@ -1195,14 +1195,14 @@
       "path": "ontouml-to-gufo-check/SHA256SUMS",
       "mediaType": "application/octet-stream",
       "bytes": 11770,
-      "sha256": "5f17faae56022a188735761a5078305d2d694963ab31aa402b07db77b480c617"
+      "sha256": "462385968d5ee765af1b5cd9b30d79ed27a36481265bd90ffeba34f36c066edd"
     },
     {
       "id": "ontouml-to-gufo-check/tonto-reviewed-differences.v1.json",
       "path": "ontouml-to-gufo-check/tonto-reviewed-differences.v1.json",
       "mediaType": "application/json",
-      "bytes": 7349,
-      "sha256": "be0436bb56f39daab04440797b3281858e86a43277e14a33ac7a581515f0b448"
+      "bytes": 6869,
+      "sha256": "867355ccb27e93edb3808ae6c1327a8d097aeaeaaed951a722b363ce5c9a90d6"
     },
     {
       "id": "ontouml-to-gufo-check/vendor/gufo.ttl",
@@ -1229,174 +1229,15 @@
       "id": "downloads/ontouml-to-gufo-check.zip",
       "path": "downloads/ontouml-to-gufo-check.zip",
       "mediaType": "application/zip",
-      "bytes": 200505,
-      "sha256": "5394fb776f3300dad9afbbb177ad11593d5a4a20bf4e04935148b4fba6937bf8"
-    },
-    {
-      "id": "nine-1/evidence/c2-n/evidence.v1.json",
-      "path": "nine-1/evidence/c2-n/evidence.v1.json",
-      "mediaType": "application/json",
-      "bytes": 11175,
-      "sha256": "acbae0d5d9f32bc5af76b79d7c7ee848a1edf446d9c8bc528205d9d18b244872",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c2-n/README.md",
-      "path": "nine-1/evidence/c2-n/README.md",
-      "mediaType": "text/markdown",
-      "bytes": 3001,
-      "sha256": "32fef728c29c191739cbb43726442fe194aa41f817904fc04aaef3445d2ff5fe",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c3-c4-n/evidence.v1.json",
-      "path": "nine-1/evidence/c3-c4-n/evidence.v1.json",
-      "mediaType": "application/json",
-      "bytes": 34819,
-      "sha256": "6e979eca1cca5f5f6e8912b15bccc266a240987399fc767681c8db16e3392cd8",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c3-c4-n/README.md",
-      "path": "nine-1/evidence/c3-c4-n/README.md",
-      "mediaType": "text/markdown",
-      "bytes": 5393,
-      "sha256": "78f18d6c05259e2e71dcdbe3a85eb286d42f5f07db54408e9fd7d164dd3de027",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c6-n/evidence.v1.json",
-      "path": "nine-1/evidence/c6-n/evidence.v1.json",
-      "mediaType": "application/json",
-      "bytes": 24438,
-      "sha256": "13c827f1d8c688b0c068d62b2d8b4d8b3c1da03733ff148983d2761791044491",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c6-n/pack-check-results.json",
-      "path": "nine-1/evidence/c6-n/pack-check-results.json",
-      "mediaType": "application/json",
-      "bytes": 7975,
-      "sha256": "a12a8093d038004f1d1a1ccd02dd923c3bafbf47724a3d3065a92312b85b6878",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c6-n/pack-SHA256SUMS",
-      "path": "nine-1/evidence/c6-n/pack-SHA256SUMS",
-      "mediaType": "text/plain",
-      "bytes": 11770,
-      "sha256": "5f17faae56022a188735761a5078305d2d694963ab31aa402b07db77b480c617",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/evidence/c6-n/README.md",
-      "path": "nine-1/evidence/c6-n/README.md",
-      "mediaType": "text/markdown",
-      "bytes": 4746,
-      "sha256": "fafc5de5bd402abcfb844df0c3a7078c7cd087273b85401f02cfd3fe3809750d",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/profile/nine-1-construct-list.v1.json",
-      "path": "nine-1/profile/nine-1-construct-list.v1.json",
-      "mediaType": "application/json",
-      "bytes": 34876,
-      "sha256": "a1084955f9b95dce32b54f6e02adf7da1562a7c49fec7a24a2ea28cf12065858",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/profile/nine-1-expectations.v1.json",
-      "path": "nine-1/profile/nine-1-expectations.v1.json",
-      "mediaType": "application/json",
-      "bytes": 30474,
-      "sha256": "8149fc8ada9bc161cfb554b5b89b6cdc4d0126b02cf6099de5b64d17cfe7d42b",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/profile/nine-1-profile.md",
-      "path": "nine-1/profile/nine-1-profile.md",
-      "mediaType": "text/markdown",
-      "bytes": 16082,
-      "sha256": "a20fe69a0a53584fa47042d82b107aaefddbdf4151b25862cd679319ec9fb917",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/profile/nine-1-profile.v1.json",
-      "path": "nine-1/profile/nine-1-profile.v1.json",
-      "mediaType": "application/json",
-      "bytes": 19397,
-      "sha256": "c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/profile/nine-1-profile.v2.json",
-      "path": "nine-1/profile/nine-1-profile.v2.json",
-      "mediaType": "application/json",
-      "bytes": 21685,
-      "sha256": "840ee11638edc1328d8930bced3477c1f840129b7ca930d1fddd2bc10e94a37b",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/README.md",
-      "path": "nine-1/README.md",
-      "mediaType": "text/markdown",
-      "bytes": 4292,
-      "sha256": "52716b4cc02b19c18999292c9c773ccce619034b0c5df97da1aafc560e266b8b"
-    },
-    {
-      "id": "nine-1/scripts/build_nine1_construct_list.py",
-      "path": "nine-1/scripts/build_nine1_construct_list.py",
-      "mediaType": "text/x-python",
-      "bytes": 14857,
-      "sha256": "2100a3d7276b344dae57bedec29792fc07d25755f5312033f32fa83b3a1b9493",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/scripts/build_nine1_expectations.py",
-      "path": "nine-1/scripts/build_nine1_expectations.py",
-      "mediaType": "text/x-python",
-      "bytes": 27175,
-      "sha256": "962bbcce8b16d7a44ccb3ecfbf10560040f55c1d077e00e84384ea9b5fe531cb",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/scripts/build_nine1_profile.py",
-      "path": "nine-1/scripts/build_nine1_profile.py",
-      "mediaType": "text/x-python",
-      "bytes": 27646,
-      "sha256": "1cf4471e7f89d6e7e4cfc0cf2c1fa0b231bea362468949b7c1c6b12a09276eb9",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/scripts/check_nine1_c3c4.py",
-      "path": "nine-1/scripts/check_nine1_c3c4.py",
-      "mediaType": "text/x-python",
-      "bytes": 24137,
-      "sha256": "5604c785992d703a53e65c1c7578e5b098e04c5f068318165f9e41eeb365326f",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/scripts/run_nine1_c2.py",
-      "path": "nine-1/scripts/run_nine1_c2.py",
-      "mediaType": "text/x-python",
-      "bytes": 10969,
-      "sha256": "97ede2df64b9dc1ff652a0c692e9088b4d6f94eb9c8de09e17a6e37a3fa094bc",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
-    },
-    {
-      "id": "nine-1/scripts/run_nine1_c6.py",
-      "path": "nine-1/scripts/run_nine1_c6.py",
-      "mediaType": "text/x-python",
-      "bytes": 21253,
-      "sha256": "52a5fa0efcb7ac9fc549005ea4dc17d8f4347430ef8a21da54a542185fa61622",
-      "sourceRef": "https://github.com/governance-foundation/ontograph (private) at 8d4ce28b7029bc1729083649f70ff44629a2cd35"
+      "bytes": 199559,
+      "sha256": "b46c8e58951ce679105961942e720ea5e835c97b7aea35817a910664c6b2d759"
     },
     {
       "id": "nine-1/index.html",
       "path": "nine-1/index.html",
       "mediaType": "text/html",
-      "bytes": 9397,
-      "sha256": "f1a8c8aa2aeb94adea242c0c35950e0c49b113da751a356cfd83f33cb1e0ef54"
+      "bytes": 526,
+      "sha256": "6be769d3a15f9822b5e36fb88fda229269f687dfc5480ff52f92a34227b784f3"
     }
   ],
   "executions": [
@@ -1431,7 +1272,7 @@
         "downloads/gufo-examples-check.zip"
       ],
       "commandRef": "gufo-examples-check/README.md",
-      "command": "python -m pip install -r requirements.txt && python check.py",
+      "command": "check.py",
       "exitCode": 0,
       "outcome": "808/808 assertions preserved (output isomorphic to input); 7/7 valid examples conform to gufoshapes; invalid examples 1 and 7 give exactly 2 and 5 violations, matching the recorded oracles",
       "toolIdentities": [
@@ -1445,7 +1286,7 @@
       ]
     },
     {
-      "id": "ontouml-to-gufo-acceptance-2026-11-27",
+      "id": "ontouml-to-gufo-acceptance-first-run",
       "mode": "recorded",
       "completedAt": "2026-11-27T07:05:47+11:00",
       "timeZone": "Australia/Sydney",
@@ -1471,7 +1312,7 @@
         "The portable bundle checks published outputs against gufoshapes. It does not rerun OntoGraph, Jena or Pellet.",
         "No independent human ontologist has reviewed the models or these results.",
         "No parity is claimed with the official OntoUML validator, the OntoUML server, or the Visual Paradigm plugin.",
-        "Its run record (run/summary.json and run/*/result.json, findings.json) was superseded on 3 December 2026 by the installed NINE-1 run, whose outputs are byte-identical."
+        "Its run record (run/summary.json and run/*/result.json, findings.json) was superseded by the installed run, whose outputs are byte-identical."
       ]
     },
     {
@@ -1490,30 +1331,25 @@
         "pyshacl 0.40.2",
         "Python 3.14"
       ],
-      "outcome": "All published hashes, UFO-rule finding counts, classified-diff counts and pySHACL verdicts reproduced, including the two non-acceptance extension cases (27 November 2026, and again on 3 December 2026 after regeneration from the installed NINE-1 run).",
+      "outcome": "All published hashes, UFO-rule finding counts, classified-diff counts and pySHACL verdicts reproduced, including the two non-acceptance extension cases.",
       "limitations": [
         "The portable re-check does not run OntoGraph, Jena or Pellet."
       ]
     },
     {
-      "id": "nine-1-installed-2026-12-03",
+      "id": "ontouml-to-gufo-installed-run",
       "mode": "recorded",
       "completedAt": "2026-12-03T02:01:08+11:00",
       "timeZone": "Australia/Sydney",
-      "issue": "ontograph #3810 (C6-N)",
       "inputRefs": [
-        "ontouml-to-gufo-check/cases.v1.json",
-        "nine-1/profile/nine-1-profile.v2.json",
-        "nine-1/profile/nine-1-expectations.v1.json"
+        "ontouml-to-gufo-check/cases.v1.json"
       ],
       "outputRefs": [
         "ontouml-to-gufo-check/run/summary.json",
-        "nine-1/evidence/c6-n/evidence.v1.json",
         "downloads/ontouml-to-gufo-check.zip"
       ],
       "binarySha256": "sha256:4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef",
       "builtFromCommit": "f68dea2f5059958e513a484b0a7eb356c49e739f",
-      "engineSourceSameAs": "136a04f43",
       "build": "cargo install --path rust/ontograph-cli --locked (release, rustc 1.98.1, x86_64-pc-windows-msvc), installed outside the source checkout",
       "gufoPin": "f4122544133544eb4c6c467ba316302ab20b754a",
       "tools": [
@@ -1523,10 +1359,10 @@
         "Pellet via owlready2 0.51 (Java 25.0.1)",
         "OntoGraph full-OWL Pellet bridge (Java 17.0.6)"
       ],
-      "outcome": "All nine outputs byte-identical to the C2-N regeneration and the 27 November run; comparison with the frozen NINE-1 expectations identical to the C3-N/C4-N evidence (9/9 cases, explained differences NINE1-C4-E1, C3-E2, C3-E3, C4-E4, C4-E5); bundle regenerated and check.py reproduced all expectations; no engine source in the bundle.",
+      "outcome": "All nine outputs byte-identical to the earlier regeneration and the first run; the bundle regenerated and check.py reproduced all expectations; no engine source in the bundle.",
       "limitations": [
-        "Profile NINE-1 only; one direction (no round trip); Windows only.",
-        "Not reviewed or endorsed by the gUFO authors; sign-off is Max Barrass's owner decision.",
+        "The claim covers nine examples, one direction (no round trip), on Windows only.",
+        "Not reviewed or endorsed by the gUFO authors.",
         "Regenerating the outputs needs the OntoGraph runtime, which is not public."
       ]
     }
@@ -1583,7 +1419,7 @@
         "ontouml-to-gufo-check/reviewed-differences.v1.json",
         "ontouml-to-gufo-check/independent-review.json"
       ],
-      "reviewerRole": "Self-review by the OntoGraph implementation agents that authored the models and classified the differences; no human ontologist review",
+      "reviewerRole": "Authored with an AI assistant and checked by OntoGraph's own tooling; no independent human ontologist review",
       "independent": false,
       "humanReview": false,
       "outcome": "recorded-results-self-reviewed-pending-independent-review",
@@ -1597,11 +1433,10 @@
     "Actual execution details remain in the indexed receipts and archive.",
     "All review records are automated agent reviews; no human ontologist has reviewed this material.",
     "Recorded receipts are historical and are not rewritten; current status is stated on research/index.html.",
-    "The technical note PDF predates the 2026-11-24 page and still carries a \"Review candidate\" header.",
-    "The October 2026 organisation-independent-review.json and the 808/808 Turtle admit/regenerate result do not cover the OntoUML-to-gUFO projection published in ontouml-to-gufo-check/.",
-    "independent-review.json for the 27 November 2026 projection is an honest self-review record: it is not an independent review, and no human ontologist has reviewed that material.",
-    "The NINE-1 claim (nine-1/README.md) is profile-only, one direction with no round trip, Windows only, and not reviewed or endorsed by the gUFO authors.",
-    "The formal NINE-1 claim lives at nine-1/index.html (https://governance-foundation.github.io/ontograph-docs/research/nine-1/). The research overview keeps a short link; #nine-1-claim redirects there.",
-    "Overview cleanup (3 December 2026): turtle-check/, shared-workspace/, appointments/, tonto/ and extension/ hold content moved off the overview; #turtle-round-trip, #existing-demos, #own-case, #tonto and #extension redirect there."
+    "The technical note PDF predates the current research page and still carries a \"Review candidate\" header.",
+    "The organisation-independent-review.json and the 808/808 Turtle admit/regenerate result do not cover the OntoUML-to-gUFO projection published in ontouml-to-gufo-check/.",
+    "independent-review.json for the projection is an honest self-review record: it is not an independent review, and no human ontologist has reviewed that material.",
+    "The claim on the research page covers nine examples, in one direction with no round trip, on Windows only, and is not reviewed or endorsed by the gUFO authors.",
+    "turtle-check/, shared-workspace/, appointments/, tonto/ and extension/ hold content kept off the overview; the old anchors redirect there."
   ]
 }

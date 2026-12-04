@@ -90,7 +90,7 @@
       ]
     },
     {
-      "note": "Upstream links JordanLee to the reified participation with :participatedInMatch, whose rdfs:range is :Match; under OWL semantics that classifies :JordanLeeParticipationInFinal as a :Match as well as a gufo:Participation, i.e. the participation would be a match. OntoGraph checks link endpoints against the relation's end classes (OG-GUFO-INSTANCE-LINK-TYPE), so the OntoUML model uses a separate unnamed «participation» relation Player -> MatchParticipation, projected as gufo:participatedIn. Recorded as a possible modelling slip in the upstream example; not put to NEMO. The classification is Max Barrass's owner decision (#3806, NINE1-J2).",
+      "note": "Upstream links JordanLee to the reified participation with :participatedInMatch, whose rdfs:range is :Match; under OWL semantics that classifies :JordanLeeParticipationInFinal as a :Match as well as a gufo:Participation, i.e. the participation would be a match. OntoGraph checks link endpoints against the relation's end classes (OG-GUFO-INSTANCE-LINK-TYPE), so the OntoUML model uses a separate unnamed «participation» relation Player -> MatchParticipation, projected as gufo:participatedIn. Recorded as a possible modelling slip in the upstream example.",
       "reason": "REVIEWED-MODELLING-DIFFERENCE",
       "side": "missing",
       "triple": [
@@ -340,7 +340,7 @@
       ]
     },
     {
-      "note": "Upstream links JordanLee to the reified participation with :participatedInMatch, whose rdfs:range is :Match; under OWL semantics that classifies :JordanLeeParticipationInFinal as a :Match as well as a gufo:Participation, i.e. the participation would be a match. OntoGraph checks link endpoints against the relation's end classes (OG-GUFO-INSTANCE-LINK-TYPE), so the OntoUML model uses a separate unnamed «participation» relation Player -> MatchParticipation, projected as gufo:participatedIn. Recorded as a possible modelling slip in the upstream example; not put to NEMO. The classification is Max Barrass's owner decision (#3806, NINE1-J2).",
+      "note": "Upstream links JordanLee to the reified participation with :participatedInMatch, whose rdfs:range is :Match; under OWL semantics that classifies :JordanLeeParticipationInFinal as a :Match as well as a gufo:Participation, i.e. the participation would be a match. OntoGraph checks link endpoints against the relation's end classes (OG-GUFO-INSTANCE-LINK-TYPE), so the OntoUML model uses a separate unnamed «participation» relation Player -> MatchParticipation, projected as gufo:participatedIn. Recorded as a possible modelling slip in the upstream example.",
       "reason": "REVIEWED-MODELLING-DIFFERENCE",
       "side": "extra",
       "triple": [
