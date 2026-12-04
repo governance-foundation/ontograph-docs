@@ -39,6 +39,7 @@
 <a href="../">Research overview</a>
 <a href="../#claim">The claim</a>
 <a href="../details/">Limits</a>
+<a href="../explorer/">Viewpoint explorer</a>
 </nav>
 <button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
 </header>
@@ -87,6 +88,12 @@
 </tbody></table></div>
 <p class="small"><strong>Why the missing-host scenarios differ.</strong> In both, OntoGraph's generated SHACL fails in Jena and pySHACL, while gufoshapes conforms and Pellet stays consistent. Pellet reasons under OWL's open-world assumption: gUFO requires a relator to mediate at least two endurants, and an unrecorded second endurant is assumed to exist rather than treated as a contradiction. gufoshapes conforms for a different reason: at gUFO <code>f412254</code> it has shapes for types only, none for relators or mediation. The generated shapes check the graph as given, so a missing host-institution mediation is a violation, even in the open-world source scenario.</p>
 <p class="small">Every scenario matched the expected answers in the fixture's <a href="../downloads/organisation-v2/expectations.json">expectations</a> file. They were calculated from the source facts, not from runtime output. The file was frozen before the run, and the run recorded its SHA-256, which matches the published file. Like the model, it was written with an AI assistant and has not been checked by an independent ontologist. The expectations cover the source outcome, active memberships, query rows, SHACL verdict, Pellet consistency and the three entailment checks. SHACL and SPARQL ran under Apache Jena 6.2.0 and OWL under Pellet, with a pySHACL 0.40.2 cross-check that agreed with Jena in every case. gufoshapes was run with gUFO <code>f412254</code>. Published files: <a href="../downloads/organisation-v2/model.json">model</a>, <a href="../downloads/organisation-v2/instances.json">data</a>, <a href="../downloads/organisation-v2/results.json">results</a>, <a href="../downloads/organisation-v2/pyshacl-crosscheck.json">pySHACL cross-check</a>, and the <a href="../downloads/organisation-v2/valid-generated.ttl">generated graph</a> and <a href="../downloads/organisation-v2/valid-generated-shapes.ttl">shapes</a> for the valid scenario.</p>
+</section>
+<section class="section" id="explorer" aria-labelledby="explorer-title">
+<div class="section-heading">
+<h2 id="explorer-title">Viewpoint explorer</h2>
+<p>A <a href="../explorer/">viewpoint explorer</a> follows one identity across the conceptual, organisational and OWL/gUFO views. It shows the gUFO typing recorded for the first version of the case, and has not been regenerated for the revised model.</p>
+</div>
 </section>
 <section class="section" id="appointments-questions" aria-labelledby="appointments-questions-title">
 <div class="section-heading">
