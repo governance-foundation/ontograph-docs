@@ -1,0 +1,321 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v2",
+ "slug": "invalid-07-higher-order-types",
+ "model": "../ontouml-to-gufo-check/models/invalid-07-higher-order-types/model.json",
+ "model_sha256": "4e89c795854b1a1e2352fde9b814efca5e082cb1e4cacd974a212c84aaec086a",
+ "width": 824,
+ "height": 448,
+ "nodes": {
+  "class:animal": {
+   "x": 289,
+   "y": 53,
+   "w": 120,
+   "h": 52
+  },
+  "class:animal-species": {
+   "x": 445,
+   "y": 28,
+   "w": 252,
+   "h": 77
+  },
+  "class:lion": {
+   "x": 28,
+   "y": 368,
+   "w": 120,
+   "h": 52
+  },
+  "class:hyena": {
+   "x": 184,
+   "y": 368,
+   "w": 120,
+   "h": 52
+  },
+  "class:elephant": {
+   "x": 340,
+   "y": 368,
+   "w": 120,
+   "h": 52
+  },
+  "class:conservation-status": {
+   "x": 643,
+   "y": 157,
+   "w": 153,
+   "h": 107
+  },
+  "class:tiger": {
+   "x": 496,
+   "y": 368,
+   "w": 120,
+   "h": 52
+  }
+ },
+ "junctions": {
+  "generalization-set:animal-species": {
+   "x": 240,
+   "y": 312,
+   "w": 8,
+   "h": 8
+  },
+  "generalization-set:animal-species-addition": {
+   "x": 552,
+   "y": 312,
+   "w": 8,
+   "h": 8
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:lion--animal",
+   "kind": "generalization",
+   "source": "class:lion",
+   "target": "generalization-set:animal-species",
+   "points": [
+    [
+     88,
+     368
+    ],
+    [
+     88,
+     348
+    ],
+    [
+     242,
+     348
+    ],
+    [
+     242,
+     320
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:hyena--animal",
+   "kind": "generalization",
+   "source": "class:hyena",
+   "target": "generalization-set:animal-species",
+   "points": [
+    [
+     244,
+     368
+    ],
+    [
+     244,
+     320
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:elephant--animal",
+   "kind": "generalization",
+   "source": "class:elephant",
+   "target": "generalization-set:animal-species",
+   "points": [
+    [
+     400,
+     368
+    ],
+    [
+     400,
+     348
+    ],
+    [
+     246,
+     348
+    ],
+    [
+     246,
+     320
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:tiger--animal",
+   "kind": "generalization",
+   "source": "class:tiger",
+   "target": "generalization-set:animal-species-addition",
+   "points": [
+    [
+     556,
+     368
+    ],
+    [
+     556,
+     320
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "gset:generalization-set:animal-species",
+   "kind": "generalization-set",
+   "source": "generalization-set:animal-species",
+   "target": "class:animal",
+   "points": [
+    [
+     243,
+     312
+    ],
+    [
+     243,
+     137
+    ],
+    [
+     329,
+     137
+    ],
+    [
+     329,
+     105
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 194,
+     "y": 196,
+     "w": 98,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "categorizer:generalization-set:animal-species",
+   "kind": "categorizer",
+   "source": "generalization-set:animal-species",
+   "target": "class:animal-species",
+   "points": [
+    [
+     245,
+     312
+    ],
+    [
+     245,
+     292
+    ],
+    [
+     342,
+     292
+    ],
+    [
+     342,
+     125
+    ],
+    [
+     508,
+     125
+    ],
+    [
+     508,
+     105
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 306,
+     "y": 202.5,
+     "w": 72,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "gset:generalization-set:animal-species-addition",
+   "kind": "generalization-set",
+   "source": "generalization-set:animal-species-addition",
+   "target": "class:animal",
+   "points": [
+    [
+     555,
+     312
+    ],
+    [
+     555,
+     292
+    ],
+    [
+     457,
+     292
+    ],
+    [
+     457,
+     137
+    ],
+    [
+     369,
+     137
+    ],
+    [
+     369,
+     105
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 392,
+     "y": 196,
+     "w": 129,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "categorizer:generalization-set:animal-species-addition",
+   "kind": "categorizer",
+   "source": "generalization-set:animal-species-addition",
+   "target": "class:animal-species",
+   "points": [
+    [
+     557,
+     312
+    ],
+    [
+     557,
+     292
+    ],
+    [
+     571,
+     292
+    ],
+    [
+     571,
+     105
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 535,
+     "y": 202.5,
+     "w": 72,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "attribute:class:animal-species>class:conservation-status",
+   "kind": "attribute",
+   "source": "class:conservation-status",
+   "target": "class:animal-species",
+   "points": [
+    [
+     720,
+     157
+    ],
+    [
+     720,
+     137
+    ],
+    [
+     634,
+     137
+    ],
+    [
+     634,
+     105
+    ]
+   ],
+   "labels": {}
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+  "pyshacl": "0.40.2",
+  "cases": [
+    {
+      "id": "valid",
+      "jenaGenerated": true,
+      "pyshaclGenerated": true,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "selected-constraints-satisfied",
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "appointmentRows": 2
+    },
+    {
+      "id": "missing-cwa",
+      "jenaGenerated": false,
+      "pyshaclGenerated": false,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "invalid",
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "appointmentRows": 1
+    },
+    {
+      "id": "missing-owa",
+      "jenaGenerated": false,
+      "pyshaclGenerated": false,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "unknown",
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "appointmentRows": 1
+    },
+    {
+      "id": "end-boundary",
+      "jenaGenerated": true,
+      "pyshaclGenerated": true,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "selected-constraints-satisfied",
+      "activeRoleIds": [
+        "membership:two"
+      ],
+      "appointmentRows": 2
+    },
+    {
+      "id": "empty-role",
+      "jenaGenerated": true,
+      "pyshaclGenerated": true,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "selected-constraints-satisfied",
+      "activeRoleIds": [],
+      "appointmentRows": 2
+    },
+    {
+      "id": "edge-leap-day-offsets",
+      "jenaGenerated": true,
+      "pyshaclGenerated": true,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "selected-constraints-satisfied",
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "appointmentRows": 2
+    },
+    {
+      "id": "edge-end-boundary",
+      "jenaGenerated": true,
+      "pyshaclGenerated": true,
+      "pyshaclGufoshapes": true,
+      "gufoshapesViolations": 0,
+      "owlConsistent": true,
+      "sourceOutcome": "selected-constraints-satisfied",
+      "activeRoleIds": [
+        "membership:two"
+      ],
+      "appointmentRows": 2
+    }
+  ]
+}

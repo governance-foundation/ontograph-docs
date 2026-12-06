@@ -1,0 +1,2280 @@
+{
+  "binarySha256": "sha256:4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef",
+  "cases": [
+    {
+      "caseRef": "01-endurant-types",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 5,
+        "matched": 57,
+        "missing": 32,
+        "ontographTriples": 62,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 4,
+            "ONTOLOGY-HEADER": 1
+          },
+          "missing": {
+            "ANNOTATION": 21,
+            "INSTANCE-NOT-IN-PROSE": 8,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 89
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/endurant-types#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/endurant-types",
+          "https://purl.org/nemo/gufo-examples/endurant-types#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/endurant-types#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/endurant-types#Agent",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Alice"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "http://purl.org/nemo/gufo#Sortal",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Student"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/endurant-types#Organization",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Alice"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [
+        {
+          "expected": true,
+          "object": "https://purl.org/nemo/gufo-examples/endurant-types#Organization",
+          "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+          "subject": "https://purl.org/nemo/gufo-examples/endurant-types#AcmeUniversity"
+        },
+        {
+          "expected": false,
+          "object": "https://purl.org/nemo/gufo-examples/endurant-types#Student",
+          "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+          "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Bob"
+        },
+        {
+          "expected": false,
+          "object": "https://purl.org/nemo/gufo-examples/endurant-types#Carol",
+          "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+          "subject": "https://purl.org/nemo/gufo-examples/endurant-types#Alice"
+        }
+      ],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 29,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#ActiveAgent\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#AcmeUniversity\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#ActiveAgent\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Adult\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Child\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Bob\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Employee\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Person\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Bob\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#Person\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#Carol\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types#University\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types#AcmeUniversity\"}"
+          ],
+          "rows": 21
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 0,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 0
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Person->Human",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "02-objects-and-parts",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 52,
+        "matched": 95,
+        "missing": 58,
+        "ontographTriples": 147,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 21,
+            "AXIOM-FORM-DIFFERENCE": 16,
+            "ONTOLOGY-HEADER": 1,
+            "UFO-DERIVED-AXIOM": 14
+          },
+          "missing": {
+            "ANNOTATION": 37,
+            "AXIOM-FORM-DIFFERENCE": 12,
+            "INSTANCE-NOT-IN-PROSE": 6,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 153
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/objects-and-parts#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/objects-and-parts",
+          "https://purl.org/nemo/gufo-examples/objects-and-parts#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/objects-and-parts#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/objects-and-parts#Car001",
+            "predicate": "http://purl.org/nemo/gufo#isComponentOf",
+            "subject": "https://purl.org/nemo/gufo-examples/objects-and-parts#Car001Engine"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/objects-and-parts#Car001Engine",
+            "predicate": "http://purl.org/nemo/gufo#isComponentOf",
+            "subject": "https://purl.org/nemo/gufo-examples/objects-and-parts#Car001"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/objects-and-parts#Car001",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/objects-and-parts#Car001Engine"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 22,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car002\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Wheel\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontLeftWheel\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Wheel\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontRightWheel\"}"
+          ],
+          "rows": 19
+        },
+        {
+          "exactlyEqual": false,
+          "expectedRows": 13,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#isFleetMemberOf\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car002\", \"value\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#CityWheelsFleet\"}",
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#isWheelOf\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontLeftWheel\", \"value\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001\"}",
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#isWheelOf\", \"subject\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001FrontRightWheel\", \"value\": \"https://purl.org/nemo/gufo-examples/objects-and-parts#Car001\"}"
+          ],
+          "rows": 10
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Car->Automobile",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "03-qualities",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 59,
+        "matched": 81,
+        "missing": 44,
+        "ontographTriples": 140,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 18,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 3,
+            "STRUCTURALLY-EQUAL": 15,
+            "UFO-DERIVED-AXIOM": 22
+          },
+          "missing": {
+            "ANNOTATION": 21,
+            "ENTAILED-BY-ONTOGRAPH": 5,
+            "ONTOLOGY-HEADER": 3,
+            "STRUCTURALLY-EQUAL": 15
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 125
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/qualities#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/qualities",
+          "https://purl.org/nemo/gufo-examples/qualities#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/qualities#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/qualities#Gemstone1",
+            "predicate": "http://purl.org/nemo/gufo#inheresIn",
+            "subject": "https://purl.org/nemo/gufo-examples/qualities#Gemstone1Mass"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "http://purl.org/nemo/gufo#Quality",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/qualities#Gemstone1Mass"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/qualities#Painting1Color",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/qualities#Gemstone1Mass"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 13,
+          "explainedByDiff": {
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/qualities#Color\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/qualities#Mass\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/qualities#Size\"}": "ONTOUML-STEREOTYPE-REQUIRED"
+          },
+          "extraRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/qualities#Color\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/qualities#Mass\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/qualities#Size\"}"
+          ],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 16
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 5,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 5
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 1,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "reified-rgb-values",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 1
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Mass->Weight",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "04-relators",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 36,
+        "matched": 80,
+        "missing": 24,
+        "ontographTriples": 116,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 13,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 6,
+            "UFO-DERIVED-AXIOM": 16
+          },
+          "missing": {
+            "ANNOTATION": 17,
+            "ENTAILED-BY-ONTOGRAPH": 4,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 104
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/relators#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/relators",
+          "https://purl.org/nemo/gufo-examples/relators#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/relators#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/relators#Dana",
+            "predicate": "http://purl.org/nemo/gufo#mediates",
+            "subject": "https://purl.org/nemo/gufo-examples/relators#DanaGlobexEmployment"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/relators#Dana",
+            "predicate": "http://purl.org/nemo/gufo#inheresIn",
+            "subject": "https://purl.org/nemo/gufo-examples/relators#DanasDutyToWork"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/relators#GlobexCorp",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/relators#Dana"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/relators#Mary",
+            "predicate": "https://purl.org/nemo/gufo-examples/relators#employedBy",
+            "subject": "https://purl.org/nemo/gufo-examples/relators#Dana"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 17,
+          "explainedByDiff": {
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#DutyToPaySalary\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#DutyToWork\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#Employment\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#Marriage\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#RightToLabor\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#RightToSalary\"}": "ONTOUML-STEREOTYPE-REQUIRED"
+          },
+          "extraRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#DutyToPaySalary\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#DutyToWork\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#Employment\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#Marriage\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#RightToLabor\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/relators#RightToSalary\"}"
+          ],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 23
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 20,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 20
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Organization->Company",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "05-events",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 25,
+        "matched": 61,
+        "missing": 28,
+        "ontographTriples": 86,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 18,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 1,
+            "REVIEWED-MODELLING-DIFFERENCE": 4,
+            "UFO-DERIVED-AXIOM": 1
+          },
+          "missing": {
+            "ANNOTATION": 23,
+            "ENTAILED-BY-ONTOGRAPH": 1,
+            "ONTOLOGY-HEADER": 3,
+            "REVIEWED-MODELLING-DIFFERENCE": 1
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 89
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/events#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/events",
+          "https://purl.org/nemo/gufo-examples/events#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/events#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/events#Match",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/events#Final2026"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/events#SemiFinal1",
+            "predicate": "http://purl.org/nemo/gufo#participatedIn",
+            "subject": "https://purl.org/nemo/gufo-examples/events#JordanLee"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/events#SemiFinal1",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/events#Final2026"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/events#OpeningCeremony2026",
+            "predicate": "http://purl.org/nemo/gufo#participatedIn",
+            "subject": "https://purl.org/nemo/gufo-examples/events#JordanLee"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 14,
+          "explainedByDiff": {
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#KneeInjury\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#Participation\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#JordanLeeParticipationInFinal\"}": "ENTAILED-BY-ONTOGRAPH"
+          },
+          "extraRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#KneeInjury\"}"
+          ],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#Participation\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#JordanLeeParticipationInFinal\"}"
+          ],
+          "name": "classifications",
+          "outOfScopeExtra": [
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/events#MatchParticipation\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#JordanLeeParticipationInFinal\"}"
+          ],
+          "outOfScopeMissing": [],
+          "rows": 15
+        },
+        {
+          "exactlyEqual": false,
+          "expectedRows": 18,
+          "explainedByDiff": {
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/events#participatedInMatch\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#JordanLee\", \"value\": \"https://purl.org/nemo/gufo-examples/events#JordanLeeParticipationInFinal\"}": "REVIEWED-MODELLING-DIFFERENCE"
+          },
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [
+            "{\"property\": \"https://purl.org/nemo/gufo-examples/events#participatedInMatch\", \"subject\": \"https://purl.org/nemo/gufo-examples/events#JordanLee\", \"value\": \"https://purl.org/nemo/gufo-examples/events#JordanLeeParticipationInFinal\"}"
+          ],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 17
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Club->Team",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "06-situations",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 39,
+        "matched": 97,
+        "missing": 40,
+        "ontographTriples": 136,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 28,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 1,
+            "UFO-DERIVED-AXIOM": 9
+          },
+          "missing": {
+            "ANNOTATION": 36,
+            "ONTOLOGY-HEADER": 3,
+            "REVIEWED-MODELLING-DIFFERENCE": 1
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 137
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/situations#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/situations",
+          "https://purl.org/nemo/gufo-examples/situations#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/situations#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "http://purl.org/nemo/gufo#Situation",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/situations#NoraWasFebrileOnAdmission"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/situations#NoraWasFebrileOnAdmission",
+            "predicate": "http://purl.org/nemo/gufo#standsInQualifiedInstantiation",
+            "subject": "https://purl.org/nemo/gufo-examples/situations#Nora"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/situations#FebrilePatient",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/situations#Nora"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/situations#Miguel",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/situations#Nora"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 26,
+          "explainedByDiff": {
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/situations#Weight\"}": "ONTOUML-STEREOTYPE-REQUIRED"
+          },
+          "extraRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/situations#Weight\"}"
+          ],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 27
+        },
+        {
+          "exactlyEqual": false,
+          "expectedRows": 39,
+          "explainedByDiff": {
+            "{\"property\": \"http://purl.org/nemo/gufo#hasBeginPointInXSDDateTimeStamp\", \"subject\": \"https://purl.org/nemo/gufo-examples/situations#SepsisAlert20240202\", \"value\": \"2024-02-02T14:05:00Z\"}": "REVIEWED-MODELLING-DIFFERENCE"
+          },
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [
+            "{\"property\": \"http://purl.org/nemo/gufo#hasBeginPointInXSDDateTimeStamp\", \"subject\": \"https://purl.org/nemo/gufo-examples/situations#SepsisAlert20240202\", \"value\": \"2024-02-02T14:05:00Z\"}"
+          ],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 38
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Heart->Organ",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "07-higher-order-types",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 8,
+        "matched": 56,
+        "missing": 10,
+        "ontographTriples": 64,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 4,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 3
+          },
+          "missing": {
+            "ANNOTATION": 7,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 66
+      },
+      "expectedValid": true,
+      "gufoshapes": {
+        "conforms": true,
+        "results": [],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": true,
+        "executed": true,
+        "overallStatus": "success",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "conformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/higher-order-types#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/higher-order-types",
+          "https://purl.org/nemo/gufo-examples/higher-order-types#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/higher-order-types#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types#Animal",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types#Kesi"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types#AnimalSpecies",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types#Lion"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types#Hyena",
+            "predicate": "http://www.w3.org/2002/07/owl#sameAs",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types#Lion"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types#Hyena",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types#Kesi"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 11,
+          "explainedByDiff": {
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types#Elephant\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types#Hyena\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types#Lion\"}": "ONTOUML-STEREOTYPE-REQUIRED"
+          },
+          "extraRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types#Elephant\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types#Hyena\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types#Lion\"}"
+          ],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 14
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 4,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 4
+        }
+      ],
+      "oracleShaclConforms": true,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Animal->Creature",
+        "sameTripleCount": true
+      },
+      "rulesAccept": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 0,
+        "oracleSignatures": 0,
+        "passed": true
+      },
+      "status": "projected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "invalid-01-endurant-types",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 47,
+        "matched": 14,
+        "missing": 6,
+        "ontographTriples": 61,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 11,
+            "INVALID-CASE-SCOPE": 24,
+            "ONTOLOGY-HEADER": 1,
+            "UFO-DERIVED-AXIOM": 11
+          },
+          "missing": {
+            "ANNOTATION": 1,
+            "INSTANCE-NOT-IN-PROSE": 3,
+            "ONTOLOGY-HEADER": 2
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 20
+      },
+      "expectedValid": false,
+      "gufoshapes": {
+        "conforms": false,
+        "results": [
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#NotConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+            "message": "Kinds cannot specialize sortal types (i.e., types that already set or inherit an identity principle).",
+            "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+            "sourceShape": "ne3afbdec67bb45feaa20fa2cab6808c8b35",
+            "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#NotConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+            "message": "Rigid and semi-rigid types can't specialize anti-rigid types.",
+            "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+            "sourceShape": "ne3afbdec67bb45feaa20fa2cab6808c8b1",
+            "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
+          }
+        ],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": false,
+        "executed": true,
+        "overallStatus": "nonconformant",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [
+          [
+            "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+            "http://www.w3.org/ns/shacl#NotConstraintComponent",
+            "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+            "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee",
+            "Rigid and semi-rigid types can't specialize anti-rigid types."
+          ],
+          [
+            "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+            "http://www.w3.org/ns/shacl#NotConstraintComponent",
+            "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+            "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee",
+            "Kinds cannot specialize sortal types (i.e., types that already set or inherit an identity principle)."
+          ]
+        ],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "nonconformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid",
+          "https://purl.org/nemo/gufo-examples/endurant-types-invalid#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [
+        {
+          "message": "«kind» class:manager specializes sortal «role» class:employee",
+          "ruleId": "OG-UFO-KIND-SUPERTYPE",
+          "severity": "error",
+          "sourcePointer": "/elements/25",
+          "sourceRef": "generalization:manager--employee"
+        },
+        {
+          "message": "rigid/semi-rigid «kind» class:manager specializes anti-rigid «role» class:employee",
+          "ruleId": "OG-UFO-RIGID-UNDER-ANTIRIGID",
+          "severity": "error",
+          "sourcePointer": "/elements/25",
+          "sourceRef": "generalization:manager--employee"
+        }
+      ],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": false,
+            "object": "http://purl.org/nemo/gufo#Role",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [
+        {
+          "expected": true,
+          "object": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager",
+          "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+          "subject": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana"
+        },
+        {
+          "expected": true,
+          "object": "http://purl.org/nemo/gufo#FunctionalComplex",
+          "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+          "subject": "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana"
+        }
+      ],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 7,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [
+            "{\"class\": \"http://purl.org/nemo/gufo#Kind\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Organization\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Phase\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Adult\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Phase\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Child\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#PhaseMixin\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#ActiveAgent\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#PhaseMixin\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#InactiveAgent\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#Role\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Student\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#RoleMixin\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Customer\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#University\"}"
+          ],
+          "outOfScopeMissing": [
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Employee\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Person\", \"subject\": \"https://purl.org/nemo/gufo-examples/endurant-types-invalid#Dana\"}"
+          ],
+          "rows": 12
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 0,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 0
+        }
+      ],
+      "oracleShaclConforms": false,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": [
+          "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager"
+        ]
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Manager->Boss",
+        "sameTripleCount": true
+      },
+      "rulesReject": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [],
+        "ontographSignatures": 2,
+        "oracleSignatures": 2,
+        "passed": true
+      },
+      "status": "rejected",
+      "unsupportedFindings": 0
+    },
+    {
+      "caseRef": "invalid-07-higher-order-types",
+      "checks": {
+        "allDifferencesClassified": true,
+        "deterministic": true,
+        "gufoshapes": true,
+        "gufoshapesJenaAgrees": true,
+        "idPolicy": true,
+        "isolation": true,
+        "lintClean": true,
+        "oracleEntailments": true,
+        "oracleEntailmentsRun": true,
+        "oracleQueries": true,
+        "oracleShacl": true,
+        "oracleShaclSignatures": true,
+        "owlConsistent": true,
+        "owlNoUnsatisfiable": true,
+        "rename": true,
+        "rules": true
+      },
+      "deterministic": true,
+      "diff": {
+        "extra": 52,
+        "matched": 21,
+        "missing": 4,
+        "ontographTriples": 73,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 13,
+            "INVALID-CASE-SCOPE": 26,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 3,
+            "REVIEWED-MODELLING-DIFFERENCE": 1,
+            "UFO-DERIVED-AXIOM": 8
+          },
+          "missing": {
+            "ANNOTATION": 1,
+            "AXIOM-FORM-DIFFERENCE": 1,
+            "ONTOLOGY-HEADER": 2
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 25
+      },
+      "expectedValid": false,
+      "gufoshapes": {
+        "conforms": false,
+        "results": [
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": "None",
+            "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": "None",
+            "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": "None",
+            "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": "None",
+            "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": "None",
+            "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+            "resultPath": "None",
+            "sourceShape": "https://w3id.org/nemo/gufoshapes#PartitionPairwiseDisjointnessShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          }
+        ],
+        "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+      },
+      "gufoshapesEnginesAgree": true,
+      "gufoshapesJena": {
+        "conforms": false,
+        "executed": true,
+        "overallStatus": "nonconformant",
+        "persistence": "persisted-reloaded",
+        "resultSignatures": [
+          [
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant> and <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger> of the partitioning type <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies> are not declared disjoint."
+          ],
+          [
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena> and <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger> of the partitioning type <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies> are not declared disjoint."
+          ],
+          [
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion> and <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger> of the partitioning type <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies> are not declared disjoint."
+          ],
+          [
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger> and <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant> of the partitioning type <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies> are not declared disjoint."
+          ],
+          [
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger> and <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena> of the partitioning type <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies> are not declared disjoint."
+          ],
+          [
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger> and <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion> of the partitioning type <https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies> are not declared disjoint."
+          ]
+        ],
+        "runtime": "java version \"21.0.7\" 2025-04-15 LTS",
+        "semanticStatus": "nonconformant",
+        "tool": "shacl-sparql:apache-jena-6.2.0"
+      },
+      "idPolicyMappingConsistent": true,
+      "iriMapping": {
+        "ontograph": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#",
+        "ontologyIri": [
+          "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid",
+          "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#"
+        ],
+        "upstream": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#"
+      },
+      "isolation": {
+        "passed": true,
+        "projectorModuleFileIoTokens": [],
+        "requestFields": [
+          "instanceSource",
+          "modelSource",
+          "options"
+        ],
+        "runDirectory": "empty per-call directory; environment stripped to SYSTEMROOT/WINDIR/PATH/TEMP/TMP",
+        "upstreamPathsInRequests": [],
+        "upstreamReadOnlyByHarnessFrom": "git show <pin>:<path> after projection"
+      },
+      "lint": [],
+      "ontographFindings": [
+        {
+          "message": "class:tiger is an instance of class:animal-species (via generalization-set:animal-species-addition), which partitions class:animal, but it is not declared disjoint from the partition members",
+          "ruleId": "OG-UFO-PARTITION-DISJOINT",
+          "severity": "error",
+          "sourcePointer": "/elements/16",
+          "sourceRef": "class:tiger"
+        }
+      ],
+      "oracleEntailments": [
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Animal",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Rajah"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": true,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Animal",
+            "predicate": "http://purl.org/nemo/gufo#partitions",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+          },
+          "entailed": true,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Lion",
+            "predicate": "http://www.w3.org/2002/07/owl#disjointWith",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        },
+        {
+          "claim": {
+            "expected": false,
+            "object": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Hyena",
+            "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+            "subject": "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Rajah"
+          },
+          "entailed": false,
+          "exitCode": 0,
+          "matchesOracle": true,
+          "stderr": ""
+        }
+      ],
+      "oracleEntailmentsOutOfScope": [],
+      "oracleQueries": [
+        {
+          "exactlyEqual": false,
+          "expectedRows": 7,
+          "explainedByDiff": {
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Hyena\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Lion\"}": "ONTOUML-STEREOTYPE-REQUIRED",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger\"}": "ONTOUML-STEREOTYPE-REQUIRED"
+          },
+          "extraRows": [
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Hyena\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Lion\"}",
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger\"}"
+          ],
+          "inScopeAllExplained": true,
+          "inScopeEqual": false,
+          "missingRows": [],
+          "name": "classifications",
+          "outOfScopeExtra": [
+            "{\"class\": \"http://purl.org/nemo/gufo#SubKind\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#ConservationStatus\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Endangered\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#ConservationStatus\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#LeastConcern\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#ConservationStatus\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Vulnerable\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tembo\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Hyena\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Nia\"}",
+            "{\"class\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Lion\", \"subject\": \"https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Kesi\"}"
+          ],
+          "outOfScopeMissing": [],
+          "rows": 18
+        },
+        {
+          "exactlyEqual": true,
+          "expectedRows": 1,
+          "explainedByDiff": {},
+          "extraRows": [],
+          "inScopeAllExplained": true,
+          "inScopeEqual": true,
+          "missingRows": [],
+          "name": "feature-facts",
+          "outOfScopeExtra": [],
+          "outOfScopeMissing": [],
+          "rows": 1
+        }
+      ],
+      "oracleShaclConforms": false,
+      "owl": {
+        "consistent": true,
+        "tool": "Pellet via owlready2 0.51",
+        "unsatisfiable": []
+      },
+      "passed": true,
+      "referenceComparison": "not-run: no --reference-dir; the Tonto cross-check is scripts/tonto_reference_gufo_examples.py",
+      "renameMutation": {
+        "newIriPresent": true,
+        "oldIriAbsent": true,
+        "passed": true,
+        "renamed": "Tiger->Panthera",
+        "sameTripleCount": true
+      },
+      "rulesReject": true,
+      "shaclSignatureComparison": {
+        "extraInScope": [],
+        "extraOutOfScope": [
+          [
+            "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant and https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint."
+          ],
+          [
+            "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Tiger and https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Elephant of the partitioning type https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint."
+          ]
+        ],
+        "missing": [],
+        "missingExplainedUpstreamShapeDirectionality": [
+          [
+            "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            null,
+            "https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+            "Instances https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Lion and https://purl.org/nemo/gufo-examples/higher-order-types-invalid#Hyena of the partitioning type https://purl.org/nemo/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint."
+          ]
+        ],
+        "ontographSignatures": 6,
+        "oracleSignatures": 5,
+        "passed": true
+      },
+      "status": "rejected",
+      "unsupportedFindings": 0
+    }
+  ],
+  "failures": [],
+  "gufoPin": "f4122544133544eb4c6c467ba316302ab20b754a",
+  "projectorCalls": [
+    {
+      "exitCode": 0,
+      "name": "01-endurant-types-enforced",
+      "requestDigest": "sha256:44b19e3124edcf3e62977375061eee624396614d8d7ac4387846d69d6db6ad7f",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "01-endurant-types-rules-off",
+      "requestDigest": "sha256:7b7f287bf20673c043c26d9cb8c5f5c1ba2b68f34db64a3e951dc8395fb02620",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "01-endurant-types-repeat",
+      "requestDigest": "sha256:7b7f287bf20673c043c26d9cb8c5f5c1ba2b68f34db64a3e951dc8395fb02620",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "01-endurant-types-id-policy",
+      "requestDigest": "sha256:59f42687c779792ddc1088dd076ca983ddee3d8379d01ff84b731260722dc274",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "01-endurant-types-rename",
+      "requestDigest": "sha256:f4a7d4d5a35a09e0b0081e8d1a2c65e6d2c650370adc047af2e42593001a9315",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "02-objects-and-parts-enforced",
+      "requestDigest": "sha256:d01c6e9b265119b3edce86da723c164dea8bfbc71c0b44407a4776520cacd67a",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "02-objects-and-parts-rules-off",
+      "requestDigest": "sha256:db91202e0c944a4488106ff9d99a976dbbef8ffe3a4aa777d3ffb7a03913576b",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "02-objects-and-parts-repeat",
+      "requestDigest": "sha256:db91202e0c944a4488106ff9d99a976dbbef8ffe3a4aa777d3ffb7a03913576b",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "02-objects-and-parts-id-policy",
+      "requestDigest": "sha256:cd0bc2bc0d2d1698f3362d7cb69c348e059640d2f88e29c0da1b1ed8db049d1f",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "02-objects-and-parts-rename",
+      "requestDigest": "sha256:fe158ad40ec556397e8844439edad444e6e69796acb03d69ebc69016904f12a2",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "03-qualities-enforced",
+      "requestDigest": "sha256:b7ee3ee4aeef9f4e3a8c479287003118bc9df061e67101a273133efbb354c5c1",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "03-qualities-rules-off",
+      "requestDigest": "sha256:6c1dca56feb23414588cd15d89936cb1b1f0c6a8f8905739d318a8b3d4783680",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "03-qualities-repeat",
+      "requestDigest": "sha256:6c1dca56feb23414588cd15d89936cb1b1f0c6a8f8905739d318a8b3d4783680",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "03-qualities-id-policy",
+      "requestDigest": "sha256:edf4b32e4408b66d79fc030437b05ca0748ea08960c5e714d0e3433e73cbf030",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "03-qualities-rename",
+      "requestDigest": "sha256:daf14d5411b627fc0b7f9ddc727530aa9aea858b3c4bfd0d9648a102e20b2220",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "04-relators-enforced",
+      "requestDigest": "sha256:44d15c149da478fb1bd51da7c329f4a1744f26a0b6ae3365fbc2a5782824417f",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "04-relators-rules-off",
+      "requestDigest": "sha256:2be6d12cf8cba6a4643d826e3a72dcea7f55db6416506efe85ae1cec3067cfda",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "04-relators-repeat",
+      "requestDigest": "sha256:2be6d12cf8cba6a4643d826e3a72dcea7f55db6416506efe85ae1cec3067cfda",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "04-relators-id-policy",
+      "requestDigest": "sha256:b93025c993282acb90ec545a59557fc775f4c76715ea3c68fa2833e7e18c2ed1",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "04-relators-rename",
+      "requestDigest": "sha256:460a6678feecd104df13f0276a47a32364432a93691baea56b5d8abee91c4ab4",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "05-events-enforced",
+      "requestDigest": "sha256:fa8d4a71bb94d43f3ed20cb66359fc6d42251dd627c7f1295b8591ab48736d56",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "05-events-rules-off",
+      "requestDigest": "sha256:e181b54e2530f3ef3da9ef3224dae707edc9d248dc54885b8dab660c304e5f77",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "05-events-repeat",
+      "requestDigest": "sha256:e181b54e2530f3ef3da9ef3224dae707edc9d248dc54885b8dab660c304e5f77",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "05-events-id-policy",
+      "requestDigest": "sha256:da13c798feea8ed8b1df0422fdff2202e4cd035e699dc6700bc603b6317d1c5e",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "05-events-rename",
+      "requestDigest": "sha256:7892e1c63b7cf9b997627308b11cbf6036571c6b38252d1fdbe803ebd92a083c",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "06-situations-enforced",
+      "requestDigest": "sha256:d7dda0d49143f4204ba71770194655d65c90b2e709200e534bf0053a72924e26",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "06-situations-rules-off",
+      "requestDigest": "sha256:3141fd557f70b76109e4d9fa719a8df1d381fc23aec5c0696aab888bc01a8117",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "06-situations-repeat",
+      "requestDigest": "sha256:3141fd557f70b76109e4d9fa719a8df1d381fc23aec5c0696aab888bc01a8117",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "06-situations-id-policy",
+      "requestDigest": "sha256:736393c663acef8c8b33ea371c19c6c8d43ecf225f584d46d6c5ba4407953942",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "06-situations-rename",
+      "requestDigest": "sha256:930c518b3a7dfdea59265d36b6a3a5fe2b2ef784e64ce305745f24145d9068e6",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "07-higher-order-types-enforced",
+      "requestDigest": "sha256:9767236ce1b5ba10398b0590929ccfb7dcbeaf3d803fa786ba2dc9d688238060",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "07-higher-order-types-rules-off",
+      "requestDigest": "sha256:efc6a8f86eba9c75e8dac1fa327f66bd726ceb5ee73c669f464fccfd310aba30",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "07-higher-order-types-repeat",
+      "requestDigest": "sha256:efc6a8f86eba9c75e8dac1fa327f66bd726ceb5ee73c669f464fccfd310aba30",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "07-higher-order-types-id-policy",
+      "requestDigest": "sha256:59a3ec10a23f64c7184925c2d1a0f02e5b3c97f60cf5db0dade0098e8e5b00d2",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "07-higher-order-types-rename",
+      "requestDigest": "sha256:19f060f3168893b6bcf2522f4fc74d4dd3fc437acf452d996fa7772660b326ad",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-01-endurant-types-enforced",
+      "requestDigest": "sha256:ab485e731c8e57301841ea8a6cd470aece97d2a8f54410e00fddaf890694e693",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-01-endurant-types-rules-off",
+      "requestDigest": "sha256:218e81d11d32bee90a7a61237d68e10a1f498d49467ecb085dfbf323194f352c",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-01-endurant-types-repeat",
+      "requestDigest": "sha256:218e81d11d32bee90a7a61237d68e10a1f498d49467ecb085dfbf323194f352c",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-01-endurant-types-id-policy",
+      "requestDigest": "sha256:f33e0175d31322b097b0bdd91ca8f7f66ed3d27fb42417a6861012eb631337d9",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-01-endurant-types-rename",
+      "requestDigest": "sha256:e8317d3823d80f4135c022512bf629e94347fce295919258062ad3539cb73d70",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-07-higher-order-types-enforced",
+      "requestDigest": "sha256:b30c85b30b2303b17a2926b39d5cf907f431db00d0f23e8dc065333afe05f3fb",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-07-higher-order-types-rules-off",
+      "requestDigest": "sha256:39e18d9bec287b2f8ad5a611fe9a3bac92f128d56482ee151af9d5ccebad3e4c",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-07-higher-order-types-repeat",
+      "requestDigest": "sha256:39e18d9bec287b2f8ad5a611fe9a3bac92f128d56482ee151af9d5ccebad3e4c",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-07-higher-order-types-id-policy",
+      "requestDigest": "sha256:1afc08b36b2ad91a542daa7075268eb1956633abd1d824b2158e6afe683862b8",
+      "stderr": ""
+    },
+    {
+      "exitCode": 0,
+      "name": "invalid-07-higher-order-types-rename",
+      "requestDigest": "sha256:712344377acdb0a5af791a4bdfca39021a8b8e3fda417dac13bca8427180e2a9",
+      "stderr": ""
+    }
+  ],
+  "reasons": {
+    "ANNOTATION": "Human annotations (rdfs:label/rdfs:comment). OntoGraph labels are the OntoUML element names; upstream prose comments are not in the model.",
+    "AXIOM-FORM-DIFFERENCE": "Same logical content in a different OWL form (pairwise owl:disjointWith vs owl:AllDisjointClasses, disjointWith direction, blank-node shape of an identical restriction).",
+    "ENTAILED-BY-ONTOGRAPH": "An upstream axiom or fact that OntoGraph states differently: Pellet (OntoGraph pinned bridge) shows OntoGraph output + gufo.ttl entails it.",
+    "INSTANCE-NOT-IN-PROSE": "Individual (or fact about one) that appears only in the upstream Turtle; the page prose does not state it, so it was not modelled.",
+    "INVALID-CASE-SCOPE": "The OntoGraph invalid case extends the full valid model with the pitfall; the upstream invalid file is a minimal excerpt.",
+    "ONTOLOGY-HEADER": "Ontology header: ontology IRI, owl:imports target or ontology annotations.",
+    "ONTOUML-STEREOTYPE-REQUIRED": "OntoUML requires a stereotype on every class; OntoGraph projects it as the gUFO metaclass while upstream leaves the class untyped.",
+    "REVIEWED-MODELLING-DIFFERENCE": "A genuine content difference, reviewed and recorded with a note in reviewed-differences.v1.json.",
+    "STRUCTURALLY-EQUAL": "A blank-node structure (list, restriction, anonymous individual) that is isomorphic on both sides; RDF canonical labels differ only because neighbouring annotations differ.",
+    "UFO-DERIVED-AXIOM": "Extra axiom produced by an OntoGraph mapping rule from UFO (kind disjointness, parthood irreflexivity/asymmetry, multiplicity) that upstream does not state."
+  },
+  "recordedRun": {
+    "binarySha256": "sha256:4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef",
+    "builtFromCommit": "f68dea2f5059958e513a484b0a7eb356c49e739f",
+    "completedAt": "2026-12-03T02:01:08+11:00",
+    "gufoPin": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "gufoshapes": {
+      "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+      "note": "This is gufoshapes as shipped inside the gUFO pin, not the separate nemo-ufes/gufoshapes repository pin used in the October 2026 Turtle round-trip check.",
+      "pathInPin": "examples/common/gufoshapes.ttl",
+      "sha256": "84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+      "sourceRepository": "https://github.com/nemo-ufes/gufo"
+    },
+    "install": {
+      ".crates.toml": "[v1]\n\"ontograph-cli 0.4.0 (path+file:///D:/projects/governance-foundation/ontograph/.tmp/worktrees/3810-installed/rust/ontograph-cli)\" = [\"ontograph.exe\"]\n",
+      "crates2": {
+        "ontograph-cli 0.4.0 (path+file:///D:/projects/governance-foundation/ontograph/.tmp/worktrees/3810-installed/rust/ontograph-cli)": {
+          "all_features": false,
+          "bins": [
+            "ontograph.exe"
+          ],
+          "features": [],
+          "no_default_features": false,
+          "profile": "release",
+          "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)\nbinary: rustc\ncommit-hash: 48a229ceaefd4985c50990b14116b6d856af0985\ncommit-date: 2026-09-01\nhost: x86_64-pc-windows-msvc\nrelease: 1.98.1\nLLVM version: 22.1.8\n",
+          "target": "x86_64-pc-windows-msvc",
+          "version_req": null
+        }
+      }
+    },
+    "issue": 3810,
+    "timeZone": "Australia/Melbourne",
+    "tools": {
+      "fullOwlJava": "java version \"17.0.6\" 2023-01-17 LTS",
+      "jena": "Apache Jena 6.2.0 (fixtures/gufo-interoperability/shacl-sparql/apache-jena-6.2.0.tool-pin.json)",
+      "jenaJava": "java version \"21.0.7\" 2025-04-15 LTS",
+      "owlready2": "0.51",
+      "owlreadyJava": "openjdk version \"25.0.1\" 2025-10-21 LTS",
+      "pyshacl": "0.40.2",
+      "rdflib": "7.6.0"
+    }
+  },
+  "schemaVersion": "ontograph.gufo.ontouml-examples.run.v1"
+}
