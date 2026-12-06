@@ -606,7 +606,7 @@ ontograph --json tonto-gufo-project request.json</code></pre>
   },
   "lowering": { "projectId": "…optional; pins the OntoUML project id…" }
 }</code></pre>
-<p>The same projector is also available as <code>ontograph --json ontouml-gufo-project request.json</code> when the model is already OntoUML JSON. The two paths produce identical Turtle and the same graph digest for example 01, and a Tonto round-trip of all nine examples likewise produced identical gUFO on every case.</p>
+<p>The same projector is also available as <code>ontograph --json ontouml-gufo-project request.json</code> when the model is already OntoUML JSON. The two paths produce identical Turtle and the same graph digest for example 01, and the nine OntoUML models, taken through Tonto and back, project to identical gUFO on every case.</p>
 <p>The query answers below are entailment checks on the projected graph of example 01, under Pellet (via owlready2 0.51). Because the Tonto path yields the same graph, they are the answers on the model Tonto gives us.</p>
 <pre class="command" tabindex="0"><code># Pellet entailments on the projected graph of example 01
 # prefixes: : = https://purl.org/nemo/gufo-examples/endurant-types#
