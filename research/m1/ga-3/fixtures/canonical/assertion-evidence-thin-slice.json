@@ -1,0 +1,487 @@
+{
+  "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+  "actors": [
+    {
+      "id": "actor:max",
+      "objectType": "Actor",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "actorKind": "Person",
+      "displayName": "Max",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:00:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "ProvenanceGap",
+          "ref": "gap:bootstrap-self-declared"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    },
+    {
+      "id": "actor:reviewer",
+      "objectType": "Actor",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "actorKind": "Person",
+      "displayName": "Compliance Reviewer",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:00:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "ProvenanceGap",
+          "ref": "gap:fixture-persona"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "package:compliance-demo",
+      "objectType": "Package",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "label": "Compliance demo package",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:00:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "ProvenanceGap",
+          "ref": "gap:fixture-package"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "versions": [
+    {
+      "id": "version:compliance-demo-v0",
+      "objectType": "Version",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "packageRef": "package:compliance-demo",
+      "versionLabel": "v0",
+      "description": "Empty base version before the assertion proposal.",
+      "lifecycle": {
+        "identity": "retired"
+      },
+      "createdAt": "2026-05-02T02:00:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "ProvenanceGap",
+          "ref": "gap:fixture-base-version"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    },
+    {
+      "id": "version:compliance-demo-v1",
+      "objectType": "Version",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "packageRef": "package:compliance-demo",
+      "versionLabel": "v1",
+      "description": "Accepted version containing the vendor control-support assertion.",
+      "includedObjectRefs": [
+        "assertion:control-support-001",
+        "evidence:extract-001"
+      ],
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:15:00Z",
+      "createdBy": "actor:reviewer",
+      "provenanceRefs": [
+        {
+          "carrierType": "Promotion",
+          "ref": "promotion:control-support-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source:vendor-site",
+      "objectType": "Source",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "sourceKind": "WebSource",
+      "label": "Vendor public website",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:01:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "ProvenanceGap",
+          "ref": "gap:fixture-source"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "artifact:vendor-page-001",
+      "objectType": "Artifact",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "sourceId": "source:vendor-site",
+      "artifactKind": "WebPage",
+      "uri": "https://example.com/compliance",
+      "capturedAt": "2026-05-02T02:02:00Z",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:02:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "Source",
+          "ref": "source:vendor-site"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "assertions": [
+    {
+      "id": "assertion:control-support-001",
+      "objectType": "Assertion",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "subjectRef": "service:alpha",
+      "predicate": "supportsControl",
+      "objectRef": "control:soc2-cc1",
+      "assertionKind": "descriptive",
+      "epistemicState": "accepted",
+      "lifecycle": {
+        "assertion": "accepted"
+      },
+      "evidenceRefs": [
+        "evidence:extract-001"
+      ],
+      "provenanceRefs": [
+        {
+          "carrierType": "Artifact",
+          "ref": "artifact:vendor-page-001"
+        },
+        {
+          "carrierType": "Evidence",
+          "ref": "evidence:extract-001"
+        },
+        {
+          "carrierType": "Promotion",
+          "ref": "promotion:control-support-001"
+        }
+      ],
+      "createdAt": "2026-05-02T02:03:00Z",
+      "createdBy": "actor:max",
+      "updatedAt": "2026-05-02T02:15:00Z",
+      "updatedBy": "actor:reviewer",
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "evidence:extract-001",
+      "objectType": "Evidence",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "assertionId": "assertion:control-support-001",
+      "artifactRefs": [
+        "artifact:vendor-page-001"
+      ],
+      "sourceSpanRefs": [
+        {
+          "artifactId": "artifact:vendor-page-001",
+          "selectorType": "text-fragment",
+          "selector": "supports SOC 2 CC1"
+        }
+      ],
+      "supportKind": "supports",
+      "method": "manual-extraction",
+      "quality": {
+        "confidence": 0.72,
+        "freshness": "unknown"
+      },
+      "lifecycle": {
+        "evidence": "accepted-as-support"
+      },
+      "createdAt": "2026-05-02T02:04:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "Artifact",
+          "ref": "artifact:vendor-page-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "validationResults": [
+    {
+      "id": "validation:assertion-has-evidence-001",
+      "objectType": "ValidationResult",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "targetRef": "assertion:control-support-001",
+      "checkRef": "rule:assertion-requires-evidence",
+      "outcome": "pass",
+      "message": "Assertion has an evidence item grounded in a source artifact.",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:05:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "Evidence",
+          "ref": "evidence:extract-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "changeSets": [
+    {
+      "id": "changeset:control-support-001",
+      "objectType": "ChangeSet",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "expectedBaseRef": "version:compliance-demo-v0",
+      "affectedObjectRefs": [
+        "assertion:control-support-001",
+        "evidence:extract-001"
+      ],
+      "mutations": [
+        {
+          "operation": "create",
+          "objectRef": "assertion:control-support-001",
+          "afterRef": "assertion:control-support-001"
+        },
+        {
+          "operation": "create",
+          "objectRef": "evidence:extract-001",
+          "afterRef": "evidence:extract-001"
+        }
+      ],
+      "rationale": "Accept a vendor control-support claim only with evidence and review.",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:06:00Z",
+      "createdBy": "actor:max",
+      "provenanceRefs": [
+        {
+          "carrierType": "Artifact",
+          "ref": "artifact:vendor-page-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "id": "proposal:control-support-001",
+      "objectType": "Proposal",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "targetPackageRef": "package:compliance-demo",
+      "baseVersionRef": "version:compliance-demo-v0",
+      "changeSetRefs": [
+        "changeset:control-support-001"
+      ],
+      "semanticDiffSummary": {
+        "created": [
+          "assertion:control-support-001",
+          "evidence:extract-001"
+        ],
+        "changed": [],
+        "superseded": [],
+        "conflicts": []
+      },
+      "reviewerRefs": [
+        "actor:reviewer"
+      ],
+      "validationResultRefs": [
+        "validation:assertion-has-evidence-001"
+      ],
+      "lifecycle": {
+        "proposal": "approved"
+      },
+      "createdAt": "2026-05-02T02:07:00Z",
+      "createdBy": "actor:max",
+      "updatedAt": "2026-05-02T02:14:00Z",
+      "updatedBy": "actor:reviewer",
+      "provenanceRefs": [
+        {
+          "carrierType": "ChangeSet",
+          "ref": "changeset:control-support-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review:control-support-001",
+      "objectType": "Review",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "proposalRef": "proposal:control-support-001",
+      "reviewerRef": "actor:reviewer",
+      "outcome": "approve",
+      "comment": "Evidence is present and the proposal preserves source lineage.",
+      "validationResultRefs": [
+        "validation:assertion-has-evidence-001"
+      ],
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:13:00Z",
+      "createdBy": "actor:reviewer",
+      "provenanceRefs": [
+        {
+          "carrierType": "ValidationResult",
+          "ref": "validation:assertion-has-evidence-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:control-support-001",
+      "objectType": "Decision",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "targetRef": "proposal:control-support-001",
+      "outcome": "approve",
+      "authorityBasis": {
+        "basisKind": "review",
+        "ref": "review:control-support-001"
+      },
+      "rationale": "Approve the change set because the assertion has traceable supporting evidence.",
+      "decidedBy": "actor:reviewer",
+      "decidedAt": "2026-05-02T02:14:00Z",
+      "lifecycle": {
+        "decision": "recorded"
+      },
+      "createdAt": "2026-05-02T02:14:00Z",
+      "createdBy": "actor:reviewer",
+      "provenanceRefs": [
+        {
+          "carrierType": "Review",
+          "ref": "review:control-support-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promotion:control-support-001",
+      "objectType": "Promotion",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "decisionRef": "decision:control-support-001",
+      "promotedChangeSetRefs": [
+        "changeset:control-support-001"
+      ],
+      "sourceProposalRef": "proposal:control-support-001",
+      "targetPackageRef": "package:compliance-demo",
+      "fromVersionRef": "version:compliance-demo-v0",
+      "toVersionRef": "version:compliance-demo-v1",
+      "promotedAt": "2026-05-02T02:15:00Z",
+      "promotedBy": "actor:reviewer",
+      "lifecycle": {
+        "identity": "active"
+      },
+      "createdAt": "2026-05-02T02:15:00Z",
+      "createdBy": "actor:reviewer",
+      "provenanceRefs": [
+        {
+          "carrierType": "Decision",
+          "ref": "decision:control-support-001"
+        }
+      ],
+      "scopeRefs": [
+        "package:compliance-demo"
+      ]
+    }
+  ],
+  "provenanceGaps": [
+    {
+      "id": "gap:bootstrap-self-declared",
+      "objectType": "ProvenanceGap",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "gapKind": "bootstrap",
+      "reason": "Fixture declares the initial actor without an external source.",
+      "declaredBy": "actor:max",
+      "declaredAt": "2026-05-02T02:00:00Z"
+    },
+    {
+      "id": "gap:fixture-persona",
+      "objectType": "ProvenanceGap",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "gapKind": "fixture",
+      "reason": "Review persona exists only to exercise governance semantics.",
+      "declaredBy": "actor:max",
+      "declaredAt": "2026-05-02T02:00:00Z"
+    },
+    {
+      "id": "gap:fixture-package",
+      "objectType": "ProvenanceGap",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "gapKind": "fixture",
+      "reason": "Demo package is created by the fixture.",
+      "declaredBy": "actor:max",
+      "declaredAt": "2026-05-02T02:00:00Z"
+    },
+    {
+      "id": "gap:fixture-base-version",
+      "objectType": "ProvenanceGap",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "gapKind": "fixture",
+      "reason": "Base version is synthetic for the proposal flow.",
+      "declaredBy": "actor:max",
+      "declaredAt": "2026-05-02T02:00:00Z"
+    },
+    {
+      "id": "gap:fixture-source",
+      "objectType": "ProvenanceGap",
+      "schemaVersion": "ontograph.canonical.thin-slice.v0.1",
+      "gapKind": "fixture",
+      "reason": "Vendor website source is illustrative and not fetched by the fixture.",
+      "declaredBy": "actor:max",
+      "declaredAt": "2026-05-02T02:01:00Z"
+    }
+  ]
+}

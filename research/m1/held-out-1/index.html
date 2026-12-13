@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HELD-OUT-1 harness readiness · OntoGraph research</title>
+<meta name="description" content="HELD-OUT-1 harness controls passed. The profile awaits the owner's unseen model selection and recorded freeze before execution.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/m1/held-out-1/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../../"><img class="brand-mark brand-mark-light" src="../../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<nav aria-label="Primary"><a href="../">M1 evidence</a><a href="../../#claim">NINE-1 claim</a><a href="#evidence">Evidence and checks</a></nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<h1 id="title">HELD-OUT-1 harness readiness</h1>
+<p class="lead">The harness is ready and awaits Max Barrass’s unseen-model selection and recorded freeze. The profile has zero executed cases.</p>
+</section>
+<section class="section" aria-labelledby="conditions">
+<h2 id="conditions">Owner gate</h2>
+<p>Max chooses unseen OntoUML cases within the pinned NINE-1 profile and privately freezes the models, instance files and expected observations. The runner accepts the digest-bound manifest and the URL of the owner’s freeze comment on <a href="https://github.com/governance-foundation/ontograph/issues/3813">the governing issue</a>. It verifies the owner, the comment and exact input bytes before invoking the installed binary.</p>
+<p>Keep the owner’s files and generated projection requests in private custody. The exact freeze format, pinned dependencies and inputs are in the contract and reported run instructions.</p>
+</section>
+<section class="section" id="evidence" aria-labelledby="evidence-title">
+<h2 id="evidence-title">Harness evidence</h2>
+<p>Eight synthetic preflight controls passed. They exercised the owner-reference and digest gates, known-case rejection and input validation. The bundle includes the previously published NINE-1 model and instance files so the checks can recognise known inputs. The controls used synthetic metadata and kept the installed product and reasoners unexecuted.</p>
+<ul>
+<li><a href="specs/ontouml/held-out-1-harness.md">Owner freeze contract and runner expectations</a> · <a href="specs/ontouml/nine-1-profile.v2.json">Pinned NINE-1 profile</a></li>
+<li><a href="scripts/run_held_out_1.py">Runner</a> · <a href="scripts/run_held_out_1_controls.py">Synthetic control script</a> · <a href="synthetic-preflight.txt">Observed control results</a></li>
+<li><a href="https://github.com/governance-foundation/ontograph/issues/3912">Harness issue</a></li>
+<li><a href="README.md">Reproduction and owner-gated execution instructions</a> · <a href="https://github.com/governance-foundation/ontograph/pull/3922">Harness pull request</a> · <a href="https://github.com/governance-foundation/ontograph/commit/3a2e366a811ccfcfe642ac59bc958f8122b80ffb">Signed merge</a></li>
+</ul>
+</section>
+</main>
+</body>
+</html>

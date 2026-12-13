@@ -1,0 +1,139 @@
+{
+  "buildExitCode": 0,
+  "capturedAtAedt": "2026-12-14T02:28:49.708089+11:00",
+  "cargoCommand": [
+    "cargo",
+    "test",
+    "-p",
+    "ontograph-core",
+    "-j",
+    "1",
+    "--locked",
+    "--test",
+    "ga3_memory_file_bytes",
+    "--no-run",
+    "--message-format=json",
+    "--target-dir",
+    "<target-dir>"
+  ],
+  "cargoEnvironment": {
+    "CARGO_INCREMENTAL": "0",
+    "CARGO_PROFILE_DEV_DEBUG": "0"
+  },
+  "cargoVersion": "cargo 1.99.0 (5f94df478 2026-08-27)",
+  "cases": {
+    "governed-loss": {
+      "graphBytesEqual": true,
+      "lossQueryBytesEqual": true,
+      "missingArtifacts": [],
+      "passed": true,
+      "repeatDifferences": [],
+      "testOutcomes": [
+        "passed",
+        "passed"
+      ]
+    },
+    "supersession": {
+      "graphBytesEqual": true,
+      "lossQueryBytesEqual": null,
+      "missingArtifacts": [],
+      "passed": true,
+      "repeatDifferences": [],
+      "testOutcomes": [
+        "passed",
+        "passed"
+      ]
+    },
+    "thin-slice": {
+      "graphBytesEqual": true,
+      "lossQueryBytesEqual": null,
+      "missingArtifacts": [],
+      "passed": true,
+      "repeatDifferences": [],
+      "testOutcomes": [
+        "passed",
+        "passed"
+      ]
+    }
+  },
+  "fixtureSha256": {
+    "fixtures/canonical/assertion-evidence-thin-slice.json": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+    "fixtures/canonical/contradiction-supersession-thin-slice.json": "96e6e5f4031a8239aaa916979e07c622281b7e3cb6d0ff4e814a6ad868a24d9c",
+    "fixtures/canonical/derivation-loss-extension.json": "b8d8aa4960d0b10f4a881cfda39a434f4da7c3e24e9aa83bbf4680051651502d"
+  },
+  "passed": true,
+  "platform": {
+    "machine": "x86_64",
+    "system": "Linux"
+  },
+  "runs": {
+    "run-1": {
+      "artifacts": {
+        "governed-loss/file-first.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/file-loss-query.json": "903cbc444f39b33a0ebb458b4d27f533011e4e23360a59c653f814915764b739",
+        "governed-loss/file-reopened.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/file-second.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/input-canonical.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/memory-canonical.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/memory-loss-query.json": "903cbc444f39b33a0ebb458b4d27f533011e4e23360a59c653f814915764b739",
+        "supersession/file-first.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/file-reopened.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/file-second.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/input-canonical.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/memory-canonical.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "thin-slice/file-first.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/file-reopened.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/file-second.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/input-canonical.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/memory-canonical.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809"
+      },
+      "exitCode": 0,
+      "testOutcomes": {
+        "governed-loss": "passed",
+        "supersession": "passed",
+        "thin-slice": "passed"
+      }
+    },
+    "run-2": {
+      "artifacts": {
+        "governed-loss/file-first.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/file-loss-query.json": "903cbc444f39b33a0ebb458b4d27f533011e4e23360a59c653f814915764b739",
+        "governed-loss/file-reopened.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/file-second.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/input-canonical.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/memory-canonical.json": "a7bfaa33a9b2191b191fec64d937820acd684b978d3aaca0987b14960c51d083",
+        "governed-loss/memory-loss-query.json": "903cbc444f39b33a0ebb458b4d27f533011e4e23360a59c653f814915764b739",
+        "supersession/file-first.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/file-reopened.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/file-second.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/input-canonical.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "supersession/memory-canonical.json": "603582fcc4713683d0f4e603a2bc770ff4ac0f78e315b4d0257c4d651d8dce96",
+        "thin-slice/file-first.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/file-reopened.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/file-second.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/input-canonical.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+        "thin-slice/memory-canonical.json": "224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809"
+      },
+      "exitCode": 0,
+      "testOutcomes": {
+        "governed-loss": "passed",
+        "supersession": "passed",
+        "thin-slice": "passed"
+      }
+    }
+  },
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-unknown-linux-gnu\nrelease: 1.99.0\nLLVM version: 23.1.1",
+  "schemaVersion": "ontograph.ga-3.memory-file-byte-proof.v1",
+  "sourceCommit": "2e55bbd52943644f18f401d8824a46241cb98784",
+  "sourceInputSha256": {
+    "Cargo.lock": "245cee307dc40c1c3a83bd2060e5bd2314eea307dfd55b4a7aa26db034cfcbf3",
+    "rust/ontograph-core/tests/ga3_memory_file_bytes.rs": "0904932092e8ac283ff586206c626e7452d267c2e7ede03b1b7edd2fa66e97a3",
+    "scripts/check_ga3_memory_file_bytes.py": "dba09a51048f9c13ad68706d1470d3520c5f193fdc4ed584299a21f652fbb37f",
+    "specs/adapters/ga-3-determinism.md": "41dce18949920d2b611e9ec7794ceffb01ac3ee3029eedec2104e4305d32aa20"
+  },
+  "testCommand": [
+    "<test-executable>",
+    "--test-threads=1"
+  ],
+  "testExecutableSha256": "04262be240239e0396f4c06c164c20c0634818d43a0a883e0f2159a3401dd85c"
+}
