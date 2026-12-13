@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GA-4 Rust and Python parity · OntoGraph research</title>
+<meta name="description" content="All 49 observed comparisons matched between the Rust core and the independent Python oracle on the frozen corpus.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/m1/ga-4/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../../"><img class="brand-mark brand-mark-light" src="../../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<nav aria-label="Primary"><a href="../">M1 evidence</a><a href="../ga-3/">GA-3 round trips</a><a href="#evidence">Evidence and checks</a></nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<h1 id="title">GA-4 Rust and Python parity</h1>
+<p class="lead">All 49 comparisons matched across the Rust core and the independent Python oracle on the frozen corpus, including 38 reference queries and seven validation and refusal cases.</p>
+<p>The baseline had 43 matching comparisons and two unpaired cases. The corrected comparison has zero failures and zero unpaired cases. Owner sign-off remains pending.</p>
+</section>
+<section class="section" aria-labelledby="cases">
+<h2 id="cases">Comparison outcomes</h2>
+<div class="table-wrap">
+<table>
+<caption>Baseline and corrected observations</caption>
+<thead><tr><th scope="col">Observation</th><th scope="col">Baseline passes</th><th scope="col">Baseline failures</th><th scope="col">Baseline unpaired</th><th scope="col">Corrected passes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Reference query fixtures</th><td>36</td><td>0</td><td>2</td><td>38</td></tr>
+<tr><th scope="row">Canonical validation and refusal</th><td>7</td><td>0</td><td>0</td><td>7</td></tr>
+<tr><th scope="row">Canonical graph and typed loss</th><td>Unexecuted</td><td>Unexecuted</td><td>Unexecuted</td><td>4</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Total observed</th><td>43</td><td>0</td><td>2</td><td>49</td></tr></tfoot>
+</table>
+</div>
+<p>The four supplemental observations compare three canonical graphs from the GA-3 corpus and the exact query result for the accepted typed selector loss.</p>
+<details>
+<summary>Individual comparison outcomes</summary>
+<div class="table-wrap">
+<table><caption>All frozen and supplemental comparisons</caption>
+<thead><tr><th scope="col">Case</th><th scope="col">Kind</th><th scope="col">Baseline</th><th scope="col">Corrected</th></tr></thead>
+<tbody>
+<tr><th scope="row">accepted-loss-report-by-accepted-gap-decision-nonblocking-selector.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">accepted-loss-report-by-report-id-nonblocking-selector.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">accepted-loss-report-governance-manifestation.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">accepted-loss-report-nonblocking-selector.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">accepted-vs-proposed-state-stage-aware.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">alignment-artifacts-by-state-governed-states.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">assertion-lineage-baseline.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">assertion-lineage-successor.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">assertion-lineage-superseded.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">caveat-search-accepted-adapter-loss.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">challenge-evidence-superseded-original.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">conflict-resolution-lineage-authority-deferred.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">conflict-resolution-lineage-supersession.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">current-promoted-state-baseline.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">current-promoted-state-supersession.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">decision-lineage-baseline.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">decision-lineage-governance-manifestation.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">decision-lineage-supersession.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">derivation-event-by-event-id-runtime-write.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">derivation-event-by-input-evidence-runtime-write.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">derivation-event-by-loss-report-runtime-write.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">derivation-event-runtime-write.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">evidence-lineage-baseline.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">governance-stage-readiness-stage-outcomes.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">historical-identity-lineage-cross-package.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">networked-import-manifests-seon-demo.json</th><td>Query</td><td>Unpaired</td><td>Pass</td></tr>
+<tr><th scope="row">package-version-lineage-baseline.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">package-version-lineage-supersession.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">package-version-semantic-diff-supersession.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">pending-review-proposals-stage-aware.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">promotion-state-baseline.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">promotion-state-supersession.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">re-review-needed-authority-gap.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">review-state-stage-promotion-ready.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">rule-governance-by-scope-compliance-demo.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">scoped-blocker-search-stage-aware.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">source-artifact-lineage-baseline.json</th><td>Query</td><td>Unpaired</td><td>Pass</td></tr>
+<tr><th scope="row">source-local-vocabulary-seon-demo.json</th><td>Query</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/canonical/assertion-evidence-thin-slice.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/canonical/contradiction-supersession-thin-slice.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/canonical/governance-manifestation-thin-slice.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/invalid/lossy-adapter-hydration.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/invalid/missing-evidence.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/invalid/missing-provenance.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">fixtures/invalid/promotion-without-decision.json</th><td>Validation</td><td>Pass</td><td>Pass</td></tr>
+<tr><th scope="row">governed-loss</th><td>Graph or loss</td><td>Unexecuted</td><td>Pass</td></tr>
+<tr><th scope="row">adapter-loss:nonblocking-selector-normalized</th><td>Graph or loss</td><td>Unexecuted</td><td>Pass</td></tr>
+<tr><th scope="row">supersession</th><td>Graph or loss</td><td>Unexecuted</td><td>Pass</td></tr>
+<tr><th scope="row">thin-slice</th><td>Graph or loss</td><td>Unexecuted</td><td>Pass</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+</section>
+<section class="section" aria-labelledby="divergences">
+<h2 id="divergences">Independent query gaps resolved</h2>
+<ul>
+<li><strong>Networked import manifests.</strong> Rust now reads the manifest-level summary using its existing source-local vocabulary and governance state checks. Rust, Python and the frozen query expectation agree.</li>
+<li><strong>Source artifact lineage.</strong> The Python oracle now independently follows source, evidence, assertion, governance and caveat links. It matches Rust and the frozen expectation. The missing-evidence control returned the expected diagnostic and preserved the graph.</li>
+</ul>
+</section>
+<section class="section" aria-labelledby="gate">
+<h2 id="gate">Local Rust package checks</h2>
+<p>Formatting passed for all eight Rust packages. The local warnings-denied core Clippy check passed after the redundant closure borrow was removed. The remaining package checks are tracked under <a href="https://github.com/governance-foundation/ontograph/issues/3909">the GA-4 issue</a>.</p>
+</section>
+<section class="section" id="evidence" aria-labelledby="evidence-title">
+<h2 id="evidence-title">Evidence and checks</h2>
+<p>The corrected comparison ran on 14 December 2026 at 02:45:43 AEDT. Rust source <code>7d6bb632011457b2e8db8d9e37b14361ca84f1f0</code>. Rust test executable SHA-256 <code>5baf20bd223dd53f18acb923a9955176b42ae98e7ce84e8c4af2f8f6309e51e6</code>. The corrected receipt separately identifies the comparison script source, Python executable and exact input bytes.</p>
+<p>The lint-corrected native run repeated all 49 matches at 02:52:39 AEDT. Rust source <code>ebd0c6c7efd1cf10aee033ef9ea49fe92715c4b2</code>. Executable SHA-256 <code>a85c069188d649ef5f643a7741d8a9a19a96fdbcd582bac2413376319a642937</code>.</p>
+<ul>
+<li><a href="specs/release/ga-4-parity.md">Frozen comparison contract</a> · <a href="frozen-inputs.zip">Frozen input fixtures</a></li>
+<li><a href="recheck.json">Lint-corrected 49-case recheck</a> · <a href="python-memory-file.json">Separate Python memory/file suite with 38 passes</a></li>
+<li><a href="baseline.json">Baseline receipt</a> · <a href="comparison.json">Corrected receipt and case results</a> · <a href="SHA256SUMS">Receipt checksums</a></li>
+<li><a href="scripts/check_ga4_core_parity.py">Differential check script</a> · <a href="https://github.com/governance-foundation/ontograph/issues/3909">Parity issue</a></li>
+<li><a href="https://github.com/governance-foundation/ontograph/commit/3e5136b8fae09900b6166a16d46f850e80fcf59e">Bound recheck evidence commit</a></li>
+</ul>
+<p>Reproduce the comparison from the bound product source checkouts using the Rust test executable emitted by the package-scoped Cargo build. The <a href="comparison.json">corrected receipt</a> records its invocation and the SHA-256 of every input. Repeat the package checks on the final release candidate.</p>
+</section>
+</main>
+</body>
+</html>

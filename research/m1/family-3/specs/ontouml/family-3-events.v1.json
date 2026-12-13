@@ -1,0 +1,853 @@
+{
+  "schemaVersion": "ontograph.family-profile.v1",
+  "profile": "FAMILY-3",
+  "issue": 3915,
+  "default": "default taken, pending owner confirmation",
+  "sourceCommit": "42068fd1ff19023852ec3be7ed0b1be23ea9da8f",
+  "gufo": {
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "files": {
+      "gufo.ttl": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+      "examples/common/gufoshapes.ttl": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+    }
+  },
+  "catalog": {
+    "path": "cartridges/catalog.json",
+    "sha256": "sha256:5d867e98fff8358401e32cd21f47195c05bbf3ded96e6c63bc8a7bcbcd77bf86"
+  },
+  "cases": [
+    {
+      "id": "core-time-events",
+      "modelPath": "cartridges/core-time-events/models/core-time-events.json",
+      "graphPath": "cartridges/core-time-events/gufo/core-time-events.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-time-events:class:event",
+          "type": "Class",
+          "stereotype": "event",
+          "restrictedTo": [
+            "event"
+          ],
+          "isAbstract": true,
+          "properties": []
+        },
+        {
+          "id": "core-time-events:class:atomic-event",
+          "type": "Class",
+          "stereotype": "event",
+          "restrictedTo": [
+            "event"
+          ],
+          "isAbstract": false,
+          "properties": []
+        },
+        {
+          "id": "core-time-events:generalization:atomic-event--event",
+          "type": "Generalization",
+          "general": "core-time-events:class:event",
+          "specific": "core-time-events:class:atomic-event"
+        },
+        {
+          "id": "core-time-events:class:complex-event",
+          "type": "Class",
+          "stereotype": "event",
+          "restrictedTo": [
+            "event"
+          ],
+          "isAbstract": false,
+          "properties": []
+        },
+        {
+          "id": "core-time-events:generalization:complex-event--event",
+          "type": "Generalization",
+          "general": "core-time-events:class:event",
+          "specific": "core-time-events:class:complex-event"
+        },
+        {
+          "id": "core-time-events:class:participation",
+          "type": "Class",
+          "stereotype": "event",
+          "restrictedTo": [
+            "event"
+          ],
+          "isAbstract": false,
+          "properties": []
+        },
+        {
+          "id": "core-time-events:generalization:participation--event",
+          "type": "Generalization",
+          "general": "core-time-events:class:event",
+          "specific": "core-time-events:class:participation"
+        },
+        {
+          "id": "core-time-events:generalization-set:event-mereology",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null,
+          "generalizations": [
+            "core-time-events:generalization:atomic-event--event",
+            "core-time-events:generalization:complex-event--event"
+          ]
+        },
+        {
+          "id": "core-time-events:relation:event-part-of",
+          "type": "BinaryRelation",
+          "stereotype": null,
+          "properties": [
+            "core-time-events:property:event-part-of:source",
+            "core-time-events:property:event-part-of:target"
+          ]
+        },
+        {
+          "id": "core-time-events:property:event-part-of:source",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "2..*",
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-time-events:property:event-part-of:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:complex-event",
+          "cardinality": "0..*",
+          "isReadOnly": true,
+          "aggregationKind": "COMPOSITE"
+        },
+        {
+          "id": "core-time-events:relation:participation-in",
+          "type": "BinaryRelation",
+          "stereotype": "participational",
+          "properties": [
+            "core-time-events:property:participation-in:source",
+            "core-time-events:property:participation-in:target"
+          ]
+        },
+        {
+          "id": "core-time-events:property:participation-in:source",
+          "type": "Property",
+          "propertyType": "core-time-events:class:participation",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-time-events:property:participation-in:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "COMPOSITE"
+        },
+        {
+          "id": "core-time-events:relation:historically-depends-on",
+          "type": "BinaryRelation",
+          "stereotype": "historicalDependence",
+          "properties": [
+            "core-time-events:property:historically-depends-on:source",
+            "core-time-events:property:historically-depends-on:target"
+          ]
+        },
+        {
+          "id": "core-time-events:property:historically-depends-on:source",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-time-events:property:historically-depends-on:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "event",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#Event> a owl:Class ; rdfs:subClassOf gufo:Event . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-time-events#Event> a ?meta . VALUES ?meta { gufo:Kind gufo:Category gufo:Event } }",
+          "expected": true
+        },
+        {
+          "id": "atomic-event",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#AtomicEvent> a owl:Class ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Event> . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-time-events#AtomicEvent> a ?meta . VALUES ?meta { gufo:Kind gufo:Category gufo:Event } }",
+          "expected": true
+        },
+        {
+          "id": "complex-event",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#ComplexEvent> a owl:Class ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Event> . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> a ?meta . VALUES ?meta { gufo:Kind gufo:Category gufo:Event } }",
+          "expected": true
+        },
+        {
+          "id": "participation",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#Participation> a owl:Class ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Event>, gufo:Participation . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-time-events#Participation> a ?meta . VALUES ?meta { gufo:Kind gufo:Category gufo:Event } }",
+          "expected": true
+        },
+        {
+          "id": "event-mereology",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#AtomicEvent> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> .",
+          "expected": true
+        },
+        {
+          "id": "covering-axiom-absent",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#Event> (owl:equivalentClass|^owl:equivalentClass)/owl:unionOf ?list .",
+          "expected": false
+        },
+        {
+          "id": "event-part-of",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#isEventPartOf> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> ; rdfs:subPropertyOf gufo:isEventProperPartOf . <https://ontograph.dev/cartridges/core-time-events#isEventPartOf> a owl:IrreflexiveProperty, owl:AsymmetricProperty . <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-time-events#isEventPartOf> ] ; owl:onClass <https://ontograph.dev/cartridges/core-time-events#Event> ; owl:minQualifiedCardinality \"2\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "participation-in",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#isParticipationIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-time-events#Participation> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:isEventProperPartOf . <https://ontograph.dev/cartridges/core-time-events#isParticipationIn> a owl:IrreflexiveProperty, owl:AsymmetricProperty .",
+          "expected": true
+        },
+        {
+          "id": "historically-depends-on",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#historicallyDependsOn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:historicallyDependsOn .",
+          "expected": true
+        },
+        {
+          "id": "situation-and-trigger-absent",
+          "pattern": "{ ?class rdfs:subClassOf gufo:Situation . } UNION { ?p rdfs:subPropertyOf ?k . VALUES ?k { gufo:broughtAbout gufo:contributedToTrigger } }",
+          "expected": false
+        },
+        {
+          "id": "dated-instance-facts-absent",
+          "pattern": "?event ?point ?date . VALUES ?point { gufo:hasBeginPointInXSDDate gufo:hasEndPointInXSDDate gufo:hasBeginPointInXSDDateTimeStamp gufo:hasEndPointInXSDDateTimeStamp }",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-time-events/models/core-time-events.json": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+        "cartridges/core-time-events/cartridge.json": "sha256:02dc5a4dbb206025dee2bc43ef434fb90aaa50df8d663d6305d49930e6bd1be0",
+        "cartridges/core-time-events/README.md": "sha256:5caeb0def3b0323929e979c81c58018838fd345eec4cc5f9c261142454dcbb87",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408",
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "cartridges/core-agents/models/core-agents.json": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+        "cartridges/core-location/models/core-location.json": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+        "cartridges/core-qualities-measurement/models/core-qualities-measurement.json": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+        "cartridges/core-resources-objects/models/core-resources-objects.json": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537"
+      }
+    },
+    {
+      "id": "core-roles-relators",
+      "modelPath": "cartridges/core-roles-relators/models/core-roles-relators.json",
+      "graphPath": "cartridges/core-roles-relators/gufo/core-roles-relators.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-roles-relators:class:agent-participation",
+          "type": "Class",
+          "stereotype": "event",
+          "restrictedTo": [
+            "event"
+          ],
+          "isAbstract": false,
+          "properties": []
+        },
+        {
+          "id": "core-roles-relators:generalization:agent-participation--participation",
+          "type": "Generalization",
+          "general": "core-time-events:class:participation",
+          "specific": "core-roles-relators:class:agent-participation"
+        },
+        {
+          "id": "core-roles-relators:relation:agent-event",
+          "type": "BinaryRelation",
+          "stereotype": "participation",
+          "properties": [
+            "core-roles-relators:property:agent-event:source",
+            "core-roles-relators:property:agent-event:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:agent-event:source",
+          "type": "Property",
+          "propertyType": "core-agents:class:agent",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:property:agent-event:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:relation:agent-participation",
+          "type": "BinaryRelation",
+          "stereotype": "participation",
+          "properties": [
+            "core-roles-relators:property:agent-participation:source",
+            "core-roles-relators:property:agent-participation:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:agent-participation:source",
+          "type": "Property",
+          "propertyType": "core-agents:class:agent",
+          "cardinality": "1",
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:property:agent-participation:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:agent-participation",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:relation:social-relator-founding",
+          "type": "BinaryRelation",
+          "stereotype": "creation",
+          "properties": [
+            "core-roles-relators:property:social-relator-founding:source",
+            "core-roles-relators:property:social-relator-founding:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-founding:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-founding:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "1",
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:relation:social-relator-ending",
+          "type": "BinaryRelation",
+          "stereotype": "termination",
+          "properties": [
+            "core-roles-relators:property:social-relator-ending:source",
+            "core-roles-relators:property:social-relator-ending:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-ending:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-ending:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "0..1",
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "agent-participation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#AgentParticipation> a owl:Class ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Participation> . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#AgentParticipation> a ?meta . VALUES ?meta { gufo:Kind gufo:Category gufo:Event } }",
+          "expected": true
+        },
+        {
+          "id": "agent-event",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#agentParticipatedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#Agent> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:participatedIn .",
+          "expected": true
+        },
+        {
+          "id": "agent-participation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#isParticipantOf> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#Agent> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#AgentParticipation> ; rdfs:subPropertyOf gufo:participatedIn . <https://ontograph.dev/cartridges/core-roles-relators#AgentParticipation> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#isParticipantOf> ] ; owl:onClass <https://ontograph.dev/cartridges/core-agents#Agent> ; owl:qualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "social-relator-founding",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:wasCreatedIn . <https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> ; owl:onClass <https://ontograph.dev/cartridges/core-time-events#Event> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "social-relator-ending",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:wasTerminatedIn . <https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> a owl:FunctionalProperty . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf [ owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> ; owl:minQualifiedCardinality ?n ] . }",
+          "expected": true
+        },
+        {
+          "id": "situation-and-trigger-absent",
+          "pattern": "{ ?class rdfs:subClassOf gufo:Situation . } UNION { ?p rdfs:subPropertyOf ?k . VALUES ?k { gufo:broughtAbout gufo:contributedToTrigger } }",
+          "expected": false
+        },
+        {
+          "id": "dated-instance-facts-absent",
+          "pattern": "?event ?point ?date . VALUES ?point { gufo:hasBeginPointInXSDDate gufo:hasEndPointInXSDDate gufo:hasBeginPointInXSDDateTimeStamp gufo:hasEndPointInXSDDateTimeStamp }",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "cartridges/core-roles-relators/cartridge.json": "sha256:8877e4f5c3a120e7a4e5f0619f2a5f229f81b07e80244f9b8ceea0e49a0cff4c",
+        "cartridges/core-roles-relators/README.md": "sha256:51cbc9c84ab8ac3c2df8ce2f07c666081678992b67cec8f0f61a8fbee1844706",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-qualities-measurement",
+      "modelPath": "cartridges/core-qualities-measurement/models/core-qualities-measurement.json",
+      "graphPath": "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-qualities-measurement:relation:disposition-manifestation",
+          "type": "BinaryRelation",
+          "stereotype": "manifestation",
+          "properties": [
+            "core-qualities-measurement:property:disposition-manifestation:source",
+            "core-qualities-measurement:property:disposition-manifestation:target"
+          ]
+        },
+        {
+          "id": "core-qualities-measurement:property:disposition-manifestation:source",
+          "type": "Property",
+          "propertyType": "core-qualities-measurement:class:disposition",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-qualities-measurement:property:disposition-manifestation:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-qualities-measurement:relation:relator-manifestation",
+          "type": "BinaryRelation",
+          "stereotype": "manifestation",
+          "properties": [
+            "core-qualities-measurement:property:relator-manifestation:source",
+            "core-qualities-measurement:property:relator-manifestation:target"
+          ]
+        },
+        {
+          "id": "core-qualities-measurement:property:relator-manifestation:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-qualities-measurement:property:relator-manifestation:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "disposition-manifestation",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#dispositionManifestedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:manifestedIn .",
+          "expected": true
+        },
+        {
+          "id": "relator-manifestation",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#relatorManifestedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:manifestedIn .",
+          "expected": true
+        },
+        {
+          "id": "situation-and-trigger-absent",
+          "pattern": "{ ?class rdfs:subClassOf gufo:Situation . } UNION { ?p rdfs:subPropertyOf ?k . VALUES ?k { gufo:broughtAbout gufo:contributedToTrigger } }",
+          "expected": false
+        },
+        {
+          "id": "dated-instance-facts-absent",
+          "pattern": "?event ?point ?date . VALUES ?point { gufo:hasBeginPointInXSDDate gufo:hasEndPointInXSDDate gufo:hasBeginPointInXSDDateTimeStamp gufo:hasEndPointInXSDDateTimeStamp }",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-qualities-measurement/models/core-qualities-measurement.json": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+        "cartridges/core-qualities-measurement/cartridge.json": "sha256:7c9ca868745567dffc6d3534858bdf872278efc1e1850d7e5d9349a8c2560e38",
+        "cartridges/core-qualities-measurement/README.md": "sha256:5610393be4a4d683905104028aa32fa5c7d85745e0cf3ecb12902542601ce3b6",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-resources-objects",
+      "modelPath": "cartridges/core-resources-objects/models/core-resources-objects.json",
+      "graphPath": "cartridges/core-resources-objects/gufo/core-resources-objects.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-resources-objects:relation:artefact-making",
+          "type": "BinaryRelation",
+          "stereotype": "creation",
+          "properties": [
+            "core-resources-objects:property:artefact-making:source",
+            "core-resources-objects:property:artefact-making:target"
+          ]
+        },
+        {
+          "id": "core-resources-objects:property:artefact-making:source",
+          "type": "Property",
+          "propertyType": "core-resources-objects:class:artefact",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-resources-objects:property:artefact-making:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "1",
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-resources-objects:relation:resource-usage",
+          "type": "BinaryRelation",
+          "stereotype": "participation",
+          "properties": [
+            "core-resources-objects:property:resource-usage:source",
+            "core-resources-objects:property:resource-usage:target"
+          ]
+        },
+        {
+          "id": "core-resources-objects:property:resource-usage:source",
+          "type": "Property",
+          "propertyType": "core-resources-objects:class:resource",
+          "cardinality": null,
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "core-resources-objects:property:resource-usage:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "1..*",
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "artefact-making",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#wasMadeIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-resources-objects#Artefact> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:wasCreatedIn . <https://ontograph.dev/cartridges/core-resources-objects#wasMadeIn> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-resources-objects#Artefact> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-resources-objects#wasMadeIn> ; owl:onClass <https://ontograph.dev/cartridges/core-time-events#Event> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "resource-usage",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#resourceUsedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-resources-objects#Resource> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:participatedIn . <https://ontograph.dev/cartridges/core-resources-objects#Resource> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-resources-objects#resourceUsedIn> ; owl:onClass <https://ontograph.dev/cartridges/core-time-events#Event> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "situation-and-trigger-absent",
+          "pattern": "{ ?class rdfs:subClassOf gufo:Situation . } UNION { ?p rdfs:subPropertyOf ?k . VALUES ?k { gufo:broughtAbout gufo:contributedToTrigger } }",
+          "expected": false
+        },
+        {
+          "id": "dated-instance-facts-absent",
+          "pattern": "?event ?point ?date . VALUES ?point { gufo:hasBeginPointInXSDDate gufo:hasEndPointInXSDDate gufo:hasBeginPointInXSDDateTimeStamp gufo:hasEndPointInXSDDateTimeStamp }",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-resources-objects/models/core-resources-objects.json": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "cartridges/core-resources-objects/cartridge.json": "sha256:af51b4171d4c72a44ee099535c5bcb7416d0fd9f3869a7247192d2b4dbae158c",
+        "cartridges/core-resources-objects/README.md": "sha256:e84e27f5281eb3253b7dbd216d215033dab1474fb53c1aa0bff8b33f25aa4214",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.ttl": "sha256:8c4cdab80c42ee54b4576fd4e8bddb8d3dfc93a53532baaf28ead3409db8c807",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.links.ttl": "sha256:6d79377c29907bd3c54aacff5b83d0bd449354e6205184bc4062ddcc238af860",
+        "cartridges/core-resources-objects/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "business-organisation",
+      "modelPath": "cartridges/business-organisation/models/business-organisation.json",
+      "graphPath": "cartridges/business-organisation/gufo/business-organisation.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "business-organisation:class:training",
+          "type": "Class",
+          "stereotype": "event",
+          "restrictedTo": [
+            "event"
+          ],
+          "isAbstract": false,
+          "properties": []
+        },
+        {
+          "id": "business-organisation:generalization:training--event",
+          "type": "Generalization",
+          "general": "core-time-events:class:event",
+          "specific": "business-organisation:class:training"
+        },
+        {
+          "id": "business-organisation:relation:capability-acquired-in",
+          "type": "BinaryRelation",
+          "stereotype": "creation",
+          "properties": [
+            "business-organisation:property:capability-acquired-in:source",
+            "business-organisation:property:capability-acquired-in:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:capability-acquired-in:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:human-capability",
+          "cardinality": null,
+          "isReadOnly": false,
+          "aggregationKind": "NONE"
+        },
+        {
+          "id": "business-organisation:property:capability-acquired-in:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:training",
+          "cardinality": "0..1",
+          "isReadOnly": true,
+          "aggregationKind": "NONE"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "training",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Training> a owl:Class ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Event> . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#Training> a ?meta . VALUES ?meta { gufo:Kind gufo:Category gufo:Event } }",
+          "expected": true
+        },
+        {
+          "id": "capability-acquired-in",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#wasAcquiredIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#HumanCapability> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#Training> ; rdfs:subPropertyOf gufo:wasCreatedIn . <https://ontograph.dev/cartridges/business-organisation#wasAcquiredIn> a owl:FunctionalProperty . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#HumanCapability> rdfs:subClassOf [ owl:onProperty <https://ontograph.dev/cartridges/business-organisation#wasAcquiredIn> ; owl:minQualifiedCardinality ?n ] . }",
+          "expected": true
+        },
+        {
+          "id": "situation-and-trigger-absent",
+          "pattern": "{ ?class rdfs:subClassOf gufo:Situation . } UNION { ?p rdfs:subPropertyOf ?k . VALUES ?k { gufo:broughtAbout gufo:contributedToTrigger } }",
+          "expected": false
+        },
+        {
+          "id": "dated-instance-facts-absent",
+          "pattern": "?event ?point ?date . VALUES ?point { gufo:hasBeginPointInXSDDate gufo:hasEndPointInXSDDate gufo:hasBeginPointInXSDDateTimeStamp gufo:hasEndPointInXSDDateTimeStamp }",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "cartridges/business-organisation/cartridge.json": "sha256:cb081a8f3af36cba1d07b70ab8ac761290f1d438a7ce80a5701870f375c7b9b6",
+        "cartridges/business-organisation/README.md": "sha256:97de25db167cedc2b8a84a64149f201238f177cd12566638cc8bc840900731dc",
+        "cartridges/business-organisation/gufo/business-organisation.ttl": "sha256:0996495e45b7919f841132668541858323e135640634779c29f62aea7de7be85",
+        "cartridges/business-organisation/gufo/business-organisation.links.ttl": "sha256:c22c1057da1e33d986b127174efd7abbe2f1b5e35e3bd06eae700b413e7a8616",
+        "cartridges/business-organisation/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    }
+  ],
+  "controls": [],
+  "catalogModelCensus": [
+    {
+      "cartridge": "business-organisation",
+      "exactModelDigests": {
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec"
+      },
+      "eventClassIds": [
+        "business-organisation:class:training"
+      ],
+      "situationClassIds": [],
+      "eventRelationIds": [
+        "business-organisation:relation:capability-acquired-in"
+      ],
+      "directTriggerOrBringingAboutIds": []
+    },
+    {
+      "cartridge": "core-agents",
+      "exactModelDigests": {
+        "cartridges/core-agents/models/core-agents.json": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9"
+      },
+      "eventClassIds": [],
+      "situationClassIds": [],
+      "eventRelationIds": [],
+      "directTriggerOrBringingAboutIds": []
+    },
+    {
+      "cartridge": "core-location",
+      "exactModelDigests": {
+        "cartridges/core-location/models/core-location.json": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a"
+      },
+      "eventClassIds": [],
+      "situationClassIds": [],
+      "eventRelationIds": [],
+      "directTriggerOrBringingAboutIds": []
+    },
+    {
+      "cartridge": "core-qualities-measurement",
+      "exactModelDigests": {
+        "cartridges/core-qualities-measurement/models/core-qualities-measurement.json": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d"
+      },
+      "eventClassIds": [],
+      "situationClassIds": [],
+      "eventRelationIds": [
+        "core-qualities-measurement:relation:disposition-manifestation",
+        "core-qualities-measurement:relation:relator-manifestation"
+      ],
+      "directTriggerOrBringingAboutIds": []
+    },
+    {
+      "cartridge": "core-resources-objects",
+      "exactModelDigests": {
+        "cartridges/core-resources-objects/models/core-resources-objects.json": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790"
+      },
+      "eventClassIds": [],
+      "situationClassIds": [],
+      "eventRelationIds": [
+        "core-resources-objects:relation:artefact-making",
+        "core-resources-objects:relation:resource-usage"
+      ],
+      "directTriggerOrBringingAboutIds": []
+    },
+    {
+      "cartridge": "core-roles-relators",
+      "exactModelDigests": {
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537"
+      },
+      "eventClassIds": [
+        "core-roles-relators:class:agent-participation"
+      ],
+      "situationClassIds": [],
+      "eventRelationIds": [
+        "core-roles-relators:relation:agent-event",
+        "core-roles-relators:relation:agent-participation",
+        "core-roles-relators:relation:social-relator-founding",
+        "core-roles-relators:relation:social-relator-ending"
+      ],
+      "directTriggerOrBringingAboutIds": []
+    },
+    {
+      "cartridge": "core-time-events",
+      "exactModelDigests": {
+        "cartridges/core-time-events/models/core-time-events.json": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628"
+      },
+      "eventClassIds": [
+        "core-time-events:class:event",
+        "core-time-events:class:atomic-event",
+        "core-time-events:class:complex-event",
+        "core-time-events:class:participation"
+      ],
+      "situationClassIds": [],
+      "eventRelationIds": [
+        "core-time-events:relation:event-part-of",
+        "core-time-events:relation:participation-in",
+        "core-time-events:relation:historically-depends-on"
+      ],
+      "directTriggerOrBringingAboutIds": []
+    }
+  ],
+  "declaredLimits": [
+    {
+      "id": "F3-SITUATION-CORPUS",
+      "kind": "blocked-corpus-coverage",
+      "cases": [
+        "core-time-events",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "core-resources-objects",
+        "business-organisation"
+      ],
+      "detail": "The seven sealed GA model files declare no situation classifier, bringsAbout or triggers relation, or situation instance. Situation conformance remains blocked for this cartridge profile."
+    },
+    {
+      "id": "F3-TEMPORAL-FACTS",
+      "kind": "unavailable-population",
+      "cases": [
+        "core-time-events",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "core-resources-objects",
+        "business-organisation"
+      ],
+      "detail": "The event README lists four possible gUFO date/dateTimeStamp properties for individuals. There are no individual times, event instances, or Allen temporal relationships to qualify."
+    },
+    {
+      "id": "F3-EVENT-ABSTRACTNESS",
+      "kind": "source-constraint-representation",
+      "cases": [
+        "core-time-events"
+      ],
+      "detail": "Event abstractness is explicit in the source and completeness of atomic versus complex is only prose. RDF retains the classes and disjointness; an exhaustive OWL covering axiom is absent."
+    },
+    {
+      "id": "F3-SOURCE-END-FLAGS",
+      "kind": "representation-loss",
+      "cases": [
+        "core-time-events",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "core-resources-objects",
+        "business-organisation"
+      ],
+      "detail": "Relation-end identity, order and read-only flags remain in the source. Check directional predicates, typed endpoints and stated numeric bounds in RDF without assuming event immutability across a lifetime."
+    },
+    {
+      "id": "F3-HISTORICAL-DEPENDENCE",
+      "kind": "unmodelled-derivation-structure",
+      "cases": [
+        "core-time-events"
+      ],
+      "detail": "Historical dependence is asserted between events. No underlying situation chain or temporal-order witness is thereby introduced."
+    },
+    {
+      "id": "F3-TEMPORAL-DECOMPOSITION",
+      "kind": "unmodelled-source-scope",
+      "cases": [
+        "core-time-events"
+      ],
+      "detail": "The named structural and participational event parthood relations are in scope. Temporal decomposition and a distinct process type are deferred by the cartridge model."
+    }
+  ]
+}
