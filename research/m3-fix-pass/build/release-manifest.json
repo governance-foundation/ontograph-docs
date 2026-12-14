@@ -1,0 +1,564 @@
+{
+  "manifestKind": "OntoGraphProductReleasePackage",
+  "packageName": "ontograph",
+  "version": "2026.12.15-063f536",
+  "targetTriple": "x86_64-linux",
+  "gitCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+  "buildCommand": [
+    "cargo",
+    "build",
+    "-p",
+    "ontograph-cli",
+    "--bin",
+    "ontograph",
+    "--release"
+  ],
+  "binaryName": "ontograph",
+  "files": [
+    {
+      "path": "ontograph",
+      "sha256": "sha256:530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+      "bytes": 92656024,
+      "executable": true
+    },
+    {
+      "path": "checksums.txt",
+      "sha256": "sha256:35c88c907e9fb2ad8509f6721e75becbf44c3b76bb01aac9d6bb29f22356342e",
+      "bytes": 13622,
+      "executable": false
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "sha256:358f7e040a40eb220305f9bbf4886fa8fed549c25611aae085c4f5b7f34ea8ff",
+      "bytes": 1527,
+      "executable": false
+    },
+    {
+      "path": "sbom.spdx.json",
+      "sha256": "sha256:bbc88e3ff88ac76ab7f0ff21f6b9783312473367b8473d88db28e3b604bb6401",
+      "bytes": 41016,
+      "executable": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "sha256:ad6fac50b1aeca1a9abfde42508cbf2dbf88b5ba438952b78acf2e4a8dbd427d",
+      "bytes": 7468,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/FIRST_RUN.md",
+      "sha256": "sha256:075e2c23767318143df8fedc11906202a7fae3639b96cbf162419bef8836340b",
+      "bytes": 13356,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/corpus-binding.json",
+      "sha256": "sha256:133d292931347a9d87c665f0503acc821fa80f03b13c5678386d6bfcead1d10c",
+      "bytes": 12078,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/canonical/assertion-evidence-thin-slice.json",
+      "sha256": "sha256:ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "bytes": 13670,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/gufo-transformation-run/batch-005-layered-transformation-loss-review-ambiguous.json",
+      "sha256": "sha256:8a12b40a9b18add67dfbb24fab92e742d4d61e7da6ba9c7bd114c0cd43c48291",
+      "bytes": 6739,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-catalogue/active-catalogue-build-v1.json",
+      "sha256": "sha256:57f2d310f58790ecfe15a9abeb1c34de1be12fae77d68f1995908007b108eeb0",
+      "bytes": 14301,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-catalogue/active-catalogue-v1.json",
+      "sha256": "sha256:09d7f7230357c703395492538399c8af1f9d64e0594335e03de68dbc4b6bf2d1",
+      "bytes": 360696,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-model-validation/active-canon-ambiguous.json",
+      "sha256": "sha256:f361bccff1dafdbb5ab3b9cdd1fc141fee35574b2fcedfb0e2602da54e03acca",
+      "bytes": 6606,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-model-validation/active-canon-complete-executable-scope.json",
+      "sha256": "sha256:90157074abfbd3026f2ef63ca687ae2edcc07bfe735571e912382248e5136932",
+      "bytes": 56882,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-model-validation/active-canon-import-bound-invalid.json",
+      "sha256": "sha256:32470a7c2a5527d3f1bd0a82bec4e3858d3b5b6307cb3bd55773f71491912329",
+      "bytes": 9851,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-model-validation/active-canon-import-model.json",
+      "sha256": "sha256:e6e19473d4c33eb58c4cdc5774cad74a91a0cbfc47e7fe73bae4d618ea9b5386",
+      "bytes": 4291,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-model-validation/active-canon-invalid.json",
+      "sha256": "sha256:abd5981488408b1e52b1d3f486cb0d114eebcaa62fa4e646854cec83cef690a9",
+      "bytes": 6803,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-001a.json",
+      "sha256": "sha256:27879478c8fd14bd18ebcfc10997f059365d9400473d9da0d754be72ac4e865b",
+      "bytes": 10395,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-002.json",
+      "sha256": "sha256:aadbb5a6a69a70116ffec0e396cf85ed53dd735457060fc1664b863eeb729bd1",
+      "bytes": 15632,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-003.json",
+      "sha256": "sha256:f97047fb890c93243a88f26f61ef5d2bdded767d3f1b4470a02371dac1e48177",
+      "bytes": 14767,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-005.json",
+      "sha256": "sha256:61c901f07fc99476bd53caa4ac40d63e0d9bce028dd01add6d381738d50dc5ce",
+      "bytes": 16248,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-006.json",
+      "sha256": "sha256:7a63e800038b8c7a5d05bdc7ad37eeb2c9e0c59b9f1f532c4c307010a04e1e50",
+      "bytes": 16462,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-007.json",
+      "sha256": "sha256:8236ea8b7ff9a036d0cadd433ffe6d1f188d5cd3a7784582dcef8e6c5d9fbffe",
+      "bytes": 15853,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-008.json",
+      "sha256": "sha256:e694dbb1a3cb3503874e6d425ea3bcd8155de4a0c3fa3c3fc15aa3361829c03f",
+      "bytes": 16752,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-009.json",
+      "sha256": "sha256:6b55c3150108a8507bb3f207d6bb9f29e8229fae0d9670029201941802b16589",
+      "bytes": 16915,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-010.json",
+      "sha256": "sha256:d722b989fc5c8ea21c4fbdad83f4f099d18721e7738f87b407d0954d404b767f",
+      "bytes": 16867,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-011.json",
+      "sha256": "sha256:00cfcfaa7d91bd3d8087f3b26f49bb880a4f718b8d614b598a361c4dbb397d87",
+      "bytes": 18729,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-012.json",
+      "sha256": "sha256:30cacb85a837a7957f2bb3e8f3b5961b49875d4a6baa6e753a93ad7128319b59",
+      "bytes": 20034,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-013.json",
+      "sha256": "sha256:7224bc0cdfc4e8d981e0bef0307b6334f4637cfbd3fa660f24dbd4a5567157bf",
+      "bytes": 20657,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-014.json",
+      "sha256": "sha256:334db2ac24d3dd99749aefffef034d33acc74d80d6d6c896bebe146402b5d464",
+      "bytes": 19152,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-015.json",
+      "sha256": "sha256:bf4297777c60e5dd18f1bdf7c228fe82db9326a46360be0a029d22ecdba5f37d",
+      "bytes": 21306,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-018.json",
+      "sha256": "sha256:5c92457c4c1df70c20405249bae5b1b31788c21eb709ed91a50a7b18f54f3a78",
+      "bytes": 21517,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-019.json",
+      "sha256": "sha256:bc5b80310143250ef3ea95dbd4a1d62a5e71feed3358630bd0942e1bc5527031",
+      "bytes": 63586,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-020.json",
+      "sha256": "sha256:979a23046a636822ca00a39f32ec9db949faba2840ac82e85a1e93a4d110617c",
+      "bytes": 24075,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-021.json",
+      "sha256": "sha256:cd7b6af3e978976b8874203ade073b4258c6a2f8af404dd9265535b0d565b400",
+      "bytes": 39160,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-022.json",
+      "sha256": "sha256:81168b732f9e808813f0e2baedf429e153feda7e93449a998aff36d188d744bf",
+      "bytes": 28136,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-023.json",
+      "sha256": "sha256:bb0ac6da57e1d85f0760df37d19abfb7b09af17e825e836560c1f11b2ddaf0a1",
+      "bytes": 28923,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-024-correction.json",
+      "sha256": "sha256:761e41b37ea307521ee6ed74b365f6ab9a81674eec87370ca9867fd99f4df523",
+      "bytes": 60837,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-025.json",
+      "sha256": "sha256:a51cb47322598ecc39ecbc4dafa84d9aeaed8cbae99a401e4eebf9aabfdcfd48",
+      "bytes": 54794,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-026.json",
+      "sha256": "sha256:e4b55cb8e5735e9d08092dbabcfa1ba122c81e3c7fd7d8527872e4c56803d8f4",
+      "bytes": 22229,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-027a.json",
+      "sha256": "sha256:dde25d274ffc68aa7c7b06215fe55b94c8c7d178fe691b11583e886fd517e3c6",
+      "bytes": 13503,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-027b.json",
+      "sha256": "sha256:638424d9d8172f00451a421467cc02929f5f5cd45083ac3f22baf57ccf53432d",
+      "bytes": 15657,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-027c.json",
+      "sha256": "sha256:35176fcf870e1b02bb014469d16d15a896242f9dd4e527ac0fdb0e1a9cac3723",
+      "bytes": 16521,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-027d.json",
+      "sha256": "sha256:b3f697a86cd85fd5ea7f8fc2a3cdb378acc1c6107ea0bc0f8489b4693718b702",
+      "bytes": 17335,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-029.json",
+      "sha256": "sha256:2618e438cd858c669e00bcff0ddc384a99c41a6486ac863c900a8f6bccee7d57",
+      "bytes": 57041,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-030.json",
+      "sha256": "sha256:772c3705ad09501010681d9b7b5fba83be2a9db001709ba5796745bbcfc3d3f0",
+      "bytes": 46034,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-031.json",
+      "sha256": "sha256:2370b2f761b524722a7aa8e360b48732b2b569e2eab5c3080d73f6aa4b0140f5",
+      "bytes": 46149,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-034.json",
+      "sha256": "sha256:7ad65405bbe4ff02809fcaef81e655f92898c1a5b192a71c8ffeb3b2a2a2a003",
+      "bytes": 18280,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-035.json",
+      "sha256": "sha256:c3992661398483951f94202350eb90fbd38f93d8fe32030ca76452f832ba050a",
+      "bytes": 26313,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-036.json",
+      "sha256": "sha256:53b8ba4ee4271fadae591cbfc5ca273f4eea7a4ddeeda355515bbace8270539d",
+      "bytes": 41338,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-037.json",
+      "sha256": "sha256:a6a2532163d2cadc2c4b9ff0e0a22b0649ee7f42c11b5d27dd3316bf34e83710",
+      "bytes": 17169,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-038.json",
+      "sha256": "sha256:c5dc775c9126a6101360a232e60bdb55733103e018a0fdc56cf7309d258c4c45",
+      "bytes": 19928,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-039.json",
+      "sha256": "sha256:2ac6d9086c7a45864287af77653ab464ba8ff17306fc38abac71e947d3b8816b",
+      "bytes": 81052,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/antipattern-diagnostics-ambiguous.json",
+      "sha256": "sha256:8a4e99bc8965366cca6a149f166fd82605bf565864e57576438b43a9ad7f7a82",
+      "bytes": 8787,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/antipattern-diagnostics-negative.json",
+      "sha256": "sha256:303fd5c9f36826b1c19ee728a0891b94c52fd23ea2f64870cdc9206210cabd22",
+      "bytes": 6016,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/antipattern-diagnostics-positive.json",
+      "sha256": "sha256:0ede1a1f59546bb7476a68c9735fc4aebcb19bfd9cf35baa4f011e1ea223f16a",
+      "bytes": 5578,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/batch-002-rule-bundle-complete.json",
+      "sha256": "sha256:67ea67d48f0d5e2d8a952d3852c6ba4bb3785c5ee8e70397f3e5c30eceffbd71",
+      "bytes": 1376,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/event-current-state-lineage-ambiguous.json",
+      "sha256": "sha256:0faf11d736ad6703d0dc595376eec1b761cfba693ab7634e5b19a6339b6ead5a",
+      "bytes": 6643,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/foundational-partition-ambiguous.json",
+      "sha256": "sha256:5406d98b0c95a155e0bff944f063539935e5d2433ff814eb8ebd25eb3651b58f",
+      "bytes": 10008,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/foundational-partition-negative.json",
+      "sha256": "sha256:8cda9c9af82b2f61caffc99b834d37022310d36899dd780609a72c45406859ce",
+      "bytes": 12451,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/foundational-partition-positive.json",
+      "sha256": "sha256:7c15f61b8824f686b8f46add4310aaa98860337eb070fb12c1c1dade35c05192",
+      "bytes": 10447,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/phase-role-negative.json",
+      "sha256": "sha256:4b02cdb7e05b49193d010705f2249fdef547d87ea0d6b1198cadd946d96366fe",
+      "bytes": 1406,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/relator-mediation-negative.json",
+      "sha256": "sha256:116b2ab8d78f026a5bf5f67647ce8855c5cdda11c167cd73eeec35214a052b5e",
+      "bytes": 1560,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-canon-validation/versioning-supersession-negative.json",
+      "sha256": "sha256:0f4678dbec7f1994c38674c46a5345e1a2669ae60d41cdda3d29a74990df409c",
+      "bytes": 2009,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-gufo-projection/batch-039-positive.json",
+      "sha256": "sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5",
+      "bytes": 7997,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/ontouml-gufo-projection/batch-039-positive.ttl",
+      "sha256": "sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c",
+      "bytes": 2716,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/queries/current-promoted-state-baseline.json",
+      "sha256": "sha256:6ad8660e116664cfff2cb2e7585b4c185b85bf8b98af9d81dd0c1c8dc25f274d",
+      "bytes": 2286,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/queries/decision-lineage-baseline.json",
+      "sha256": "sha256:daa57c329506e7c4e9b219aa3087530dca034fb94b71f824022264189054e98b",
+      "bytes": 1045,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/queries/package-version-lineage-baseline.json",
+      "sha256": "sha256:7a25f1d23c6aedae3085452a0d412515da39383432a47717dd559ff056891259",
+      "bytes": 1473,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/fixtures/release-evidence-packet/ontouml-canon-coverage-snapshot-v2.json",
+      "sha256": "sha256:ddb7c7a32867f6c06cfc2a1d820f61a62ad82359c66dabffb90f1027d3da9513",
+      "bytes": 306756,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/installed-active-canon-review.json",
+      "sha256": "sha256:19ae250cb3de4b17519c09df9c7f475910fe16355f367c467df1ac880d7b7ca6",
+      "bytes": 4030,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/installed-coverage-suite.json",
+      "sha256": "sha256:71282e331257b1bf05da94acc57f8933d6fab4641501ec96ec4d0e89b5505d86",
+      "bytes": 2616,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/installed-import-governance-journey.json",
+      "sha256": "sha256:2b25b1ea16f9e1cb654f25fabc0331d181de04e4f95ae840ce3aae001de576fe",
+      "bytes": 2985,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/kit-manifest.json",
+      "sha256": "sha256:077248cc57cb14a8011514fd148e4c5862960f206dfb9839dc2a61fb6d1cdba9",
+      "bytes": 26627,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/run-first-run.ps1",
+      "sha256": "sha256:1044b999f6093422721f11cbc9c3c0ca7441fdd3103bccf658e36cdf090aa8ca",
+      "bytes": 60149,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/run-installed-active-canon-review.ps1",
+      "sha256": "sha256:65bf63dc7916cb5ea8550658b45e49ec1725894274362bb736fc724879c711d2",
+      "bytes": 21722,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/run-installed-coverage.ps1",
+      "sha256": "sha256:410a20cbfad74b395e7d7086316682d40ef01e686d2f95e223396b488bc812de",
+      "bytes": 27866,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/run-installed-import-governance-journey.ps1",
+      "sha256": "sha256:3854949caa1e1b520d9e153083a1ace0b76905173c3adf2fd7904f8c23c34ef0",
+      "bytes": 41612,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/source-evidence-manifest.json",
+      "sha256": "sha256:88f9bd479cb86c4121cdf2cc66d8d00a858c5da3b13a3c1103b06d4b41e5120f",
+      "bytes": 2695,
+      "executable": false
+    },
+    {
+      "path": "ontouml-canon-first-run/kit-checksums.txt",
+      "sha256": "sha256:3c7479985666f0941571caf80f31a9842c8cdde713cc0050d9f84ff97c7a6bdc",
+      "bytes": 10510,
+      "executable": false
+    },
+    {
+      "path": "standards/gufo/f412254/gufo.ttl",
+      "sha256": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+      "bytes": 101183,
+      "executable": false
+    },
+    {
+      "path": "standards/gufo/f412254/gufoshapes.ttl",
+      "sha256": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+      "bytes": 8149,
+      "executable": false
+    },
+    {
+      "path": "standards/gufo/f412254/GUFO-LICENSE",
+      "sha256": "sha256:c55e51bd3c55b917429a833ddc7ccc895093c2de4bb632eb6505e860edc96d3e",
+      "bytes": 18749,
+      "executable": false
+    },
+    {
+      "path": "standards/gufo/f412254/GUFOSHAPES-LICENSE",
+      "sha256": "sha256:9ef5b056d86aa5b880761c20eb67902f5c040bf9e5b8ea689c62011b46b5950a",
+      "bytes": 18756,
+      "executable": false
+    },
+    {
+      "path": "toolchains/s05-linux-x86_64/node",
+      "sha256": "sha256:7fde7b8afa198da66257f42ee2001d874c7355631e6d1579a5fb5ef1f246df4c",
+      "bytes": 126595440,
+      "executable": true
+    },
+    {
+      "path": "toolchains/s05-linux-x86_64/typescript.tgz",
+      "sha256": "sha256:33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a",
+      "bytes": 4515854,
+      "executable": false
+    },
+    {
+      "path": "toolchains/s05-linux-x86_64/libgcc_s.so.1",
+      "sha256": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+      "bytes": 187120,
+      "executable": false
+    },
+    {
+      "path": "toolchains/s05-linux-x86_64/libstdc++.so.6",
+      "sha256": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+      "bytes": 2735712,
+      "executable": false
+    }
+  ],
+  "smokeReport": {
+    "help": true,
+    "init": true,
+    "validate": true,
+    "commandCount": 3
+  },
+  "installDoc": "INSTALL.md",
+  "sbom": "sbom.spdx.json",
+  "licenseNotices": "THIRD_PARTY_NOTICES.txt",
+  "boundaryProof": {
+    "packageArtifactsAreDistributionOutputs": true,
+    "checksumsAreIntegrityMetadataNotEvidence": true,
+    "smokeReportsAreReleaseValidationNotCanonicalState": true,
+    "includesCanonicalFixtureData": true,
+    "bundledFixtureDataIsNonAuthoritative": true,
+    "promotesToCanonicalState": false,
+    "preservesSemanticBoundaries": [
+      "source/artifact/evidence/assertion",
+      "proposal/review/decision/promotion",
+      "package/version/current-state",
+      "adapter-loss reports"
+    ]
+  }
+}
