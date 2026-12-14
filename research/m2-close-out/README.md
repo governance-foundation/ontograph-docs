@@ -30,12 +30,17 @@ refusal and idempotent reinstall for every cartridge. The historical count
 included the two unsuccessful install paths and their blocked follow-ups.
 The separate trust and missing-dependency controls also passed.
 
+The integrated source-tree replay at 23:51:52 AEDT matched all 56 cartridge
+observations and three shared controls. It reused the observed proof archive
+whose runtime source matches the integrated runtime bytes. The local release
+build used optimization level zero for the installed proof.
 The installed executable came from `011460359db9a57b5f83d7b2c165bc5d5a2a2263`, with
 binary digest `sha256:b0b8bff82125d5e182c0e6412c54e7a928839e4feb687cf7e632f7ba2ffab559` and archive digest
 `sha256:72d265eb8a941a8e1928c7342dff0a7ee1020b95b374c8265fe28b5a157d7961`.
 The portable operations replace the single local run-directory prefix with
 `$RUN`. The receipt retains the original-byte operation digest.
 [Receipt](lifecycle/receipt.json) · [Native operation observations](lifecycle/portable-operations.json) ·
+[Integrated replay receipt](lifecycle/replay-receipt.json) · [Replay observations](lifecycle/portable-replay-operations.json) ·
 [Check script](scripts/check_ga_template_lifecycle.py) ·
 [Install issue #3936](https://github.com/governance-foundation/ontograph/issues/3936) ·
 [PR #3942](https://github.com/governance-foundation/ontograph/pull/3942) ·
