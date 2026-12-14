@@ -1,0 +1,1506 @@
+{
+  "schemaVersion": "ontograph.console.source-carrier-measurement.v1",
+  "scope": "Existing UI7 custody archive measurement only",
+  "sourceCommit": "e323eb7522eb79a1cbbecfa2455f0d75b0119cad",
+  "sourceTree": "8c1661d40bdd80f19254b5122428d2867e8e61de",
+  "associatedBinarySha256": "44962b8e049d266480c2a7d32e4d09c9d9e50b2e6fd48dd838f16326814372db",
+  "archiveSha256": "00b70f66292f860894f8a7a5133dc5f8a172e8cc87ddf985b5c65a7f02099a07",
+  "trackedManifestSha256": "6487a18265334e8708c8949335f57df9834459c578d039bfb7b291abe3a5b757",
+  "archiveBytes": 2221762560,
+  "maxFileBytes": 2147483648,
+  "overLimitBytes": 74278912,
+  "payloadBytes": 2179832371,
+  "memberHeadersAndPaddingBytes": 41923533,
+  "trailerBytes": 6656,
+  "memberCount": 56546,
+  "regularFileCount": 52538,
+  "trackedManifestFileCount": 52538,
+  "trackedBuildNamedPathPayloadBytes": {
+    "target": 2431831,
+    "dist": 0,
+    "node_modules": 0,
+    ".tmp": 9265613
+  },
+  "groups": {
+    "docs/acceptance": {
+      "members": 36519,
+      "payloadBytes": 822715933,
+      "headerAndPaddingBytes": 27400675
+    },
+    "docs/evidence": {
+      "members": 1355,
+      "payloadBytes": 646511298,
+      "headerAndPaddingBytes": 987966
+    },
+    "specs": {
+      "members": 9218,
+      "payloadBytes": 528625422,
+      "headerAndPaddingBytes": 6419698
+    },
+    "apps/ontograph-viz": {
+      "members": 1245,
+      "payloadBytes": 73199550,
+      "headerAndPaddingBytes": 946242
+    },
+    "rust/ontograph-core": {
+      "members": 529,
+      "payloadBytes": 15705386,
+      "headerAndPaddingBytes": 406742
+    },
+    "fixtures/gufo-interoperability": {
+      "members": 1438,
+      "payloadBytes": 13581933,
+      "headerAndPaddingBytes": 1099667
+    },
+    "fixtures/ontouml-c0-v01-population-v2": {
+      "members": 523,
+      "payloadBytes": 7366802,
+      "headerAndPaddingBytes": 370030
+    },
+    "website": {
+      "members": 289,
+      "payloadBytes": 7358298,
+      "headerAndPaddingBytes": 213670
+    },
+    "assets/backgrounds": {
+      "members": 26,
+      "payloadBytes": 7070785,
+      "headerAndPaddingBytes": 18879
+    },
+    "scripts": {
+      "members": 483,
+      "payloadBytes": 6731296,
+      "headerAndPaddingBytes": 370656
+    },
+    "fixtures/ontouml-hierarchy-premises": {
+      "members": 3,
+      "payloadBytes": 4329970,
+      "headerAndPaddingBytes": 2062
+    },
+    "assets/covers": {
+      "members": 22,
+      "payloadBytes": 3027082,
+      "headerAndPaddingBytes": 17270
+    },
+    "assets/linkedin": {
+      "members": 31,
+      "payloadBytes": 2713132,
+      "headerAndPaddingBytes": 22484
+    },
+    "assets/brand-guide": {
+      "members": 6,
+      "payloadBytes": 2371084,
+      "headerAndPaddingBytes": 4596
+    },
+    "rust/ontograph-storage": {
+      "members": 27,
+      "payloadBytes": 2173368,
+      "headerAndPaddingBytes": 20040
+    },
+    "fixtures/ontouml-property-kinds": {
+      "members": 3,
+      "payloadBytes": 1784220,
+      "headerAndPaddingBytes": 2148
+    },
+    "rust/ontograph-server": {
+      "members": 21,
+      "payloadBytes": 1738818,
+      "headerAndPaddingBytes": 14270
+    },
+    "assets/logo": {
+      "members": 98,
+      "payloadBytes": 1632093,
+      "headerAndPaddingBytes": 72867
+    },
+    "fixtures/ontouml-normative-documentation": {
+      "members": 284,
+      "payloadBytes": 1604396,
+      "headerAndPaddingBytes": 199380
+    },
+    "docs/governance": {
+      "members": 638,
+      "payloadBytes": 1505222,
+      "headerAndPaddingBytes": 543290
+    },
+    "fixtures/ontouml-property-datatypes": {
+      "members": 6,
+      "payloadBytes": 1401403,
+      "headerAndPaddingBytes": 4549
+    },
+    "assets/previews": {
+      "members": 7,
+      "payloadBytes": 1393005,
+      "headerAndPaddingBytes": 5267
+    },
+    "schemas": {
+      "members": 126,
+      "payloadBytes": 1200254,
+      "headerAndPaddingBytes": 92546
+    },
+    "fixtures/ontouml-validator-compatibility": {
+      "members": 194,
+      "payloadBytes": 1140013,
+      "headerAndPaddingBytes": 141523
+    },
+    "fixtures/ontouml-canon-product-contracts": {
+      "members": 44,
+      "payloadBytes": 1081617,
+      "headerAndPaddingBytes": 33519
+    },
+    "rust/ontograph-cli": {
+      "members": 118,
+      "payloadBytes": 1017968,
+      "headerAndPaddingBytes": 86928
+    },
+    "packages": {
+      "members": 171,
+      "payloadBytes": 1001394,
+      "headerAndPaddingBytes": 123470
+    },
+    "fixtures/release-evidence-packet": {
+      "members": 31,
+      "payloadBytes": 801621,
+      "headerAndPaddingBytes": 24235
+    },
+    "src": {
+      "members": 51,
+      "payloadBytes": 719545,
+      "headerAndPaddingBytes": 38215
+    },
+    "fixtures/installed-binary-acceptance": {
+      "members": 146,
+      "payloadBytes": 701624,
+      "headerAndPaddingBytes": 104776
+    },
+    "tools": {
+      "members": 88,
+      "payloadBytes": 695023,
+      "headerAndPaddingBytes": 63761
+    },
+    "fixtures/ontouml-c0-v01": {
+      "members": 113,
+      "payloadBytes": 677400,
+      "headerAndPaddingBytes": 91624
+    },
+    "fixtures/ontouml-canon-explanations": {
+      "members": 2,
+      "payloadBytes": 621555,
+      "headerAndPaddingBytes": 1037
+    },
+    "apps/ontograph-refinement": {
+      "members": 99,
+      "payloadBytes": 617494,
+      "headerAndPaddingBytes": 70634
+    },
+    "fixtures/console": {
+      "members": 25,
+      "payloadBytes": 598544,
+      "headerAndPaddingBytes": 17904
+    },
+    "fixtures/ontouml-metamodel-kinds": {
+      "members": 4,
+      "payloadBytes": 567433,
+      "headerAndPaddingBytes": 2935
+    },
+    "fixtures/conformance-orchestration": {
+      "members": 68,
+      "payloadBytes": 562803,
+      "headerAndPaddingBytes": 51597
+    },
+    "apps/ontograph-query": {
+      "members": 60,
+      "payloadBytes": 562089,
+      "headerAndPaddingBytes": 47191
+    },
+    "fixtures/product-json-output-contracts": {
+      "members": 48,
+      "payloadBytes": 560058,
+      "headerAndPaddingBytes": 38982
+    },
+    "fixtures/tonto-dsl": {
+      "members": 159,
+      "payloadBytes": 533916,
+      "headerAndPaddingBytes": 116836
+    },
+    ".governance": {
+      "members": 153,
+      "payloadBytes": 508347,
+      "headerAndPaddingBytes": 114757
+    },
+    "tests": {
+      "members": 74,
+      "payloadBytes": 457829,
+      "headerAndPaddingBytes": 56731
+    },
+    "docs/plans": {
+      "members": 34,
+      "payloadBytes": 452380,
+      "headerAndPaddingBytes": 27364
+    },
+    "fixtures/ontouml-independent-review": {
+      "members": 153,
+      "payloadBytes": 448761,
+      "headerAndPaddingBytes": 117511
+    },
+    "apps/ontograph-console": {
+      "members": 66,
+      "payloadBytes": 430207,
+      "headerAndPaddingBytes": 48001
+    },
+    ".work-agent": {
+      "members": 73,
+      "payloadBytes": 428507,
+      "headerAndPaddingBytes": 53285
+    },
+    "docs/verification": {
+      "members": 5,
+      "payloadBytes": 411326,
+      "headerAndPaddingBytes": 3394
+    },
+    "fixtures/canonical": {
+      "members": 23,
+      "payloadBytes": 382208,
+      "headerAndPaddingBytes": 17664
+    },
+    "fixtures/ontouml-canon-catalogue": {
+      "members": 3,
+      "payloadBytes": 374997,
+      "headerAndPaddingBytes": 1835
+    },
+    "fixtures/gufo-catalog-persisted-consumer": {
+      "members": 5,
+      "payloadBytes": 371601,
+      "headerAndPaddingBytes": 3183
+    },
+    "docs/architecture": {
+      "members": 45,
+      "payloadBytes": 327606,
+      "headerAndPaddingBytes": 33866
+    },
+    "fixtures/ontouml-canon-validation": {
+      "members": 79,
+      "payloadBytes": 325957,
+      "headerAndPaddingBytes": 57531
+    },
+    "docs/console": {
+      "members": 30,
+      "payloadBytes": 296154,
+      "headerAndPaddingBytes": 22822
+    },
+    "fixtures/acceptance": {
+      "members": 32,
+      "payloadBytes": 263320,
+      "headerAndPaddingBytes": 23912
+    },
+    "rust/ontograph-dsl-tonto": {
+      "members": 22,
+      "payloadBytes": 257614,
+      "headerAndPaddingBytes": 16306
+    },
+    "fixtures/ontouml-metamodel-reconciliation": {
+      "members": 2,
+      "payloadBytes": 227247,
+      "headerAndPaddingBytes": 1105
+    },
+    "apps/ontograph-console-storybook": {
+      "members": 26,
+      "payloadBytes": 225368,
+      "headerAndPaddingBytes": 18856
+    },
+    "docs/research-demonstration": {
+      "members": 26,
+      "payloadBytes": 215232,
+      "headerAndPaddingBytes": 18240
+    },
+    "fixtures/backends": {
+      "members": 18,
+      "payloadBytes": 211416,
+      "headerAndPaddingBytes": 13352
+    },
+    "fixtures/investigation-kit": {
+      "members": 23,
+      "payloadBytes": 208101,
+      "headerAndPaddingBytes": 17691
+    },
+    "fixtures/framework-lenses": {
+      "members": 62,
+      "payloadBytes": 207363,
+      "headerAndPaddingBytes": 46077
+    },
+    "fixtures/gufo-examples-ontouml": {
+      "members": 31,
+      "payloadBytes": 207080,
+      "headerAndPaddingBytes": 21272
+    },
+    "apps/ontograph-importer": {
+      "members": 52,
+      "payloadBytes": 188896,
+      "headerAndPaddingBytes": 39968
+    },
+    "fixtures/ontouml-source-composition": {
+      "members": 69,
+      "payloadBytes": 185273,
+      "headerAndPaddingBytes": 50247
+    },
+    "fixtures/ontouml-semirigid-hierarchy": {
+      "members": 3,
+      "payloadBytes": 166756,
+      "headerAndPaddingBytes": 2204
+    },
+    ".github": {
+      "members": 23,
+      "payloadBytes": 144767,
+      "headerAndPaddingBytes": 17537
+    },
+    "fixtures/ontouml-canon-import": {
+      "members": 29,
+      "payloadBytes": 137274,
+      "headerAndPaddingBytes": 22982
+    },
+    "experiments": {
+      "members": 10,
+      "payloadBytes": 136719,
+      "headerAndPaddingBytes": 6129
+    },
+    "docs/decisions": {
+      "members": 44,
+      "payloadBytes": 132253,
+      "headerAndPaddingBytes": 33635
+    },
+    "fixtures/context-offload": {
+      "members": 29,
+      "payloadBytes": 121162,
+      "headerAndPaddingBytes": 23222
+    },
+    "rust/ontograph-import-export": {
+      "members": 4,
+      "payloadBytes": 99462,
+      "headerAndPaddingBytes": 2426
+    },
+    "fixtures/ontouml-rdf-lexical-spaces": {
+      "members": 2,
+      "payloadBytes": 97438,
+      "headerAndPaddingBytes": 1378
+    },
+    "fixtures/strict-rdf-graph-comparison": {
+      "members": 9,
+      "payloadBytes": 97438,
+      "headerAndPaddingBytes": 7010
+    },
+    "fixtures/ontouml-canon-model-validation": {
+      "members": 8,
+      "payloadBytes": 94024,
+      "headerAndPaddingBytes": 5816
+    },
+    "docs/ci": {
+      "members": 4,
+      "payloadBytes": 90582,
+      "headerAndPaddingBytes": 3114
+    },
+    "fixtures/queries": {
+      "members": 39,
+      "payloadBytes": 83951,
+      "headerAndPaddingBytes": 30737
+    },
+    "fixtures/runtime-publication": {
+      "members": 2,
+      "payloadBytes": 71948,
+      "headerAndPaddingBytes": 1268
+    },
+    "fixtures/gufo-examples-ontouml-extensions": {
+      "members": 9,
+      "payloadBytes": 68181,
+      "headerAndPaddingBytes": 6571
+    },
+    "fixtures/research-demonstration": {
+      "members": 16,
+      "payloadBytes": 66381,
+      "headerAndPaddingBytes": 11955
+    },
+    "fixtures/invalid": {
+      "members": 11,
+      "payloadBytes": 57127,
+      "headerAndPaddingBytes": 8409
+    },
+    "docs/product": {
+      "members": 12,
+      "payloadBytes": 56960,
+      "headerAndPaddingBytes": 9088
+    },
+    "fixtures/topology-inventory": {
+      "members": 8,
+      "payloadBytes": 56302,
+      "headerAndPaddingBytes": 6162
+    },
+    "fixtures/cognitive-model-packages": {
+      "members": 17,
+      "payloadBytes": 55417,
+      "headerAndPaddingBytes": 13703
+    },
+    "fixtures/developer-test-support": {
+      "members": 11,
+      "payloadBytes": 55351,
+      "headerAndPaddingBytes": 8137
+    },
+    "fixtures/command-catalog-consistency": {
+      "members": 4,
+      "payloadBytes": 53896,
+      "headerAndPaddingBytes": 3448
+    },
+    "fixtures/ontouml-ufo-rules": {
+      "members": 13,
+      "payloadBytes": 51893,
+      "headerAndPaddingBytes": 9035
+    },
+    "fixtures/gufo-transformation-run": {
+      "members": 11,
+      "payloadBytes": 51582,
+      "headerAndPaddingBytes": 8834
+    },
+    "docs/reference": {
+      "members": 8,
+      "payloadBytes": 50743,
+      "headerAndPaddingBytes": 6089
+    },
+    "docs/usecases": {
+      "members": 22,
+      "payloadBytes": 48505,
+      "headerAndPaddingBytes": 13447
+    },
+    "fixtures/source-to-canonical": {
+      "members": 12,
+      "payloadBytes": 47587,
+      "headerAndPaddingBytes": 8733
+    },
+    "assets/src": {
+      "members": 11,
+      "payloadBytes": 46911,
+      "headerAndPaddingBytes": 8385
+    },
+    "rust/ontograph-engine": {
+      "members": 5,
+      "payloadBytes": 43851,
+      "headerAndPaddingBytes": 3253
+    },
+    "Cargo.lock": {
+      "members": 1,
+      "payloadBytes": 37716,
+      "headerAndPaddingBytes": 684
+    },
+    "fixtures/ontouml-canon-versions": {
+      "members": 2,
+      "payloadBytes": 36412,
+      "headerAndPaddingBytes": 1476
+    },
+    "fixtures/validation-artifact-evidence": {
+      "members": 9,
+      "payloadBytes": 33021,
+      "headerAndPaddingBytes": 6915
+    },
+    "fixtures/sentinel-task-output": {
+      "members": 7,
+      "payloadBytes": 32598,
+      "headerAndPaddingBytes": 4778
+    },
+    "fixtures/ontouml-method-output": {
+      "members": 5,
+      "payloadBytes": 31935,
+      "headerAndPaddingBytes": 3393
+    },
+    ".gitattributes": {
+      "members": 1,
+      "payloadBytes": 31325,
+      "headerAndPaddingBytes": 931
+    },
+    "fixtures/ontouml-canon-readiness": {
+      "members": 12,
+      "payloadBytes": 29086,
+      "headerAndPaddingBytes": 10338
+    },
+    "fixtures/domain-relation-semantics": {
+      "members": 4,
+      "payloadBytes": 29073,
+      "headerAndPaddingBytes": 2671
+    },
+    "fixtures/ontouml-kind-identity-provider": {
+      "members": 5,
+      "payloadBytes": 27719,
+      "headerAndPaddingBytes": 3513
+    },
+    "fixtures/external-model-ontouml": {
+      "members": 7,
+      "payloadBytes": 27501,
+      "headerAndPaddingBytes": 4243
+    },
+    "fixtures/source-artifact-fingerprint-policy": {
+      "members": 6,
+      "payloadBytes": 26680,
+      "headerAndPaddingBytes": 4552
+    },
+    "fixtures/ontouml-gufo-projection": {
+      "members": 14,
+      "payloadBytes": 26600,
+      "headerAndPaddingBytes": 10776
+    },
+    "fixtures/import-conflict-preview": {
+      "members": 5,
+      "payloadBytes": 24688,
+      "headerAndPaddingBytes": 3472
+    },
+    "fixtures/gufo-validation-output": {
+      "members": 5,
+      "payloadBytes": 24170,
+      "headerAndPaddingBytes": 3990
+    },
+    "fixtures/cartridge-compatibility": {
+      "members": 5,
+      "payloadBytes": 24064,
+      "headerAndPaddingBytes": 3072
+    },
+    "fixtures/inter-agent-evidence": {
+      "members": 7,
+      "payloadBytes": 22836,
+      "headerAndPaddingBytes": 5324
+    },
+    "fixtures/layered-confidence-profile": {
+      "members": 6,
+      "payloadBytes": 22801,
+      "headerAndPaddingBytes": 4335
+    },
+    "fixtures/coverage-staleness": {
+      "members": 6,
+      "payloadBytes": 22680,
+      "headerAndPaddingBytes": 3944
+    },
+    "fixtures/visual-reviewer-disagreement-state": {
+      "members": 4,
+      "payloadBytes": 21423,
+      "headerAndPaddingBytes": 2641
+    },
+    "docs/backlog": {
+      "members": 3,
+      "payloadBytes": 21025,
+      "headerAndPaddingBytes": 2015
+    },
+    "fixtures/product-export-bundle-integrity": {
+      "members": 19,
+      "payloadBytes": 20098,
+      "headerAndPaddingBytes": 12670
+    },
+    "fixtures/domain-instances": {
+      "members": 5,
+      "payloadBytes": 19672,
+      "headerAndPaddingBytes": 3368
+    },
+    "fixtures/gufo-antipatterns": {
+      "members": 6,
+      "payloadBytes": 19391,
+      "headerAndPaddingBytes": 4161
+    },
+    "fixtures/ontouml-evidence-kind": {
+      "members": 5,
+      "payloadBytes": 19066,
+      "headerAndPaddingBytes": 3462
+    },
+    "fixtures/reviewer-authority": {
+      "members": 11,
+      "payloadBytes": 17834,
+      "headerAndPaddingBytes": 8278
+    },
+    "fixtures/promotion-audit": {
+      "members": 11,
+      "payloadBytes": 17507,
+      "headerAndPaddingBytes": 8605
+    },
+    "fixtures/ontouml-canon-traceability": {
+      "members": 4,
+      "payloadBytes": 17228,
+      "headerAndPaddingBytes": 2740
+    },
+    "fixtures/comprehensive-conformance": {
+      "members": 2,
+      "payloadBytes": 16990,
+      "headerAndPaddingBytes": 1442
+    },
+    "fixtures/gufo-owl-expressivity": {
+      "members": 4,
+      "payloadBytes": 16804,
+      "headerAndPaddingBytes": 3164
+    },
+    "fixtures/authority-registry": {
+      "members": 4,
+      "payloadBytes": 16633,
+      "headerAndPaddingBytes": 2823
+    },
+    "docs/concepts": {
+      "members": 3,
+      "payloadBytes": 15762,
+      "headerAndPaddingBytes": 2158
+    },
+    "docs/operations": {
+      "members": 2,
+      "payloadBytes": 15712,
+      "headerAndPaddingBytes": 1184
+    },
+    "apps/ontograph-catalog": {
+      "members": 3,
+      "payloadBytes": 15247,
+      "headerAndPaddingBytes": 2161
+    },
+    "fixtures/giancarlo-demonstration": {
+      "members": 3,
+      "payloadBytes": 15240,
+      "headerAndPaddingBytes": 2168
+    },
+    "fixtures/domain-mapping-bootstrap": {
+      "members": 4,
+      "payloadBytes": 15200,
+      "headerAndPaddingBytes": 2720
+    },
+    "fixtures/gufo-type-taxonomy": {
+      "members": 4,
+      "payloadBytes": 15002,
+      "headerAndPaddingBytes": 2918
+    },
+    "fixtures/ontouml-type-individual-source-role": {
+      "members": 5,
+      "payloadBytes": 14914,
+      "headerAndPaddingBytes": 3518
+    },
+    "fixtures/ontouml-stratum-scope": {
+      "members": 5,
+      "payloadBytes": 14810,
+      "headerAndPaddingBytes": 3622
+    },
+    "fixtures/ontouml-source-local-extension": {
+      "members": 5,
+      "payloadBytes": 14496,
+      "headerAndPaddingBytes": 3424
+    },
+    "apps/ontograph-chat": {
+      "members": 2,
+      "payloadBytes": 14429,
+      "headerAndPaddingBytes": 1443
+    },
+    "fixtures/gufo-generated-catalog-import": {
+      "members": 2,
+      "payloadBytes": 14121,
+      "headerAndPaddingBytes": 1239
+    },
+    "fixtures/gufo-reification-pattern": {
+      "members": 5,
+      "payloadBytes": 13827,
+      "headerAndPaddingBytes": 4093
+    },
+    "fixtures/source-bundle-version-comparison": {
+      "members": 7,
+      "payloadBytes": 13584,
+      "headerAndPaddingBytes": 5360
+    },
+    "docs/getting-started": {
+      "members": 2,
+      "payloadBytes": 13356,
+      "headerAndPaddingBytes": 1492
+    },
+    "docs/reviews": {
+      "members": 4,
+      "payloadBytes": 13252,
+      "headerAndPaddingBytes": 2620
+    },
+    "fixtures/value-planning-extraction-records": {
+      "members": 3,
+      "payloadBytes": 13155,
+      "headerAndPaddingBytes": 2205
+    },
+    "fixtures/genealogy-records": {
+      "members": 6,
+      "payloadBytes": 13039,
+      "headerAndPaddingBytes": 3857
+    },
+    "fixtures/gufo-shacl-constraint-artifacts": {
+      "members": 4,
+      "payloadBytes": 12813,
+      "headerAndPaddingBytes": 3059
+    },
+    "fixtures/authority-order-query": {
+      "members": 3,
+      "payloadBytes": 12789,
+      "headerAndPaddingBytes": 2059
+    },
+    "fixtures/gold-corpus-artifacts": {
+      "members": 5,
+      "payloadBytes": 11720,
+      "headerAndPaddingBytes": 4152
+    },
+    "fixtures/certification-assessment-evidence": {
+      "members": 4,
+      "payloadBytes": 11560,
+      "headerAndPaddingBytes": 2776
+    },
+    "fixtures/human-review-gate": {
+      "members": 8,
+      "payloadBytes": 11225,
+      "headerAndPaddingBytes": 4647
+    },
+    "fixtures/value-planning-source-artifacts": {
+      "members": 3,
+      "payloadBytes": 11189,
+      "headerAndPaddingBytes": 2123
+    },
+    "fixtures/ontouml-engine-readiness": {
+      "members": 11,
+      "payloadBytes": 10747,
+      "headerAndPaddingBytes": 8197
+    },
+    "fixtures/backend-capability-loss-report": {
+      "members": 5,
+      "payloadBytes": 10700,
+      "headerAndPaddingBytes": 3636
+    },
+    "fixtures/source-bundle-manifest-validation": {
+      "members": 8,
+      "payloadBytes": 10204,
+      "headerAndPaddingBytes": 6180
+    },
+    "fixtures/source-acquisition": {
+      "members": 7,
+      "payloadBytes": 10198,
+      "headerAndPaddingBytes": 5674
+    },
+    "fixtures/evaluation-harness": {
+      "members": 4,
+      "payloadBytes": 10138,
+      "headerAndPaddingBytes": 2662
+    },
+    "examples": {
+      "members": 10,
+      "payloadBytes": 10101,
+      "headerAndPaddingBytes": 6795
+    },
+    "fixtures/review-lifecycle": {
+      "members": 9,
+      "payloadBytes": 10031,
+      "headerAndPaddingBytes": 6865
+    },
+    "test": {
+      "members": 11,
+      "payloadBytes": 9893,
+      "headerAndPaddingBytes": 8027
+    },
+    "fixtures/promotion-readiness": {
+      "members": 6,
+      "payloadBytes": 9675,
+      "headerAndPaddingBytes": 5173
+    },
+    "docs/README.md": {
+      "members": 1,
+      "payloadBytes": 9620,
+      "headerAndPaddingBytes": 620
+    },
+    "fixtures/blocker-escalation": {
+      "members": 4,
+      "payloadBytes": 9576,
+      "headerAndPaddingBytes": 2712
+    },
+    "fixtures/value-planning-canonical-mapping": {
+      "members": 3,
+      "payloadBytes": 9468,
+      "headerAndPaddingBytes": 2308
+    },
+    "fixtures/evaluation-scoring": {
+      "members": 3,
+      "payloadBytes": 9423,
+      "headerAndPaddingBytes": 1841
+    },
+    "fixtures/reference-cases": {
+      "members": 3,
+      "payloadBytes": 9365,
+      "headerAndPaddingBytes": 2411
+    },
+    "fixtures/gufo-validation-result-comparison": {
+      "members": 3,
+      "payloadBytes": 9177,
+      "headerAndPaddingBytes": 2087
+    },
+    "README.md": {
+      "members": 1,
+      "payloadBytes": 9054,
+      "headerAndPaddingBytes": 674
+    },
+    "fixtures/diagram-artifact-state-transition": {
+      "members": 4,
+      "payloadBytes": 9033,
+      "headerAndPaddingBytes": 2743
+    },
+    "fixtures/gufo-evidence-report-schema-snapshot": {
+      "members": 3,
+      "payloadBytes": 8951,
+      "headerAndPaddingBytes": 1801
+    },
+    "fixtures/gufo-projection-limitations": {
+      "members": 3,
+      "payloadBytes": 8909,
+      "headerAndPaddingBytes": 1843
+    },
+    "fixtures/query-result-shape": {
+      "members": 6,
+      "payloadBytes": 8888,
+      "headerAndPaddingBytes": 4424
+    },
+    "fixtures/machine-review-advisory": {
+      "members": 8,
+      "payloadBytes": 8353,
+      "headerAndPaddingBytes": 6495
+    },
+    "fixtures/telemetry-sidecar": {
+      "members": 3,
+      "payloadBytes": 8352,
+      "headerAndPaddingBytes": 1888
+    },
+    "fixtures/folder-admission": {
+      "members": 4,
+      "payloadBytes": 8330,
+      "headerAndPaddingBytes": 2934
+    },
+    "fixtures/external-model-bpmn": {
+      "members": 3,
+      "payloadBytes": 8164,
+      "headerAndPaddingBytes": 2076
+    },
+    "docs/product-direction-source-index.md": {
+      "members": 1,
+      "payloadBytes": 7950,
+      "headerAndPaddingBytes": 754
+    },
+    "fixtures/domain-profile-adoption-evidence": {
+      "members": 3,
+      "payloadBytes": 7933,
+      "headerAndPaddingBytes": 1795
+    },
+    "fixtures/adapter-load-evidence": {
+      "members": 3,
+      "payloadBytes": 7866,
+      "headerAndPaddingBytes": 2374
+    },
+    "fixtures/import-provenance-gap-detector": {
+      "members": 6,
+      "payloadBytes": 7797,
+      "headerAndPaddingBytes": 5003
+    },
+    "fixtures/projection-sidecar-integrity": {
+      "members": 5,
+      "payloadBytes": 7752,
+      "headerAndPaddingBytes": 4024
+    },
+    "fixtures/source-url-artifact-identity": {
+      "members": 5,
+      "payloadBytes": 7739,
+      "headerAndPaddingBytes": 3525
+    },
+    "fixtures/c5-comparison-register": {
+      "members": 2,
+      "payloadBytes": 7200,
+      "headerAndPaddingBytes": 1504
+    },
+    "fixtures/domain-classifier-inheritance": {
+      "members": 3,
+      "payloadBytes": 7103,
+      "headerAndPaddingBytes": 2113
+    },
+    "fixtures/release-go-no-go": {
+      "members": 6,
+      "payloadBytes": 7086,
+      "headerAndPaddingBytes": 4178
+    },
+    "fixtures/gufo-evidence-backlog-report": {
+      "members": 2,
+      "payloadBytes": 7060,
+      "headerAndPaddingBytes": 1132
+    },
+    "fixtures/gufo-evidence-chain": {
+      "members": 3,
+      "payloadBytes": 6844,
+      "headerAndPaddingBytes": 1860
+    },
+    "fixtures/blocker-summary": {
+      "members": 2,
+      "payloadBytes": 6819,
+      "headerAndPaddingBytes": 1373
+    },
+    "fixtures/answer-source-admission": {
+      "members": 4,
+      "payloadBytes": 6733,
+      "headerAndPaddingBytes": 2483
+    },
+    "fixtures/model-aware-question-generation": {
+      "members": 3,
+      "payloadBytes": 6603,
+      "headerAndPaddingBytes": 2101
+    },
+    "AGENTS.md": {
+      "members": 1,
+      "payloadBytes": 6567,
+      "headerAndPaddingBytes": 601
+    },
+    ".agents": {
+      "members": 4,
+      "payloadBytes": 6365,
+      "headerAndPaddingBytes": 2339
+    },
+    "fixtures/external-model-round-trips": {
+      "members": 3,
+      "payloadBytes": 6352,
+      "headerAndPaddingBytes": 1840
+    },
+    "fixtures/governed-import-lifecycle": {
+      "members": 6,
+      "payloadBytes": 6307,
+      "headerAndPaddingBytes": 4445
+    },
+    "fixtures/ontouml-canon-conformance": {
+      "members": 3,
+      "payloadBytes": 6296,
+      "headerAndPaddingBytes": 1896
+    },
+    "fixtures/governance-state-flow": {
+      "members": 3,
+      "payloadBytes": 6157,
+      "headerAndPaddingBytes": 2035
+    },
+    "fixtures/first-test-workspace": {
+      "members": 2,
+      "payloadBytes": 6110,
+      "headerAndPaddingBytes": 1058
+    },
+    "docs/development": {
+      "members": 3,
+      "payloadBytes": 6087,
+      "headerAndPaddingBytes": 2105
+    },
+    "fixtures/cartridge-authoring": {
+      "members": 13,
+      "payloadBytes": 6050,
+      "headerAndPaddingBytes": 10846
+    },
+    "fixtures/saved-query-result-regression": {
+      "members": 5,
+      "payloadBytes": 6037,
+      "headerAndPaddingBytes": 3179
+    },
+    "fixtures/ontouml-c0-operations-errata-pins": {
+      "members": 2,
+      "payloadBytes": 5899,
+      "headerAndPaddingBytes": 1269
+    },
+    "fixtures/governance-actor-decision-scope": {
+      "members": 4,
+      "payloadBytes": 5850,
+      "headerAndPaddingBytes": 2854
+    },
+    "fixtures/proposal-promotion-transition": {
+      "members": 5,
+      "payloadBytes": 5778,
+      "headerAndPaddingBytes": 3438
+    },
+    "fixtures/gufo-evidence-coverage-map": {
+      "members": 2,
+      "payloadBytes": 5753,
+      "headerAndPaddingBytes": 1415
+    },
+    "fixtures/ontouml-canon-model-review": {
+      "members": 2,
+      "payloadBytes": 5712,
+      "headerAndPaddingBytes": 1456
+    },
+    "fixtures/source-bundles": {
+      "members": 5,
+      "payloadBytes": 5702,
+      "headerAndPaddingBytes": 3002
+    },
+    "fixtures/external-model-imports": {
+      "members": 3,
+      "payloadBytes": 5610,
+      "headerAndPaddingBytes": 2070
+    },
+    "fixtures/external-models": {
+      "members": 2,
+      "payloadBytes": 5517,
+      "headerAndPaddingBytes": 1139
+    },
+    "assets/README.md": {
+      "members": 1,
+      "payloadBytes": 5497,
+      "headerAndPaddingBytes": 647
+    },
+    "fixtures/ontouml-c0-d03-errata-dispositions": {
+      "members": 2,
+      "payloadBytes": 5472,
+      "headerAndPaddingBytes": 1184
+    },
+    "fixtures/demo-walkthrough-script": {
+      "members": 4,
+      "payloadBytes": 5460,
+      "headerAndPaddingBytes": 2732
+    },
+    "fixtures/visual-evidence-caveat-report": {
+      "members": 3,
+      "payloadBytes": 5355,
+      "headerAndPaddingBytes": 1813
+    },
+    "fixtures/extraction-evaluation-rubrics": {
+      "members": 3,
+      "payloadBytes": 5306,
+      "headerAndPaddingBytes": 1862
+    },
+    "fixtures/review-decision": {
+      "members": 3,
+      "payloadBytes": 5273,
+      "headerAndPaddingBytes": 2407
+    },
+    "fixtures/external-model-architecture-framework": {
+      "members": 3,
+      "payloadBytes": 5159,
+      "headerAndPaddingBytes": 2009
+    },
+    "fixtures/release-smoke-manifest": {
+      "members": 12,
+      "payloadBytes": 5145,
+      "headerAndPaddingBytes": 8679
+    },
+    "fixtures/backend-adapter-loss-remediation": {
+      "members": 5,
+      "payloadBytes": 4978,
+      "headerAndPaddingBytes": 3214
+    },
+    "fixtures/export-bundle-manifest-validation": {
+      "members": 3,
+      "payloadBytes": 4890,
+      "headerAndPaddingBytes": 2278
+    },
+    "fixtures/external-model-sidecars": {
+      "members": 3,
+      "payloadBytes": 4765,
+      "headerAndPaddingBytes": 1891
+    },
+    "fixtures/cp-uc-08": {
+      "members": 3,
+      "payloadBytes": 4734,
+      "headerAndPaddingBytes": 2434
+    },
+    "fixtures/source-acquisition-evidence-report": {
+      "members": 3,
+      "payloadBytes": 4718,
+      "headerAndPaddingBytes": 1938
+    },
+    "fixtures/external-model-adapters": {
+      "members": 3,
+      "payloadBytes": 4650,
+      "headerAndPaddingBytes": 2006
+    },
+    "fixtures/review-authority-status": {
+      "members": 3,
+      "payloadBytes": 4610,
+      "headerAndPaddingBytes": 2046
+    },
+    "fixtures/installed-receipt-lineage": {
+      "members": 7,
+      "payloadBytes": 4589,
+      "headerAndPaddingBytes": 4627
+    },
+    "fixtures/issue-evidence-traceability": {
+      "members": 5,
+      "payloadBytes": 4514,
+      "headerAndPaddingBytes": 4190
+    },
+    "fixtures/release-decision-audit-trail": {
+      "members": 4,
+      "payloadBytes": 4435,
+      "headerAndPaddingBytes": 2733
+    },
+    "fixtures/workspace-demo-readiness": {
+      "members": 4,
+      "payloadBytes": 4435,
+      "headerAndPaddingBytes": 2733
+    },
+    "fixtures/external-model-projections": {
+      "members": 3,
+      "payloadBytes": 4432,
+      "headerAndPaddingBytes": 2224
+    },
+    "fixtures/genealogy-compiler": {
+      "members": 4,
+      "payloadBytes": 4369,
+      "headerAndPaddingBytes": 2799
+    },
+    "fixtures/unreviewed-region-dependency": {
+      "members": 3,
+      "payloadBytes": 4362,
+      "headerAndPaddingBytes": 1782
+    },
+    "fixtures/backend-parity": {
+      "members": 3,
+      "payloadBytes": 4283,
+      "headerAndPaddingBytes": 1861
+    },
+    "fixtures/semantic-gap-escalation": {
+      "members": 4,
+      "payloadBytes": 4235,
+      "headerAndPaddingBytes": 2933
+    },
+    "fixtures/governance-state-history": {
+      "members": 3,
+      "payloadBytes": 4107,
+      "headerAndPaddingBytes": 2037
+    },
+    "fixtures/gufo-evidence-fixture-index": {
+      "members": 2,
+      "payloadBytes": 4068,
+      "headerAndPaddingBytes": 1052
+    },
+    "fixtures/promotion-proposal": {
+      "members": 3,
+      "payloadBytes": 4048,
+      "headerAndPaddingBytes": 2096
+    },
+    "fixtures/workspace-readiness-delta": {
+      "members": 4,
+      "payloadBytes": 3890,
+      "headerAndPaddingBytes": 2766
+    },
+    "fixtures/gufo-transformation-catalog-registry": {
+      "members": 3,
+      "payloadBytes": 3837,
+      "headerAndPaddingBytes": 2307
+    },
+    "fixtures/sentinel-task-runner": {
+      "members": 3,
+      "payloadBytes": 3748,
+      "headerAndPaddingBytes": 1884
+    },
+    "docs/queries": {
+      "members": 2,
+      "payloadBytes": 3733,
+      "headerAndPaddingBytes": 1387
+    },
+    "fixtures/external-model-owl-rdf": {
+      "members": 3,
+      "payloadBytes": 3601,
+      "headerAndPaddingBytes": 2031
+    },
+    "fixtures/certification-bundle-readiness": {
+      "members": 4,
+      "payloadBytes": 3595,
+      "headerAndPaddingBytes": 2549
+    },
+    "fixtures/query-runners": {
+      "members": 2,
+      "payloadBytes": 3506,
+      "headerAndPaddingBytes": 1102
+    },
+    "fixtures/workspace-migration-dry-run": {
+      "members": 4,
+      "payloadBytes": 3412,
+      "headerAndPaddingBytes": 2732
+    },
+    "fixtures/release-preflight-checklist": {
+      "members": 2,
+      "payloadBytes": 3249,
+      "headerAndPaddingBytes": 1359
+    },
+    "fixtures/value-planning-sentinel": {
+      "members": 2,
+      "payloadBytes": 3243,
+      "headerAndPaddingBytes": 1365
+    },
+    "fixtures/evidence-record": {
+      "members": 3,
+      "payloadBytes": 3201,
+      "headerAndPaddingBytes": 1919
+    },
+    "fixtures/query-catalog": {
+      "members": 2,
+      "payloadBytes": 3171,
+      "headerAndPaddingBytes": 1437
+    },
+    "fixtures/pinned-revision-impact": {
+      "members": 3,
+      "payloadBytes": 3128,
+      "headerAndPaddingBytes": 2504
+    },
+    "docs/performance": {
+      "members": 2,
+      "payloadBytes": 3127,
+      "headerAndPaddingBytes": 1481
+    },
+    "fixtures/source-artifact-record": {
+      "members": 3,
+      "payloadBytes": 3039,
+      "headerAndPaddingBytes": 2081
+    },
+    "fixtures/source-validity-calendar": {
+      "members": 2,
+      "payloadBytes": 2974,
+      "headerAndPaddingBytes": 1122
+    },
+    "fixtures/dev-issue-readiness": {
+      "members": 3,
+      "payloadBytes": 2939,
+      "headerAndPaddingBytes": 2181
+    },
+    "fixtures/user-visible-limitations": {
+      "members": 2,
+      "payloadBytes": 2862,
+      "headerAndPaddingBytes": 1234
+    },
+    "fixtures/release-candidate-readiness": {
+      "members": 7,
+      "payloadBytes": 2850,
+      "headerAndPaddingBytes": 5342
+    },
+    "fixtures/governance-workflow-readiness": {
+      "members": 2,
+      "payloadBytes": 2837,
+      "headerAndPaddingBytes": 1259
+    },
+    "fixtures/second-backend-first-slice-plan": {
+      "members": 2,
+      "payloadBytes": 2810,
+      "headerAndPaddingBytes": 1286
+    },
+    "fixtures/backend-capability-certification": {
+      "members": 3,
+      "payloadBytes": 2769,
+      "headerAndPaddingBytes": 1839
+    },
+    "fixtures/original-source-language-mapping": {
+      "members": 3,
+      "payloadBytes": 2761,
+      "headerAndPaddingBytes": 2359
+    },
+    "INIT-TODO.md": {
+      "members": 1,
+      "payloadBytes": 2694,
+      "headerAndPaddingBytes": 890
+    },
+    "fixtures/projection-loss-taxonomy": {
+      "members": 3,
+      "payloadBytes": 2582,
+      "headerAndPaddingBytes": 2026
+    },
+    "fixtures/suites": {
+      "members": 2,
+      "payloadBytes": 2437,
+      "headerAndPaddingBytes": 1147
+    },
+    "fixtures/cpa-mapping-alternatives": {
+      "members": 2,
+      "payloadBytes": 2425,
+      "headerAndPaddingBytes": 1159
+    },
+    "fixtures/load-test-comparison": {
+      "members": 3,
+      "payloadBytes": 2241,
+      "headerAndPaddingBytes": 2367
+    },
+    "test.ps1": {
+      "members": 1,
+      "payloadBytes": 2210,
+      "headerAndPaddingBytes": 862
+    },
+    "fixtures/release-notes": {
+      "members": 2,
+      "payloadBytes": 2010,
+      "headerAndPaddingBytes": 1062
+    },
+    "docs/examples": {
+      "members": 2,
+      "payloadBytes": 1924,
+      "headerAndPaddingBytes": 1148
+    },
+    "docs/imports": {
+      "members": 2,
+      "payloadBytes": 1904,
+      "headerAndPaddingBytes": 1168
+    },
+    "fixtures/release-promotion-decision-packet": {
+      "members": 2,
+      "payloadBytes": 1896,
+      "headerAndPaddingBytes": 1176
+    },
+    "rust/ontograph-query": {
+      "members": 4,
+      "payloadBytes": 1896,
+      "headerAndPaddingBytes": 2712
+    },
+    "fixtures/pu003-artifact-manifest-verifier": {
+      "members": 2,
+      "payloadBytes": 1892,
+      "headerAndPaddingBytes": 1180
+    },
+    "docs/glossary": {
+      "members": 2,
+      "payloadBytes": 1683,
+      "headerAndPaddingBytes": 1389
+    },
+    "fixtures/workspace-multi-model": {
+      "members": 3,
+      "payloadBytes": 1674,
+      "headerAndPaddingBytes": 1910
+    },
+    "fixtures/release-merge-checklist": {
+      "members": 3,
+      "payloadBytes": 1589,
+      "headerAndPaddingBytes": 1995
+    },
+    "ROADMAP.md": {
+      "members": 1,
+      "payloadBytes": 1476,
+      "headerAndPaddingBytes": 572
+    },
+    "docs/demos": {
+      "members": 3,
+      "payloadBytes": 1474,
+      "headerAndPaddingBytes": 1598
+    },
+    "fixtures/enterprise-gufo-demo-selector": {
+      "members": 2,
+      "payloadBytes": 1266,
+      "headerAndPaddingBytes": 1294
+    },
+    "fixtures/owl": {
+      "members": 2,
+      "payloadBytes": 1133,
+      "headerAndPaddingBytes": 1427
+    },
+    "fixtures/release-blocker-classifier": {
+      "members": 2,
+      "payloadBytes": 1071,
+      "headerAndPaddingBytes": 1489
+    },
+    "fixtures/console-qualification": {
+      "members": 3,
+      "payloadBytes": 1057,
+      "headerAndPaddingBytes": 2015
+    },
+    "fixtures/memory-file-certification-promotion-gate": {
+      "members": 2,
+      "payloadBytes": 1003,
+      "headerAndPaddingBytes": 1045
+    },
+    "fixtures/product-use": {
+      "members": 2,
+      "payloadBytes": 991,
+      "headerAndPaddingBytes": 1057
+    },
+    "ARCHITECTURE.md": {
+      "members": 1,
+      "payloadBytes": 904,
+      "headerAndPaddingBytes": 632
+    },
+    "fixtures/saved-query-explanations": {
+      "members": 2,
+      "payloadBytes": 795,
+      "headerAndPaddingBytes": 1253
+    },
+    "Cargo.toml": {
+      "members": 1,
+      "payloadBytes": 793,
+      "headerAndPaddingBytes": 743
+    },
+    "pyproject.toml": {
+      "members": 1,
+      "payloadBytes": 527,
+      "headerAndPaddingBytes": 1009
+    },
+    ".cargo": {
+      "members": 2,
+      "payloadBytes": 326,
+      "headerAndPaddingBytes": 1210
+    },
+    "ontograph.config.example.json": {
+      "members": 1,
+      "payloadBytes": 160,
+      "headerAndPaddingBytes": 864
+    },
+    ".gitignore": {
+      "members": 1,
+      "payloadBytes": 67,
+      "headerAndPaddingBytes": 957
+    },
+    "apps": {
+      "members": 1,
+      "payloadBytes": 0,
+      "headerAndPaddingBytes": 512
+    },
+    "assets": {
+      "members": 1,
+      "payloadBytes": 0,
+      "headerAndPaddingBytes": 512
+    },
+    "docs": {
+      "members": 1,
+      "payloadBytes": 0,
+      "headerAndPaddingBytes": 512
+    },
+    "fixtures": {
+      "members": 1,
+      "payloadBytes": 0,
+      "headerAndPaddingBytes": 512
+    },
+    "rust": {
+      "members": 1,
+      "payloadBytes": 0,
+      "headerAndPaddingBytes": 512
+    }
+  },
+  "largestRegularFiles": [
+    {
+      "path": "docs/acceptance/comprehensive-conformance/tma-aspects-relators-full-owl-candidate/run-v9/artifact/ontograph.exe",
+      "bytes": 95189504
+    },
+    {
+      "path": "docs/evidence/runtime-publication/pinned-pages.json",
+      "bytes": 68279013
+    },
+    {
+      "path": "docs/evidence/runtime-publication/file-native-factory-accounting.json",
+      "bytes": 55965638
+    },
+    {
+      "path": "docs/evidence/runtime-publication/core-operation-lifetime-import.json",
+      "bytes": 51761392
+    },
+    {
+      "path": "docs/acceptance/comprehensive-conformance/c0-v01-execution-2668/capture-v2/retained.zip",
+      "bytes": 43032241
+    },
+    {
+      "path": "docs/evidence/runtime-publication/file-native-handoff-fence.json",
+      "bytes": 41911609
+    },
+    {
+      "path": "docs/evidence/runtime-publication/supersession.json",
+      "bytes": 41600169
+    },
+    {
+      "path": "docs/evidence/runtime-publication/rt-3-pinned-pages.json",
+      "bytes": 38333349
+    },
+    {
+      "path": "docs/evidence/runtime-publication/native-containment.json",
+      "bytes": 36861164
+    },
+    {
+      "path": "docs/evidence/runtime-publication/file-handoff-refusal.json",
+      "bytes": 34503317
+    },
+    {
+      "path": "docs/evidence/runtime-publication/file-native-source-dispatch.json",
+      "bytes": 34183866
+    },
+    {
+      "path": "docs/acceptance/comprehensive-conformance/c0-v01-execution-2668/capture-v3/retained.zip",
+      "bytes": 34013615
+    }
+  ]
+}

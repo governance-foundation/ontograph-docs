@@ -1,0 +1,158 @@
+{
+  "recordedAt": "2026-12-15T09:46:38+11:00",
+  "platform": "x86_64-linux",
+  "sourceCommit": "13dfba78c5946459ba6937fee999290f9c1af4a6",
+  "pinLockDigest": "sha256:9f2aaa5dd0c43a388a40fe971ae62a6dfb18382442ab7899dcc4ecffcb4d3357",
+  "custodyBefore": {
+    "binarySha256": "sha256:f0da2c5da34d1030d619627661183d21e0ab9669ffcf50868a52b9dc3cb41403",
+    "manifestSha256": "sha256:1cdd341153b36dbf98e83966faf365ec3f7db492c3f29af2096f2907faabab80",
+    "archiveSha256": "sha256:e11e407544b80147d8b963623acb00dcb0e5c53a0dacc8d15a13031d4d11fcbd"
+  },
+  "custodyAfter": {
+    "binarySha256": "sha256:f0da2c5da34d1030d619627661183d21e0ab9669ffcf50868a52b9dc3cb41403",
+    "manifestSha256": "sha256:1cdd341153b36dbf98e83966faf365ec3f7db492c3f29af2096f2907faabab80",
+    "archiveSha256": "sha256:e11e407544b80147d8b963623acb00dcb0e5c53a0dacc8d15a13031d4d11fcbd"
+  },
+  "driver": {
+    "path": "scripts/run_installed_ontouml_regeneration_acceptance.py",
+    "sha256": "sha256:ce4be1bd4fb1360cf30feb8fa49086c7d70495f27fa4d4308f10ca4e40bff92c",
+    "exit": 1
+  },
+  "tools": {
+    "hostFiles": {
+      "expected": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      },
+      "observed": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:131f4348936e57fe0dbc4aa5ea3cf6299795bee082349be9d5bd5adf595ca768",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:e898b75d98406c52d1297317440c172d435f2f2d8edfe0cc067681a990923343",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      },
+      "after": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:131f4348936e57fe0dbc4aa5ea3cf6299795bee082349be9d5bd5adf595ca768",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:e898b75d98406c52d1297317440c172d435f2f2d8edfe0cc067681a990923343",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      }
+    },
+    "resolution": "packaged",
+    "packagedTools": {
+      "libgcc_s.so.1": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+      "libstdc++.so.6": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+      "node": "sha256:7fde7b8afa198da66257f42ee2001d874c7355631e6d1579a5fb5ef1f246df4c",
+      "typescript.tgz": "sha512:cb64efbb14993c3c906a490544f6472859be28a56a222b1d83dfc26709bd7edbca5cb3fc3515a3dfcfce0e335baf8dd2b285ea36e022b047f519d0b1a9671d07"
+    }
+  },
+  "rawAcceptanceDigest": "sha256:ce0715b2b3bd52a3aa7b4ed8d0fc8eb560aea4a876683ee5f4cff3a7a2eb1b9d",
+  "outcome": "failed",
+  "oracle": {
+    "bytes": "sha256:df5ef75e8bcaf2186cadf69b89d39f924b904fbe993727d48db1cbc8d9a53344",
+    "http": "sha256:f6ad743e4b170a337613632320b677f6accbb8020c6411168ab18e15e9fade3d"
+  },
+  "hostDescriptorDigest": "sha256:33a2a8205664d77a0a48a6512bfc5fd8c66622e40c1504236fdd6c8f152b53fa",
+  "available": true,
+  "controls": {
+    "authority": [
+      "anonymousArtifact",
+      "changedReplay",
+      "foreignArtifact",
+      "foreignExistingReceipt",
+      "foreignMissingReceipt"
+    ],
+    "base": {
+      "disposition": "succeeded",
+      "artifactDigest": "sha256:386794036a6e51dcb369bc29d6188d1485f0202312f2de287107ecdf525ac06a",
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "succeeded"
+        }
+      ]
+    },
+    "cancel": {
+      "disposition": "cancelled",
+      "artifactDigest": null,
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "cancelled"
+        }
+      ]
+    },
+    "drift": {
+      "disposition": "failed",
+      "artifactDigest": null,
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "generatedCodeDrift"
+        }
+      ]
+    },
+    "interrupt": {
+      "disposition": "succeeded",
+      "artifactDigest": "sha256:11505ad63f7055e44ff28b96b72c108df1d3cf6e5f5c7799bf00823ef092c555",
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "expired"
+        },
+        {
+          "generation": 2,
+          "disposition": "succeeded"
+        }
+      ]
+    },
+    "required": {
+      "disposition": "succeeded",
+      "artifactDigest": "sha256:11505ad63f7055e44ff28b96b72c108df1d3cf6e5f5c7799bf00823ef092c555",
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "succeeded"
+        }
+      ]
+    },
+    "unsupported": {
+      "disposition": "failed",
+      "artifactDigest": null,
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "unsupportedMapping"
+        }
+      ]
+    }
+  },
+  "predecessor": {
+    "assertionRef": "assertion:resolved-temporal-end:20092a8dcfe7619212bc87808634bac3ab14065cf231f762b9b44ff70e323bce",
+    "commandKey": "93be2ab622ec357c2c8ad07137a70c28ee419dc9f0ed78e3c4fa589ee0a13a8f",
+    "packageRef": "package:ga-1-appointment",
+    "promotionRef": "promotion:candidate-c98174e7f3fa14b5f0337f89f3a97e4671750232aa9c13aac767ea2d6880439a",
+    "receiptDigest": "sha256:36306b1c27da4a1a769ae8423dda327aa4de980c87decdf16105390dcd4e045a",
+    "versionRef": "version:candidate-ef510bb383de9acbcf894a983bee319311774f38349f82a29f085385c2c3bc4e"
+  },
+  "inputGovernedReceiptDigest": "sha256:a1245c13eaf0d362af27c13675e2621021afd8bfa59329e115d606230683486e",
+  "predecessorReopenedAfterRecovery": true,
+  "predecessorControls": {},
+  "failureDiagnosticDigest": "4c09b8cb3d59f010663a5ad67b9c5f95a983f70b21bb81310fa9d7083f74db81"
+}
