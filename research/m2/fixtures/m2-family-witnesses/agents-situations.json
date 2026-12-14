@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1",
+  "modelRef": "core-agents:project",
+  "individuals": [
+    {
+      "id": "fixture:sam-1",
+      "name": "Sam",
+      "classRefs": [
+        "core-agents:class:person"
+      ]
+    },
+    {
+      "id": "fixture:sam-2",
+      "name": "Sam",
+      "classRefs": [
+        "core-agents:class:person"
+      ]
+    },
+    {
+      "id": "fixture:collective",
+      "name": "Example Collective",
+      "classRefs": [
+        "core-agents:class:collective-social-agent"
+      ]
+    },
+    {
+      "id": "fixture:living",
+      "name": "Sam Living",
+      "classRefs": [],
+      "situation": {
+        "kind": "temporaryInstantiation",
+        "instanceRef": "fixture:sam-1",
+        "typeRef": "core-agents:class:living-person"
+      }
+    },
+    {
+      "id": "fixture:deceased",
+      "name": "Sam Deceased",
+      "classRefs": [],
+      "situation": {
+        "kind": "temporaryInstantiation",
+        "instanceRef": "fixture:sam-1",
+        "typeRef": "core-agents:class:deceased-person"
+      }
+    },
+    {
+      "id": "fixture:membership-1",
+      "name": "Temporary Membership 1",
+      "classRefs": [],
+      "situation": {
+        "kind": "temporaryParthood",
+        "partRef": "fixture:sam-1",
+        "wholeRef": "fixture:collective",
+        "relationRef": "core-agents:relation:member-of-collective"
+      }
+    },
+    {
+      "id": "fixture:membership-2",
+      "name": "Temporary Membership 2",
+      "classRefs": [],
+      "situation": {
+        "kind": "temporaryParthood",
+        "partRef": "fixture:sam-2",
+        "wholeRef": "fixture:collective",
+        "relationRef": "core-agents:relation:member-of-collective"
+      }
+    }
+  ],
+  "temporalValues": [
+    {
+      "id": "fixture:living-end",
+      "subjectRef": "fixture:living",
+      "property": "hasEndPointInXSDDate",
+      "valueLiteral": "2026-01-03"
+    },
+    {
+      "id": "fixture:deceased-start",
+      "subjectRef": "fixture:deceased",
+      "property": "hasBeginPointInXSDDate",
+      "valueLiteral": "2026-01-04"
+    },
+    {
+      "id": "fixture:membership-start",
+      "subjectRef": "fixture:membership-1",
+      "property": "hasBeginPointInXSDDate",
+      "valueLiteral": "2025-02-01"
+    },
+    {
+      "id": "fixture:membership-end",
+      "subjectRef": "fixture:membership-1",
+      "property": "hasEndPointInXSDDate",
+      "valueLiteral": "2025-03-01"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+@prefix proof: <urn:ontograph:m2:lineage:> .
+
+<https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> .
+<urn:ontograph:m2:witness:missionary-unit--organisational-unit>
+    proof:specific <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> ;
+    proof:general <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> ;
+    proof:statement "business-organisation:generalization:missionary-unit--organisational-unit" ;
+    proof:cartridge "cartridge:governance-foundation:business-organisation" ;
+    proof:version "0.1.0" ;
+    proof:pin "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240" ;
+    proof:source "cartridges/business-organisation/models/business-organisation.json" ;
+    proof:sourceDigest "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec" ;
+    proof:projection "cartridges/business-organisation/gufo/business-organisation.ttl" ;
+    proof:projectionDigest "sha256:0996495e45b7919f841132668541858323e135640634779c29f62aea7de7be85" .
+
+<https://ontograph.dev/cartridges/business-organisation#StructuralUnit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> .
+<urn:ontograph:m2:witness:structural-unit--organisational-unit>
+    proof:specific <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> ;
+    proof:general <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> ;
+    proof:statement "business-organisation:generalization:structural-unit--organisational-unit" ;
+    proof:cartridge "cartridge:governance-foundation:business-organisation" ;
+    proof:version "0.1.0" ;
+    proof:pin "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240" ;
+    proof:source "cartridges/business-organisation/models/business-organisation.json" ;
+    proof:sourceDigest "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec" ;
+    proof:projection "cartridges/business-organisation/gufo/business-organisation.ttl" ;
+    proof:projectionDigest "sha256:0996495e45b7919f841132668541858323e135640634779c29f62aea7de7be85" .
+
+<https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://ontograph.dev/cartridges/core-agents#Organisation> .
+<urn:ontograph:m2:witness:organisational-unit--organisation>
+    proof:specific <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> ;
+    proof:general <https://ontograph.dev/cartridges/core-agents#Organisation> ;
+    proof:statement "core-agents:generalization:organisational-unit--organisation" ;
+    proof:cartridge "cartridge:governance-foundation:core-agents" ;
+    proof:version "0.1.0" ;
+    proof:pin "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854" ;
+    proof:source "cartridges/core-agents/models/core-agents.json" ;
+    proof:sourceDigest "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9" ;
+    proof:projection "cartridges/core-agents/gufo/core-agents.ttl" ;
+    proof:projectionDigest "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140" .

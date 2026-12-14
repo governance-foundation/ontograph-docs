@@ -1,0 +1,1 @@
+{"schemaVersion":"ontograph.cartridge.composition-report.v1","compositionId":"m2-cross-cartridge","status":"blocked","diagnostics":[{"code":"VERSION_CONFLICT","severity":"error","message":"cartridge:governance-foundation:core-agents is already resolved to 0.1.0 but m2-cross-cartridge requires =0.1.0","subject":"cartridge:governance-foundation:core-agents"}]}

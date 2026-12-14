@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "ontograph.cartridge.composition.v1",
+  "compositionId": "m2-cross-cartridge",
+  "cartridges": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "versionReq": "=0.1.0",
+      "exactContentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "versionReq": "=0.1.0",
+      "exactContentDigest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "connections": []
+}

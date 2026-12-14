@@ -1,0 +1,116 @@
+{
+  "observedAt": "2026-12-14T19:06:21.860735+11:00",
+  "operations": {
+    "business-organisation": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:business-organisation:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "core-agents": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:core-agents:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "core-location": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:core-location:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "core-qualities-measurement": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:core-qualities-measurement:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "core-resources-objects": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:core-resources-objects:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "core-roles-relators": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:core-roles-relators:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "core-time-events": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:core-time-events:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    },
+    "ontouml-canon-witness": {
+      "actualStandardsExecution": false,
+      "diagnostics": [
+        {
+          "artifactRef": "request:m2:ontouml-canon-witness:jena",
+          "code": "SHACL-SPARQL-REQUEST-INVALID",
+          "message": "the request must retain a supported operation, exact input digests, bounded limits, an offline-required policy, and a .tmp receipt store",
+          "severity": "error"
+        }
+      ],
+      "exitCode": 66,
+      "status": "malformed-input"
+    }
+  },
+  "runtime": {
+    "archive": "sha256:12b192c0e4577014eb35298d0419fb3d046b3577f9bf2fe2590db7aeec275de3",
+    "executable": "sha256:33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369",
+    "manifest": "sha256:f241f5383a320b3860968d49e98b023256c1abd55ffa9a0225c9921a91b44e4a",
+    "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d"
+  },
+  "sourceCommit": "cefaeb9f95352be9430aa9153cb6c872b5206d34"
+}
