@@ -1,0 +1,20 @@
+{
+  "classIri": null,
+  "conclusion": null,
+  "imports": [],
+  "limits": {
+    "maxStderrBytes": 262144,
+    "maxStdoutBytes": 1048576,
+    "memoryLimitMib": 512,
+    "networkPolicy": "offline-mapped-imports",
+    "timeoutMs": 30000
+  },
+  "operation": "consistency",
+  "premise": {
+    "artifactRef": "artifact:m2:core-qualities-measurement:premise.nt",
+    "digest": "sha256:61545ab9de54812dab64d0fcea98235cc3f32d3f22bc36debe79b2d90b7258d9",
+    "path": "core-qualities-measurement/premise.nt"
+  },
+  "requestRef": "request:m2:core-qualities-measurement:pellet",
+  "schemaVersion": "ontograph.full-owl-request.v1"
+}

@@ -1,0 +1,1425 @@
+{
+  "binary": {
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4",
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121",
+    "targetTriple": "x86_64-linux"
+  },
+  "files": {
+    "active-control-runner.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "active-control-runner.stdout": "sha256:0a9b9807a61dc586d0bf49fad9e63e9a6cd7098741243e176d46c6a741a0cc30",
+    "active/bad-pin.api.json": "sha256:31ea63c0ea94d9670096e2a050d1aaefae790c6444ce5ab23ffcef470dfa1b7a",
+    "active/bad-pin.cli.json": "sha256:c4f799055040519edced47beb5cabae746aa73aa05d745ec66bcd5d8bb0ca6eb",
+    "active/bad-pin.request.json": "sha256:0f8eae82cffc9660afc07ad21ca59e49391d5f51ddc55887a64364623bf07e6c",
+    "active/bridge-opt-in.api.json": "sha256:bf5d5094f4c96b1f6138ab116c056ab7ed3e23ab2f3eaa4ac9733f4de9fed9d3",
+    "active/bridge-opt-in.cli.json": "sha256:a302e2160cf3d71adca9a2155bed9c7b55a26fe37a4cff107a46b0e9c87fc5c7",
+    "active/bridge-opt-in.request.json": "sha256:c255822d26007a1d872825ca5fd7b2fa8f1e4a546f4357a77d3c8b4897dcbc50",
+    "active/bridge.api.json": "sha256:d4dd0f49f5ab97a5633191da69fc3be8160ffff4e8d350afed3d5af0b19efa22",
+    "active/bridge.cli.json": "sha256:8cb6f6dab6cd937f7385c528c85c2f3aa6f723ec178a93e53bc6aaac6cca61fd",
+    "active/bridge.request.json": "sha256:6be78a7a5500a34f2a57e5fe98d24cdc72a6ade404ae139a17ae5836457ddd18",
+    "active/d16-bridge.api.json": "sha256:129782356b0407b9bb760aba45a77e91e729ed96ccee22fa5cc3c8e42a6a8a78",
+    "active/d16-bridge.cli.json": "sha256:70ad532949a7ca70eed432bfb9147f9d41cd3e5bbbf6f7f467687f3feb4f55ab",
+    "active/d16-bridge.request.json": "sha256:f9f5afc7c5ac6ca7e97705875f15ac94ea4923338d6f6a0b54cc695b542b6d8f",
+    "active/d16-source.api.json": "sha256:317c4d27f863cae1f5c3a37df08c3ef0eddbf6782d1204fce810ea084fae5ed7",
+    "active/d16-source.cli.json": "sha256:67064e69f3eb53ccbd5375c1767e27cb6f7820c61629d004fc8d023159fd77d2",
+    "active/d16-source.request.json": "sha256:09e1c1b5a483fd1913ad30e3bdb5601a1687204a8a7bbda5f97f4f6ff63abca2",
+    "active/declared-opt-in.api.json": "sha256:6530f42fcf0af26cc1c49292482513e35b2c85cd95d588da81bd6e9931c70fa6",
+    "active/declared-opt-in.cli.json": "sha256:c8d3abf299f46d6930caf7ae83a2ac329cbe3daf10578734d9bb118cc963795d",
+    "active/declared-opt-in.request.json": "sha256:cad809135fe3d33e2677f9bf8cdff02169ecdbfdd4f1059eec56a2edd251427b",
+    "active/declared.api.json": "sha256:22c389f7641cb3999df0e05a193211197ae95b3ae046a2520bdcb8c1cb95fe79",
+    "active/declared.cli.json": "sha256:76d92b49efbdf1ddad72a675276bdef06aee83067c853deaddd6ab31907870c0",
+    "active/declared.request.json": "sha256:6fe003ecdc597a86d954d5dbf467b97bcf453b7f084f29c04ad3edd713e3dd6a",
+    "active/missing-dependency.api.json": "sha256:9f5fc2843d4addec7a19710e8f24061fce06657314aa3cbe8f211e471ed3b865",
+    "active/missing-dependency.cli.json": "sha256:196116e51316539eb7c8740e575038ee65202b40d75242f1d0b34ed62d6540db",
+    "active/missing-dependency.request.json": "sha256:48bc9b57d2f5610c7c2b733995635f4e5038e1f1ae4563f39979b0c208a03460",
+    "active/receipt.json": "sha256:2bb5256ca240363b586f95faffbbf8bcc2f71c2bf69ead21012f2c7e92c36089",
+    "api-work-health.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "api-work-health.cli.stdout": "sha256:88ba9e9afcb5e09116a2703afd8f5ae7654ea8ed0e37aacc0dc23b95bb351d0c",
+    "api-work-reopen.api.request.json": "sha256:c229e144b99bc1fbb56de7a9de1c3f33be7dc467af077ed7212052d412f5bcb6",
+    "api-work-reopen.api.response.json": "sha256:a927784d179022320652e96e7c71e39cc80eba87cfb88e1f94eedb5de51fa1b5",
+    "binary-version.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "binary-version.cli.stdout": "sha256:22cfdddbcc6e15074d1f04416d581d4a8b4c1f0a2550477db4c0356ad5b04179",
+    "canon-activate.api.request.json": "sha256:c6695c7957707bc4ecfbb08da3e08b9fb70afbbf0c38ff5e9c8fb2ea99c99855",
+    "canon-activate.api.response.json": "sha256:46f7d2197c308881c2d14a5322ef4579412b64bbcdd2087c50b1b2b9136e9a7d",
+    "canon-activate.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-activate.cli.stdout": "sha256:d32da5c4c2d9bc84d6c6728d9703f0eecd2d310b3681eaf67d5b24d01ac1222e",
+    "canon-build.api.request.json": "sha256:92ba66c673ebd3d3960027428d8787400ae3a556bf7732d6c6e909d4189b3acd",
+    "canon-build.api.response.json": "sha256:76097dc87280d95bfc768d80566334bcfc63120c3c44ebd3eaa7eba4fdaeabf2",
+    "canon-build.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-build.cli.stdout": "sha256:fcfd25d2a42230c5828256e2686c5ccfcd4b5d9491116586ecf03e9c073c7811",
+    "canon-coverage-version-0.36.0.api.response.json": "sha256:7e355c02a38a7c8da1e6711e042a6798d85c49d90a2042e088db9f6702d5bec9",
+    "canon-coverage-version-0.36.0.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-coverage-version-0.36.0.cli.stdout": "sha256:81ab644fdc6737d14a6e0e42927503006cf861288bb5041000f04b88ca236fda",
+    "canon-explain.api.response.json": "sha256:088106ece7b0d1b181fc580f2d041faf564fda19aab9181ea39b429f69e75c47",
+    "canon-explain.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-explain.cli.stdout": "sha256:3646240eff055a59eac5ff8526ca3716cd91a11514643028cb381c36b49c179a",
+    "canon-guidance-ambiguous-unselected-alternatives.api.response.json": "sha256:867f90c11031e942404be94495ba428bddcfe7cda645d56cab77b1f6ff88f316",
+    "canon-guidance-ambiguous-unselected-alternatives.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-guidance-ambiguous-unselected-alternatives.cli.stdout": "sha256:dc06e724702c1e5d3866d15913c27ce544c3a6b11e991f0f5f0cc2f9f3d00086",
+    "canon-guidance-positive.api.response.json": "sha256:16712b85888ec9c658e0479206ed2a442f0280e7e2ae43afaee23fda5fde9ccd",
+    "canon-guidance-positive.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-guidance-positive.cli.stdout": "sha256:0623a3c970d3bcebb950541beea5334cb62779c48e0a0134c60f31f609bce6ba",
+    "canon-install.api.request.json": "sha256:c6695c7957707bc4ecfbb08da3e08b9fb70afbbf0c38ff5e9c8fb2ea99c99855",
+    "canon-install.api.response.json": "sha256:417ecf5e60758efb067a51e57ca65cbdd6c153ef350650c60d97cd2c7b8eb7e6",
+    "canon-install.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-install.cli.stdout": "sha256:60a3f042827eab978c3e523b30c23b69501b33d2e40617335ea73aa26f8c3fbf",
+    "canon-list-version-0.36.0.api.response.json": "sha256:250f4015c1c50d754df9eec8fe35a1b7719116c4b768bbb728013c5c7027a939",
+    "canon-list-version-0.36.0.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-list-version-0.36.0.cli.stdout": "sha256:a2721d91e336d648bc7649568808866c025222bde8a7bc5cdb22674aac3f7059",
+    "canon-search-functional-complex-batch-039.api.response.json": "sha256:5a0ab0c2e323adb80637e81c5292e66bd6b59b14fb1725bbb92265e941a351b9",
+    "canon-search-functional-complex-batch-039.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-search-functional-complex-batch-039.cli.stdout": "sha256:5a537eef8965b96bc5eefc28000b1c54c2b8532e1c4f2a6a2c082551f00dbd62",
+    "canon-show-batch-039.api.response.json": "sha256:3500bae3e482bf0a8d5f7e68451dc3b953ec3152b8d9cbca43fe9e1b8d5cb3b4",
+    "canon-show-batch-039.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-show-batch-039.cli.stdout": "sha256:86c063537024e6743b6545616805feb187d937191752deccbe963c1957b87ab7",
+    "canon-show.api.response.json": "sha256:8e6ae695c35ce91e3aafc291d438ee5791772af42037ea80195a70d2f46ffbde",
+    "canon-show.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-show.cli.stdout": "sha256:bf7ad36ffb27f417200a3261543225998578e3305f0a76c10927c7283038b790",
+    "canon-validate.api.request.json": "sha256:c6695c7957707bc4ecfbb08da3e08b9fb70afbbf0c38ff5e9c8fb2ea99c99855",
+    "canon-validate.api.response.json": "sha256:0e42ab17c5189ad551411759cc174b53377432bb452db302d1213d76363ed231",
+    "canon-validate.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "canon-validate.cli.stdout": "sha256:2d1c3d58e79949ce53e71d18d52ddeb5b44efff78408f473eb77799588ce6ed3",
+    "cli-work-health.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cli-work-health.cli.stdout": "sha256:a8e89f33e725f751b55f91c6c09a4fe63bf2c9d4b5725391987c5c29b8b8e0d5",
+    "cli-work-reopen.api.request.json": "sha256:91c4d28326efa2faf87b65e43ad36c31f262380d1ec57227a44f2138c78d5ba2",
+    "cli-work-reopen.api.response.json": "sha256:54495c5a9c76f2678ef44218a06ec520f60dddc29ced73c17a486caa62931afa",
+    "controls-init.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "controls-init.cli.stdout": "sha256:6906bee61140292888a79341398ed68506a8bc510c557df6b1caeb7e8680fe38",
+    "health.api.response.json": "sha256:cc28fc45727beec7ec83100c8ce8860e4a4ff4404318aaf3a70eaa58eec09bac",
+    "missing-promotion-target.api.request.json": "sha256:9cc50ca11c9a2b9feff3bc2a545ddf4b1e039407b95e2b9c8379e4b78502c68f",
+    "missing-promotion-target.api.response.json": "sha256:5576d6520da76ca0d0ad17c939151321ad8c5627d4f24fa5313336be924321bf",
+    "missing-promotion-target.cli.stderr": "sha256:a4fb455696143f65018f4705fd8a048f4a2164a631ec22f36474596339a40865",
+    "missing-promotion-target.cli.stdout": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-plan-validation.api.request.json": "sha256:ba99ca24baf9d04fd4485736376471838bd8301822cbfd5a56e84dcc955d7b3f",
+    "model-plan-validation.api.response.json": "sha256:e7066bc08c926ad7656297c76af39da418647d0b7a181e39d90d3eb31bfd2014",
+    "model-plan-validation.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-plan-validation.cli.stdout": "sha256:0d84df07f6aa382b8e38a8f009c8ddb10263aefb57a22f3847cc3387baa498ed",
+    "model-plan.api.request.json": "sha256:e8ce42c841b270d1581dde90ca1d30138c4277f3cdc769cb24e790190ef6f3ab",
+    "model-plan.api.response.json": "sha256:66d2426224b0c298637ea5f3f20edda90b6182d6281f3769828a163fccd436e5",
+    "model-plan.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-plan.cli.stdout": "sha256:df298c22f64d847cf2f6deda53d5ef61d3ba89a588ddac6eb218d5e3402ad861",
+    "model-result-explain.api.request.json": "sha256:b0cdcf72b37059e5b63f1d825effb56dae6b11283790f366975d1cc66c253deb",
+    "model-result-explain.api.response.json": "sha256:765940e0e03db6df304781a8f603cb8153c294e51fa01e062d97cdc43fb19198",
+    "model-result-explain.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-result-explain.cli.stdout": "sha256:5e1b1276a3b9c202e2252e7425b3a7833f521aa73289819b9157030a1be50d3a",
+    "model-result-gaps.api.request.json": "sha256:b0cdcf72b37059e5b63f1d825effb56dae6b11283790f366975d1cc66c253deb",
+    "model-result-gaps.api.response.json": "sha256:197c390110fd63ece287ef742cefefe1d70cb1cc3cc8712bb057024da2c4533d",
+    "model-result-gaps.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-result-gaps.cli.stdout": "sha256:c68765d8aa85e271b144901da78388f9a7e8da1f61d5bde584aa2b0c5a91181e",
+    "model-result-suggest.api.request.json": "sha256:b0cdcf72b37059e5b63f1d825effb56dae6b11283790f366975d1cc66c253deb",
+    "model-result-suggest.api.response.json": "sha256:a53f467d9f6fe0e121855dd9a0e0b9077201ceb277f5e8120148a63ffec8f6db",
+    "model-result-suggest.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-result-suggest.cli.stdout": "sha256:93b2691552ec44ba7fc4fc52ab73f736788c3e3bf909d71a66d17d1ffdd769bb",
+    "model-result-validate.api.request.json": "sha256:b0cdcf72b37059e5b63f1d825effb56dae6b11283790f366975d1cc66c253deb",
+    "model-result-validate.api.response.json": "sha256:0ac555b139cd9f743dacce02e68e062d74c383c09ad988f21e63fff4b33dea72",
+    "model-result-validate.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "model-result-validate.cli.stdout": "sha256:0607c53d96606580153cc8046bca43f620de9f8587155dae760dd62b0a5ad541",
+    "owl-supported.api.request.json": "sha256:d0de9ce5b273057998ec1d16e747241885c12c09f28bc9da9bd9da7af0b6889a",
+    "owl-supported.api.response.json": "sha256:accb45c590bb02056fdc73708221e7b8afd272950344011a1e8227868e54c614",
+    "owl-supported.bridge.json": "sha256:a78ffda340c1f3abea74e2b0da8ba63ff4ef5171df3ee208fbc1a87afbd7ac92",
+    "owl-supported.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "owl-supported.cli.stdout": "sha256:3988b9da442b6a25a05faa377d61fcf6bbeded5775f1e1e971afb3aa4b1a9979",
+    "owl-supported.import-record.json": "sha256:95e87b5734d42e94cc7eb7972f18574cd19f06f52c5a80dca9150c41cd3052f3",
+    "owl-supported.owl": "sha256:0c0182ebd1377a1ccdb922239883dfabfee98c59325587329ae4f295ceb097b4",
+    "owl-unsupported.api.request.json": "sha256:3cbe52801c979e6d0342c8d1b7dd50ee9d076360dfc393ef9cea47200e7f4206",
+    "owl-unsupported.api.response.json": "sha256:573e15e6f429ddf5562805b7914df5394797013f1ea531289863097ddb4d96ee",
+    "owl-unsupported.bridge.json": "sha256:04a971c54cb225649bb6d761b6b748c53874969e1e48320a81e31cea11000527",
+    "owl-unsupported.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "owl-unsupported.cli.stdout": "sha256:0ea35029bca3f2602c1db154bb72f68af4e1af3a763aceea47c21b4bb511de92",
+    "owl-unsupported.import-record.json": "sha256:f61e359971612f5eecf7f61c1da62c239d9b5a4d52311a114d6a53eb1b02b47e",
+    "owl-unsupported.owl": "sha256:301b65cec2b97df3d97adef8d134a5a6a3aab91f1e183effa824805d2badc9fb",
+    "owl-workspace-init.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "owl-workspace-init.cli.stdout": "sha256:f0fcfec1d2396127497d63a367064b9c18dec4a9d7cbab00d831433325453f52",
+    "proposal-without-validation.api.request.json": "sha256:11b132eeefd10043427aa3c53edf8f505e7a27a883dce2450a5005206165ca21",
+    "proposal-without-validation.api.response.json": "sha256:dc739bde09b6cb777553027165eb80731180c16951c76ea724a34b840ba63386",
+    "proposal-without-validation.cli.stderr": "sha256:913d8f19699723f677171d0a7963084a282b35b16e1f7d99e2ded25c479feb8e",
+    "proposal-without-validation.cli.stdout": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat-first.api.response.json": "sha256:7e355c02a38a7c8da1e6711e042a6798d85c49d90a2042e088db9f6702d5bec9",
+    "repeat-first.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat-first.cli.stdout": "sha256:81ab644fdc6737d14a6e0e42927503006cf861288bb5041000f04b88ca236fda",
+    "repeat-second.api.response.json": "sha256:7e355c02a38a7c8da1e6711e042a6798d85c49d90a2042e088db9f6702d5bec9",
+    "repeat-second.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat-second.cli.stdout": "sha256:81ab644fdc6737d14a6e0e42927503006cf861288bb5041000f04b88ca236fda",
+    "source-inventory.api.request.json": "sha256:6134bf58d125169b132062c3ed087e758f4066f071bb0918126f2f046c5c7bfc",
+    "source-inventory.api.response.json": "sha256:1d18978db88586b90a5ae3966801eb7e267c5a119c2bad5f24542d80528c6a61",
+    "source-inventory.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-inventory.cli.stdout": "sha256:4b8c9ee3581ba77e31c35f3faddac3c49e991e8f133f5af335b04d266dfdabd1",
+    "source-local-import.api.request.json": "sha256:fb0b9973a66eda85d705273c26c37446f624ab73c191b5820d1623daf9dd3e1d",
+    "source-local-import.api.response.json": "sha256:3e773bebc28756f35a06f5e179240554d7c672ab9d761aeb1fb66f39e1c43cdb",
+    "source-local-import.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-local-import.cli.stdout": "sha256:ad464e50b2ac5af687afd8a588efd5f91781ded3d5957f8e32e102e50fb00282",
+    "unvalidated-api-init.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unvalidated-api-init.cli.stdout": "sha256:e085d6830fd20b9ce775c1327a0a5648746e8bc0358f64eac30523c5c2419083",
+    "unvalidated-schema-promotion.api.request.json": "sha256:36b152b28f623f8c2ef622457b3523fc60100b72a31ddbb38e222e56e644a3ce",
+    "unvalidated-schema-promotion.api.response.json": "sha256:db6be486429a159d02c678f0a80499c7dfe6ed93ce1b1c11afd975674ace1832",
+    "unvalidated-schema-proposal.api.request.json": "sha256:38915be210ca2b233cfacfa44ac8bd1bae8f2287abc0c14b7ce1d210fd269939",
+    "unvalidated-schema-proposal.api.response.json": "sha256:75a242f2f589ddf349f6abec2124c7b3c6b0779b550d4856c491cb91ce797964",
+    "validation-direct-ambiguous.api.request.json": "sha256:ccc634fc96fff684c6ddae291dd7def21cfc4bfc9d4fb811c5f757598d11b0f1",
+    "validation-direct-ambiguous.api.response.json": "sha256:eaab22f0ab8706228301e0c56df427d65893d83f71aacd1c951d8a5610d2020c",
+    "validation-direct-ambiguous.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validation-direct-ambiguous.cli.stdout": "sha256:2fab10d4b152ef3a8a96ae4b27bbf7fc6c598a481138c5fef979cdf95fae954a",
+    "validation-direct-semanticNegative.api.request.json": "sha256:9959d65b97d8de8d1862bb22ed73d97ae74256c6e92ff3a004accce9f32c831a",
+    "validation-direct-semanticNegative.api.response.json": "sha256:0a2fc5c8c1b1cf63893f49e4637c989cb622f5a05985a4f5c9e6e525755cbf96",
+    "validation-direct-semanticNegative.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validation-direct-semanticNegative.cli.stdout": "sha256:a472a0b5b285c6839005fee595a7f9a02b7e6fcf973bb08c6b52149cb9ee397c",
+    "validation-direct-valid.api.request.json": "sha256:a2ffe8ae36ab11c61c6a28e154125341ffa020eee5ff51fc9a1b806f1275c507",
+    "validation-direct-valid.api.response.json": "sha256:8276c2612265913da09e5699d61ed31a19dd92f9c274404580ddfe1c66ebfec0",
+    "validation-direct-valid.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validation-direct-valid.cli.stdout": "sha256:b4319cc8107c4cc906631aff372acb98909c100daa11562b9a4eb301202a27f9",
+    "workspace-api-init.api.request.json": "sha256:17c626c38837d60b4d04eb6c1e30a4a9f87d074f16c472543466d769e467616c",
+    "workspace-api-init.api.response.json": "sha256:dd44109802d224196a84aabe9e895d49169ff7f098d4ffedaf3cff3a6648fcea",
+    "workspace-cli-init.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "workspace-cli-init.cli.stdout": "sha256:b2c234b20a222cd7bd89ad69cebb77658aee7e842fae07cf017cfa4e48865c68"
+  },
+  "fixtureDigests": {
+    "fixtures/ontouml-canon-model-validation/active-canon-ambiguous.json": "sha256:f361bccff1dafdbb5ab3b9cdd1fc141fee35574b2fcedfb0e2602da54e03acca",
+    "fixtures/ontouml-canon-model-validation/active-canon-complete-executable-scope.json": "sha256:90157074abfbd3026f2ef63ca687ae2edcc07bfe735571e912382248e5136932",
+    "fixtures/ontouml-canon-model-validation/active-canon-import-bound-invalid.json": "sha256:32470a7c2a5527d3f1bd0a82bec4e3858d3b5b6307cb3bd55773f71491912329",
+    "fixtures/ontouml-canon-model-validation/active-canon-import-model.json": "sha256:e6e19473d4c33eb58c4cdc5774cad74a91a0cbfc47e7fe73bae4d618ea9b5386",
+    "fixtures/ontouml-canon-model-validation/active-canon-invalid.json": "sha256:abd5981488408b1e52b1d3f486cb0d114eebcaa62fa4e646854cec83cef690a9",
+    "fixtures/ontouml-canon-validation/antipattern-diagnostics-ambiguous.json": "sha256:8a4e99bc8965366cca6a149f166fd82605bf565864e57576438b43a9ad7f7a82",
+    "fixtures/ontouml-canon-validation/antipattern-diagnostics-positive.json": "sha256:0ede1a1f59546bb7476a68c9735fc4aebcb19bfd9cf35baa4f011e1ea223f16a",
+    "fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json": "sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34",
+    "fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json": "sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76",
+    "fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json": "sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b",
+    "fixtures/ontouml-gufo-projection/batch-039-positive.json": "sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5"
+  },
+  "inputArchiveSha256": "sha256:f2eac22fd9d78ef90ab6fa6c0a831e0e99196769ee7d745792d3135d0afb8f7c",
+  "issue": 3947,
+  "items": {
+    "1": {
+      "name": "Install and verify the packaged product",
+      "packageVersion": "2026.12.14-67717d8",
+      "runtimeVersion": "0.4.0",
+      "status": "pass"
+    },
+    "2": {
+      "name": "Create or reopen a durable workspace",
+      "status": "pass",
+      "workspaces": [
+        "cli-work",
+        "api-work"
+      ]
+    },
+    "3": {
+      "apiStandaloneInstallPersisted": false,
+      "canon": {
+        "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+        "contentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+        "version": "0.36.0"
+      },
+      "code": "API_STANDALONE_INSTALL_IS_RECEIPT_ONLY",
+      "name": "Validate, install, activate, version and inspect official OntoUML canon",
+      "reason": "Explicit API activation persists the canon pin; the standalone install returns a receipt.",
+      "status": "typed-gap"
+    },
+    "4": {
+      "matchingCases": [
+        "canon-list-version-0.36.0",
+        "canon-show-batch-039",
+        "canon-search-functional-complex-batch-039",
+        "canon-coverage-version-0.36.0"
+      ],
+      "name": "Inspect canon concepts, authority, scope, constraints, patterns and limits",
+      "status": "pass"
+    },
+    "5": {
+      "canonicalUnchanged": true,
+      "importRef": "ontouml-import:model-active-canon-phase-role-invalid",
+      "name": "Import an OntoUML model as a source-local artifact",
+      "status": "pass"
+    },
+    "6": {
+      "direct": {
+        "semanticNegative": {
+          "resultCount": 9,
+          "status": "violated"
+        },
+        "valid": {
+          "resultCount": 32,
+          "status": "satisfied"
+        }
+      },
+      "name": "Validate a model using adopted canon rules",
+      "persisted": {
+        "executed": 0,
+        "unexecuted": 3
+      },
+      "status": "pass"
+    },
+    "7": {
+      "canonId": "CAN-SB189-008",
+      "catalogueDigest": "sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc",
+      "name": "Query and explain results with lineage",
+      "publicationPins": [
+        [
+          "0.36.0",
+          "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9"
+        ]
+      ],
+      "resultRef": "ontouml-import-review-result:25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632",
+      "status": "pass"
+    },
+    "8": {
+      "code": "CLI_OWL_BRIDGE_OMISSION_UNREPORTED",
+      "direct": {
+        "ambiguous": {
+          "resultCount": 9,
+          "status": "review-needed"
+        }
+      },
+      "name": "See gaps, unsupported or ambiguous constructs and caveats",
+      "owlApiCases": 2,
+      "owlApiPersistedReadback": true,
+      "owlCanonicalUnchanged": true,
+      "reason": "The OWL import API reports unsupported content as unretained. The CLI bridge omits it silently.",
+      "resultRef": "ontouml-import-review-result:25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632",
+      "status": "typed-gap"
+    },
+    "9": {
+      "candidates": 0,
+      "matchingCases": [
+        "canon-guidance-positive",
+        "canon-guidance-ambiguous-unselected-alternatives"
+      ],
+      "name": "Receive non-assertive suggestions or review questions",
+      "status": "pass"
+    },
+    "10": {
+      "code": "PROJECTION_GUFO_PIN_MISMATCH",
+      "embeddedOntologySha256": "sha256:b234c7a22d738b66dc8fcf735146fdbe828122e2a04bec43c8c9b08f34fd9027",
+      "name": "Transform or export supported artifacts with explicit loss and limits",
+      "projectionSourceSha256": "sha256:c6656b96ce0e4543a57c29eca0e7868bf963a31d1a408b5a3e765086adc3c69d",
+      "reason": "The native projection is bound to another ontology digest. Execution was withheld.",
+      "requiredOntologySha256": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+      "requiredUpstreamCommit": "f4122544133544eb4c6c467ba316302ab20b754a",
+      "status": "typed-gap"
+    },
+    "11": {
+      "code": "API_STANDALONE_LIFECYCLE_PARITY_PARTIAL",
+      "identicalComparisons": 23,
+      "name": "Use equivalent versioned CLI and loopback API operations",
+      "reason": "The API does not persist standalone cartridge installation and inspection needs an explicit fixture registry.",
+      "status": "typed-gap"
+    },
+    "12": {
+      "canon": {
+        "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+        "expectedContentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+        "version": "0.36.0"
+      },
+      "canonId": "CAN-SB189-008",
+      "catalogueDigest": "sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc",
+      "coverageDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "name": "Reproduce a bounded result with the exact product, canon and coverage versions",
+      "product": {
+        "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4",
+        "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+        "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+        "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121",
+        "targetTriple": "x86_64-linux"
+      },
+      "publicationPins": [
+        [
+          "0.36.0",
+          "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9"
+        ]
+      ],
+      "status": "pass"
+    }
+  },
+  "negativeControls": {
+    "challenged-link-traversal": {
+      "code": "ACTIVE_CARTRIDGE_CHALLENGED_ALIGNMENT_UNREPRESENTABLE",
+      "reason": "Connection declaration decisions accept accepted and rejected. The active query has no selector for governed challenged alignment evidence. The unsafe acceptance is a separate control.",
+      "status": "typed-gap"
+    },
+    "explicit-schema-promotion-without-validation": {
+      "stateAfterProposal": {
+        "data/canonical.json": "sha256:3dbbd882e6d86fe0f6bbdca0eee0a86376a71b84037977a87e674b72cfcaf1a5",
+        "indexes/search-index.json": "sha256:34660e3b5915c810697a6d99c42530f6e31c154648067bd1f530984554b81526",
+        "metadata/operation-history.json": "sha256:b1b46adcb85b1913a0a457a3a8472f6deb371b55e90907eef58fe4ffeeb18067",
+        "metadata/workspace.json": "sha256:88dbce4d80a1a0723aded005484e21da8466fede24f092164677c2b655898327",
+        "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689",
+        "validation/last-validation.json": "sha256:05693a08d5d49c4cac287e62007b1062de63822ad720a387f78a516979aea9bb"
+      },
+      "status": "pass",
+      "surfaces": [
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    },
+    "missing-active-dependency": {
+      "cases": [
+        "missing-dependency"
+      ],
+      "status": "pass",
+      "surfaces": [
+        "CLI",
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    },
+    "missing-promotion-target": {
+      "state": {
+        "data/canonical.json": "sha256:96b14158655e2662672443806c63ca15c06a58093e1c2287cdb4289fb96cf321",
+        "metadata/operation-history.json": "sha256:0c468a5db315277010d3cacd80e886f494537c8aba876ea0b5b159dd0e212425",
+        "metadata/workspace.json": "sha256:97ccf93886e4832ce769d564f06a94b24e2b7092554899a76ce4097cd14d7f82",
+        "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689",
+        "validation/last-validation.json": "sha256:db452d14e8fab6a920d3687de5dc7217ad45a54bb9772c562be08200c4ff7941"
+      },
+      "status": "pass",
+      "surfaces": [
+        "CLI",
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    },
+    "proposal-without-validation": {
+      "state": {
+        "artifacts/ontouml-canon/assessment-plans/072a5a4cbce0c8d02acd7d51b6adda9bc79e76434f5190c2bd2a622e76e6a63d.json": "sha256:9f13138713b1aa73f2c4b8af7e3d8417e8ca09fa9bf10e5ace58df5e0f068a87",
+        "artifacts/ontouml-canon/review-results/25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632.json": "sha256:fa7e8aed93e304770d62b57330f3a09bc89baf14d24a2e0a6e3f014b0d02a354",
+        "imports/ontouml/ontouml-import-model-active-canon-phase-role-invalid.json": "sha256:92996fc68fee822e3feb49f3c0dbb4c2eab8e6e8c4bdca02ad881d2bed46d3c3",
+        "metadata/cartridge-registry.json": "sha256:8965b165458d55f5a73805d4c75641a26277cc7c60d8a73673a37be4d3383b88",
+        "metadata/operation-history.json": "sha256:dbe50f18f029e3060a8fa2566e1c9279116d55d689f53be4636977f67b647a24",
+        "metadata/workspace.json": "sha256:336d316d42b498fb2ccc98c152a4e2606d47a91baa38eeb731faf3bbe81747f8",
+        "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689"
+      },
+      "status": "pass",
+      "surfaces": [
+        "CLI",
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    },
+    "rejected-link-traversal": {
+      "cases": [
+        "bridge",
+        "bridge-opt-in",
+        "d16-source",
+        "d16-bridge"
+      ],
+      "status": "pass",
+      "surfaces": [
+        "CLI",
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    },
+    "substituted-pins": {
+      "cases": [
+        "bad-pin"
+      ],
+      "status": "pass",
+      "surfaces": [
+        "CLI",
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    },
+    "unsafe-accepted-link": {
+      "cases": [
+        "declared",
+        "declared-opt-in",
+        "bridge",
+        "bridge-opt-in"
+      ],
+      "status": "pass",
+      "surfaces": [
+        "CLI",
+        "loopback API"
+      ],
+      "workspaceUnchanged": true
+    }
+  },
+  "observedAt": "2026-12-15T00:27:41+11:00",
+  "operations": [
+    {
+      "args": [
+        "--version"
+      ],
+      "exitCode": 0,
+      "name": "binary-version",
+      "stderr": "binary-version.cli.stderr",
+      "stdout": "binary-version.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "health",
+      "output": "health.api.response.json",
+      "path": "/health",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "init",
+        "cli-work"
+      ],
+      "exitCode": 0,
+      "name": "workspace-cli-init",
+      "stderr": "workspace-cli-init.cli.stderr",
+      "stdout": "workspace-cli-init.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "workspace-api-init",
+      "output": "workspace-api-init.api.response.json",
+      "path": "/workspace/open",
+      "request": "workspace-api-init.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "workspace-health",
+        "cli-work"
+      ],
+      "exitCode": 0,
+      "name": "cli-work-health",
+      "stderr": "cli-work-health.cli.stderr",
+      "stdout": "cli-work-health.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "cli-work-reopen",
+      "output": "cli-work-reopen.api.response.json",
+      "path": "/workspace/open",
+      "request": "cli-work-reopen.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "workspace-health",
+        "api-work"
+      ],
+      "exitCode": 0,
+      "name": "api-work-health",
+      "stderr": "api-work-health.cli.stderr",
+      "stdout": "api-work-health.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "api-work-reopen",
+      "output": "api-work-reopen.api.response.json",
+      "path": "/workspace/open",
+      "request": "api-work-reopen.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "ontouml-canon-cartridge-build",
+        "ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-039.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-build",
+      "stderr": "canon-build.cli.stderr",
+      "stdout": "canon-build.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "canon-build",
+      "output": "canon-build.api.response.json",
+      "path": "/canon/ontouml/cartridge/build",
+      "request": "canon-build.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "validate",
+        "official-canon.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-validate",
+      "stderr": "canon-validate.cli.stderr",
+      "stdout": "canon-validate.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "canon-validate",
+      "output": "canon-validate.api.response.json",
+      "path": "/cartridges/validate",
+      "request": "canon-validate.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "install",
+        "official-canon.json",
+        "--registry",
+        "canon-registry.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-install",
+      "stderr": "canon-install.cli.stderr",
+      "stdout": "canon-install.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "canon-install",
+      "output": "canon-install.api.response.json",
+      "path": "/cartridges/install",
+      "request": "canon-install.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "show",
+        "cartridge:governance-foundation:ontouml-canon@0.36.0",
+        "--registry",
+        "canon-registry.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-show",
+      "stderr": "canon-show.cli.stderr",
+      "stdout": "canon-show.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-show",
+      "output": "canon-show.api.response.json",
+      "path": "/cartridges/cartridge%3Agovernance-foundation%3Aontouml-canon/0.36.0?fixture=canon-registry-inspection.json",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+        "--workspace",
+        "cli-work",
+        "--registry",
+        "canon-registry.json",
+        "--reason",
+        "Explicit installed GA acceptance"
+      ],
+      "exitCode": 0,
+      "name": "canon-activate",
+      "stderr": "canon-activate.cli.stderr",
+      "stdout": "canon-activate.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "canon-activate",
+      "output": "canon-activate.api.response.json",
+      "path": "/workspaces/api-work/cartridge-activations?reason=GA-acceptance",
+      "request": "canon-activate.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "list",
+        "--version",
+        "0.36.0",
+        "--page",
+        "1",
+        "--limit",
+        "25"
+      ],
+      "exitCode": 0,
+      "name": "canon-list-version-0.36.0",
+      "stderr": "canon-list-version-0.36.0.cli.stderr",
+      "stdout": "canon-list-version-0.36.0.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-list-version-0.36.0",
+      "output": "canon-list-version-0.36.0.api.response.json",
+      "path": "/canon/records?version=0.36.0&page=1&limit=25",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "show",
+        "CAN-SB189-008"
+      ],
+      "exitCode": 0,
+      "name": "canon-show-batch-039",
+      "stderr": "canon-show-batch-039.cli.stderr",
+      "stdout": "canon-show-batch-039.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-show-batch-039",
+      "output": "canon-show-batch-039.api.response.json",
+      "path": "/canon/records/CAN-SB189-008",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "search",
+        "functional-complex",
+        "--version",
+        "0.36.0",
+        "--page",
+        "1",
+        "--limit",
+        "25"
+      ],
+      "exitCode": 0,
+      "name": "canon-search-functional-complex-batch-039",
+      "stderr": "canon-search-functional-complex-batch-039.cli.stderr",
+      "stdout": "canon-search-functional-complex-batch-039.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-search-functional-complex-batch-039",
+      "output": "canon-search-functional-complex-batch-039.api.response.json",
+      "path": "/canon/search?q=functional-complex&version=0.36.0&page=1&limit=25",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "coverage",
+        "--version",
+        "0.36.0"
+      ],
+      "exitCode": 0,
+      "name": "canon-coverage-version-0.36.0",
+      "stderr": "canon-coverage-version-0.36.0.cli.stderr",
+      "stdout": "canon-coverage-version-0.36.0.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-coverage-version-0.36.0",
+      "output": "canon-coverage-version-0.36.0.api.response.json",
+      "path": "/canon/coverage?version=0.36.0",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "ontouml-import",
+        "cli-work",
+        "fixtures/ontouml-canon-model-validation/active-canon-import-model.json",
+        "--serialization-profile",
+        "ontouml-schema@1.0.2",
+        "--source-artifact",
+        "artifact:ga-5:source-model"
+      ],
+      "exitCode": 0,
+      "name": "source-local-import",
+      "stderr": "source-local-import.cli.stderr",
+      "stdout": "source-local-import.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "source-local-import",
+      "output": "source-local-import.api.response.json",
+      "path": "/imports/ontouml",
+      "request": "source-local-import.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "validate",
+        "fixtures/ontouml-canon-model-validation/active-canon-complete-executable-scope.json",
+        "--mode",
+        "local-report"
+      ],
+      "exitCode": 0,
+      "name": "validation-direct-valid",
+      "stderr": "validation-direct-valid.cli.stderr",
+      "stdout": "validation-direct-valid.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validation-direct-valid",
+      "output": "validation-direct-valid.api.response.json",
+      "path": "/models/ontouml/validate",
+      "request": "validation-direct-valid.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "validate",
+        "fixtures/ontouml-canon-model-validation/active-canon-invalid.json",
+        "--mode",
+        "local-report"
+      ],
+      "exitCode": 0,
+      "name": "validation-direct-semanticNegative",
+      "stderr": "validation-direct-semanticNegative.cli.stderr",
+      "stdout": "validation-direct-semanticNegative.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validation-direct-semanticNegative",
+      "output": "validation-direct-semanticNegative.api.response.json",
+      "path": "/models/ontouml/validate",
+      "request": "validation-direct-semanticNegative.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "plan",
+        "--workspace",
+        "cli-work",
+        "--import-ref",
+        "ontouml-import:model-active-canon-phase-role-invalid"
+      ],
+      "exitCode": 0,
+      "name": "model-plan",
+      "stderr": "model-plan.cli.stderr",
+      "stdout": "model-plan.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-plan",
+      "output": "model-plan.api.response.json",
+      "path": "/models/ontouml/plan",
+      "request": "model-plan.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "validate",
+        "--workspace",
+        "cli-work",
+        "--plan-ref",
+        "ontouml-assessment-plan:072a5a4cbce0c8d02acd7d51b6adda9bc79e76434f5190c2bd2a622e76e6a63d",
+        "--mode",
+        "local-report"
+      ],
+      "exitCode": 0,
+      "name": "model-plan-validation",
+      "stderr": "model-plan-validation.cli.stderr",
+      "stdout": "model-plan-validation.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-plan-validation",
+      "output": "model-plan-validation.api.response.json",
+      "path": "/models/ontouml/validate",
+      "request": "model-plan-validation.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "inventory",
+        "--workspace",
+        "cli-work",
+        "--import-ref",
+        "ontouml-import:model-active-canon-phase-role-invalid",
+        "--source-type",
+        "Class",
+        "--source-id",
+        "class:employee"
+      ],
+      "exitCode": 0,
+      "name": "source-inventory",
+      "stderr": "source-inventory.cli.stderr",
+      "stdout": "source-inventory.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "source-inventory",
+      "output": "source-inventory.api.response.json",
+      "path": "/models/ontouml/inventory",
+      "request": "source-inventory.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "validate",
+        "--workspace",
+        "cli-work",
+        "--result-ref",
+        "ontouml-import-review-result:25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632"
+      ],
+      "exitCode": 0,
+      "name": "model-result-validate",
+      "stderr": "model-result-validate.cli.stderr",
+      "stdout": "model-result-validate.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-result-validate",
+      "output": "model-result-validate.api.response.json",
+      "path": "/models/ontouml/validate",
+      "request": "model-result-validate.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "explain",
+        "--workspace",
+        "cli-work",
+        "--result-ref",
+        "ontouml-import-review-result:25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632"
+      ],
+      "exitCode": 0,
+      "name": "model-result-explain",
+      "stderr": "model-result-explain.cli.stderr",
+      "stdout": "model-result-explain.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-result-explain",
+      "output": "model-result-explain.api.response.json",
+      "path": "/models/ontouml/explain",
+      "request": "model-result-explain.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "explain",
+        "CAN-SB189-008",
+        "--version",
+        "0.36.0"
+      ],
+      "exitCode": 0,
+      "name": "canon-explain",
+      "stderr": "canon-explain.cli.stderr",
+      "stdout": "canon-explain.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-explain",
+      "output": "canon-explain.api.response.json",
+      "path": "/canon/records/CAN-SB189-008/explanation?version=0.36.0",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "gaps",
+        "--workspace",
+        "cli-work",
+        "--result-ref",
+        "ontouml-import-review-result:25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632"
+      ],
+      "exitCode": 0,
+      "name": "model-result-gaps",
+      "stderr": "model-result-gaps.cli.stderr",
+      "stdout": "model-result-gaps.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-result-gaps",
+      "output": "model-result-gaps.api.response.json",
+      "path": "/models/ontouml/gaps",
+      "request": "model-result-gaps.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "validate",
+        "fixtures/ontouml-canon-model-validation/active-canon-ambiguous.json",
+        "--mode",
+        "local-report"
+      ],
+      "exitCode": 0,
+      "name": "validation-direct-ambiguous",
+      "stderr": "validation-direct-ambiguous.cli.stderr",
+      "stdout": "validation-direct-ambiguous.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validation-direct-ambiguous",
+      "output": "validation-direct-ambiguous.api.response.json",
+      "path": "/models/ontouml/validate",
+      "request": "validation-direct-ambiguous.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "init",
+        "owl-import-work",
+        "fixtures/installed-binary-acceptance/workspace/headless-brain-workspace-canonical.json"
+      ],
+      "exitCode": 0,
+      "name": "owl-workspace-init",
+      "stderr": "owl-workspace-init.cli.stderr",
+      "stdout": "owl-workspace-init.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "args": [
+        "owl-import",
+        "owl-supported.owl",
+        "owl-supported.bridge.json"
+      ],
+      "exitCode": 0,
+      "name": "owl-supported",
+      "stderr": "owl-supported.cli.stderr",
+      "stdout": "owl-supported.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "owl-supported",
+      "output": "owl-supported.api.response.json",
+      "path": "/imports/owl",
+      "request": "owl-supported.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "owl-import",
+        "owl-unsupported.owl",
+        "owl-unsupported.bridge.json"
+      ],
+      "exitCode": 0,
+      "name": "owl-unsupported",
+      "stderr": "owl-unsupported.cli.stderr",
+      "stdout": "owl-unsupported.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "owl-unsupported",
+      "output": "owl-unsupported.api.response.json",
+      "path": "/imports/owl",
+      "request": "owl-unsupported.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "guidance",
+        "fixtures/ontouml-canon-validation/antipattern-diagnostics-positive.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-guidance-positive",
+      "stderr": "canon-guidance-positive.cli.stderr",
+      "stdout": "canon-guidance-positive.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-guidance-positive",
+      "output": "canon-guidance-positive.api.response.json",
+      "path": "/canon/guidance?fixture=fixtures/ontouml-canon-validation/antipattern-diagnostics-positive.json",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "guidance",
+        "fixtures/ontouml-canon-validation/antipattern-diagnostics-ambiguous.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-guidance-ambiguous-unselected-alternatives",
+      "stderr": "canon-guidance-ambiguous-unselected-alternatives.cli.stderr",
+      "stdout": "canon-guidance-ambiguous-unselected-alternatives.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-guidance-ambiguous-unselected-alternatives",
+      "output": "canon-guidance-ambiguous-unselected-alternatives.api.response.json",
+      "path": "/canon/guidance?fixture=fixtures/ontouml-canon-validation/antipattern-diagnostics-ambiguous.json",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "suggest",
+        "--workspace",
+        "cli-work",
+        "--result-ref",
+        "ontouml-import-review-result:25c6a419249ea4182be2697daf5373850710002fcea3260332fdc506930e3632"
+      ],
+      "exitCode": 0,
+      "name": "model-result-suggest",
+      "stderr": "model-result-suggest.cli.stderr",
+      "stdout": "model-result-suggest.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-result-suggest",
+      "output": "model-result-suggest.api.response.json",
+      "path": "/models/ontouml/suggest",
+      "request": "model-result-suggest.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "coverage",
+        "--version",
+        "0.36.0"
+      ],
+      "exitCode": 0,
+      "name": "repeat-first",
+      "stderr": "repeat-first.cli.stderr",
+      "stdout": "repeat-first.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "repeat-first",
+      "output": "repeat-first.api.response.json",
+      "path": "/canon/coverage?version=0.36.0",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "coverage",
+        "--version",
+        "0.36.0"
+      ],
+      "exitCode": 0,
+      "name": "repeat-second",
+      "stderr": "repeat-second.cli.stderr",
+      "stdout": "repeat-second.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "repeat-second",
+      "output": "repeat-second.api.response.json",
+      "path": "/canon/coverage?version=0.36.0",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "explain",
+        "CAN-SB189-008",
+        "--version",
+        "0.36.0"
+      ],
+      "exitCode": 0,
+      "name": "canon-explain",
+      "stderr": "canon-explain.cli.stderr",
+      "stdout": "canon-explain.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-explain",
+      "output": "canon-explain.api.response.json",
+      "path": "/canon/records/CAN-SB189-008/explanation?version=0.36.0",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "init",
+        "controls-work",
+        "fixtures/installed-binary-acceptance/workspace/headless-brain-workspace-canonical.json"
+      ],
+      "exitCode": 0,
+      "name": "controls-init",
+      "stderr": "controls-init.cli.stderr",
+      "stdout": "controls-init.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "args": [
+        "--diagnostic-format=json",
+        "model",
+        "propose",
+        "proposal-without-validation.json",
+        "--workspace",
+        "cli-work"
+      ],
+      "exitCode": 66,
+      "name": "proposal-without-validation",
+      "stderr": "proposal-without-validation.cli.stderr",
+      "stdout": "proposal-without-validation.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "proposal-without-validation",
+      "output": "proposal-without-validation.api.response.json",
+      "path": "/models/ontouml/proposals",
+      "request": "proposal-without-validation.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--diagnostic-format=json",
+        "model",
+        "promote",
+        "missing-promotion-target.json",
+        "--workspace",
+        "controls-work"
+      ],
+      "exitCode": 67,
+      "name": "missing-promotion-target",
+      "stderr": "missing-promotion-target.cli.stderr",
+      "stdout": "missing-promotion-target.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "missing-promotion-target",
+      "output": "missing-promotion-target.api.response.json",
+      "path": "/models/ontouml/promotions",
+      "request": "missing-promotion-target.api.request.json",
+      "status": 404,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "init",
+        "unvalidated-api",
+        "fixtures/installed-binary-acceptance/workspace/headless-brain-workspace-canonical.json"
+      ],
+      "exitCode": 0,
+      "name": "unvalidated-api-init",
+      "stderr": "unvalidated-api-init.cli.stderr",
+      "stdout": "unvalidated-api-init.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "unvalidated-schema-proposal",
+      "output": "unvalidated-schema-proposal.api.response.json",
+      "path": "/schema/proposals",
+      "request": "unvalidated-schema-proposal.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "method": "POST",
+      "name": "unvalidated-schema-promotion",
+      "output": "unvalidated-schema-promotion.api.response.json",
+      "path": "/schema/proposals/proposal:ga-2-unvalidated/promote?workspace=unvalidated-api",
+      "request": "unvalidated-schema-promotion.api.request.json",
+      "status": 400,
+      "surface": "loopback API"
+    }
+  ],
+  "optimizedLockCommit": "b3ff720b5514ab2e6b6e9646b5522e5b1007c978",
+  "optimizedLockSha256": "sha256:942d2934bea58563c169c0c0d80491c19a8a16862f418c4f9f238d53ac2b569c",
+  "schemaVersion": "ontograph.acceptance.ga-5-installed-promise.v1",
+  "scriptSha256": "sha256:67ed2a87f456e1aafcce5ba1b90d580b4bf8d7c472e59aaaf868201c6d51f7ba",
+  "semanticComparisons": {
+    "canon-coverage-version-0.36.0": {
+      "apiDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "cliDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "identical": true
+    },
+    "canon-explain": {
+      "apiDigest": "sha256:08841f5c89d7d08cee731b4b90b3036308ac6e4383b3868581f07f0c9f001e1f",
+      "cliDigest": "sha256:08841f5c89d7d08cee731b4b90b3036308ac6e4383b3868581f07f0c9f001e1f",
+      "identical": true
+    },
+    "canon-guidance-ambiguous-unselected-alternatives": {
+      "apiDigest": "sha256:b487ba490fbd2984363ff9cb133c1ffca57a2798290868a436418cd01d9d6047",
+      "cliDigest": "sha256:b487ba490fbd2984363ff9cb133c1ffca57a2798290868a436418cd01d9d6047",
+      "identical": true
+    },
+    "canon-guidance-positive": {
+      "apiDigest": "sha256:8ed56ed22dc674e5a66f807eaab849b534fa71348167f38250a68e93022d17f6",
+      "cliDigest": "sha256:8ed56ed22dc674e5a66f807eaab849b534fa71348167f38250a68e93022d17f6",
+      "identical": true
+    },
+    "canon-list-version-0.36.0": {
+      "apiDigest": "sha256:cf3aec92489257cbf17abee58ba36352e10eabfd3de473781303687240fa4db4",
+      "cliDigest": "sha256:cf3aec92489257cbf17abee58ba36352e10eabfd3de473781303687240fa4db4",
+      "identical": true
+    },
+    "canon-search-functional-complex-batch-039": {
+      "apiDigest": "sha256:17712b783a3c0b8d3a9065bcdfa66e093345714ea00aaa9573e79b2f96f70919",
+      "cliDigest": "sha256:17712b783a3c0b8d3a9065bcdfa66e093345714ea00aaa9573e79b2f96f70919",
+      "identical": true
+    },
+    "canon-show-batch-039": {
+      "apiDigest": "sha256:d7039be2c54d7d9fa12fef5333f5320b4da2ae0d7295ae3321289666c0fc76bd",
+      "cliDigest": "sha256:d7039be2c54d7d9fa12fef5333f5320b4da2ae0d7295ae3321289666c0fc76bd",
+      "identical": true
+    },
+    "model-plan": {
+      "apiDigest": "sha256:85f2a2313c17bcb5143049783f6c420a231bb8fab73d73f6b193735b50950c21",
+      "cliDigest": "sha256:85f2a2313c17bcb5143049783f6c420a231bb8fab73d73f6b193735b50950c21",
+      "identical": true
+    },
+    "model-plan-validation": {
+      "apiDigest": "sha256:3d769d525c272c504ba38b96af150cb763ecc8061a0cca1d7894e4ae8e2635e0",
+      "cliDigest": "sha256:3d769d525c272c504ba38b96af150cb763ecc8061a0cca1d7894e4ae8e2635e0",
+      "identical": true
+    },
+    "model-result-explain": {
+      "apiDigest": "sha256:45f083d9534f19a9cd95100a36a180a72f3de9b1111c8dd21bd75285e862216b",
+      "cliDigest": "sha256:45f083d9534f19a9cd95100a36a180a72f3de9b1111c8dd21bd75285e862216b",
+      "identical": true
+    },
+    "model-result-gaps": {
+      "apiDigest": "sha256:7c7731c6705638a701a5836396027ad840a7161c2b454eafc86f8276f03b6d8b",
+      "cliDigest": "sha256:7c7731c6705638a701a5836396027ad840a7161c2b454eafc86f8276f03b6d8b",
+      "identical": true
+    },
+    "model-result-suggest": {
+      "apiDigest": "sha256:7712d6c8e494b9928f7821b37ef2c4f317a38cd749c876d7ce58e19d3b42048e",
+      "cliDigest": "sha256:7712d6c8e494b9928f7821b37ef2c4f317a38cd749c876d7ce58e19d3b42048e",
+      "identical": true
+    },
+    "model-result-validate": {
+      "apiDigest": "sha256:231db437969bd029e01d975b883e31cf6b57c91a0b0206712346da4ab6234e7a",
+      "cliDigest": "sha256:231db437969bd029e01d975b883e31cf6b57c91a0b0206712346da4ab6234e7a",
+      "identical": true
+    },
+    "official-canon-built-package": {
+      "apiDigest": "sha256:36082aa348a7a23ab16ee358e41ed5318b19572762ce56fb221266d32419bade",
+      "cliDigest": "sha256:36082aa348a7a23ab16ee358e41ed5318b19572762ce56fb221266d32419bade",
+      "identical": true
+    },
+    "official-canon-validate": {
+      "apiDigest": "sha256:cd8eec31afb2f8fb2701757f413e5d6996e86b11375204c306bbfc09b19ca02a",
+      "cliDigest": "sha256:cd8eec31afb2f8fb2701757f413e5d6996e86b11375204c306bbfc09b19ca02a",
+      "identical": true
+    },
+    "repeat-first": {
+      "apiDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "cliDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "identical": true
+    },
+    "repeat-second": {
+      "apiDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "cliDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "identical": true
+    },
+    "replayed-coverage": {
+      "apiDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "cliDigest": "sha256:c9e9b786d5195e404926d06e9bf76b9c8fa06e8dfb6d4f80a69181d3d15e6341",
+      "identical": true
+    },
+    "source-inventory": {
+      "apiDigest": "sha256:a8c0ef192471ac5b2b03508dca58b76c555fe96c7e9eaea18ca72a797ad1709a",
+      "cliDigest": "sha256:a8c0ef192471ac5b2b03508dca58b76c555fe96c7e9eaea18ca72a797ad1709a",
+      "identical": true
+    },
+    "source-local-import-materialization": {
+      "apiDigest": "sha256:d2ee91d11f55fc5b56fbc686360fe157a9570feaf42a1a187cc12ee8a8b06989",
+      "cliDigest": "sha256:d2ee91d11f55fc5b56fbc686360fe157a9570feaf42a1a187cc12ee8a8b06989",
+      "identical": true
+    },
+    "validation-direct-ambiguous": {
+      "apiDigest": "sha256:0099aa17b2b9ffa61ad6bed5d62c0c6dd900cda57447bcb0eb23806de680db44",
+      "cliDigest": "sha256:0099aa17b2b9ffa61ad6bed5d62c0c6dd900cda57447bcb0eb23806de680db44",
+      "identical": true
+    },
+    "validation-direct-semanticNegative": {
+      "apiDigest": "sha256:2f88f743c6d06d81d0ad4977341f72a8a421fefe0d66da4c19502df8d0e01c53",
+      "cliDigest": "sha256:2f88f743c6d06d81d0ad4977341f72a8a421fefe0d66da4c19502df8d0e01c53",
+      "identical": true
+    },
+    "validation-direct-valid": {
+      "apiDigest": "sha256:ac7071be5dbc0b9c8ba2338e1cea36a73d0abd7d6fd74928d10bdc0692fa0f2a",
+      "cliDigest": "sha256:ac7071be5dbc0b9c8ba2338e1cea36a73d0abd7d6fd74928d10bdc0692fa0f2a",
+      "identical": true
+    }
+  }
+}

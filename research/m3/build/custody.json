@@ -1,0 +1,11 @@
+{
+  "bootstrapCommit": "0fb47cc3ce60e0fd44b938a28aed98dfff6d0365",
+  "freezeCommit": "5e5d47c33054e97fd9e393f67874a35f2ab9a517",
+  "merge": "b3ff720b5514ab2e6b6e9646b5522e5b1007c978",
+  "publishedPathLabels": [
+    "[CANDIDATE_OUTPUT]",
+    "[PRODUCT_SOURCE]",
+    "[LOCAL_PATH]"
+  ],
+  "rawArchiveSummarySha256": "sha256:4b3f44dad37b057eb57355a942eb0b47ef72463cf97e2318d46c8993235adfed"
+}

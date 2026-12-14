@@ -1,0 +1,2 @@
+error[ONTOGRAPH_MALFORMED_FIXTURE] category=malformed-fixture exit_code=65
+unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16
