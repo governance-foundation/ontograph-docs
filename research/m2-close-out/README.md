@@ -3,6 +3,58 @@
 This page follows the [first Linux M2 evidence](../m2/). The earlier archive,
 receipts, scripts and checksums remain at their original paths.
 
+## Installed Linux lifecycle
+
+The previous installer expected a cognitive capability envelope. A sealed
+template instead has a top-level model-package manifest, which led to
+`ONTOGRAPH_MALFORMED_FIXTURE`. A byte-preserving cognitive wrapper lacked the
+required cognitive capabilities, and its digest covered a different envelope.
+The supported typed path now validates and installs sealed model packages
+with their original pins and normalized payloads. The existing cognitive
+canon path remains available.
+
+| Cartridge | Before pass / fail / blocked | After pass / fail / blocked |
+| --- | ---: | ---: |
+| `business-organisation` | 1 / 2 / 5 | 7 / 0 / 0 |
+| `core-agents` | 1 / 2 / 4 | 7 / 0 / 0 |
+| `core-location` | 1 / 2 / 5 | 7 / 0 / 0 |
+| `core-qualities-measurement` | 1 / 2 / 5 | 7 / 0 / 0 |
+| `core-resources-objects` | 1 / 2 / 5 | 7 / 0 / 0 |
+| `core-roles-relators` | 1 / 2 / 5 | 7 / 0 / 0 |
+| `core-time-events` | 1 / 2 / 4 | 7 / 0 / 0 |
+| `ontouml-canon` | 6 / 0 / 0 | 7 / 0 / 0 |
+
+The successor run counts validation or canon build, installation, inactive
+readback, exact-pin activation, reopened exact-pin readback, substituted-pin
+refusal and idempotent reinstall for every cartridge. The historical count
+included the two unsuccessful install paths and their blocked follow-ups.
+The separate trust and missing-dependency controls also passed.
+
+The installed executable came from `011460359db9a57b5f83d7b2c165bc5d5a2a2263`, with
+binary digest `sha256:b0b8bff82125d5e182c0e6412c54e7a928839e4feb687cf7e632f7ba2ffab559` and archive digest
+`sha256:72d265eb8a941a8e1928c7342dff0a7ee1020b95b374c8265fe28b5a157d7961`.
+The portable operations replace the single local run-directory prefix with
+`$RUN`. The receipt retains the original-byte operation digest.
+[Receipt](lifecycle/receipt.json) · [Native operation observations](lifecycle/portable-operations.json) ·
+[Check script](scripts/check_ga_template_lifecycle.py) ·
+[Install issue #3936](https://github.com/governance-foundation/ontograph/issues/3936) ·
+[PR #3942](https://github.com/governance-foundation/ontograph/pull/3942) ·
+[Signed merge](https://github.com/governance-foundation/ontograph/commit/4e3c89c8923bbd85a93aa5e22d6de5ff98223310)
+
+## Pinned standards replay
+
+On the same installer archive, the seven template closures and one bounded
+canon witness passed 32 of 32 checks. Each row includes the native package
+or projection check, pySHACL 0.40.2, Apache Jena 6.2.0 SHACL and pinned
+Pellet 2.3.1 consistency. Both gUFO and gufoshapes use
+`f4122544133544eb4c6c467ba316302ab20b754a`. This verifies the materialized
+closures and the Batch 039 canon witness. Class-by-class satisfiability and
+pilot populations remain separate claims. The portable receipt substitutes
+`$RUN` and `$PINNED_TOOLS` for local path prefixes.
+[Portable results](standards/portable-receipt.json) ·
+[Original native receipt digest](standards/native-receipt-sha256.txt) ·
+[Standards check](scripts/check_m2_cartridge_standards.py)
+
 ## Source, authoring and authority
 
 - **Source dispositions.** The review matched all 44 served template files,
