@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GA-3 memory and file determinism · OntoGraph research</title>
-<meta name="description" content="Two native Linux runs matched byte for byte on the three frozen GA-3 cases. Native Windows comparison is pending.">
+<meta name="description" content="Two native Linux runs matched byte for byte on the three frozen GA-3 cases. The retained evidence meets the Linux-only GA acceptance criteria.">
 <link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/m1/ga-3/">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../styles.css">
@@ -21,20 +21,20 @@
 <section class="hero" aria-labelledby="title">
 <h1 id="title">GA-3 memory and file determinism</h1>
 <p class="lead">All three cases passed in both native Linux runs. All 17 artifacts matched across the runs.</p>
-<p>Cross-platform GA-3 remains blocked pending a native Windows run on the same candidate. Owner sign-off remains pending.</p>
+<p>Max scoped GA to native Linux on 14 December 2026 AEDT. The reverified Linux evidence closes GA-3. Native Windows repeats and the same-source Windows/Linux byte comparison move to Post-GA.</p>
 </section>
 <section class="section" aria-labelledby="cases">
 <h2 id="cases">Case results</h2>
 <div class="table-wrap">
 <table>
-<caption>Two fresh processes and storage roots per platform</caption>
-<thead><tr><th scope="col">Frozen case</th><th scope="col">Linux passes</th><th scope="col">Linux failures</th><th scope="col">Windows unexecuted</th></tr></thead>
+<caption>Two independent native Linux processes with fresh storage</caption>
+<thead><tr><th scope="col">Frozen case</th><th scope="col">Linux passes</th><th scope="col">Linux failures</th></tr></thead>
 <tbody>
-<tr><th scope="row">Canonical thin slice</th><td>2</td><td>0</td><td>2</td></tr>
-<tr><th scope="row">Contradiction and supersession</th><td>2</td><td>0</td><td>2</td></tr>
-<tr><th scope="row">Governed derivation and loss</th><td>2</td><td>0</td><td>2</td></tr>
+<tr><th scope="row">Canonical thin slice</th><td>2</td><td>0</td></tr>
+<tr><th scope="row">Contradiction and supersession</th><td>2</td><td>0</td></tr>
+<tr><th scope="row">Governed derivation and loss</th><td>2</td><td>0</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">Total</th><td>6</td><td>0</td><td>6</td></tr></tfoot>
+<tfoot><tr><th scope="row">Total</th><td>6</td><td>0</td></tr></tfoot>
 </table>
 </div>
 <p>For each case, the input graph, memory readback, first file write, reopened graph and second file write had identical canonical bytes. The governed case preserved the supplied approximated selector loss, its affected evidence and accepted decision in both adapter query responses. Zero additional losses were observed.</p>
@@ -43,15 +43,15 @@
 <h2 id="evidence-title">Evidence and checks</h2>
 <p>The native Linux run started on 14 December 2026 at 02:28:49 AEDT. Source <code>2e55bbd52943644f18f401d8824a46241cb98784</code>. Test executable SHA-256 <code>04262be240239e0396f4c06c164c20c0634818d43a0a883e0f2159a3401dd85c</code>. The original bound executable replayed all three cases twice against the integrated checkout and matched all retained observations.</p>
 <ul>
-<li><a href="specs/adapters/ga-3-determinism.md">Frozen byte comparison and input digest register</a></li>
+<li><a href="specs/adapters/ga-3-determinism.md">Historical byte comparison and input digest register</a> · <a href="https://github.com/governance-foundation/ontograph/blob/cd5a06ba29d8a7709b74e780ec6e1d32dfebfad0/specs/adapters/ga-3-determinism.md">Revised Linux-only acceptance</a></li>
 <li><a href="fixtures/canonical/assertion-evidence-thin-slice.json">Thin slice input</a> · <a href="fixtures/canonical/contradiction-supersession-thin-slice.json">Supersession input</a> · <a href="fixtures/canonical/derivation-loss-extension.json">Governed-loss input</a></li>
 <li><a href="linux-receipt.json">Linux receipt</a> · <a href="linux-observations.zip">Raw Linux observations</a> · <a href="scripts/check_ga3_memory_file_bytes.py">Portable checker</a></li>
-<li><a href="https://github.com/governance-foundation/ontograph/issues/3908">Tracking issue and Windows gate</a> · <a href="https://github.com/governance-foundation/ontograph/pull/3917">Evidence pull request</a> · <a href="https://github.com/governance-foundation/ontograph/commit/e0608a735a418e96f56e0c576d9560b7ade375a5">Signed merge</a></li>
+<li><a href="https://github.com/governance-foundation/ontograph/issues/3908">Completed GA-3 issue</a> · <a href="https://github.com/governance-foundation/ontograph/pull/3917">Evidence pull request</a> · <a href="https://github.com/governance-foundation/ontograph/commit/e0608a735a418e96f56e0c576d9560b7ade375a5">Signed evidence merge</a></li>
 </ul>
 <p>From this evidence directory, extract the archive and verify the retained Linux bytes using Python 3.10 or later:</p>
 <pre><code>python -m zipfile -e linux-observations.zip .
 python scripts/check_ga3_memory_file_bytes.py verify linux</code></pre>
-<p>Native Windows collection uses the product source checkout at the source commit above. The checker compares the complete native receipts and artifact bytes once both platforms have run. The <a href="https://github.com/governance-foundation/ontograph/issues/3908#issuecomment-7675128109">closure record</a> tracks the remaining host dependency.</p>
+<p>The checker reverified both retained native runs with 17 artifacts in each run. <a href="https://github.com/governance-foundation/ontograph/issues/3924">Scope decision</a> · <a href="https://github.com/governance-foundation/ontograph/pull/3926">Scope pull request</a> · <a href="https://github.com/governance-foundation/ontograph/commit/cd5a06ba29d8a7709b74e780ec6e1d32dfebfad0">Signed scope merge</a> · <a href="https://github.com/governance-foundation/ontograph/issues/3908#issuecomment-7685197320">Close-out record</a></p>
 </section>
 </main>
 </body>
