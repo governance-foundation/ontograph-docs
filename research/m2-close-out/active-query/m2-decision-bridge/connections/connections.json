@@ -1,0 +1,31 @@
+{
+  "connections": [
+    {
+      "decision": {
+        "decidedAt": "2026-12-14",
+        "decidedBy": "operator:m2-control",
+        "note": "Local control fixture decision.",
+        "state": "rejected"
+      },
+      "from": "example-staffing:class:employee",
+      "id": "m2-decision-bridge:connection:employee-person",
+      "kind": "specialization",
+      "rationale": "Exercise GA traversal with recorded declarations from a higher layer.",
+      "to": "example-agents:class:person"
+    },
+    {
+      "decision": {
+        "decidedAt": "2026-12-14",
+        "decidedBy": "operator:m2-control",
+        "note": "Local control fixture decision.",
+        "state": "accepted"
+      },
+      "from": "example-staffing:class:contractor",
+      "id": "m2-decision-bridge:connection:contractor-worker",
+      "kind": "specialization",
+      "rationale": "Exercise GA traversal with recorded declarations from a higher layer.",
+      "to": "example-agents:class:worker"
+    }
+  ],
+  "schemaVersion": "ontograph.cartridge.connections.v1"
+}
