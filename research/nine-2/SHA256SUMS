@@ -1,4 +1,4 @@
-fa0ca653819ff16684bade1072ce226aa4ee159875788d8816458a0fdb1bc922  ./README.md
+28f667130f1d55be82843698d7dccd8e5116910d35027544efbd1213095d25f4  ./README.md
 f6cce3e4e31c011bceab32eeb1c65928299593dc29da76a7c63b30470c0f12d4  ./docs/acceptance/nine-2/linux/README.md
 2c461e1fde6a44b295e220f15f221105be5fe1874348c86590fd108e22222aa7  ./docs/acceptance/nine-2/linux/expectation-comparison.json
 a20acba695b6010140691d099d893f0b16abe976667e3be04c909948367db8cc  ./docs/acceptance/nine-2/linux/linux-receipt.json
@@ -26,7 +26,10 @@ d826ed8aae6a05ce00df86891482c5c6d2b3f7d87021f6ee731b48c76c37b3b8  ./fixtures/guf
 84639caba6e9eda958316617220929f583ca5f7e0a8436d9e58787102d64aae6  ./fixtures/gufo-examples-ontouml/invalid-01-endurant-types/model.json
 4cef404acebedf18d3389efbf5b6f60180f808abb8c847da87e2a7bb2b58192c  ./fixtures/gufo-examples-ontouml/invalid-07-higher-order-types/instances.json
 8e613b9de0f635f58c72067b0f8b9acf19d2b6df308fd574f413298a3c1957c0  ./fixtures/gufo-examples-ontouml/invalid-07-higher-order-types/model.json
-3da7e078aba507c58f41f6df89804126c765c00cf7d96ddbb3616ff9d1a3afbb  ./index.html
+3ab5ad9cf0f774aaaa71543da8a6375b9bc4e3c10002a4b856f08756d1f3ab47  ./index.html
+f5c6af23ca2d549bcf673d6bd969dd9901a5c1af563a83833cd7004ca9ea49df  ./initial-result.html
+d687fb6c0a2d95622b1893cc3430d54b552dac5e425d4359e3aef2ee5b7449ff  ./initial-run.md
+574374f118448692b60b93aaa28a769267be94f091a2a47611238f057b7681ed  ./recheck-2026-12-14/SHA256SUMS
 51d9ea3f22ab2af905879c810e4b9119296d4f5fe563ae5c128af0263988bff3  ./scripts/run_nine2_linux.py
 d60b93f5bfe624624ef9627ff869d8b64cafc7746b754c291810a55e397e361d  ./scripts/run_nine2_roundtrip.py
 0e64ef04fa711532df162296dbc4b2701255e1311cb6bf5d7a3630fd6e192cd4  ./specs/ontouml/gufo-examples-ontouml.md

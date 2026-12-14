@@ -1,0 +1,225 @@
+{
+  "purpose": "independent qualified lower-bound parity",
+  "observedAtAedt": "2026-12-14T13:23:54.807280+11:00",
+  "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d",
+  "binarySha256": "sha256:33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369",
+  "roundtripReportSha256": "sha256:9a38a940809b30a948d46e58b4c2441324b507f88f50e886f779a079a8d5e379",
+  "oracleSha256": "sha256:1a8683b4ecc3439787fd3686d0c48ff90e94740d43efd88efe0f37a2219abe0f",
+  "rdflibVersion": "7.6.0",
+  "cases": [
+    {
+      "case": "01-endurant-types",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    },
+    {
+      "case": "02-objects-and-parts",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    },
+    {
+      "case": "03-qualities",
+      "count": 1,
+      "lexicalValues": [
+        "1"
+      ],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 1
+    },
+    {
+      "case": "04-relators",
+      "count": 1,
+      "lexicalValues": [
+        "1"
+      ],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 1
+    },
+    {
+      "case": "05-events",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    },
+    {
+      "case": "06-situations",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    },
+    {
+      "case": "07-higher-order-types",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    },
+    {
+      "case": "invalid-01-endurant-types",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    },
+    {
+      "case": "invalid-07-higher-order-types",
+      "count": 0,
+      "lexicalValues": [],
+      "candidateMatches": true,
+      "emittedGraphMatches": true,
+      "passed": true,
+      "expectedCount": 0
+    }
+  ],
+  "controls": [
+    {
+      "case": "lexical",
+      "expectedAccepted": true,
+      "python": {
+        "accepted": true
+      },
+      "rust": {
+        "accepted": true,
+        "exitCode": 0,
+        "stdoutSha256": "sha256:0d3238a32141c49084d83aef7f8cbb737a14103b6f5222381ba4a007171c22d0",
+        "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "comparison": {
+        "count": 1,
+        "lexicalValues": [
+          " +001 "
+        ],
+        "candidateMatches": true,
+        "emittedGraphMatches": true,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "case": "signed-zero",
+      "expectedAccepted": true,
+      "python": {
+        "accepted": true
+      },
+      "rust": {
+        "accepted": true,
+        "exitCode": 0,
+        "stdoutSha256": "sha256:a1b2cb90e7c7f912caca40a1adcbcea582f6f8ad57379b7313bf8bc288de868b",
+        "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "comparison": {
+        "count": 1,
+        "lexicalValues": [
+          "-0"
+        ],
+        "candidateMatches": true,
+        "emittedGraphMatches": true,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "case": "negative",
+      "expectedAccepted": false,
+      "python": {
+        "accepted": false,
+        "diagnostic": "qualified lower bound has an invalid non-negative integer lexical form"
+      },
+      "rust": {
+        "accepted": false,
+        "exitCode": 66,
+        "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSha256": "sha256:29c17848cb3f238470753bd6eb9dd627158c89ee953d503f3b18ca89e6261922"
+      },
+      "comparison": null,
+      "passed": true
+    },
+    {
+      "case": "wrong-type",
+      "expectedAccepted": false,
+      "python": {
+        "accepted": false,
+        "diagnostic": "qualified lower bound requires an xsd:nonNegativeInteger literal"
+      },
+      "rust": {
+        "accepted": false,
+        "exitCode": 66,
+        "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSha256": "sha256:29c17848cb3f238470753bd6eb9dd627158c89ee953d503f3b18ca89e6261922"
+      },
+      "comparison": null,
+      "passed": true
+    },
+    {
+      "case": "missing-class",
+      "expectedAccepted": false,
+      "python": {
+        "accepted": false,
+        "diagnostic": "expected one http://www.w3.org/2002/07/owl#onClass on a qualified lower-bound restriction"
+      },
+      "rust": {
+        "accepted": false,
+        "exitCode": 69,
+        "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSha256": "sha256:519132cb4d0e6fa88a6a47dd56ac37ecdc4d2978df28bfc6587b96165fd37679"
+      },
+      "comparison": null,
+      "passed": true
+    },
+    {
+      "case": "conflicting",
+      "expectedAccepted": false,
+      "python": {
+        "accepted": false,
+        "diagnostic": "expected one http://www.w3.org/2002/07/owl#minQualifiedCardinality on a qualified lower-bound restriction"
+      },
+      "rust": {
+        "accepted": false,
+        "exitCode": 69,
+        "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSha256": "sha256:b348634ff964ff719c9597e530d2875f5236f8177420ff38e180c29922626ae5"
+      },
+      "comparison": null,
+      "passed": true
+    },
+    {
+      "case": "mixed-exact",
+      "expectedAccepted": false,
+      "python": {
+        "accepted": false,
+        "diagnostic": "qualified lower bound conflicts with another restriction form"
+      },
+      "rust": {
+        "accepted": false,
+        "exitCode": 69,
+        "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderrSha256": "sha256:519132cb4d0e6fa88a6a47dd56ac37ecdc4d2978df28bfc6587b96165fd37679"
+      },
+      "comparison": null,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

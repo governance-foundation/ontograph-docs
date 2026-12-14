@@ -1,0 +1,10 @@
+01-endurant-types: pass; differences 11 (NINE1-C4-E4, NINE1-C4-E5)
+02-objects-and-parts: pass; differences 6 (NINE1-C4-E5)
+03-qualities: pass; differences 0 (none)
+04-relators: pass; differences 0 (none)
+05-events: pass; differences 0 (none)
+06-situations: pass; differences 0 (none)
+07-higher-order-types: pass; differences 0 (none)
+invalid-01-endurant-types: pass; differences 6 (NINE1-C4-E1, NINE1-C4-E4, NINE1-C4-E5)
+invalid-07-higher-order-types: pass; differences 3 (NINE1-C3-E2, NINE1-C3-E3)
+C3-N passed; C4-N passed; run dir $WORK/linux/kit/.tmp/nine1-c3c4

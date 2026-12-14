@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NINE-2 round-trip result · OntoGraph research</title>
-<meta name="description" content="The NINE-2 OntoUML to gUFO to typed re-admission round trip passed seven cases and failed two. Installed Linux reproduced all nine forward expectations.">
+<meta name="description" content="The native Linux NINE-2 recheck recorded 9 passes and 0 failures. The initial result and bound observations remain available.">
 <link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/nine-2/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../styles.css">
@@ -22,47 +22,50 @@
 <main id="main">
 <section class="hero" aria-labelledby="title">
 <h1 id="title">NINE-2 round-trip result</h1>
-<p class="lead"><strong>Seven cases passed and two failed</strong> the frozen comparison of OntoUML → generated gUFO Turtle → typed source-local re-admission. The installed Linux binary separately reproduced all nine NINE-1 forward expectations and passed the supplementary instantiation control.</p>
-<p>The full NINE-2 profile failed on this build. Max Barrass’s owner sign-off is pending. The <a href="../#claim">published NINE-1 claim</a> retains its original scope.</p>
+<p class="lead"><strong>9 passes and 0 failures</strong> in the native Linux recheck of OntoUML → generated gUFO Turtle → typed source-local re-admission. <a href="initial-result.html">The initial run recorded seven passes and two failures</a>.</p>
+<p>The installed Linux forward check separately recorded 9 pass, 0 fail. Its supplementary instantiation control passed. The <a href="../#claim">published NINE-1 claim</a> retains its original scope. The NINE-2 owner sign-off awaits Max’s recorded decision.</p>
 </section>
 <section class="section" aria-labelledby="cases">
 <h2 id="cases">Case results</h2>
 <div class="table-wrap">
 <table>
-<caption>Round trip and installed Linux forward checks by case</caption>
-<thead><tr><th scope="col">Case</th><th scope="col">Round-trip pass</th><th scope="col">Round-trip fail</th><th scope="col">Linux forward</th><th scope="col">Round-trip observation</th></tr></thead>
+<caption>Initial and rechecked round-trip results and the installed Linux forward check</caption>
+<thead><tr><th scope="col">Case</th><th scope="col">Initial pass</th><th scope="col">Initial fail</th><th scope="col">Recheck pass</th><th scope="col">Recheck fail</th><th scope="col">Linux forward</th><th scope="col">Recheck observation</th></tr></thead>
 <tbody>
-<tr><th scope="row">01 Endurant types</th><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed</td></tr>
-<tr><th scope="row">02 Objects and parts</th><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed</td></tr>
-<tr><th scope="row">03 Qualities</th><td>0</td><td>1</td><td>Pass</td><td>Admission refused the minimum qualified bound on Mass via massOf to Gemstone</td></tr>
-<tr><th scope="row">04 Relators</th><td>0</td><td>1</td><td>Pass</td><td>Admission refused the minimum qualified bound on Marriage via gufo:mediates to Person</td></tr>
-<tr><th scope="row">05 Events</th><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed</td></tr>
-<tr><th scope="row">06 Situations</th><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed</td></tr>
-<tr><th scope="row">07 Higher-order types</th><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed</td></tr>
-<tr><th scope="row">Invalid 01</th><td>1</td><td>0</td><td>Pass</td><td>Expected guarded refusal. Diagnostic graph admitted and replayed.</td></tr>
-<tr><th scope="row">Invalid 07</th><td>1</td><td>0</td><td>Pass</td><td>Expected guarded refusal. Diagnostic graph admitted and replayed.</td></tr>
+<tr><th scope="row">01 Endurant types</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed.</td></tr>
+<tr><th scope="row">02 Objects and parts</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed.</td></tr>
+<tr><th scope="row">03 Qualities</th><td>0</td><td>1</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed the minimum on <code>Mass</code> via <code>massOf</code> to <code>Gemstone</code>.</td></tr>
+<tr><th scope="row">04 Relators</th><td>0</td><td>1</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed the minimum on <code>Marriage</code> via <code>gufo:mediates</code> to <code>Person</code>.</td></tr>
+<tr><th scope="row">05 Events</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed.</td></tr>
+<tr><th scope="row">06 Situations</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed.</td></tr>
+<tr><th scope="row">07 Higher-order types</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Admitted and replayed.</td></tr>
+<tr><th scope="row">Invalid 01</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Expected guarded refusal. The diagnostic graph was admitted and replayed.</td></tr>
+<tr><th scope="row">Invalid 07</th><td>1</td><td>0</td><td>1</td><td>0</td><td>Pass</td><td>Expected guarded refusal. The diagnostic graph was admitted and replayed.</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">Total</th><td>7</td><td>2</td><td>9 pass, 0 fail</td><td>The supplementary Linux control passed separately.</td></tr></tfoot>
+<tfoot><tr><th scope="row">Total</th><td>7</td><td>2</td><td>9</td><td>0</td><td>9 pass, 0 fail</td><td>Supplementary Linux control passed separately.</td></tr></tfoot>
 </table>
 </div>
-<p>For the seven completed round trips, the re-emitted graph was RDF-isomorphic to the generated graph with literal normalization disabled. Candidate replay returned the same report. The graph lanes reproduced the applicable frozen SHACL, Pellet, entailment and query observations. Both failed cases passed the forward checks. Their re-admitted graph, replay and re-admitted standards checks were unexecuted.</p>
+<p>Cases 03 and 04 now retain the qualified minimum as a typed restriction with its original lexical value, datatype, property and class. The initial run refused both with <code>N2-UNSUPPORTED-QUALIFIED-LOWER-BOUND</code>.</p>
+<p>The nine re-emitted graphs were RDF-isomorphic with literal normalization disabled. Candidate replay and the applicable frozen SHACL, Pellet, entailment and query observations matched in every case.</p>
 </section>
 <section class="section" aria-labelledby="losses">
-<h2 id="losses">Typed losses and failures</h2>
-<p>Both failures carry <code>N2-UNSUPPORTED-QUALIFIED-LOWER-BOUND</code>. The executable returned exit 69 and <code>GUFO-ADMISSION-RESIDUE</code> for <code>owl:minQualifiedCardinality</code> with value <code>"1"^^xsd:nonNegativeInteger</code>. The source-admission parser handles <code>owl:qualifiedCardinality</code> as a restriction and sends the minimum predicate through the generic data-property path. The missing typed bound remains open.</p>
-<p>The <a href="docs/acceptance/nine-2/roundtrip/report.json">round-trip report</a> inventories the allowed source-level losses by case, record and field. Categories cover document metadata, source identity, nature encoding, parthood markers, read-only ends, generalization set records, datatype declaration identity and the source of a participation bound. The admitted graph has zero allowances for losing projected RDF assertions. The endpoint is a typed source candidate. The comparison covers one composite direction, with no claim of OntoUML JSON reconstruction, canonical promotion or full-language conformance.</p>
+<h2 id="losses">Typed losses and claim limits</h2>
+<p>The <a href="recheck-2026-12-14/case-crosscheck.json">before and after cross-check</a> found identical projected RDF digests and declared loss lists on all nine cases. Candidate and re-emitted graph digests matched for all seven previously completed cases. A <a href="recheck-2026-12-14/historical-replay-report.json">separate replay check</a> ran those seven stored candidates on the new binary and matched the historical result bytes.</p>
+<p>The <a href="recheck-2026-12-14/roundtrip-report.json">round-trip report</a> lists the allowed source-level losses by case, record and field. The frozen categories include authoring metadata, IDs, nature and parthood markers, read-only ends, generalization set records, datatype declaration identity and the source of a participation bound. The comparison allows zero lost assertions in projected RDF.</p>
+<p>The tested direction ends at the typed source candidate and its replayed graph. OntoUML JSON reconstruction, canonical promotion and full-language conformance are outside this claim. The <a href="specs/ontouml/nine-2-profile.md">frozen equivalence contract</a> supplies the exact limits and loss register.</p>
 </section>
 <section class="section" id="evidence" aria-labelledby="evidence-title">
 <h2 id="evidence-title">Evidence and checks</h2>
-<p>Native Linux x86-64, source <code>1d80bbd330af2627a46bee363e508460dd3e47fc</code>. Executable SHA-256 <code>6e738f2f7fab38f290d7cbaf131f4a7833e72d54cda1c152fa28adde14ef95c3</code>. Archive SHA-256 <code>488fefcaff054d6028f0a0a3bc3ad769f077d396fe86ed3ef3b4d86dbfbdaf2a</code>.</p>
-<p>The checks used gUFO and gufoshapes at <code>f412254</code>, pySHACL 0.40.2, Apache Jena 6.2.0, and Pellet via Owlready2 0.51 plus the pinned bridge. Linux regenerated all nine C2 Turtle files byte for byte. The resolved bridge packaging difference preserved the pinned JAR bytes.</p>
+<p>The round-trip recheck began on 14 December 2026 at 13:22:52 AEDT. Native Linux x86-64 source <a href="https://github.com/governance-foundation/ontograph/commit/3a545a329983db4540d13645888173e205bd5c1d"><code>3a545a329983db4540d13645888173e205bd5c1d</code></a>. Executable SHA-256 <code>33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369</code>. Archive SHA-256 <code>12b192c0e4577014eb35298d0419fb3d046b3577f9bf2fe2590db7aeec275de3</code>.</p>
+<p>The checks retained the gUFO and gufoshapes pin <code>f412254</code>, pySHACL 0.40.2, Apache Jena 6.2.0 and Pellet through Owlready2 0.51 and the pinned bridge.</p>
 <ul>
-<li><a href="specs/ontouml/nine-2-profile.md">Frozen equivalence contract and typed loss register</a> · <a href="specs/ontouml/nine-1-profile.v2.json">Frozen case paths and digests</a></li>
-<li><a href="docs/acceptance/nine-2/roundtrip/report.json">Round-trip report</a> · <a href="docs/acceptance/nine-2/roundtrip/raw-observations.zip">Round-trip requests, outputs and diagnostics</a></li>
-<li><a href="docs/acceptance/nine-2/linux/linux-receipt.json">Linux receipt</a> · <a href="docs/acceptance/nine-2/linux/expectation-comparison.json">Frozen Linux comparison</a> · <a href="docs/acceptance/nine-2/linux/raw-observations.zip">Linux raw observations and public receipt</a></li>
-<li><a href="README.md">Reproduction and artifact provenance</a> · <a href="scripts/run_nine2_roundtrip.py">Round-trip check</a> · <a href="scripts/run_nine2_linux.py">Installed Linux check</a> · <a href="SHA256SUMS">SHA-256 checksums</a></li>
+<li><a href="recheck-2026-12-14/case-crosscheck.json">Before and after case cross-check</a> · <a href="recheck-2026-12-14/roundtrip-report.json">Round-trip report</a> · <a href="recheck-2026-12-14/roundtrip-observations.zip">Round-trip requests, outputs and diagnostics</a></li>
+<li><a href="recheck-2026-12-14/linux-receipt.json">Installed Linux receipt</a> · <a href="recheck-2026-12-14/linux-comparison.json">Frozen Linux comparison</a> · <a href="recheck-2026-12-14/linux-observations.zip">Linux raw observations</a></li>
+<li><a href="recheck-2026-12-14/qualified-lower-bound-report.json">Independent Python comparison</a> · 9/9 corpus cases and 7/7 controls passed.</li>
+<li><a href="recheck-2026-12-14/ga4-comparison.json">GA-4 exact-source recheck</a> · 49/49 matched on the frozen Rust/Python parity corpus.</li>
+<li><a href="recheck-2026-12-14/README.md">Reproduction, inputs and check scripts</a> · <a href="recheck-2026-12-14/SHA256SUMS">Evidence checksums</a> · <a href="initial-result.html">Initial result and typed failures</a></li>
+<li><a href="https://github.com/governance-foundation/ontograph/issues/3812">NINE-2 epic</a> · <a href="https://github.com/governance-foundation/ontograph/issues/3925">Qualified lower-bound issue</a> · <a href="https://github.com/governance-foundation/ontograph/pull/3927">Product pull request</a></li>
 </ul>
-<p>The Linux public receipt uses portable command paths. The exact NINE-2 model and instance files are listed in the published checksums. The gUFO material is published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> and attributed to the <a href="https://github.com/nemo-ufes/gufo/tree/f412254">pinned gUFO project</a>.</p>
 </section>
 </main>
 </body>
