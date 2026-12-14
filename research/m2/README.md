@@ -56,7 +56,7 @@ The results cover OWL consistency and leave class-by-class satisfiability open.
   [Query](connections/query.rq) · [Witness](connections/projection-witness.ttl) ·
   [Check script](scripts/check_m2_cross_cartridge_query.py)
 - **FAMILY.** The two prepared populations projected dated events, temporary
-  situations, distinct equal-label identities, identifier reuse and
+  situations, distinct identifiers for two same-label people, identifier reuse and
   qualified collective membership. The invalid timestamp and invalid
   collective membership were refused as expected. Open gaps include
   unit-bearing values, cross-load identity, modal parthood, subcollection,
