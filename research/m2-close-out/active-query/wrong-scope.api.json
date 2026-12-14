@@ -1,0 +1,1 @@
+{"answers":[],"cartridges":[],"diagnostics":[{"code":"ACTIVE_CARTRIDGE_PIN_MISMATCH","message":"the exact cartridge pin is not active in the selected workspace scope","subject":"cartridge:governance-foundation:core-agents"}],"schemaVersion":"ontograph.cartridge.active-query-report.v1","status":"blocked","workspace":"proof-workspace"}
