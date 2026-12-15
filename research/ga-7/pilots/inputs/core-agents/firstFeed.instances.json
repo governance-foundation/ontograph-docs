@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "core-agents:class:person"
+      ],
+      "id": "pilot:core-agents-snapshot-a",
+      "name": "Dana Vale"
+    }
+  ],
+  "modelRef": "core-agents:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}
