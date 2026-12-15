@@ -1,0 +1,111 @@
+{
+  "carrier": {
+    "archiveBytes": 3215360,
+    "archiveSha256": "sha256:2264e4dfd50e03729f5cb80da1dcbe6f16905a6625f35c80935c74e67208d073",
+    "carriedFiles": 300,
+    "limitBytes": 2147483648,
+    "originalBytes": 2221762560,
+    "referenceManifestBytes": 12465500,
+    "referenceManifestSha256": "sha256:8ecc636239905b88adab7e9c2ddfdb3ce351f1c7c8422f429da2fbc844f1f98e",
+    "referenceSignatureSha256": "sha256:24a336f8b50335df6fbc2a35f6d3f4831a778fb13ee279c197f7313110597dff",
+    "referencedTrackedFiles": 53188,
+    "sourceCommit": "157084c990032912f6963085ca999f41d287d329",
+    "sourceTree": "e6d23605e38bce3005082e82ac82b18c5850a281"
+  },
+  "finalPackage": {
+    "browserChecks": "passed",
+    "consoleSourceCommit": "157084c990032912f6963085ca999f41d287d329",
+    "liveChecks": 15,
+    "nativeBinarySha256": "339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "nativeSourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "packageAcceptance": "verified",
+    "packageCheckCount": 42,
+    "ui7BrowserCheckCount": 13,
+    "ui7Result": "verified-live-journey",
+    "zipBytes": 15617847,
+    "zipSha256": "sha256:ce47c8558f33ba4fca5964422ee4bf7e2ad27b56c6c140951cf0b1648d53e37f"
+  },
+  "finalRegression": {
+    "binary": {
+      "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+      "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+      "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+      "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+      "targetTriple": "x86_64-linux"
+    },
+    "exitCodes": {
+      "controls": 0,
+      "inferred": 0,
+      "journey": 0,
+      "linked": 0,
+      "perspectives": 0,
+      "s05": 0,
+      "standards": 0
+    },
+    "negativeControlCount": 9,
+    "oracleMatches": {
+      "api": 6,
+      "cli": 6
+    },
+    "productPromiseCount": 12,
+    "receiptDigests": {
+      "controls": "sha256:9335bb96edf1a690fb5db0c65a4942d22663e72a72257e88fc9f0084173c74fc",
+      "inferred": "sha256:cd6c2bf6d558c9c4c95a426c707f0aba797f528d56648728811c2182d2c85223",
+      "journey": "sha256:7d76693558e11344c9b2952b357296b6e69549cfb86dfae47604a2afd200543c",
+      "linked": "sha256:c15ba83e2556562d3c45bcfc12070c9cc013f70562e0348d46278a9e2eedb843",
+      "perspectives": "sha256:ac5fae87855ee0b49016bf27ed6b203a18ba293718b661c985be711e02209733",
+      "s05": "sha256:53fcdebd86d7119184b8681f2355d41407298167098c0ada729252be0187bd03",
+      "standards": "sha256:fa4e95dcc4822ebaea0ba9ba4f65bbf67d9e7e6d0ad8efd91e67397229d56c7f"
+    },
+    "standardsPasses": 28,
+    "transportComparisons": 38
+  },
+  "frozenM3Regression": {
+    "binary": {
+      "archiveSha256": "sha256:0d27abf8b023c6e4fad94dc2debea47e6e6ed8d72441bbae49c9ad782e104376",
+      "binarySha256": "sha256:530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+      "manifestSha256": "sha256:ee9cd538dc040d37d6febe2f29276e4345a0cc7238074b2384ef84dc81ce55db",
+      "sourceCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+      "targetTriple": "x86_64-linux"
+    },
+    "exitCodes": {
+      "controls": 0,
+      "inferred": 0,
+      "journey": 0,
+      "linked": 0,
+      "perspectives": 0,
+      "s05": 0,
+      "standards": 0
+    },
+    "negativeControlCount": 9,
+    "oracleMatches": {
+      "api": 6,
+      "cli": 6
+    },
+    "productPromiseCount": 12,
+    "receiptDigests": {
+      "controls": "sha256:c7bce0665911c9f31a201ed17ef03ce9fc8adf006b211a662daabf9160d19dde",
+      "inferred": "sha256:8d82a601499b0dac21b5f5798348037a21eeca6ba1ed69cd2b8425acf9bef2f9",
+      "journey": "sha256:db01ebf289bd49933dc52f854ec4eaa22630ac1ede24da7fefc7f1fe69962aa3",
+      "linked": "sha256:8fc6519e60ad887dd86a0c46f9257028477a8678068242d8170cc962d4c39c2a",
+      "perspectives": "sha256:10039a094445d47fa60385df81ef812e5eb4f599c9c4a8974b63694b26032b09",
+      "s05": "sha256:30e2cd8aaf238d9bac346dea1169ec003be6b5aecd8b297db2a3057b673c695e",
+      "standards": "sha256:12063232dba56d6a8451e2a57d31100380cbee6482525aad447b24a41c90fb09"
+    },
+    "standardsPasses": 28,
+    "transportComparisons": 38
+  },
+  "frozenPackage": {
+    "browserChecks": "passed",
+    "consoleSourceCommit": "157084c990032912f6963085ca999f41d287d329",
+    "liveChecks": 15,
+    "nativeBinarySha256": "530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+    "nativeSourceCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+    "packageAcceptance": "verified",
+    "packageCheckCount": 42,
+    "ui7BrowserCheckCount": 13,
+    "ui7Result": "verified-live-journey",
+    "zipBytes": 16357622,
+    "zipSha256": "sha256:d58f379aa52c2db271994f4b957faecc12de7d71ee9354afc10899f3085608a7"
+  }
+}
