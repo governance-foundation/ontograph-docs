@@ -1,0 +1,307 @@
+{
+  "browser/final-checks.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:cfbe42f6fd76db8c8b5a84fbcbb4ac8f3c01b96147c3187ad0fbd30eda840170",
+    "publishedSha256": "sha256:cfbe42f6fd76db8c8b5a84fbcbb4ac8f3c01b96147c3187ad0fbd30eda840170"
+  },
+  "browser/final-input.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:e6653ef03ab10e51abdf76ba9a99e7d42f3f8ee768a2ba661bb1bd0cd7d43d95",
+    "publishedSha256": "sha256:e6653ef03ab10e51abdf76ba9a99e7d42f3f8ee768a2ba661bb1bd0cd7d43d95"
+  },
+  "browser/final-result.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:88e89370cdebb867ccbfbcfdee71eb08e48b91afc0926af1457588b05fd44a17",
+    "publishedSha256": "sha256:88e89370cdebb867ccbfbcfdee71eb08e48b91afc0926af1457588b05fd44a17"
+  },
+  "browser/frozen-m3-checks.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:c6f6296266dff7d4de653f5b7cb7e058e553c8d4aaef55b44b3ce08a11ad90ee",
+    "publishedSha256": "sha256:c6f6296266dff7d4de653f5b7cb7e058e553c8d4aaef55b44b3ce08a11ad90ee"
+  },
+  "browser/frozen-m3-input.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:213c752b6a967bce52917cc9a717a6eab651893a9e1b27a30ce6f4f00dbd28ae",
+    "publishedSha256": "sha256:213c752b6a967bce52917cc9a717a6eab651893a9e1b27a30ce6f4f00dbd28ae"
+  },
+  "browser/frozen-m3-result.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:eb720a0c44782627ad08354d175ea55d7859235b7902f4b28a83f3c5d21eda67",
+    "publishedSha256": "sha256:eb720a0c44782627ad08354d175ea55d7859235b7902f4b28a83f3c5d21eda67"
+  },
+  "build/final-executable-pin.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:383aa58f288365ccb8dece74b2e589b11740bf8e6325ecba8b9628ba8520c6ae",
+    "publishedSha256": "sha256:383aa58f288365ccb8dece74b2e589b11740bf8e6325ecba8b9628ba8520c6ae"
+  },
+  "build/final-native-lock.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:756652398ce8757985dab3a25da8574b9ded5c889effdf26952ab8c6bc94ae7b",
+    "publishedSha256": "sha256:756652398ce8757985dab3a25da8574b9ded5c889effdf26952ab8c6bc94ae7b"
+  },
+  "build/legacy-producer-lock.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:28352d037e9f190fb89cbd4a34129422d73aa289630437909dac2d95442e297e",
+    "publishedSha256": "sha256:28352d037e9f190fb89cbd4a34129422d73aa289630437909dac2d95442e297e"
+  },
+  "build/optimized-build.log": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:a15afb9a2158de20162cc591f15bd7c731d64e8f3d96373218e9c00e77dba2ea",
+    "publishedSha256": "sha256:92a7813f71b40ff33cd43f43c9dfdfadf9af2c35b7e6fcdb8a76886d410a6f93"
+  },
+  "custody/source-commit.txt.gz": {
+    "contentEncoding": "gzip",
+    "nativeSha256": "sha256:d2db1df990531b7a72d4b0a4fa5da38d70cf29f0b35a0fa5e8dfeca8d2f561bd",
+    "publishedSha256": "sha256:ddeff766e885d102998cc0c8b4e8b6f806eac99478ad774050028ab7b760ca09"
+  },
+  "custody/source-references.json.gz": {
+    "contentEncoding": "gzip",
+    "nativeSha256": "sha256:8ecc636239905b88adab7e9c2ddfdb3ce351f1c7c8422f429da2fbc844f1f98e",
+    "publishedSha256": "sha256:13d9d7e659a667c5aa321b0e56b9fc9b11d95f54c24ff5fb6650aa1416d5268b"
+  },
+  "custody/source-references.sig": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:24a336f8b50335df6fbc2a35f6d3f4831a778fb13ee279c197f7313110597dff",
+    "publishedSha256": "sha256:24a336f8b50335df6fbc2a35f6d3f4831a778fb13ee279c197f7313110597dff"
+  },
+  "package/decoder-preflight.log": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:958c9904f72360b85b9a391bb5a47c0a58979579319ba00978f9ce3e165751ff",
+    "publishedSha256": "sha256:32df84277cf5286b11a84349fb1e98164d85da9dd415ecea51f6e1fed9e658e3"
+  },
+  "package/diagnostic-consumer-assets.sha256": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:dfd6b3e3bcbaa62442899571c3c32990e85b4716d0bce3679faa89e26ec9667d",
+    "publishedSha256": "sha256:dfd6b3e3bcbaa62442899571c3c32990e85b4716d0bce3679faa89e26ec9667d"
+  },
+  "package/diagnostic-source-assets.sha256": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:dfd6b3e3bcbaa62442899571c3c32990e85b4716d0bce3679faa89e26ec9667d",
+    "publishedSha256": "sha256:dfd6b3e3bcbaa62442899571c3c32990e85b4716d0bce3679faa89e26ec9667d"
+  },
+  "package/final-first-browser-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:e73a0cf501cf93fdb2b91bfe6a8a58ce51b9ecabcc07629a227a2c2cb0231a8a",
+    "publishedSha256": "sha256:e73a0cf501cf93fdb2b91bfe6a8a58ce51b9ecabcc07629a227a2c2cb0231a8a"
+  },
+  "package/final-first-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:a2c04a044ff84dba87d5bd3c587fd091f41fcad80c24b7648bea1a279aaddf08",
+    "publishedSha256": "sha256:a2c04a044ff84dba87d5bd3c587fd091f41fcad80c24b7648bea1a279aaddf08"
+  },
+  "package/final/live-journey.webm": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:89dc7c69cbf1a1c702af99161a8c98f753c3fa58946b36157a7269412bcc04f7",
+    "publishedSha256": "sha256:89dc7c69cbf1a1c702af99161a8c98f753c3fa58946b36157a7269412bcc04f7"
+  },
+  "package/final/manifest.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:4e3094d99e5b391729a08de93ecb3ca8938fcd5110a990d14b04030c674e4aed",
+    "publishedSha256": "sha256:0f743f22ba303dd8a29510ec290e55f76ae4f12e5987bcc7da5e5140a27a453f"
+  },
+  "package/final/native-changed-revision.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:7a0c032edda996e69757dc09b4c36ff396b0ac473bb4d931b9019146a1bdcffe",
+    "publishedSha256": "sha256:7a0c032edda996e69757dc09b4c36ff396b0ac473bb4d931b9019146a1bdcffe"
+  },
+  "package/final/native-evidence.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:25e805a9f2fafe3858a9bf5b33b73bc9ba85f61b71f29f14ca9727515058b700",
+    "publishedSha256": "sha256:25e805a9f2fafe3858a9bf5b33b73bc9ba85f61b71f29f14ca9727515058b700"
+  },
+  "package/final/native-graph-viewport.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:2df4696a813bae65116bf48c0602ad021e5422d52071cf4cfd60de64e667ac73",
+    "publishedSha256": "sha256:2df4696a813bae65116bf48c0602ad021e5422d52071cf4cfd60de64e667ac73"
+  },
+  "package/final/native-invalid-findings.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:473e87e26b1903ebfee71003a9bcb8b56aa6c188b6ae8528e8307cba364ae242",
+    "publishedSha256": "sha256:473e87e26b1903ebfee71003a9bcb8b56aa6c188b6ae8528e8307cba364ae242"
+  },
+  "package/final/reopen.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:53ba05f2bef3ebbc572f450362f62c0694b3c2959707984248c5ad1e9251c8a1",
+    "publishedSha256": "sha256:53ba05f2bef3ebbc572f450362f62c0694b3c2959707984248c5ad1e9251c8a1"
+  },
+  "package/final/ui7-browser.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:4c56cf3ed3dae1fcbd3fd178a3261936f95d61dc7e0725acbb15898837ee910c",
+    "publishedSha256": "sha256:4c56cf3ed3dae1fcbd3fd178a3261936f95d61dc7e0725acbb15898837ee910c"
+  },
+  "package/final/ui7.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:e86275ede59e5173844c87da518842af10f45d008774454992a603ebe55a9e67",
+    "publishedSha256": "sha256:e86275ede59e5173844c87da518842af10f45d008774454992a603ebe55a9e67"
+  },
+  "package/first-browser-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:bea8409fcf162b650bb89f35d407e1af69239234d41e926cf23b01ed5939cbd1",
+    "publishedSha256": "sha256:bea8409fcf162b650bb89f35d407e1af69239234d41e926cf23b01ed5939cbd1"
+  },
+  "package/first-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:77b07fdfb62bd280587230156ccc58df7b982b16a1a641e354036cfa22dd0c1d",
+    "publishedSha256": "sha256:77b07fdfb62bd280587230156ccc58df7b982b16a1a641e354036cfa22dd0c1d"
+  },
+  "package/frozen-m3/manifest.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:6492c77af07fea91b9b9f1741b001c1d5648f2bd421d60234cd21137b3d95e0a",
+    "publishedSha256": "sha256:b4bd618d34c3ab5c9eeb6f5830ec7458da127790274638f0c2a5a252dcb618dd"
+  },
+  "package/frozen-m3/native-changed-revision.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:234ddab6b4760d035b97da999a5b9e5da2b56ebfe643133fdd53914d7d69f90d",
+    "publishedSha256": "sha256:234ddab6b4760d035b97da999a5b9e5da2b56ebfe643133fdd53914d7d69f90d"
+  },
+  "package/frozen-m3/native-evidence.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:9b4017af138d318955aca39ed1186954515a31fb29df4ae24782efff05823ea7",
+    "publishedSha256": "sha256:9b4017af138d318955aca39ed1186954515a31fb29df4ae24782efff05823ea7"
+  },
+  "package/frozen-m3/native-graph-viewport.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:423cadeb09b7208293fb6b6ae40f5e4881b460dcc32e603f6245f85f8416b3af",
+    "publishedSha256": "sha256:423cadeb09b7208293fb6b6ae40f5e4881b460dcc32e603f6245f85f8416b3af"
+  },
+  "package/frozen-m3/native-invalid-findings.png": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:cd854349d4af212fffe6e50567c9be42e93a30e58ddec251167e45076d83fe46",
+    "publishedSha256": "sha256:cd854349d4af212fffe6e50567c9be42e93a30e58ddec251167e45076d83fe46"
+  },
+  "package/frozen-m3/reopen.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:5e5c8027c316b819241f63dfbfad7f4542b7a1c46612015eafef7668d8d40f0b",
+    "publishedSha256": "sha256:5e5c8027c316b819241f63dfbfad7f4542b7a1c46612015eafef7668d8d40f0b"
+  },
+  "package/frozen-m3/ui7-browser.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:cfa86cadd0b94f1acb761ece18dbd544749a88ff7c6a5c4586b1e4dec2153973",
+    "publishedSha256": "sha256:cfa86cadd0b94f1acb761ece18dbd544749a88ff7c6a5c4586b1e4dec2153973"
+  },
+  "package/frozen-m3/ui7.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:55319ffcf72cd72376c6389c98e0d01c821d2491b11ff554736c6b82c7f31b0b",
+    "publishedSha256": "sha256:55319ffcf72cd72376c6389c98e0d01c821d2491b11ff554736c6b82c7f31b0b"
+  },
+  "package/packed-asset-mismatch.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:2430e4ab072a4b2e9dbf8abcb7219f890da670a35b6a40ed153c880e5cd68df4",
+    "publishedSha256": "sha256:0ee8c0d2d16b4f2a34e3700386225dc57524389f8654f68a8bc6c56638db1c60"
+  },
+  "package/preflight-identity-preflight-legacy.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:8dc895b51ebf439a50f652e200d1814e9a97daf855cce50fde59bd23d51c8d18",
+    "publishedSha256": "sha256:8dc895b51ebf439a50f652e200d1814e9a97daf855cce50fde59bd23d51c8d18"
+  },
+  "package/preflight-identity-preflight.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:6ecabfab059bbe48d64f812c844364204ff15cea1bf0421c40d8c9f780f73057",
+    "publishedSha256": "sha256:6ecabfab059bbe48d64f812c844364204ff15cea1bf0421c40d8c9f780f73057"
+  },
+  "package/preflight-unbound-refusal.log": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:f754f652344a78eb98020382de5c808ebc2c7ad5c6e0af5676203cfb2f14e42a",
+    "publishedSha256": "sha256:f754f652344a78eb98020382de5c808ebc2c7ad5c6e0af5676203cfb2f14e42a"
+  },
+  "package/second-browser-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:0d412b6d2388af9e6ac2d14c5822c5476e6b1f1ec0b03437581474c67fb91595",
+    "publishedSha256": "sha256:0d412b6d2388af9e6ac2d14c5822c5476e6b1f1ec0b03437581474c67fb91595"
+  },
+  "package/second-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:1fb511912a633186362c78b8916632f577e9c384525910a27568d0ad033e628c",
+    "publishedSha256": "sha256:1fb511912a633186362c78b8916632f577e9c384525910a27568d0ad033e628c"
+  },
+  "package/third-browser-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:b92783caa367e0e8fd6cd9d0c7756a89b61cacc9d972efb865a80de8a9a9de79",
+    "publishedSha256": "sha256:b92783caa367e0e8fd6cd9d0c7756a89b61cacc9d972efb865a80de8a9a9de79"
+  },
+  "package/third-capture-failure.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:ce5f6051d91742077cf8036bce9ca1c55eb9b1b402173fd9ee5e3b62054890d9",
+    "publishedSha256": "sha256:ce5f6051d91742077cf8036bce9ca1c55eb9b1b402173fd9ee5e3b62054890d9"
+  },
+  "regression/final/controls.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:9335bb96edf1a690fb5db0c65a4942d22663e72a72257e88fc9f0084173c74fc",
+    "publishedSha256": "sha256:9335bb96edf1a690fb5db0c65a4942d22663e72a72257e88fc9f0084173c74fc"
+  },
+  "regression/final/exits.log": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:fb88101d5484924a983a6b5bdcf24af41968ca56bdadeb150a20129e09309c54",
+    "publishedSha256": "sha256:55fdf985a9f1234d88c801b083036d8ea9a184b6e15601b435aa0c16297d0205"
+  },
+  "regression/final/inferred.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:cd6c2bf6d558c9c4c95a426c707f0aba797f528d56648728811c2182d2c85223",
+    "publishedSha256": "sha256:f7d520e348efa9393c7ca660fb2ab775588856fda90a463a6d1b7b3df17fcc86"
+  },
+  "regression/final/journey.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:7d76693558e11344c9b2952b357296b6e69549cfb86dfae47604a2afd200543c",
+    "publishedSha256": "sha256:7d76693558e11344c9b2952b357296b6e69549cfb86dfae47604a2afd200543c"
+  },
+  "regression/final/linked.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:c15ba83e2556562d3c45bcfc12070c9cc013f70562e0348d46278a9e2eedb843",
+    "publishedSha256": "sha256:c15ba83e2556562d3c45bcfc12070c9cc013f70562e0348d46278a9e2eedb843"
+  },
+  "regression/final/perspectives.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:ac5fae87855ee0b49016bf27ed6b203a18ba293718b661c985be711e02209733",
+    "publishedSha256": "sha256:ac5fae87855ee0b49016bf27ed6b203a18ba293718b661c985be711e02209733"
+  },
+  "regression/final/s05.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:53fcdebd86d7119184b8681f2355d41407298167098c0ada729252be0187bd03",
+    "publishedSha256": "sha256:53fcdebd86d7119184b8681f2355d41407298167098c0ada729252be0187bd03"
+  },
+  "regression/final/standards.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:fa4e95dcc4822ebaea0ba9ba4f65bbf67d9e7e6d0ad8efd91e67397229d56c7f",
+    "publishedSha256": "sha256:4025e580bf3fd947846da8236545a2166787ba4b2b55e595d1ddd616c1db21b8"
+  },
+  "regression/frozen-m3/controls.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:c7bce0665911c9f31a201ed17ef03ce9fc8adf006b211a662daabf9160d19dde",
+    "publishedSha256": "sha256:c7bce0665911c9f31a201ed17ef03ce9fc8adf006b211a662daabf9160d19dde"
+  },
+  "regression/frozen-m3/inferred.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:8d82a601499b0dac21b5f5798348037a21eeca6ba1ed69cd2b8425acf9bef2f9",
+    "publishedSha256": "sha256:f3a653ffe0159a6f8ea1fb418353c7700db99f50afe66806871f15e7dba4d4e8"
+  },
+  "regression/frozen-m3/journey.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:db01ebf289bd49933dc52f854ec4eaa22630ac1ede24da7fefc7f1fe69962aa3",
+    "publishedSha256": "sha256:db01ebf289bd49933dc52f854ec4eaa22630ac1ede24da7fefc7f1fe69962aa3"
+  },
+  "regression/frozen-m3/linked.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:8fc6519e60ad887dd86a0c46f9257028477a8678068242d8170cc962d4c39c2a",
+    "publishedSha256": "sha256:8fc6519e60ad887dd86a0c46f9257028477a8678068242d8170cc962d4c39c2a"
+  },
+  "regression/frozen-m3/perspectives.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:10039a094445d47fa60385df81ef812e5eb4f599c9c4a8974b63694b26032b09",
+    "publishedSha256": "sha256:10039a094445d47fa60385df81ef812e5eb4f599c9c4a8974b63694b26032b09"
+  },
+  "regression/frozen-m3/s05.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:30e2cd8aaf238d9bac346dea1169ec003be6b5aecd8b297db2a3057b673c695e",
+    "publishedSha256": "sha256:30e2cd8aaf238d9bac346dea1169ec003be6b5aecd8b297db2a3057b673c695e"
+  },
+  "regression/frozen-m3/standards.json": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:12063232dba56d6a8451e2a57d31100380cbee6482525aad447b24a41c90fb09",
+    "publishedSha256": "sha256:07971870b972b9de0cd80d15c0e2dcf398a3ab7d956fb3c5772a5dca47804f70"
+  },
+  "scripts/reopen_m4.py": {
+    "contentEncoding": "identity",
+    "nativeSha256": "sha256:819641ab9276ea8b92debec6c1aa2b75aef310cbbe731787c08bdda8a7427ae8",
+    "publishedSha256": "sha256:819641ab9276ea8b92debec6c1aa2b75aef310cbbe731787c08bdda8a7427ae8"
+  }
+}

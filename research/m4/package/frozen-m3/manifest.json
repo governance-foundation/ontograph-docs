@@ -1,0 +1,607 @@
+{
+  "acceptance": "verified",
+  "acceptedReceipt": {
+    "path": "evidence/live/receipt.json",
+    "sha256": "55319ffcf72cd72376c6389c98e0d01c821d2491b11ff554736c6b82c7f31b0b"
+  },
+  "browserChecks": "passed",
+  "build": "passed",
+  "builderSha256": "56c73692db8cc4e90272c1685d2d72fba35971ba185e13b05d6a06e71ab4cb32",
+  "checks": [
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "console-contracts",
+      "logSha256": "7d771d7226e8532b7937a0b19f27751f904f794a0ad74ff5126e76172532a487",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-contracts",
+      "logSha256": "04a3b89e58930f933d8ab0b672ad69729d5e2e1997e785278e9e8a9ff83ba287",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "verify dependency-free package manifest"
+      ],
+      "directory": "console-tokens",
+      "manifestSha256": "1838f9975e3c1fc485e1c1ba3ec8c7a3c17da91d08072ee0993f7f6cf2f7fbbe",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-tokens",
+      "logSha256": "11c39567bd788dfb23f6ba00e48319df378fa7a3413c46e77ac875a58e738618",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "console-components",
+      "logSha256": "190b84d4a98f322b3a8ae59fe046d2f7adf6c8427157788b65350d02cd0eacce",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-components",
+      "logSha256": "38ffd12efbca71c8ec85cc13580c300806d972bf02ee6f98c7b6ab3b230d605c",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "console-client",
+      "logSha256": "121c85aa75a1585eed6b5289126d3c52474cfc97610b444863f26fdde57821e8",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-client",
+      "logSha256": "fe73ff186cce4aa2cdd3b87f5bb00e061808bcdce17af9bc1aaf4603015c28e8",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "console-shell",
+      "logSha256": "2aef4f5a9b1bafa45e54193c6e654d4581e898b93586721bc1432a80e598d95b",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-shell",
+      "logSha256": "80e5d8bdf80766631a4246b0838bda036b80cae99c0c2898c74e2d252473558e",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "console-graph",
+      "logSha256": "c379c441b172fa0206af152c572b9e236ed75cc04f0edfaf3474c7d65ea627ed",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-graph",
+      "logSha256": "009fc7fc3dc69dceb470a06b63940ed98b10e16c90f8dfcc1fcac4707c70b921",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "console-operations",
+      "logSha256": "89eb16f452d646e12095d1cc99ff0531cdecf6bcde90c8053a4d4690d5eaa2fc",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "console-operations",
+      "logSha256": "6759c2d78bae87704f03bbb783c81b1ef0c719c3e5ea8cb77e205e8828229212",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "install",
+        "--no-save",
+        "--package-lock=false",
+        "../../packages/console-contracts"
+      ],
+      "directory": "console",
+      "logSha256": "44430fe0df2788c7d1eeabcd66546bc4b9793e088972d1e00bfac03c2fbe1f84",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "ontograph-console",
+      "logSha256": "0dad816f2f746beec17ca377f1dc630913cb229bd8b41c212f01919eb851fc1e",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "exec",
+        "--",
+        "tsc",
+        "--noEmit"
+      ],
+      "directory": "ontograph-console",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "ontograph-console-storybook",
+      "logSha256": "8a66f673a0598bf78e1e49f34703153cd240ff26e2a6a333e638ea5f7eaf9efe",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "exec",
+        "--",
+        "tsc",
+        "--noEmit"
+      ],
+      "directory": "ontograph-console-storybook",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "ontograph-console",
+      "logSha256": "2b40f7c45a386b3a84bfdd8234360e1a06a221b682a0d5c9dd1a833a95437e5c",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build-storybook"
+      ],
+      "directory": "ontograph-console-storybook",
+      "logSha256": "9028cf9c09704282154c8401746f47ed45f85d0910c9510d0d29bcd3844b2ef8",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "test:static"
+      ],
+      "directory": "ontograph-console-storybook",
+      "logSha256": "035e0a77d4c3d873de8e99659e13431b5dcb48520d4834a9d4595675be5fd3a2",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-contracts",
+      "logSha256": "9fb6f76cbd4679cb8f7f9bdfa8dae8dba242804cb92ca84d6d6674e43dfd41e3",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-tokens",
+      "logSha256": "408b31f856fd3677751e7d1f780b1a379f7463d8bebabbe987dac2a7c64a84c6",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-components",
+      "logSha256": "6c4c60a95aecb2edd9cd53bbf0c93de18871db6012f5e5345252be60bedf5534",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-client",
+      "logSha256": "d350a4e6f4fa179bd997afd13c1e9613d1430b3bf72bd5c5eb959e27ffbf1096",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-shell",
+      "logSha256": "d14131318724df8fb4adbef042a46f817338bbbbcbb256e63c6566888d3866e6",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-graph",
+      "logSha256": "e56fead60e9702c49bedb9e327149e92ab105eff750609445322a738db58f030",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console-operations",
+      "logSha256": "a14388ccf04de3b2ed828e8b6c9e1e68227237e1759887b35261a64ff430c825",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "pack",
+        "--ignore-scripts",
+        "--pack-destination",
+        "<console-proof>/.tmp/frozen-package/artifacts/packages"
+      ],
+      "directory": "console",
+      "logSha256": "51d63d288a1aa14701e801aac8c4a9f0d0c5f17bc9ebb3496949aa240678b099",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "directory": "console-contracts",
+      "logSha256": "52663827a6714b3b7f299d2ba84cfe761d84d841339dda89bd1517006cfffb66",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "verify dependency-free package manifest"
+      ],
+      "directory": "console-tokens",
+      "manifestSha256": "1838f9975e3c1fc485e1c1ba3ec8c7a3c17da91d08072ee0993f7f6cf2f7fbbe",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "directory": "console-components",
+      "logSha256": "bfd14905a189d7f54bb1324dbecb1a7f5d5850a372db12801f516957a0a46f3e",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "directory": "console-client",
+      "logSha256": "1b88312aec973c1c197f8c375c1f337781810fb8c010cf3a5cb8c51cfd0a3bf4",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "directory": "console-shell",
+      "logSha256": "2aef4f5a9b1bafa45e54193c6e654d4581e898b93586721bc1432a80e598d95b",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "directory": "console-graph",
+      "logSha256": "81936ca32235e5de7c31f5fb7bb586541dd83bf51032eecd8c9219845a6929a8",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "directory": "console-operations",
+      "logSha256": "49f6b04aa5a7314c39e78e3c1c37ecd1c776af07ac3eba283e582733ee7155c0",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "install",
+        "--no-save",
+        "--package-lock=false",
+        "../../packages/console-contracts"
+      ],
+      "directory": "console",
+      "logSha256": "2d2dcf2aa1f0ac5048d3c9b35825b2b3d6491aa211a91c499682d4dedbfed5b3",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "ci"
+      ],
+      "directory": "ontograph-console",
+      "logSha256": "0dad816f2f746beec17ca377f1dc630913cb229bd8b41c212f01919eb851fc1e",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "exec",
+        "--",
+        "tsc",
+        "--noEmit"
+      ],
+      "directory": "ontograph-console",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "/usr/local/bin/npm",
+        "run",
+        "build"
+      ],
+      "directory": "ontograph-console",
+      "logSha256": "f92cddd4a5b0c498ed212d7c26ddcccba297d1a19aab3e6a7c574429bfe58d47",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "existing Vite preview",
+        "exact built HTML and unconfigured service503"
+      ],
+      "logSha256": "20b48d09bd2fc4938ec13150d569e6e64fc3a036587fb962b15c64bb88d3dd84",
+      "status": "passed"
+    }
+  ],
+  "contract": "ontograph.console-review-bundle.v1",
+  "liveJourney": {
+    "binarySha256": "530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+    "receipt": "receipt.json",
+    "receiptSha256": "55319ffcf72cd72376c6389c98e0d01c821d2491b11ff554736c6b82c7f31b0b",
+    "recording": "browser/page@ecc7707938f8b3813f6eed0ba9044203.webm",
+    "recordingSha256": "963d7dd244c4c435e7434b8056091fb1074114bc51ea34b908d013a98f670b68",
+    "runtimeSourceSha": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+    "status": "verified",
+    "videoVerification": {
+      "decodedFrames": 2,
+      "height": 1100,
+      "width": 1440
+    }
+  },
+  "lockfiles": {
+    "apps/ontograph-console-storybook/package-lock.json": "313d6f4e4b4041724f9889a9212b204114733248fddc635fa454710d463583ab",
+    "apps/ontograph-console/package-lock.json": "5e9757b645ee86679770f1a352828336e599418d8c4f4f9a307b1a7c192590de",
+    "packages/console-client/package-lock.json": "b5a68e769fe2bc5f8dab7271b07dd1088b1fcd8286cf8ba06c512765e0cd4b94",
+    "packages/console-components/package-lock.json": "34a9fc9579224204c8c8951e6d771aba01c00ffee27434e23027773e630d5bff",
+    "packages/console-contracts/package-lock.json": "9f02797145a29a03d53cf576471894c620f7decb56ca2633811a79fce40d6b70",
+    "packages/console-graph/package-lock.json": "3982f32b76e26ecd3cc81347df938ba7a524df9b918173ca898fba98845df45a",
+    "packages/console-operations/package-lock.json": "9e233682c619f623955ec62c47b4221afd0cef3728833972f7d08c59d07f9e7d",
+    "packages/console-shell/package-lock.json": "04c4aa397b200f112377633a3cb58e2db972c21b0dd01344e0e4d969df2b28eb"
+  },
+  "overlays": [],
+  "publication": "local-review-only",
+  "runtimeVersions": {
+    "node": "v24.21.0",
+    "npm": "11.19.0",
+    "python": "3.14.4"
+  },
+  "scope": "Console packaging/component evidence; no deployment, semantic adoption, storage migration or C0-C7 proof",
+  "sharedPackages": {
+    "console": {
+      "@ontograph/console-client": "0.1.0",
+      "@ontograph/console-components": "0.1.0",
+      "@ontograph/console-contracts": "0.3.1",
+      "@ontograph/console-graph": "0.1.0",
+      "@ontograph/console-operations": "0.1.0",
+      "@ontograph/console-shell": "0.1.0",
+      "@ontograph/console-tokens": "0.1.0"
+    },
+    "distSha256": {
+      "console-client": {
+        "fixture.d.ts": "8324c391cb42e2bdfdb64eb2fe91b9658a0ba2878c36b33fa24c6cf44c7bfbb7",
+        "fixture.js": "353bce1d1c6ed63af9dbb48b611ba1875296bc5ec9e9eba98118241e4698dfd4",
+        "guard.d.ts": "f0e6bd4c27ca2228ff46cab4fe67fe6fe4475c3a1a51e8d1f9284a57ed1ec46e",
+        "guard.js": "65493d58792273b465444507f162cd9c48b6fe90e07ced389896d05064be6abf",
+        "http.d.ts": "37a79d81ef495d554e1a28f5d354f921a0e73536a3c1866ebc02b4011f032d7e",
+        "http.js": "369f200a2b667e45d19ae32c0b6da11539d2e13dad907cd214bdaa610db21696",
+        "index.d.ts": "4e1e595b5e5fd292c7f64bd8ae045264ed457f3095a6fcbfb7134e9ad1290b81",
+        "index.js": "0697154083e526255c09f0429a376446e420f79c732845836d3fff05950aca41",
+        "live-imports.d.ts": "4936f68655c66b817c70a321691f9663abc45e4d43eee9bd821047fe23b93c92",
+        "live-imports.js": "a469817ccb4f5a199016a966dba8e6bed451bfe5f74062aa81964e1bbeeac525",
+        "session.d.ts": "107aefdbbfdde1403823137999b9d7d612ac19daa15f60e49235e07633b5c610",
+        "session.js": "f3988f691dcf67e1ff8b9828f78c4334153d010a6cdbe2a5057dd86671d1125d",
+        "strict-wire-json.d.ts": "5ede0e9936691aeb36f892afb3b559a2514bca4024533ca6a5d7e1d856023679",
+        "strict-wire-json.js": "58454e1b04ee4826fbde63202fcb79dc64ebec269af74e52f2cb2599765cc2fb",
+        "workflow-schema.d.ts": "c9b2b3e35a09d57d547ecddddb80bd954bc0fc8fd60b9da8bdfe3d30a4c2486e",
+        "workflow-schema.js": "91a63df5b6ce2fe0d87b042853a3fca780e7c9c7b789f838301a0cfc619212a1",
+        "workflows.d.ts": "f0a19c7292b82a9698d3eac4c0ecd0ffe472e0a66f81ae05808011c857d9efdb",
+        "workflows.js": "7f2515750cc6a4b2ebca19229200b5a243a3172048ca1ab312ec94bc7b99950b"
+      },
+      "console-components": {
+        "donor/components/layout/main.d.ts": "e1a9ae9fcc1a61e01a60e31b4b097aecf7e06ad83b06a00764e37e6d9d54e179",
+        "donor/components/layout/main.js": "91a700a27dc10b46e54962672c05c4392e23b92807e4788ef562c2edce133e3c",
+        "donor/components/ui/button.d.ts": "fed260198ab828ce2b195b97ae02df6e0bfd71dfa32f0a7db3d2b4546a3e3689",
+        "donor/components/ui/button.js": "62a7966f7fb9ff034a7e7502c9a7be4711cadb5279bddc0ca6cc8e2baf2cd201",
+        "donor/components/ui/command.d.ts": "71f4e7045a1e722fde3b55006818d82ea788bdc9b27119f1a84a7ad86fe9d809",
+        "donor/components/ui/command.js": "03b66ffb5ff6a0670bb56aa1f3a62e1d3f0ab79654e4a783a7afa96269aed46c",
+        "donor/components/ui/dialog.d.ts": "7cc49a13d6dc95645c5e5d5fd44f7b3f5c69dfe80b50bbfb48ee0598195798ea",
+        "donor/components/ui/dialog.js": "576c8942e0358f3924cc637b3401ed38e0751498955fd75dc75868b2503c807d",
+        "donor/components/ui/input.d.ts": "3309423a2837bf899df1568eaa9c41430753bf2957451b4b0494c7e4f829ada1",
+        "donor/components/ui/input.js": "8d20a1d0a3c0e1e898c9e652cb7644210b1baed8a06974674f79b81bacae007a",
+        "donor/components/ui/separator.d.ts": "dbb75a08150c6031b2a036d35c99fe58bd58afb83ea378200726f7686979b649",
+        "donor/components/ui/separator.js": "53ef73dcda35dc67bb9e1ade1803c35e4a44b8697f207017f6ee7c41a90306e1",
+        "donor/components/ui/sheet.d.ts": "d76d7a53b855e40233ee94d7991f041ef08798ce237f572fa1fe5120792e0f3a",
+        "donor/components/ui/sheet.js": "0ff3a2703e2f8bc6ef0b357d8e769cbf4fba8d5dcf65f2dcf0146b644b4f12a5",
+        "donor/components/ui/sidebar.d.ts": "95f080cc929c8e61f292cea7a4f8d20fd0cf53c510598b26651b3f19a9b7910c",
+        "donor/components/ui/sidebar.js": "2c242387d078ce11f912dd484c5b88efa6ec0fa9e54b2ee90b44f06118b35eb8",
+        "donor/components/ui/skeleton.d.ts": "6ff334f1e3348c2e00624e004c3f55ab2e5a80c688642db171633a735efb9374",
+        "donor/components/ui/skeleton.js": "8857ecdbf0da018219c9b00b104d43733e871a33e3d5630c4626dff99929857f",
+        "donor/components/ui/tooltip.d.ts": "6d248991a8cfaece02458f68fed4d3e7ebbdb17833b9fd127fdaa69cf8436c69",
+        "donor/components/ui/tooltip.js": "bb2cc68dcc7391ebbcbd1935f6417a70d11fdad06a5b78302ca02515b60daa08",
+        "donor/context/layout-provider.d.ts": "1981e1f5b2cb6bca4221b840aaa16c629a879892000120a61bcac046350ac029",
+        "donor/context/layout-provider.js": "5f8d630858ed2057bc9c3d2938f82e06d43e05e05b5f2188553cbd7682da75f8",
+        "donor/hooks/use-mobile.d.ts": "32f7c168ee545e9b432d2a861f4fb0bc645e21e88c774cedf54e72d1e3ccc049",
+        "donor/hooks/use-mobile.js": "01a54bd8eba4583f85f422034bc361a1534214e1de688606c001141f020fffef",
+        "donor/index.d.ts": "514d2c3e3f7a3759420346adfca591e1141557f961ddf9b078c8c7e7bdd09e77",
+        "donor/index.js": "514d2c3e3f7a3759420346adfca591e1141557f961ddf9b078c8c7e7bdd09e77",
+        "donor/lib/cookies.d.ts": "4bce0143baccac25212f3897cea9006dc5328504f39b58e84d20980ec55e5194",
+        "donor/lib/cookies.js": "adccec52c78711c270c89add5e258ab0b8035842212190c9c424bb5caac104ee",
+        "donor/lib/utils.d.ts": "400b40fe5d5f4140993b0ac871686d2b7611ab791e8810b2e14f2d89701fc49e",
+        "donor/lib/utils.js": "a53cdfb69e2d3f3643902a991887a41bb1c255ef02c4cd057ac8c156ad32fa90",
+        "index.d.ts": "7a376df0456fee1af4c1e8a994db6b07ca17498b2e163a0e8e928a49516dedde",
+        "index.js": "5fcf706ff3d9296241689ae2ad7160e20dddcc165c58b467d4d1b2a944d76816",
+        "styles.css": "aa5625465e465f48d07ad9332e060bbcb26ecf1d96ac0e17639e09b0b42a3ed9"
+      },
+      "console-contracts": {
+        "index.d.ts": "294c93b0c0785c8f53d0a1b4655f3f1d1bced72515816a1473e32cf08d4ccf15",
+        "live-workflows.d.ts": "560d9e0d0c8a0cc6ac8459368e69605a1ee16f13fe09acbdb1d3ba0aaf0d3139"
+      },
+      "console-graph": {
+        "GraphPanel.d.ts": "b59d3dd6717410d8f7dba26f62a3d7a28b788bbdb504150feb26fd9cd25b2297",
+        "GraphPanel.js": "08c62b0d67ece9a26ceb1a88f532c1c94045a83db5aca007274541fb7c538dd5",
+        "ObjectInspector.d.ts": "a6780b4554edbddf19eb22951e956a654d41cf78bfff1b3308abf541dc2b7f03",
+        "ObjectInspector.js": "fecd9a892fe768a6a8ab5fe6a8efe194fd2b5d4360282430fab294a01572eaa9",
+        "adapter.d.ts": "2d23601d2814549100b8571c2cbe4371f9b91dee9918b5591b22f3bfdf8c5bcd",
+        "adapter.js": "bf8832712d53ded4bb013c47c2deaea3a3667806d96d21be56b7e26067280037",
+        "index.d.ts": "d750908441950dc631a40fee8c05ddcb5cf4eef70b7de00899079ba7efe655ed",
+        "index.js": "1a48e709e622336aaefc710618d8c57653b06c121c331df92a7ffe4c3a35dc31",
+        "layout.d.ts": "be10b44d892de2c38987d5091ecd906103deaf1c5201dd3912848d58ed42e0fd",
+        "layout.js": "7c2ca97da06d1d19c36b35884876c41c70c411d16b2ac030c0184af37c5e07e5",
+        "selection.d.ts": "ffb8a2736a6c2fb92fc84f05ccc1ac7294a48a514873adede3525e6b90f2b210",
+        "selection.js": "b6190fa2d9a2dd1a2e24a9deb343ffb0a47b8acb8369df6f17f60a640272111a",
+        "styles.css": "55a813c84c8f223cf9ab30eb3d990b7831ece316102fda8e146ebd6373f77165",
+        "theme.d.ts": "969ddbc73b68ff08d178f87c1782ea4c77cf60e03dea5cf83a88e7dfd739f2a6",
+        "theme.js": "8848074d10a1c236c19e82bd0dd196dd00f68d22c05add3a86625cb6ecf638ac"
+      },
+      "console-operations": {
+        "index.d.ts": "afe5fb02e1120d0039499865fe4a785a67af842f012c4a9e9ef6296810ffc4f0",
+        "index.js": "c81f9ec80a3d9a688ca4c18b149695d4b895bc66e0800b7ea01a688e2992b1e8",
+        "policy.d.ts": "574ec2fac06f48e833857e5e3041d9a3f037e0ea353e4edc0b7283f0cedbb89f",
+        "policy.js": "eb4439b3524c70d03cc8f193aa1600f9dffd233dbf60708715f1196ca20f56ca"
+      },
+      "console-shell": {
+        "Overview.d.ts": "434153fbc600c8d42d787a6d34855431c85bdf30e15f6e451733aeb675ddf5c3",
+        "Overview.js": "1ee91692c5142e1c42d7f07400437c9766d1a0d19d37a533d9a0f09f23d687f4",
+        "ShellControls.d.ts": "a63b0904d27a7961abfe69c9950f14e9a215171887965bfc41e27215faa5b8ab",
+        "ShellControls.js": "736c8d98e38d1ae1d3b22651f948664b4f5c57295462f93ad8a160275cd4402a",
+        "controls.css": "22371f519b51e8c2f6cece52201dd765da198b30f185ac82f4295e7b3bbcc82a",
+        "index.d.ts": "d948e2363ff2a454f723fdcc1f05352eda253f6e296c795354e617accdf64c9a",
+        "index.js": "08b147451151c0bb19cde1e46ee8c090b507d61809a87ee8123d7959ce491b0f",
+        "styles.css": "d6367dceb33d0e61c36eff915dc8d4189df53b8cbcc65b48e2587e27e9fe44b2"
+      },
+      "console-tokens": {
+        "donor-mapping.css": "91a4ce77bbe26a62d39d61f5e46c5f7e9bf521a5d88212fd32e9567fe9a44545",
+        "index.d.ts": "bc4af4839246ac91c8f324ceb4e34529dbbbc617d799e60014b85fc36093567b",
+        "index.js": "a702a7789399adfeead32adc440c5425bd90b719b14e41dc491b6493003bdd0c",
+        "tokens.css": "d8e931ca8836900f98ef9b3d96c2d3c82e0824977a1b0a5ea0995d838d9420e8",
+        "tokens.json": "b8724bf58e87ea4be346ea97f173490152b999d197d4f0250a7d3f14659d77bc"
+      }
+    },
+    "packedConsumer": {
+      "@ontograph/console-client": "0.1.0",
+      "@ontograph/console-components": "0.1.0",
+      "@ontograph/console-contracts": "0.3.1",
+      "@ontograph/console-graph": "0.1.0",
+      "@ontograph/console-operations": "0.1.0",
+      "@ontograph/console-shell": "0.1.0",
+      "@ontograph/console-tokens": "0.1.0"
+    },
+    "storybook": {
+      "@ontograph/console-client": "0.1.0",
+      "@ontograph/console-components": "0.1.0",
+      "@ontograph/console-contracts": "0.3.1",
+      "@ontograph/console-graph": "0.1.0",
+      "@ontograph/console-operations": "0.1.0",
+      "@ontograph/console-shell": "0.1.0",
+      "@ontograph/console-tokens": "0.1.0"
+    }
+  },
+  "sourceSha": "157084c990032912f6963085ca999f41d287d329"
+}

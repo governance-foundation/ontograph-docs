@@ -1,0 +1,3 @@
+{"contract": "ontograph.console-decoder-qualification.v1", "decoderPath": "<Playwright-cache>/ffmpeg-1013/ffmpeg-linux", "decoderSha256": "e829f7f8c497178109f4a388247b778a86637bf075d7bba5834c797a9d61a269", "liveAcceptance": false, "specimenSha256": "9859f9417a78dd21c7e2473f61c0f0e52629080ef4baa7fb6a729786fe581304", "status": "qualified", "videoVerification": {"decodedFrames": 2, "height": 16, "width": 16}}
+decoder_ready: <Playwright-cache>/ffmpeg-1013/ffmpeg-linux
+classification: trusted-local-decoder-prerequisite-satisfied

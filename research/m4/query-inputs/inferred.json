@@ -1,0 +1,1309 @@
+{
+  "inferred": {
+    "records": [
+      {
+        "kind": "specialization-answer",
+        "output": {
+          "gap": "no-direct-source-specialization",
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:missionary-unit--organisational-unit",
+              "from": "business-organisation:class:missionary-unit",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:organisational-unit",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+              "declarationId": "core-agents:generalization:organisational-unit--organisation",
+              "from": "core-agents:class:organisational-unit",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+              "sourcePath": "models/core-agents.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#41-core-agents",
+                "doi:10.1016/j.is.2012.09.004",
+                "doi:10.3233/AO-210256",
+                "isbn:9075176813",
+                "url:http://doc.utwente.nl/50826",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:organisation",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "origin": "inferred",
+          "question": {
+            "from": "business-organisation:class:missionary-unit",
+            "to": "core-agents:class:organisation"
+          },
+          "reason": "The query composed the listed specialization edges into a transitive path.",
+          "status": "answered"
+        },
+        "ref": "active:0"
+      },
+      {
+        "kind": "specialization-answer",
+        "output": {
+          "gap": "no-direct-source-specialization",
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:structural-unit--organisational-unit",
+              "from": "business-organisation:class:structural-unit",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:organisational-unit",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+              "declarationId": "core-agents:generalization:organisational-unit--organisation",
+              "from": "core-agents:class:organisational-unit",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+              "sourcePath": "models/core-agents.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#41-core-agents",
+                "doi:10.1016/j.is.2012.09.004",
+                "doi:10.3233/AO-210256",
+                "isbn:9075176813",
+                "url:http://doc.utwente.nl/50826",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:organisation",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "origin": "inferred",
+          "question": {
+            "from": "business-organisation:class:structural-unit",
+            "to": "core-agents:class:organisation"
+          },
+          "reason": "The query composed the listed specialization edges into a transitive path.",
+          "status": "answered"
+        },
+        "ref": "active:1"
+      },
+      {
+        "kind": "specialization-answer",
+        "output": {
+          "gap": "specialization-path-requires-governed-linkage",
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:example-staffing",
+              "contentDigest": "sha256:e2964cd9894ab21412d3f0f9481211a153afb5aaf923f37ddea3df531ad76286",
+              "declarationId": "example-staffing:connection:contractor-worker",
+              "findings": [
+                {
+                  "justification": "A rigid or semi-rigid type cannot specialize an anti-rigid type: if every instance of the specific type is necessarily so, it would necessarily instantiate the contingent general type (Guizzardi 2005; gufoshapes:RigidOrSemiRigidShape).",
+                  "message": "rigid/semi-rigid «subkind» example-staffing:class:contractor specializes anti-rigid «role» example-agents:class:worker",
+                  "relatedRefs": [
+                    "example-staffing:class:contractor",
+                    "example-agents:class:worker"
+                  ],
+                  "ruleId": "OG-UFO-RIGID-UNDER-ANTIRIGID",
+                  "severity": "error",
+                  "sourcePointer": "/elements/11",
+                  "sourceRef": "example-staffing:connection:contractor-worker"
+                }
+              ],
+              "from": "example-staffing:class:contractor",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:ed835bcd9f816d06edc460e91574e91d97e7a5848f33601b221cff1a6309bb87",
+              "sourcePath": "connections/connections.json",
+              "sourceRefs": [
+                "readme:README.md"
+              ],
+              "state": "proposed",
+              "to": "example-agents:class:worker",
+              "validationBasis": "connection-checks-require-review",
+              "version": "0.1.0"
+            }
+          ],
+          "origin": "inferred",
+          "question": {
+            "from": "example-staffing:class:contractor",
+            "to": "example-agents:class:worker"
+          },
+          "reason": "The opt-in query found a path through a proposed connection.",
+          "status": "unconfirmed"
+        },
+        "ref": "declared-opt-in:1"
+      },
+      {
+        "kind": "dependency-selection",
+        "output": {
+          "autoLoaded": true,
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "gap": "dependent-cartridge-outside-requested-set",
+          "kind": "domain",
+          "origin": "inferred",
+          "reason": "The resolver selected an exact dependency outside the requested cartridge set.",
+          "requiredBy": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "exactContentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "exactContentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "exactContentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "exactContentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "exactContentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "ref": "cartridge:governance-foundation:core-agents"
+      },
+      {
+        "kind": "dependency-selection",
+        "output": {
+          "autoLoaded": true,
+          "cartridgeId": "cartridge:governance-foundation:core-time-events",
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "gap": "dependent-cartridge-outside-requested-set",
+          "kind": "domain",
+          "origin": "inferred",
+          "reason": "The resolver selected an exact dependency outside the requested cartridge set.",
+          "requiredBy": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "exactContentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "exactContentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "exactContentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "exactContentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "ref": "cartridge:governance-foundation:core-time-events"
+      },
+      {
+        "kind": "dependency-selection",
+        "output": {
+          "autoLoaded": true,
+          "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+          "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+          "gap": "dependent-cartridge-outside-requested-set",
+          "kind": "domain",
+          "origin": "inferred",
+          "reason": "The resolver selected an exact dependency outside the requested cartridge set.",
+          "requiredBy": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "exactContentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "exactContentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "exactContentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "ref": "cartridge:governance-foundation:core-roles-relators"
+      },
+      {
+        "kind": "dependency-selection",
+        "output": {
+          "autoLoaded": true,
+          "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+          "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+          "gap": "dependent-cartridge-outside-requested-set",
+          "kind": "domain",
+          "origin": "inferred",
+          "reason": "The resolver selected an exact dependency outside the requested cartridge set.",
+          "requiredBy": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "exactContentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "exactContentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "ref": "cartridge:governance-foundation:core-qualities-measurement"
+      },
+      {
+        "kind": "dependency-selection",
+        "output": {
+          "autoLoaded": true,
+          "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+          "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+          "gap": "dependent-cartridge-outside-requested-set",
+          "kind": "domain",
+          "origin": "inferred",
+          "reason": "The resolver selected an exact dependency outside the requested cartridge set.",
+          "requiredBy": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "exactContentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "ref": "cartridge:governance-foundation:core-resources-objects"
+      },
+      {
+        "kind": "dependency-selection",
+        "output": {
+          "autoLoaded": true,
+          "cartridgeId": "cartridge:governance-foundation:core-location",
+          "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+          "gap": "dependent-cartridge-outside-requested-set",
+          "kind": "domain",
+          "origin": "inferred",
+          "reason": "The resolver selected an exact dependency outside the requested cartridge set.",
+          "requiredBy": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "dependency": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "exactContentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+                "versionReq": ">=0.1.0 <0.2.0"
+              },
+              "version": "0.1.0"
+            }
+          ],
+          "version": "0.1.0"
+        },
+        "ref": "cartridge:governance-foundation:core-location"
+      },
+      {
+        "kind": "association-candidate",
+        "output": {
+          "boundary": {
+            "canonical": false,
+            "infersIdentityFromLabel": false,
+            "isEvidence": false,
+            "reviewRequired": true
+          },
+          "candidateRef": "association-candidate:e8c31914e6ac73030adb5e1ed50294337001af741faa7f61536996795ecb6174",
+          "cartridge": {
+            "cartridgeRef": "cartridge:ontouml-refinement-fixture-v1",
+            "currentDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "preparedDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          "caveatRefs": [
+            "caveat:association-not-evidence",
+            "caveat:identity-not-resolved"
+          ],
+          "contractVersion": "ontograph.refinement.association-candidate.v0.1",
+          "endpointRefs": [
+            "source-term:maintenance-activity",
+            "source-term:permit-ip-9"
+          ],
+          "explanation": "Ranked from 1 exact source-layout context(s): sentence=10000, paragraph=10000, heading=10000, proximity=9336, recurrence=0 basis points.",
+          "featureProfile": {
+            "profileDigest": "sha256:73a569f5732c502ac325a3d8d9732c5848ea0eb1d1231463f67359c17dc58036",
+            "profileId": "association-profile:source-layout-v0.1",
+            "profileVersion": "0.1.0"
+          },
+          "features": {
+            "contextCount": 1,
+            "distinctArtifactCount": 1,
+            "proximityBasisPoints": 9336,
+            "recurrenceBasisPoints": 0,
+            "sameHeadingBasisPoints": 10000,
+            "sameParagraphBasisPoints": 10000,
+            "sameSentenceBasisPoints": 10000
+          },
+          "freshness": {
+            "mismatches": [],
+            "state": "fresh"
+          },
+          "gap": "association-requires-relation-family-review",
+          "gapRefs": [],
+          "lifecycle": "ranked-for-review",
+          "origin": "inferred",
+          "reason": "Ranked from 1 exact source-layout context(s): sentence=10000, paragraph=10000, heading=10000, proximity=9336, recurrence=0 basis points.",
+          "relationFamilyAlternatives": [],
+          "scoreBasisPoints": 8900,
+          "source": {
+            "corpusRef": "corpus:maintenance-notes-v1",
+            "currentDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "preparedDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "sourceContexts": [
+            {
+              "artifactRef": "artifact:maintenance-note-a",
+              "distanceBytes": 34,
+              "leftMentionRef": "mention:note-a:activity",
+              "leftSpanRef": "span:note-a:55-75",
+              "rightMentionRef": "mention:note-a:permit-ip-9",
+              "rightSpanRef": "span:note-a:0-21",
+              "sameHeading": true,
+              "sameParagraph": true,
+              "sameSentence": true,
+              "sourceRef": "source:maintenance-notes"
+            }
+          ],
+          "workspace": {
+            "currentDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "preparedDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "workspaceRef": "workspace:maintenance-fixture"
+          }
+        },
+        "ref": "association-candidate:e8c31914e6ac73030adb5e1ed50294337001af741faa7f61536996795ecb6174"
+      },
+      {
+        "kind": "association-candidate",
+        "output": {
+          "boundary": {
+            "canonical": false,
+            "infersIdentityFromLabel": false,
+            "isEvidence": false,
+            "reviewRequired": true
+          },
+          "candidateRef": "association-candidate:2a6bc42beda99870669afe642e17c1144f0dfc979f12ba0d5f9ce7014d2f6f80",
+          "cartridge": {
+            "cartridgeRef": "cartridge:ontouml-refinement-fixture-v1",
+            "currentDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "preparedDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          "caveatRefs": [
+            "caveat:association-not-evidence",
+            "caveat:identity-not-resolved"
+          ],
+          "contractVersion": "ontograph.refinement.association-candidate.v0.1",
+          "endpointRefs": [
+            "source-term:maintenance-activity",
+            "source-term:pump-p-17"
+          ],
+          "explanation": "Ranked from 1 exact source-layout context(s): sentence=10000, paragraph=10000, heading=10000, proximity=9785, recurrence=0 basis points.",
+          "featureProfile": {
+            "profileDigest": "sha256:73a569f5732c502ac325a3d8d9732c5848ea0eb1d1231463f67359c17dc58036",
+            "profileId": "association-profile:source-layout-v0.1",
+            "profileVersion": "0.1.0"
+          },
+          "features": {
+            "contextCount": 1,
+            "distinctArtifactCount": 1,
+            "proximityBasisPoints": 9785,
+            "recurrenceBasisPoints": 0,
+            "sameHeadingBasisPoints": 10000,
+            "sameParagraphBasisPoints": 10000,
+            "sameSentenceBasisPoints": 10000
+          },
+          "freshness": {
+            "mismatches": [],
+            "state": "fresh"
+          },
+          "gap": "association-requires-relation-family-review",
+          "gapRefs": [],
+          "lifecycle": "ranked-for-review",
+          "origin": "inferred",
+          "reason": "Ranked from 1 exact source-layout context(s): sentence=10000, paragraph=10000, heading=10000, proximity=9785, recurrence=0 basis points.",
+          "relationFamilyAlternatives": [],
+          "scoreBasisPoints": 8968,
+          "source": {
+            "corpusRef": "corpus:maintenance-notes-v1",
+            "currentDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "preparedDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "sourceContexts": [
+            {
+              "artifactRef": "artifact:maintenance-note-a",
+              "distanceBytes": 11,
+              "leftMentionRef": "mention:note-a:activity",
+              "leftSpanRef": "span:note-a:55-75",
+              "rightMentionRef": "mention:note-a:pump-p-17",
+              "rightSpanRef": "span:note-a:35-44",
+              "sameHeading": true,
+              "sameParagraph": true,
+              "sameSentence": true,
+              "sourceRef": "source:maintenance-notes"
+            }
+          ],
+          "workspace": {
+            "currentDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "preparedDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "workspaceRef": "workspace:maintenance-fixture"
+          }
+        },
+        "ref": "association-candidate:2a6bc42beda99870669afe642e17c1144f0dfc979f12ba0d5f9ce7014d2f6f80"
+      },
+      {
+        "kind": "association-candidate",
+        "output": {
+          "boundary": {
+            "canonical": false,
+            "infersIdentityFromLabel": false,
+            "isEvidence": false,
+            "reviewRequired": true
+          },
+          "candidateRef": "association-candidate:ec141334fd0249951788f4d69621b8a485bc53d459e629ce55d092d78ac72158",
+          "cartridge": {
+            "cartridgeRef": "cartridge:ontouml-refinement-fixture-v1",
+            "currentDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "preparedDigest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          },
+          "caveatRefs": [
+            "caveat:association-not-evidence",
+            "caveat:co-mention-does-not-establish-mediation",
+            "caveat:identity-not-resolved"
+          ],
+          "contractVersion": "ontograph.refinement.association-candidate.v0.1",
+          "endpointRefs": [
+            "source-term:permit-ip-9",
+            "source-term:pump-p-17"
+          ],
+          "explanation": "Ranked from 2 exact source-layout context(s): sentence=5000, paragraph=10000, heading=10000, proximity=9678, recurrence=5000 basis points.",
+          "featureProfile": {
+            "profileDigest": "sha256:73a569f5732c502ac325a3d8d9732c5848ea0eb1d1231463f67359c17dc58036",
+            "profileId": "association-profile:source-layout-v0.1",
+            "profileVersion": "0.1.0"
+          },
+          "features": {
+            "contextCount": 2,
+            "distinctArtifactCount": 2,
+            "proximityBasisPoints": 9678,
+            "recurrenceBasisPoints": 5000,
+            "sameHeadingBasisPoints": 10000,
+            "sameParagraphBasisPoints": 10000,
+            "sameSentenceBasisPoints": 5000
+          },
+          "freshness": {
+            "mismatches": [],
+            "state": "fresh"
+          },
+          "gap": "association-requires-relation-family-review",
+          "gapRefs": [
+            "semantic-gap:permit-identity-provider",
+            "semantic-gap:permit-pump-relation-family"
+          ],
+          "lifecycle": "ranked-for-review",
+          "origin": "inferred",
+          "reason": "Ranked from 2 exact source-layout context(s): sentence=5000, paragraph=10000, heading=10000, proximity=9678, recurrence=5000 basis points.",
+          "relationFamilyAlternatives": [
+            "relation-family:mediation",
+            "relation-family:participation"
+          ],
+          "scoreBasisPoints": 7702,
+          "source": {
+            "corpusRef": "corpus:maintenance-notes-v1",
+            "currentDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "preparedDigest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          },
+          "sourceContexts": [
+            {
+              "artifactRef": "artifact:maintenance-note-a",
+              "distanceBytes": 14,
+              "leftMentionRef": "mention:note-a:permit-ip-9",
+              "leftSpanRef": "span:note-a:0-21",
+              "rightMentionRef": "mention:note-a:pump-p-17",
+              "rightSpanRef": "span:note-a:35-44",
+              "sameHeading": true,
+              "sameParagraph": true,
+              "sameSentence": true,
+              "sourceRef": "source:maintenance-notes"
+            },
+            {
+              "artifactRef": "artifact:maintenance-note-b",
+              "distanceBytes": 19,
+              "leftMentionRef": "mention:note-b:permit-ip-9",
+              "leftSpanRef": "span:note-b:0-21",
+              "rightMentionRef": "mention:note-b:pump-p-17",
+              "rightSpanRef": "span:note-b:40-49",
+              "sameHeading": true,
+              "sameParagraph": true,
+              "sameSentence": false,
+              "sourceRef": "source:maintenance-notes"
+            }
+          ],
+          "workspace": {
+            "currentDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "preparedDigest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "workspaceRef": "workspace:maintenance-fixture"
+          }
+        },
+        "ref": "association-candidate:ec141334fd0249951788f4d69621b8a485bc53d459e629ce55d092d78ac72158"
+      },
+      {
+        "kind": "temporal-question",
+        "output": {
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "gap": "Determine whether the competing end time denotes a different event",
+          "kind": "source-clarification",
+          "origin": "inferred",
+          "predicate": "appointmentEffectiveEnd",
+          "prompt": "Does 11:45 UTC refer to the appointment end or another event?",
+          "questionRef": "question:temporal-clarification:20fc0f7ce35a28b9bf8c65fe086f56476be08d3d8dfc15c4506f1c4a83032e05",
+          "reason": "Two exact source locators give different end times for the same subject",
+          "sourceRefs": [
+            {
+              "artifactRef": "artifact:temporal-2",
+              "digest": "sha256:3228676de03c90731871c64f9232a57e495431a732858958c2ec0681216bdebe",
+              "path": "fixtures/giancarlo-demonstration/instances.json",
+              "receiptRef": "source-import-receipt:temporal-2-temporal-2",
+              "selector": "/relators/1",
+              "selectorType": "json-pointer",
+              "sourceRef": "source:temporal-2"
+            },
+            {
+              "artifactRef": "artifact:temporal-3",
+              "digest": "sha256:599b9c35460780600d6e16c999974a59954d6153736966ac300ea2101fd80d11",
+              "line": 3,
+              "path": "sources/challenge.md",
+              "receiptRef": "source-import-receipt:temporal-3-temporal-3",
+              "selector": "For appointment:two only, the facilities log lists 2024-02-29T11:45:00Z as its end. This conflicts with the research register's 13:00 UTC end. The log gives no authority to amend the appointment register.",
+              "selectorType": "text-fragment",
+              "sourceRef": "source:temporal-3"
+            }
+          ],
+          "targetRef": "appointment:two"
+        },
+        "ref": "cli:question:temporal-clarification:20fc0f7ce35a28b9bf8c65fe086f56476be08d3d8dfc15c4506f1c4a83032e05"
+      },
+      {
+        "kind": "temporal-question",
+        "output": {
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "gap": "Determine whether the competing end time denotes a different event",
+          "kind": "source-clarification",
+          "origin": "inferred",
+          "predicate": "appointmentEffectiveEnd",
+          "prompt": "Does 11:45 UTC refer to the appointment end or another event?",
+          "questionRef": "question:temporal-clarification:20fc0f7ce35a28b9bf8c65fe086f56476be08d3d8dfc15c4506f1c4a83032e05",
+          "reason": "Two exact source locators give different end times for the same subject",
+          "sourceRefs": [
+            {
+              "artifactRef": "artifact:temporal-2",
+              "digest": "sha256:3228676de03c90731871c64f9232a57e495431a732858958c2ec0681216bdebe",
+              "path": "fixtures/giancarlo-demonstration/instances.json",
+              "receiptRef": "source-import-receipt:temporal-2-temporal-2",
+              "selector": "/relators/1",
+              "selectorType": "json-pointer",
+              "sourceRef": "source:temporal-2"
+            },
+            {
+              "artifactRef": "artifact:temporal-3",
+              "digest": "sha256:599b9c35460780600d6e16c999974a59954d6153736966ac300ea2101fd80d11",
+              "line": 3,
+              "path": "sources/challenge.md",
+              "receiptRef": "source-import-receipt:temporal-3-temporal-3",
+              "selector": "For appointment:two only, the facilities log lists 2024-02-29T11:45:00Z as its end. This conflicts with the research register's 13:00 UTC end. The log gives no authority to amend the appointment register.",
+              "selectorType": "text-fragment",
+              "sourceRef": "source:temporal-3"
+            }
+          ],
+          "targetRef": "appointment:two"
+        },
+        "ref": "api:question:temporal-clarification:20fc0f7ce35a28b9bf8c65fe086f56476be08d3d8dfc15c4506f1c4a83032e05"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "canonicalMutationAttempted": false,
+          "evidenceNeedRef": "evidence-need:beneficiary-source-span",
+          "expectedAnswerShape": "source-backed beneficiary phrase with source span ref",
+          "gap": "gap:slot-completion-beneficiary",
+          "gapRef": "gap:slot-completion-beneficiary",
+          "modelAreaRef": "model-area:value-beneficiary",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What source-backed value completes the required slot model-area:value-beneficiary slot slot:beneficiary? Expected answer shape: source-backed beneficiary phrase with source span ref. Evidence need: evidence-need:beneficiary-source-span.",
+          "questionKind": "missing-required-slot",
+          "questionPatternRef": "question-pattern:what-value-is-sought",
+          "questionRef": "question-cmp-value-planning-gap-slot-completion-beneficiary",
+          "reason": "missing required slot gap gap:slot-completion-beneficiary requires evidence-need:beneficiary-source-span for model-area:value-beneficiary in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion using question pattern question-pattern:what-value-is-sought.",
+          "slotRef": "slot:beneficiary",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "question-cmp-value-planning-gap-slot-completion-beneficiary"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "canonicalMutationAttempted": false,
+          "evidenceNeedRef": "evidence-need:measure-source",
+          "expectedAnswerShape": "reviewable measure candidate plus source ref",
+          "gap": "gap:discovery-outcome-measure",
+          "gapRef": "gap:discovery-outcome-measure",
+          "modelAreaRef": "model-area:outcome-measure",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What source material should be reviewed for the unexplored model area model-area:outcome-measure? Expected answer shape: reviewable measure candidate plus source ref. Evidence need: evidence-need:measure-source.",
+          "questionKind": "unexplored-model-area",
+          "questionPatternRef": "question-pattern:how-measured",
+          "questionRef": "question-cmp-value-planning-gap-discovery-outcome-measure",
+          "reason": "unexplored model area gap gap:discovery-outcome-measure requires evidence-need:measure-source for model-area:outcome-measure in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion using question pattern question-pattern:how-measured.",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "question-cmp-value-planning-gap-discovery-outcome-measure"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "canonicalMutationAttempted": false,
+          "evidenceNeedRef": "evidence-need:conflict-resolution-source",
+          "expectedAnswerShape": "comparison of conflicting source spans",
+          "gap": "gap:contradictory-success-signals",
+          "gapRef": "gap:contradictory-success-signals",
+          "modelAreaRef": "model-area:success-signal",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What evidence resolves the contradiction in model-area:success-signal? Expected answer shape: comparison of conflicting source spans. Evidence need: evidence-need:conflict-resolution-source.",
+          "questionKind": "contradiction",
+          "questionRef": "question-cmp-value-planning-gap-contradictory-success-signals",
+          "reason": "contradictory evidence gap gap:contradictory-success-signals requires evidence-need:conflict-resolution-source for model-area:success-signal in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "question-cmp-value-planning-gap-contradictory-success-signals"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "canonicalMutationAttempted": false,
+          "evidenceNeedRef": "evidence-need:fresh-source-version",
+          "expectedAnswerShape": "current source version ref and changed priority note",
+          "gap": "gap:stale-priority-source",
+          "gapRef": "gap:stale-priority-source",
+          "modelAreaRef": "model-area:priority",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What refreshed source version should be checked for model-area:priority? Expected answer shape: current source version ref and changed priority note. Evidence need: evidence-need:fresh-source-version.",
+          "questionKind": "stale-area",
+          "questionRef": "question-cmp-value-planning-gap-stale-priority-source",
+          "reason": "stale model area gap gap:stale-priority-source requires evidence-need:fresh-source-version for model-area:priority in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "question-cmp-value-planning-gap-stale-priority-source"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "canonicalMutationAttempted": false,
+          "evidenceNeedRef": "evidence-need:stronger-tradeoff-evidence",
+          "expectedAnswerShape": "stronger evidence ref or explicit unresolved caveat",
+          "gap": "gap:weak-evidence-tradeoff",
+          "gapRef": "gap:weak-evidence-tradeoff",
+          "modelAreaRef": "model-area:tradeoff",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What stronger evidence is needed for model-area:tradeoff? Expected answer shape: stronger evidence ref or explicit unresolved caveat. Evidence need: evidence-need:stronger-tradeoff-evidence.",
+          "questionKind": "weak-evidence",
+          "questionRef": "question-cmp-value-planning-gap-weak-evidence-tradeoff",
+          "reason": "weak evidence gap gap:weak-evidence-tradeoff requires evidence-need:stronger-tradeoff-evidence for model-area:tradeoff in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "question-cmp-value-planning-gap-weak-evidence-tradeoff"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "canonicalMutationAttempted": false,
+          "evidenceNeedRef": "evidence-need:reviewable-reconciliation",
+          "expectedAnswerShape": "role-reviewable reconciliation proposal, not a canonical assertion",
+          "gap": "gap:reconcile-value-outcome",
+          "gapRef": "gap:reconcile-value-outcome",
+          "modelAreaRef": "model-area:value-to-outcome",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What reviewable reconciliation is needed for model-area:value-to-outcome? Expected answer shape: role-reviewable reconciliation proposal, not a canonical assertion. Evidence need: evidence-need:reviewable-reconciliation.",
+          "questionKind": "reconciliation-need",
+          "questionRef": "question-cmp-value-planning-gap-reconcile-value-outcome",
+          "reason": "reconciliation need gap gap:reconcile-value-outcome requires evidence-need:reviewable-reconciliation for model-area:value-to-outcome in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "question-cmp-value-planning-gap-reconcile-value-outcome"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "coverage-gap-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:beneficiary-source-span",
+          "expectedAnswerShape": "source-backed beneficiary phrase with source span ref",
+          "gap": "gap:ga11-coverage-question",
+          "gapRef": "gap:ga11-coverage-question",
+          "modelAreaRef": "model-area:value-beneficiary",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "questionKind": "missing-required-slot",
+          "questionPatternRef": "question-pattern:what-value-is-sought",
+          "questionRef": "question:ga11-coverage-question",
+          "reason": "generated from live coverage or semantic gap state",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question:ga11-coverage-question"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "live-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:beneficiary-source-span",
+          "expectedAnswerShape": "source-backed beneficiary phrase with source span ref",
+          "fixtureRef": "fixture:model-aware-question-generation-valid",
+          "gap": "gap:slot-completion-beneficiary",
+          "gapRef": "gap:slot-completion-beneficiary",
+          "modelAreaRef": "model-area:value-beneficiary",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What source-backed value completes the required slot model-area:value-beneficiary slot slot:beneficiary? Expected answer shape: source-backed beneficiary phrase with source span ref. Evidence need: evidence-need:beneficiary-source-span.",
+          "questionKind": "missing-required-slot",
+          "questionPatternRef": "question-pattern:what-value-is-sought",
+          "questionRef": "question-cmp-value-planning-gap-slot-completion-beneficiary",
+          "reason": "missing required slot gap gap:slot-completion-beneficiary requires evidence-need:beneficiary-source-span for model-area:value-beneficiary in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion using question pattern question-pattern:what-value-is-sought.",
+          "slotRef": "slot:beneficiary",
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question-cmp-value-planning-gap-slot-completion-beneficiary"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "live-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:measure-source",
+          "expectedAnswerShape": "reviewable measure candidate plus source ref",
+          "fixtureRef": "fixture:model-aware-question-generation-valid",
+          "gap": "gap:discovery-outcome-measure",
+          "gapRef": "gap:discovery-outcome-measure",
+          "modelAreaRef": "model-area:outcome-measure",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What source material should be reviewed for the unexplored model area model-area:outcome-measure? Expected answer shape: reviewable measure candidate plus source ref. Evidence need: evidence-need:measure-source.",
+          "questionKind": "unexplored-model-area",
+          "questionPatternRef": "question-pattern:how-measured",
+          "questionRef": "question-cmp-value-planning-gap-discovery-outcome-measure",
+          "reason": "unexplored model area gap gap:discovery-outcome-measure requires evidence-need:measure-source for model-area:outcome-measure in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion using question pattern question-pattern:how-measured.",
+          "slotRef": null,
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question-cmp-value-planning-gap-discovery-outcome-measure"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "live-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:conflict-resolution-source",
+          "expectedAnswerShape": "comparison of conflicting source spans",
+          "fixtureRef": "fixture:model-aware-question-generation-valid",
+          "gap": "gap:contradictory-success-signals",
+          "gapRef": "gap:contradictory-success-signals",
+          "modelAreaRef": "model-area:success-signal",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What evidence resolves the contradiction in model-area:success-signal? Expected answer shape: comparison of conflicting source spans. Evidence need: evidence-need:conflict-resolution-source.",
+          "questionKind": "contradiction",
+          "questionPatternRef": null,
+          "questionRef": "question-cmp-value-planning-gap-contradictory-success-signals",
+          "reason": "contradictory evidence gap gap:contradictory-success-signals requires evidence-need:conflict-resolution-source for model-area:success-signal in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "slotRef": null,
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question-cmp-value-planning-gap-contradictory-success-signals"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "live-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:fresh-source-version",
+          "expectedAnswerShape": "current source version ref and changed priority note",
+          "fixtureRef": "fixture:model-aware-question-generation-valid",
+          "gap": "gap:stale-priority-source",
+          "gapRef": "gap:stale-priority-source",
+          "modelAreaRef": "model-area:priority",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What refreshed source version should be checked for model-area:priority? Expected answer shape: current source version ref and changed priority note. Evidence need: evidence-need:fresh-source-version.",
+          "questionKind": "stale-area",
+          "questionPatternRef": null,
+          "questionRef": "question-cmp-value-planning-gap-stale-priority-source",
+          "reason": "stale model area gap gap:stale-priority-source requires evidence-need:fresh-source-version for model-area:priority in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "slotRef": null,
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question-cmp-value-planning-gap-stale-priority-source"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "live-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:stronger-tradeoff-evidence",
+          "expectedAnswerShape": "stronger evidence ref or explicit unresolved caveat",
+          "fixtureRef": "fixture:model-aware-question-generation-valid",
+          "gap": "gap:weak-evidence-tradeoff",
+          "gapRef": "gap:weak-evidence-tradeoff",
+          "modelAreaRef": "model-area:tradeoff",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What stronger evidence is needed for model-area:tradeoff? Expected answer shape: stronger evidence ref or explicit unresolved caveat. Evidence need: evidence-need:stronger-tradeoff-evidence.",
+          "questionKind": "weak-evidence",
+          "questionPatternRef": null,
+          "questionRef": "question-cmp-value-planning-gap-weak-evidence-tradeoff",
+          "reason": "weak evidence gap gap:weak-evidence-tradeoff requires evidence-need:stronger-tradeoff-evidence for model-area:tradeoff in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "slotRef": null,
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question-cmp-value-planning-gap-weak-evidence-tradeoff"
+      },
+      {
+        "kind": "model-aware-question",
+        "output": {
+          "activeCartridgeRef": "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+          "canonicalMutationAttempted": false,
+          "canonicalStateMutated": false,
+          "createsApproval": false,
+          "createsAssertion": false,
+          "createsPromotion": false,
+          "derivationKind": "live-question-generation",
+          "derivedFrom": "sha256:3c3e22b4ab682abf33ce209ae0b15de576fe1c76a1fae29e24ad5951c3ed9694",
+          "evidenceNeedRef": "evidence-need:reviewable-reconciliation",
+          "expectedAnswerShape": "role-reviewable reconciliation proposal, not a canonical assertion",
+          "fixtureRef": "fixture:model-aware-question-generation-valid",
+          "gap": "gap:reconcile-value-outcome",
+          "gapRef": "gap:reconcile-value-outcome",
+          "modelAreaRef": "model-area:value-to-outcome",
+          "origin": "inferred",
+          "packageId": "cmp:value-planning",
+          "packageVersion": "2026.05.18",
+          "prompt": "What reviewable reconciliation is needed for model-area:value-to-outcome? Expected answer shape: role-reviewable reconciliation proposal, not a canonical assertion. Evidence need: evidence-need:reviewable-reconciliation.",
+          "questionKind": "reconciliation-need",
+          "questionPatternRef": null,
+          "questionRef": "question-cmp-value-planning-gap-reconcile-value-outcome",
+          "reason": "reconciliation need gap gap:reconcile-value-outcome requires evidence-need:reviewable-reconciliation for model-area:value-to-outcome in package cmp:value-planning@2026.05.18 with source scope source:value-planning-interview; generate a reviewable question, not a canonical assertion.",
+          "slotRef": null,
+          "sourceRefs": [
+            "source:value-planning-interview"
+          ],
+          "truthStatus": "question-not-assertion"
+        },
+        "ref": "brain:question-cmp-value-planning-gap-reconcile-value-outcome"
+      },
+      {
+        "kind": "canon-guidance-question",
+        "output": {
+          "affectedElementRef": "relation:employment:employer-employee",
+          "affectedElementVersionRef": "relation-version:employment:employer-employee:v1",
+          "candidateRef": "accepted-exception:employment-mediation:bounded",
+          "conflictRefs": [],
+          "evidenceRefs": [
+            "evidence:exception:employment-mediation:bounded"
+          ],
+          "gap": "exception-rereview-trigger-unverified",
+          "limitationRefs": [
+            "limitation:exception-does-not-erase-finding"
+          ],
+          "origin": "inferred",
+          "prompt": "Has 'trigger:employment-model:scope-change' occurred, requiring review of exception 'accepted-exception:employment-mediation:bounded' without erasing finding 'finding-record:employment-mediation:1'?",
+          "provenanceRefs": [
+            "provenance:exception:employment-mediation:bounded"
+          ],
+          "questionKind": "exception-rereview",
+          "questionRef": "question:accepted-exception:employment-mediation:bounded:rereview-trigger",
+          "reason": "The accepted exception has a recorded condition for re-review.",
+          "reviewDecisionRefs": [
+            "review-decision:exception:employment-mediation:accepted"
+          ],
+          "reviewState": "present",
+          "selected": false,
+          "subjectFindingRecordRef": "finding-record:employment-mediation:1"
+        },
+        "ref": "question:accepted-exception:employment-mediation:bounded:rereview-trigger"
+      },
+      {
+        "kind": "canon-guidance-question",
+        "output": {
+          "affectedElementRef": "relation:employment:employer-employee",
+          "affectedElementVersionRef": "relation-version:employment:employer-employee:v1",
+          "candidateRef": "repair-proposal:add-employment-relator-and-mediations",
+          "conflictRefs": [],
+          "evidenceRefs": [
+            "evidence:repair-guidance:employment-mediation:1"
+          ],
+          "gap": "repair-applicability-unreviewed",
+          "limitationRefs": [
+            "limitation:repair-guidance-is-nonmutating-advice"
+          ],
+          "origin": "inferred",
+          "prompt": "Does supplied evidence establish that 'repair-proposal:add-employment-relator-and-mediations' is applicable to 'relation:employment:employer-employee' at version 'relation-version:employment:employer-employee:v1' for human review?",
+          "provenanceRefs": [
+            "provenance:repair-guidance:employment-mediation:1"
+          ],
+          "questionKind": "repair-applicability-review",
+          "questionRef": "question:repair-guidance:employment-mediation:1:applicability",
+          "reason": "The engine framed a question from a repair candidate and its finding.",
+          "reviewDecisionRefs": [
+            "review-decision:repair-guidance:employment-mediation:reviewed"
+          ],
+          "reviewState": "proposed",
+          "selected": false,
+          "subjectFindingRecordRef": "finding-record:employment-mediation:1"
+        },
+        "ref": "question:repair-guidance:employment-mediation:1:applicability"
+      },
+      {
+        "kind": "canon-guidance-action",
+        "output": {
+          "acceptedExceptionRefs": [
+            "accepted-exception:employment-mediation:bounded"
+          ],
+          "actionKind": "repair-guidance-review",
+          "affectedElementRef": "relation:employment:employer-employee",
+          "affectedElementVersionRef": "relation-version:employment:employer-employee:v1",
+          "antiPatternRef": "antipattern:missing-mediation:sb-117",
+          "applicabilityConditionRefs": [
+            "condition:repair:employment-contract-in-model-scope"
+          ],
+          "candidateActionRef": "candidate-action:repair-guidance:employment-mediation:1",
+          "conflictRefs": [],
+          "detectionEvidenceRefs": [
+            "evidence:detection:employment-mediation:1"
+          ],
+          "evidenceRefs": [
+            "evidence:repair-guidance:employment-mediation:1"
+          ],
+          "expectedChangeRefs": [
+            "change:add-relator:employment",
+            "change:add-mediation:employment-parties"
+          ],
+          "findingRecordRef": "finding-record:employment-mediation:1",
+          "gap": "repair-applicability-unreviewed",
+          "limitationRefs": [
+            "limitation:repair-guidance-is-nonmutating-advice"
+          ],
+          "mutationAuthorized": false,
+          "origin": "inferred",
+          "proposedRepairRef": "repair-proposal:add-employment-relator-and-mediations",
+          "provenanceRefs": [
+            "provenance:repair-guidance:employment-mediation:1"
+          ],
+          "reason": "The finding and supplied repair guidance indicate an applicability check for review.",
+          "repairGuidanceRecordRef": "repair-guidance:employment-mediation:1",
+          "repairReviewState": "proposed",
+          "reviewDecisionRefs": [
+            "review-decision:repair-guidance:employment-mediation:reviewed"
+          ]
+        },
+        "ref": "candidate-action:repair-guidance:employment-mediation:1"
+      },
+      {
+        "kind": "active-canon-review-question",
+        "output": {
+          "candidateActionRef": "candidate-action:assessment:active-canon:phase-role:invalid:result:0003:human-review",
+          "evidenceRefs": [
+            "evidence:role-declaration:employee",
+            "source:model:phase-role-invalid#employee"
+          ],
+          "gap": "semantic-gap:phase-role-invalid:remaining-evidence-unresolved",
+          "origin": "inferred",
+          "prompt": "What additional source-backed evidence, if any, resolves validation result 'assessment:active-canon:phase-role:invalid:result:0003' without treating this question as validation, approval, or repair?",
+          "questionKind": "source-backed-human-review",
+          "questionRef": "question:assessment:active-canon:phase-role:invalid:result:0003:source-backed-resolution",
+          "reason": "The engine framed a question about evidence required by the selected canon result.",
+          "selected": false,
+          "semanticGapRefs": [
+            "semantic-gap:phase-role-invalid:remaining-evidence-unresolved"
+          ],
+          "validationResultRef": "assessment:active-canon:phase-role:invalid:result:0003"
+        },
+        "ref": "question:assessment:active-canon:phase-role:invalid:result:0003:source-backed-resolution"
+      },
+      {
+        "kind": "active-canon-review-action",
+        "output": {
+          "actionKind": "review-rule-violation",
+          "candidateActionRef": "candidate-action:assessment:active-canon:phase-role:invalid:result:0003:human-review",
+          "canonId": "CAN-SB117-002",
+          "evidenceRefs": [
+            "evidence:role-declaration:employee",
+            "source:model:phase-role-invalid#employee"
+          ],
+          "gap": "semantic-gap:phase-role-invalid:remaining-evidence-unresolved",
+          "limitationRefs": [
+            "Supported only for the accepted four-rule Batch 002 diagnostic suite and exact digest-pinned 0.2.0 cartridge. Source authority remains research-candidate. No automatic repair, exhaustive OCL, full classifier/profile semantics, material-relation derivation, or deeper Batches 020/024/026 coverage is included.",
+            "limitation:phase-role-invalid:unassessed-rules-remain"
+          ],
+          "mutationAuthorized": false,
+          "origin": "inferred",
+          "prompt": "Review supplied evidence and named semantic gaps for validation result 'assessment:active-canon:phase-role:invalid:result:0003' under adopted canon 'CAN-SB117-002' rule 'role-relational-dependence-evidence.v1'; no repair or model change is selected or authorized.",
+          "publicationRefs": [
+            "cartridge:governance-foundation:ontouml-canon@0.2.0#sha256:aeb6da23cc80579dd7d46948d44df9f2ce3d613d89631d39d51531176bea884c"
+          ],
+          "reason": "The selected canon result requires human review without a selected repair.",
+          "ruleId": "role-relational-dependence-evidence.v1",
+          "selected": false,
+          "semanticGapRefs": [
+            "semantic-gap:phase-role-invalid:remaining-evidence-unresolved"
+          ],
+          "sourceElementRefs": [
+            "class:employee"
+          ],
+          "validationResultRef": "assessment:active-canon:phase-role:invalid:result:0003",
+          "validationState": "violated"
+        },
+        "ref": "candidate-action:assessment:active-canon:phase-role:invalid:result:0003:human-review"
+      }
+    ],
+    "schemaVersion": "ontograph.inferred-output-validation-request.v1"
+  }
+}

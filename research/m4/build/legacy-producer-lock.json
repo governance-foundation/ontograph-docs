@@ -1,0 +1,20 @@
+{
+  "contract": "ontograph.console-legacy-runtime.v1",
+  "issue": 3981,
+  "sourceCommit": "ed9fc069e89d2839d8c570f11bed5c9db3348cc5",
+  "target": "x86_64-linux",
+  "binarySha256": "7009200047d110c6b9a53f693f85bf00a633700b1daffa6592ce5896ca474b53",
+  "cargoLockSha256": "9e198cf3a01ece9e5123904f4bd698220b8830d68a0689c77bb67419a26c66df",
+  "recordedAt": "2026-12-15T11:00:55+11:00",
+  "buildCommand": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "ontograph-cli",
+    "-j",
+    "1"
+  ],
+  "scope": "Legacy workspace creation before explicit capture identity"
+}
