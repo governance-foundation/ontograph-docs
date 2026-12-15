@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "business-organisation:class:missionary-unit"
+      ],
+      "id": "pilot:business-organisation-snapshot-b",
+      "name": "Blue Service Team"
+    }
+  ],
+  "modelRef": "business-organisation:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}
