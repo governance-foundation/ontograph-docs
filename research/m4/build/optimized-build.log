@@ -1,0 +1,13 @@
+From https://github.com/governance-foundation/ontograph
+ * branch                develop    -> FETCH_HEAD
+Previous HEAD position was bdf21a082 Merge the exact final M3 Linux fix candidate lock (#3971)
+HEAD is now at 20c641cc7 Merge installed Linux Console browser qualification (#3977)
+   Compiling ontograph-core v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-core)
+   Compiling ontograph-engine v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-engine)
+   Compiling ontograph-query v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-query)
+   Compiling ontograph-storage v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-storage)
+   Compiling ontograph-server v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-server)
+   Compiling ontograph-dsl-tonto v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-dsl-tonto)
+   Compiling ontograph-cli v0.4.0 (<m4-workspace>/source-3980/rust/ontograph-cli)
+    Finished `release` profile [optimized] target(s) in 11m 55s
+339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64  <m4-proof-root>/cargo-release/release/ontograph

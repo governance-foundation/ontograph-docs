@@ -1,0 +1,961 @@
+{
+  "schemaVersion": "ontograph.held-out-1.linkage-strict.v1",
+  "freezeManifestSha256": "sha256:b5292454de9886952b18497af31ff2af40963579af404d2c7918a6a3871b6a44",
+  "freezeDigest": "sha256:d280c3e7c420a626f3bbebef2cca1a56a541916271b4412fba0b882aff06a614",
+  "cases": [
+    {
+      "caseRef": "bank-account2013",
+      "expectedProposed": 3,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:270d58e424c6c649ba59c57023fe40a9fda162d9fd1b894dee656fd8e309844a"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:270d58e424c6c649ba59c57023fe40a9fda162d9fd1b894dee656fd8e309844a"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "oliveira2026mortgage",
+      "expectedProposed": 6,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:b9458780434268cb8ac4772f81bc15f7d622c5afbbc462cfcde9a5ea324f945d"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:b9458780434268cb8ac4772f81bc15f7d622c5afbbc462cfcde9a5ea324f945d"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "guarino2018rea",
+      "expectedProposed": 7,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:ed2b5c5ce224807683d348310b86735a1658313392d4f6ab6e6d4fd255088473"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:ed2b5c5ce224807683d348310b86735a1658313392d4f6ab6e6d4fd255088473"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "internship",
+      "expectedProposed": 3,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:ea1b1541d9c8d794f6ea00f1164e9f466073c3f02a4a1ddf286fbfe773627259"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:ea1b1541d9c8d794f6ea00f1164e9f466073c3f02a4a1ddf286fbfe773627259"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "soares2024fair",
+      "expectedProposed": 6,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:c5f3cd984c4ab3927a6edc7d8a06ae272096d4cb50ff3ee186c4899b931b1daf"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:c5f3cd984c4ab3927a6edc7d8a06ae272096d4cb50ff3ee186c4899b931b1daf"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "it-infrastructure",
+      "expectedProposed": 3,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:909175541a6ed1e2f18160d5284ce8a0e3c487b8d4885530308272de5d2ca216"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:909175541a6ed1e2f18160d5284ce8a0e3c487b8d4885530308272de5d2ca216"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "chartered-service",
+      "expectedProposed": 6,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:b3e8ff07e3f6214f12d1a1bdff550fd675f558fc1b5af4aa5a7e54e8ca8f3ff6"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:b3e8ff07e3f6214f12d1a1bdff550fd675f558fc1b5af4aa5a7e54e8ca8f3ff6"
+      },
+      "passed": true
+    },
+    {
+      "caseRef": "social-contract",
+      "expectedProposed": 3,
+      "cli": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:bbf546eec0368abc90a06413498e43b009f33076580b74110e108148bf838673"
+      },
+      "api": {
+        "status": "produced",
+        "passed": true,
+        "unexpectedCartridges": [],
+        "rows": [
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-agents",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-time-events",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:core-location",
+            "expectedState": "absent",
+            "observedState": "absent",
+            "mismatches": [],
+            "passed": true
+          },
+          {
+            "cartridgeId": "cartridge:governance-foundation:business-organisation",
+            "expectedState": "proposed",
+            "observedState": "proposed",
+            "mismatches": [],
+            "passed": true
+          }
+        ],
+        "rawSha256": "sha256:bbf546eec0368abc90a06413498e43b009f33076580b74110e108148bf838673"
+      },
+      "passed": true
+    }
+  ],
+  "passCount": 8,
+  "caseCount": 8
+}

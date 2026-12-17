@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "ontograph.ga-1.optimized-executable-pin.v1",
+  "issue": 3980,
+  "recordedAt": "2026-12-15T11:04:00+11:00",
+  "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+  "buildCommand": [
+    "cargo",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "ontograph-cli",
+    "-j",
+    "1"
+  ],
+  "optimization": "standard-release-default",
+  "rustcIdentity": [
+    "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "binary: rustc",
+    "commit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4",
+    "commit-date: 2026-09-28",
+    "host: x86_64-unknown-linux-gnu",
+    "release: 1.99.0",
+    "LLVM version: 23.1.1"
+  ],
+  "cargoLockSha256": "sha256:245cee307dc40c1c3a83bd2060e5bd2314eea307dfd55b4a7aa26db034cfcbf3",
+  "previousBinarySha256": "sha256:530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+  "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+  "matchesPreviousBinary": false
+}

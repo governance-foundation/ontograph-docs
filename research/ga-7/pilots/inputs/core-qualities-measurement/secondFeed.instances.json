@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "core-qualities-measurement:class:salary"
+      ],
+      "id": "pilot:core-qualities-measurement-snapshot-b",
+      "name": "Salary Band Recorder"
+    }
+  ],
+  "modelRef": "core-qualities-measurement:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}

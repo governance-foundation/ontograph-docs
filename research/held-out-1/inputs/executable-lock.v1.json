@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "ontograph.held-out-1.executable-lock.v1",
+  "issue": "https://github.com/governance-foundation/ontograph/issues/4008",
+  "scope": "HELD-OUT-1 (#3813) runs only. Does not change fixtures/ga-1-linux/pins-optimized.json or the GA-7 rights lock (default taken, pending owner confirmation).",
+  "sourceCommit": "91eae8cc695ad4e990cd5655ff7e8b08ca4ce1d2",
+  "sourceNote": "develop after the #4007 merge. The later develop commit 3e836143f (#4006) changes scripts only; engine source is identical.",
+  "buildCommand": [
+    "cargo",
+    "build",
+    "-p",
+    "ontograph-cli",
+    "--bin",
+    "ontograph",
+    "--release",
+    "-j",
+    "1"
+  ],
+  "profile": "release (standard optimised)",
+  "binary": {
+    "name": "ontograph",
+    "version": "ontograph 0.4.0",
+    "sha256": "sha256:8c6369bb229aa8579a6a373ea7e74f3b8e43e86887a7ae3d73773dfe2c4ea4e0",
+    "bytes": 92667320
+  },
+  "archive": {
+    "name": "ontograph-2026.12.17-91eae8c-x86_64-linux.tar.gz",
+    "sha256": "sha256:9bf87e53331d6a751cef6113b46c15997b857ac01ef08de893e8f906cd54ed01",
+    "packagedBy": "scripts/build_release_archive.ps1 -Binary <release binary>",
+    "bytesReproducible": false
+  },
+  "releaseManifest": {
+    "version": "2026.12.17-91eae8c",
+    "sha256": "sha256:81d9028a905998574fc7f54924cd7fe4cfc248b41d6c19c560fcd14fd233fcdc"
+  },
+  "builtAt": "2026-12-17T21:25+11:00",
+  "smoke": {
+    "version": "ontograph 0.4.0",
+    "archiveScriptSmoke": {
+      "help": true,
+      "init": true,
+      "validate": true
+    },
+    "cliVsLoopbackApi": {
+      "case": "fixtures/gufo-examples-ontouml/04-relators",
+      "request": "constructProfile NINE-1, enforceRules true",
+      "cliStatus": "projected",
+      "apiHttp": 200,
+      "apiStatus": "projected",
+      "reportsEqualAsJson": true,
+      "bytesEqual": false,
+      "note": "API body is serialised compactly; values are identical."
+    }
+  },
+  "predecessor": {
+    "lock": "#3980 (e799b8d0)",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "reason": "no loopback route for ontouml-gufo-project (#4007) and its archive bytes are no longer on disk"
+  }
+}

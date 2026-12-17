@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "core-location:class:spatial-location"
+      ],
+      "id": "pilot:core-location-snapshot-a",
+      "name": "North Depot"
+    }
+  ],
+  "modelRef": "core-location:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}

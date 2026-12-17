@@ -1,0 +1,1453 @@
+{
+  "build-a": [
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-agents",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:eb925616eb77823712586561b5eac6ed25f7475099ee87368dc94b31e257366c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-time-events",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:43bb5233b304d156b0bfd5320c8cb52fb519b034b0142178ad19a6c20a632e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-roles-relators",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:d46bbbe27f5c567665b827e3b653277569751a06bc9a1fdb2e5a50f2a7519b94"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-qualities-measurement",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:340ae955c78df624d3a773f559596b8827d8c0acc2a980dd0258512cbcc0eefa"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-resources-objects",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:36d8ff137ca13160ff758177ffdc2071f69d2c19be4189d56fe688e2ef549e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-location",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:0c91fea7e16baa23f2eb260a6273cab41e153bd5fb2dd4364efc296e647a3051"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/business-organisation",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:30d80ae0c72edd8f5d932331481afacd5c5a920d0c62171fdebb87e2d9887089"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "ontouml-canon-cartridge-build",
+        "install/ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-039.json"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:fcfd25d2a42230c5828256e2686c5ccfcd4b5d9491116586ecf03e9c073c7811"
+    }
+  ],
+  "build-b": [
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-agents",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:eb925616eb77823712586561b5eac6ed25f7475099ee87368dc94b31e257366c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-time-events",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:43bb5233b304d156b0bfd5320c8cb52fb519b034b0142178ad19a6c20a632e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-roles-relators",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:d46bbbe27f5c567665b827e3b653277569751a06bc9a1fdb2e5a50f2a7519b94"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-qualities-measurement",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:340ae955c78df624d3a773f559596b8827d8c0acc2a980dd0258512cbcc0eefa"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-resources-objects",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:36d8ff137ca13160ff758177ffdc2071f69d2c19be4189d56fe688e2ef549e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/core-location",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:0c91fea7e16baa23f2eb260a6273cab41e153bd5fb2dd4364efc296e647a3051"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "seal",
+        "cartridges/business-organisation",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:30d80ae0c72edd8f5d932331481afacd5c5a920d0c62171fdebb87e2d9887089"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "ontouml-canon-cartridge-build",
+        "install/ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-039.json"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "native-regenerate",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:fcfd25d2a42230c5828256e2686c5ccfcd4b5d9491116586ecf03e9c073c7811"
+    }
+  ],
+  "installed": [
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "init",
+        "workspace"
+      ],
+      "cartridge": "shared",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "initialize",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:c8fd41da6d23787b4fa50be9560f7646d77ac6e4ccbcf26a84f89047f2ef5274"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/core-agents",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:eb925616eb77823712586561b5eac6ed25f7475099ee87368dc94b31e257366c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-agents/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:b394c556998016cd4318e92cce8032407ffa07d93063a08e0b167c9f6a0565db"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-agents"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:b8282a5eb90354c5069b1ea057cf7bd7b8a51b86ce08c1a04075f8008c335bce"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-agents@0.1.0#sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-agents",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:050320618eeb830308dcc6107164f613827bb617d523f88311d6221ea78b804c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-agents"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:0c64868f848349e7130125decf4f52e2fa92a3d8e40b2b3c4d9080cd8b4cb89b"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-agents@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-agents",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:530a97aac58e3c7305dce49e1a6ea9397a292f47510e07e327bf890d8f0fbddc"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-agents/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:b9f85815c608b74c3c70bf9d8b891969816689299c51aa2bedb7806306856dfe"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/core-time-events",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:43bb5233b304d156b0bfd5320c8cb52fb519b034b0142178ad19a6c20a632e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-time-events/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:5b02529d227ea104ec797b4ad72bd1a1848dd284d212c594a9ce661b28be8178"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-time-events"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:811c039418c33039a8ed3d77af64dd1bc101aa93c6d158bedea384666ac161a0"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-time-events@0.1.0#sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-time-events",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:1c46e70349eaa61213f7279c56d151813122567d3df13ba546d71975ef64356c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-time-events"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:b93f71882adcf4d717ea7f263aa13c781c4df981580c1939426193c7662ea35e"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-time-events@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-time-events",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:e806b2592fd59736989ca81f1b121b81d30a6538d30335dd7591a2efe6209242"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-time-events/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-time-events",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:81320d98d5d3f323fc188c82484d034ca57ece60e9f1f7ef32940d5a023fe49b"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/core-roles-relators",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:d46bbbe27f5c567665b827e3b653277569751a06bc9a1fdb2e5a50f2a7519b94"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-roles-relators/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:1577d7b98638a8949f405e46dcaf01cc4b0fbf02ccb97fea0c6d36042348b908"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-roles-relators"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:89459e1dad51ab7c51d1fbd4626a873fb10dc148c13dcab48efc271e91fc5978"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-roles-relators@0.1.0#sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-roles-relators",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:42552d228f00a900e3d43dcdfd2761ac45fb7f2d049806e8ebf171f7e24f9a46"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-roles-relators"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:efb388dc2d1ac8644bd717ab496f1ae4cb4e226b9661872565c4b3a3e8613180"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-roles-relators@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-roles-relators",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:713e2f1d004ca3abd787535c320819a66562960a38b61c9576c8d91f5bd7ea5e"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-roles-relators/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-roles-relators",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:5151c6ea7b113418090952fbc6395e477db3decac895ecedb721c93d21c67749"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/core-qualities-measurement",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:340ae955c78df624d3a773f559596b8827d8c0acc2a980dd0258512cbcc0eefa"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-qualities-measurement/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:003ce9818523555aabe39036a541d7cfe4bfa24bbdf72434545a5030b34ed788"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-qualities-measurement"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:50dccb1dd986ffe8b60e12814827e339f0212b767ae58bd6ea884cfb4c969322"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-qualities-measurement@0.1.0#sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-qualities-measurement",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:5545662df38dca45345eae2185adce5999de2fddb104a734ab947cb28c31e52d"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-qualities-measurement"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:6e9bfbc0c82f830f14271fba56359731bceb0962532105fa9c3c7eaaeefe770f"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-qualities-measurement@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-qualities-measurement",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:b2b750403276e8ffebeb7dd9a6a19fb2f562e1cb3efab07d9e7ced111d0371f0"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-qualities-measurement/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-qualities-measurement",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:bdc1cad88cae54748f588265a52b2fde3831f16bd4cbd2e954ccb4ac7c3ad593"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/core-resources-objects",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:36d8ff137ca13160ff758177ffdc2071f69d2c19be4189d56fe688e2ef549e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-resources-objects/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:6d92d4a49937d2333a83db5c9ff7d7453aa9b87dfdcb3032923386ce8e9b07d9"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-resources-objects"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:17eb14ba55ad90a7b2b054ff5cf9070e7e6373276672d6036fe1ec60e2b8f00e"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-resources-objects@0.1.0#sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-resources-objects",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:91c705aaa09efdd7f5c3095f5c66adf79864cbf00e6b52176684d4607191db93"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-resources-objects"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:bda822068c45851d018c9559ccf1796a2c8afef4e02ad648107ee1dd4a904cb2"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-resources-objects@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-resources-objects",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:62904ab4d3485dd99202b40eed6e3f6f8263d2788c03eee2bf9fd0c3a2b92751"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-resources-objects/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-resources-objects",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:364624431244fa6ded7c943df3f71e4b00e729a75a67928b4bf95e8de7fb1e25"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/core-location",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:0c91fea7e16baa23f2eb260a6273cab41e153bd5fb2dd4364efc296e647a3051"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-location/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:59253cf9c952c99f2a29a1c65d36496b62195fd74eea3dfaffa4898b56ae7d62"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-location"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:35bcf85bba7a08dcbd82b425b00b09e2644c9049118cd2396c739884dba4de3f"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-location@0.1.0#sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-location",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:ff63297db0b67a4fa0a45eb2e5894d98111b03b3d6a678fad86ccc4bbbf20d3f"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-location"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:e31e551c2d331a78638f33bb1df8c38d0da8bcdbd2789a538857ba1fef1656e8"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:core-location@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-core-location",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:3b3f38cac6dc805ad74c842af165cda3c21d8ee3e1de1f5d91f48f0100b6414f"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-location/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-location",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:2429b481677becd178c47d07efb223442755ef310ac81a7738936bed486d2181"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "check",
+        "cartridges/business-organisation",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "validate-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:30d80ae0c72edd8f5d932331481afacd5c5a920d0c62171fdebb87e2d9887089"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/business-organisation/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:70ee8027729e2a210664fc900ebe25adbfee4ea293c9e4a7b85e3e05378aef8b"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-business-organisation"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:41b5ed63b358d64a8ac6bbfb3e84b66c013c6e97223f0131286fa4aee44e9a7e"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:business-organisation@0.1.0#sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-business-organisation",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:480e134154ac23c66ebe1047633fe724929b04ea217153cc2d7fa5bf8488624c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-business-organisation"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:4e28f3e769db4402cd33452971adb01740bdd09819a178c40fdbf18fac043bcf"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:business-organisation@0.1.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-business-organisation",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:75bf7fce31dc30583c1d6d66b402bd412669dae12be180c76d03791347fbc65f"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/business-organisation/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "business-organisation",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:2213351dba11bf67fb0438717d0d27dd6e0bcf2fc9c420a91df38e04dddbd01b"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "ontouml-canon.json",
+        "--registry",
+        "registry.json"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:6b24b241dbf6c64394886a151c199dbc4ac3c3c2ab81738c16a2833e34c81b3c"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-ontouml-canon"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "inactive-after-install",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:75eaa3944d61dbf935cdd1e66c7b883d3d21a050bf7642c9736cb812578c3bb7"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-ontouml-canon",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "activate-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:fc48004b94b4d6cd4db213c3a7d41c6875baacbe4381b328005797d6ce9d4c6f"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "status",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-ontouml-canon"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "reopen-exact-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:ad698b0bc480a4c5cb0aa55c746eb538c9aa70de5423ae3cf530dbaf59853a28"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "--workspace",
+        "workspace",
+        "--work-mode",
+        "m2-ontouml-canon",
+        "--registry",
+        "registry.json",
+        "--reason",
+        "GA-7 exact Linux lifecycle proof"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-substituted-activation-pin",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:07edc46f2fdb9e8f3243e59eb1c7bf116d4279b1cd2adc00c8ae9d1d68cbfe00"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "ontouml-canon.json",
+        "--registry",
+        "registry.json"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "idempotent-reinstall",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:2b49c9dc062795a1ffbb7e825073e471608ad0bf59e28607a6034606f35ef93d"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "canon-tampered.json",
+        "--registry",
+        "registry.json"
+      ],
+      "cartridge": "ontouml-canon",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-tampered-transport",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:d248e6c57eedd8b88819ad0ebaeeef5c81f754f94d1e265d483d8c80c37b409b"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-agents/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "untrusted-registry.json"
+      ],
+      "cartridge": "shared",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-untrusted",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:9b95f34a231416708c75b5e0dd0b6646c02f74a97a4402b924c643c74917f7dc"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "cartridges/core-roles-relators/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "missing-dependency-registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "shared",
+      "exitCode": 0,
+      "expectation": "pass",
+      "operation": "refuse-missing-dependency",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutSha256": "sha256:4035864cb6fc52da680b3e662e9f9d5f0618524bb0576ed9f774fab6e25ce7bb"
+    },
+    {
+      "arguments": [
+        "--json",
+        "--diagnostic-format=json",
+        "cartridge",
+        "install",
+        "adverse/core-agents/cartridge.json",
+        "--catalog",
+        "cartridges/catalog.json",
+        "--registry",
+        "registry.json",
+        "--trust-local"
+      ],
+      "cartridge": "core-agents",
+      "exitCode": 66,
+      "expectation": "pass",
+      "operation": "refuse-tampered-transport",
+      "stderrSha256": "sha256:9e6b2cf5f95176121ba2050f567c5b77186d9f517b4106a75480a748d758ac5e",
+      "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

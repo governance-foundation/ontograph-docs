@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "ontograph.gufo.source-composition.v1",
+  "modelRef": "model:research-organisation-v2",
+  "evidenceRef": "evidence:research-organisation-v2",
+  "individuals": [
+    {
+      "id": "person:a",
+      "classRef": "class:person",
+      "label": "Researcher A"
+    },
+    {
+      "id": "person:b",
+      "classRef": "class:person",
+      "label": "Researcher B"
+    },
+    {
+      "id": "event:seminar",
+      "classRef": "class:seminar",
+      "label": "Research seminar"
+    },
+    {
+      "id": "organization:one",
+      "classRef": "class:organization",
+      "label": "Research Institute"
+    }
+  ],
+  "qualities": [],
+  "relators": [
+    {
+      "id": "appointment:one",
+      "classRef": "class:appointment",
+      "interval": {
+        "begin": "2023-03-01T00:00:00+11:00",
+        "end": "2026-03-01T00:00:00+11:00"
+      },
+      "mediations": [
+        {
+          "mediationRef": "relation:mediation",
+          "participantRefs": [
+            "person:a"
+          ]
+        },
+        {
+          "mediationRef": "relation:organization-mediation",
+          "participantRefs": [
+            "organization:one"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appointment:two",
+      "classRef": "class:appointment",
+      "interval": {
+        "begin": "2024-07-01T00:00:00+10:00",
+        "end": "2027-07-01T00:00:00+10:00"
+      },
+      "mediations": [
+        {
+          "mediationRef": "relation:mediation",
+          "participantRefs": [
+            "person:b"
+          ]
+        },
+        {
+          "mediationRef": "relation:organization-mediation",
+          "participantRefs": [
+            "organization:one"
+          ]
+        }
+      ]
+    }
+  ],
+  "roleMemberships": [
+    {
+      "id": "membership:one",
+      "individualRef": "person:a",
+      "roleRef": "class:researcher",
+      "relatorRef": "appointment:one",
+      "interval": {
+        "begin": "2023-03-01T00:00:00+11:00",
+        "end": "2026-03-01T00:00:00+11:00"
+      }
+    },
+    {
+      "id": "membership:two",
+      "individualRef": "person:b",
+      "roleRef": "class:researcher",
+      "relatorRef": "appointment:two",
+      "interval": {
+        "begin": "2024-07-01T00:00:00+10:00",
+        "end": "2027-07-01T00:00:00+10:00"
+      }
+    }
+  ],
+  "participations": [
+    {
+      "id": "participation:one",
+      "participantRef": "person:a",
+      "eventRef": "event:seminar",
+      "participationRef": "relation:participation",
+      "interval": {
+        "begin": "2025-09-15T14:00:00+10:00",
+        "end": "2025-09-15T16:00:00+10:00"
+      }
+    },
+    {
+      "id": "participation:two",
+      "participantRef": "person:b",
+      "eventRef": "event:seminar",
+      "participationRef": "relation:participation",
+      "interval": {
+        "begin": "2025-09-15T14:30:00+10:00",
+        "end": "2025-09-15T16:00:00+10:00"
+      }
+    }
+  ],
+  "differentIndividuals": []
+}

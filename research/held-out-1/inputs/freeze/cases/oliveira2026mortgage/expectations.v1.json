@@ -1,0 +1,279 @@
+{
+  "caseRef": "oliveira2026mortgage",
+  "expectedStatus": "projected-with-findings",
+  "linkage": {
+    "cartridges": [
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-agents:class:agent",
+          "core-agents:class:formal-organisation",
+          "core-agents:class:organisation",
+          "core-agents:class:organisational-unit",
+          "core-agents:class:person",
+          "core-agents:class:social-agent"
+        ],
+        "matchedModelElementIds": [
+          ".55V0LmGAqACkA.6",
+          "0Ue10LmGAqACkA_l",
+          "AlVF0LmGAqACkA5F",
+          "Eh.F0LmGAqACkA4r",
+          "Gw.10LmGAqACkA_3",
+          "I_e10LmGAqACkA_u",
+          "PbZwSzmGAqACkBC5",
+          "Sz.10LmGAqACkBAA",
+          "TFodiZmD.AAAAQeR",
+          "Uf0m0LmGAqACkAtB",
+          "dLyV0LmGAqACkA9x",
+          "lROl0LmGAqACkA6w",
+          "nUJV0LmGAqACkA.r",
+          "siCV0LmGAqACkA9i",
+          "w4WV0LmGAqACkA.D",
+          "yCeV0LmGAqACkA.S"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-roles-relators:class:employee",
+          "core-roles-relators:class:employer",
+          "core-roles-relators:class:employment",
+          "core-roles-relators:class:formal-organisation-member",
+          "core-roles-relators:class:membership",
+          "core-roles-relators:class:organisational-employer",
+          "core-roles-relators:class:personal-employer",
+          "core-roles-relators:class:social-relator"
+        ],
+        "matchedModelElementIds": [
+          "8W3ZiZmD.AAAAQW0",
+          "AlVF0LmGAqACkA5F",
+          "Eh.F0LmGAqACkA4r",
+          "PbZwSzmGAqACkBC5",
+          "Tan1iZmD.AAAAQcm",
+          "Uf0m0LmGAqACkAtB",
+          "X829iZmD.AAAAQf7",
+          "cChjiZmD.AAAAQhS",
+          "fBJgSzmGAqACkBAP",
+          "fNXZiZmD.AAAAQWt",
+          "lROl0LmGAqACkA6w",
+          "no8t0LmGAqACkBFp",
+          "tZA9iZmD.AAAAQfm"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-qualities-measurement:class:capacity",
+          "core-qualities-measurement:class:disposition",
+          "core-qualities-measurement:class:salary"
+        ],
+        "matchedModelElementIds": [
+          "AlVF0LmGAqACkA5F",
+          "Eh.F0LmGAqACkA4r",
+          "EqIsWLmGAqACkBaS",
+          "PbZwSzmGAqACkBC5",
+          "Uf0m0LmGAqACkAtB",
+          "lROl0LmGAqACkA6w"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-resources-objects:class:amount-of-matter",
+          "core-resources-objects:class:artefact",
+          "core-resources-objects:class:function",
+          "core-resources-objects:class:object-collection",
+          "core-resources-objects:class:owned-object",
+          "core-resources-objects:class:owner",
+          "core-resources-objects:class:ownership",
+          "core-resources-objects:class:physical-object",
+          "core-resources-objects:class:resource"
+        ],
+        "matchedModelElementIds": [
+          "8W3ZiZmD.AAAAQW0",
+          "AlVF0LmGAqACkA5F",
+          "Eh.F0LmGAqACkA4r",
+          "PbZwSzmGAqACkBC5",
+          "Tan1iZmD.AAAAQcm",
+          "Uf0m0LmGAqACkAtB",
+          "X829iZmD.AAAAQf7",
+          "lROl0LmGAqACkA6w",
+          "no8t0LmGAqACkBFp",
+          "tZA9iZmD.AAAAQfm"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-location:class:object-location",
+          "core-location:class:person-location",
+          "core-location:class:place",
+          "core-location:class:spatial-location"
+        ],
+        "matchedModelElementIds": [
+          "AlVF0LmGAqACkA5F",
+          "Eh.F0LmGAqACkA4r",
+          "EqIsWLmGAqACkBaS",
+          "PbZwSzmGAqACkBC5",
+          "Uf0m0LmGAqACkAtB",
+          "lROl0LmGAqACkA6w"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "business-organisation:class:contract",
+          "business-organisation:class:contracting-party",
+          "business-organisation:class:missionary-assignment",
+          "business-organisation:class:missionary-unit-member",
+          "business-organisation:class:office-registration",
+          "business-organisation:class:organisational-contracting-party",
+          "business-organisation:class:personal-contracting-party",
+          "business-organisation:class:registered-office",
+          "business-organisation:class:site",
+          "business-organisation:class:site-occupancy",
+          "business-organisation:class:structural-assignment",
+          "business-organisation:class:structural-unit-member"
+        ],
+        "matchedModelElementIds": [
+          "8W3ZiZmD.AAAAQW0",
+          "AlVF0LmGAqACkA5F",
+          "Eh.F0LmGAqACkA4r",
+          "PbZwSzmGAqACkBC5",
+          "Tan1iZmD.AAAAQcm",
+          "Uf0m0LmGAqACkAtB",
+          "X829iZmD.AAAAQf7",
+          "cChjiZmD.AAAAQhS",
+          "fBJgSzmGAqACkBAP",
+          "fNXZiZmD.AAAAQWt",
+          "lROl0LmGAqACkA6w",
+          "no8t0LmGAqACkBFp",
+          "tZA9iZmD.AAAAQfm"
+        ]
+      }
+    ],
+    "expectedEngineSurface": "the observed engine output must be compared against this; a missing surface is reported as a gap"
+  },
+  "oracleGraph": {
+    "comparison": "not available (oracle stops on untyped attribute or structured datatype)",
+    "dropped": {},
+    "error": "AssertionError('oracle maps structured datatypes only as quality value types')",
+    "fallback": {
+      "engineGraphValidators": "observed with pinned pySHACL and Pellet; recorded, not judged",
+      "oracleComparison": "gap",
+      "outsideProfile": "exact match with the profile scan"
+    },
+    "namespace": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#",
+    "status": "oracle-not-applicable"
+  },
+  "outsideProfile": {
+    "findings": [
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "E1cPizmGAqACkA.g",
+        "pointer": "/elements/2/propertyType",
+        "value": null
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "Ve4sSZmD.AAAAQtj",
+        "pointer": "/elements/26/cardinality",
+        "value": "2..*"
+      }
+    ],
+    "perKind": {
+      "attributeTypeStereotypes=None": 1,
+      "relationEndMultiplicities=2..*": 1
+    }
+  },
+  "queries": [],
+  "schemaVersion": "ontograph.held-out-1.expectations.v1",
+  "ufoRuleErrors": {
+    "perElement": [],
+    "predictedErrorRules": [],
+    "predictions": [
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "GEX-RULE-001: a stereotype that fixes a nature admits only it in restrictedTo",
+        "rule": "OG-UFO-STEREOTYPE-NATURE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "a generalization path from a class back to itself",
+        "rule": "OG-UFO-GENERALIZATION-CYCLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "kinds cannot specialize sortal types (identity principle)",
+        "rule": "OG-UFO-KIND-SUPERTYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "rigid and semi-rigid types cannot specialize anti-rigid types",
+        "rule": "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "CAiSE 2016 Table 3: «instantiation» target bound against generalization-set constraints",
+        "rule": "OG-UFO-INSTANTIATION-GENSET"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the identity-principle trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-SORTAL-IDENTITY"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the non-sortal/sortal trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NONSORTAL-UNDER-SORTAL"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the nature-compatibility matrix precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NATURE-COMPATIBLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the categorizer type constraints precisely enough to predict element-level findings",
+        "rule": "OG-UFO-CATEGORIZER-TYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published pitfall (a partition member missing disjointness) is described but the exact trigger condition is not specified precisely enough to predict element-level findings",
+        "rule": "OG-UFO-PARTITION-DISJOINT"
+      }
+    ]
+  },
+  "validators": {
+    "computed": false
+  }
+}

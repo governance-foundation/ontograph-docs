@@ -1,0 +1,430 @@
+{
+  "id": "model:research-organisation-v2",
+  "created": "2026-11-29",
+  "modified": null,
+  "name": {
+    "en": "Research appointments: relator-mediated roles"
+  },
+  "alternativeNames": [],
+  "description": {
+    "en": "Synthetic source case, revised: an Appointment relator mediates the role Researcher (a Person) and the role HostInstitution (an Organization), following the gUFO relators example; researchers participate in a seminar event. No adopted staffing policy."
+  },
+  "editorialNotes": [],
+  "creators": [],
+  "contributors": [],
+  "type": "Project",
+  "elements": [
+    {
+      "id": "class:person",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "Person"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "type": "Class",
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "class:researcher",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "Researcher"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "role",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "type": "Class",
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "class:appointment",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "Appointment"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "relator",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "type": "Class",
+      "literals": [],
+      "restrictedTo": [
+        "relator"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "class:seminar",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "Seminar"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "event",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "type": "Class",
+      "literals": [],
+      "restrictedTo": [
+        "event"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "generalization:researcher-person",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "Researcher specializes Person"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "class:person",
+      "specific": "class:researcher"
+    },
+    {
+      "id": "property:mediation-source",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "source"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": null,
+      "isDerived": false,
+      "type": "Property",
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": null,
+      "cardinality": "0..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "class:appointment"
+    },
+    {
+      "id": "property:mediation-target",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "target"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": null,
+      "isDerived": false,
+      "type": "Property",
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": null,
+      "cardinality": "1..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "class:researcher"
+    },
+    {
+      "id": "relation:mediation",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "researcher mediation"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "mediation",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "property:mediation-source",
+        "property:mediation-target"
+      ],
+      "type": "BinaryRelation"
+    },
+    {
+      "id": "property:participation-source",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "source"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": null,
+      "isDerived": false,
+      "type": "Property",
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": null,
+      "cardinality": "0..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "class:researcher"
+    },
+    {
+      "id": "property:participation-target",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "target"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": null,
+      "isDerived": false,
+      "type": "Property",
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": null,
+      "cardinality": "0..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "class:seminar"
+    },
+    {
+      "id": "relation:participation",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "participation"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "participation",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "property:participation-source",
+        "property:participation-target"
+      ],
+      "type": "BinaryRelation"
+    },
+    {
+      "id": "class:organization",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "Organization"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "type": "Class",
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "class:host-institution",
+      "created": "2026-11-29",
+      "modified": null,
+      "name": {
+        "en": "HostInstitution"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "role",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "type": "Class",
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "generalization:host-institution-organization",
+      "created": "2026-11-29",
+      "modified": null,
+      "name": {
+        "en": "HostInstitution specializes Organization"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "class:organization",
+      "specific": "class:host-institution"
+    },
+    {
+      "id": "property:organization-source",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "source"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": null,
+      "isDerived": false,
+      "type": "Property",
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": null,
+      "cardinality": "0..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "class:appointment"
+    },
+    {
+      "id": "property:organization-target",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "target"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": null,
+      "isDerived": false,
+      "type": "Property",
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": null,
+      "cardinality": "1..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "class:host-institution"
+    },
+    {
+      "id": "relation:organization-mediation",
+      "created": "2026-09-06",
+      "modified": null,
+      "name": {
+        "en": "host-institution mediation"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "stereotype": "mediation",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "property:organization-source",
+        "property:organization-target"
+      ],
+      "type": "BinaryRelation"
+    }
+  ],
+  "root": null,
+  "publisher": null,
+  "designedForTasks": [],
+  "license": null,
+  "accessRights": [],
+  "themes": [],
+  "contexts": [],
+  "ontologyTypes": [],
+  "representationStyle": null,
+  "namespace": "https://example.org/research-demonstration/organisation/",
+  "landingPages": [],
+  "sources": [],
+  "bibliographicCitations": [],
+  "keywords": [],
+  "acronyms": [],
+  "languages": [
+    "en"
+  ]
+}

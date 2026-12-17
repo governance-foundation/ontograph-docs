@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shared-workspace demo · OntoGraph research</title>
+<meta name="description" content="Recorded run loading three gUFO examples into one OntoGraph workspace, feeding instance data, and querying across models.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/shared-workspace/">
+<link rel="icon" href="../brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../brand/apple-touch-icon.png">
+<meta name="theme-color" content="#18362f">
+<link rel="preload" href="../fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/gelasio-var.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OntoGraph">
+<meta property="og:title" content="Shared-workspace demo · OntoGraph research">
+<meta property="og:description" content="Recorded run loading three gUFO examples into one OntoGraph workspace, feeding instance data, and querying across models.">
+<meta property="og:url" content="https://governance-foundation.github.io/ontograph-docs/research/shared-workspace/">
+<meta property="og:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OntoGraph logo and wordmark on deep green">
+<meta name="twitter:image" content="https://governance-foundation.github.io/ontograph-docs/research/brand/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shared-workspace demo · OntoGraph research">
+<meta name="twitter:description" content="Recorded run loading three gUFO examples into one OntoGraph workspace, feeding instance data, and querying across models.">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../../">
+<img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary">
+<a href="../">Research overview</a>
+<a href="../#claim">The claim</a>
+<a href="../appointments/">Appointments case</a>
+</nav>
+<button type="button" class="theme-toggle" aria-label="Switch between dark and light mode"><svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1.8v2.4M12 19.8v2.4M1.8 12h2.4M19.8 12h2.4M4.8 4.8l1.7 1.7M17.5 17.5l1.7 1.7M4.8 19.2l1.7-1.7M17.5 6.5l1.7-1.7"/></g></svg><svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a.6.6 0 0 0-.8-.7A9.8 9.8 0 1 0 21.1 15.4a.6.6 0 0 0-.7-.8z"/></svg></button>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="eyebrow">OntoGraph research · Shared workspace</div>
+<h1 id="title">Three models in one workspace.</h1>
+<p class="lead">A recorded demonstration: examples 01 (written in Tonto, a textual notation for OntoUML), 02 and 05 loaded with instance data into one OntoGraph workspace. It is separate from the claim on the research page. Back to the <a href="../">research overview</a>.</p>
+</section>
+<section class="section" id="existing-demos" aria-labelledby="demos-title">
+<div class="section-heading">
+<h2 id="demos-title">Three models in one workspace</h2>
+<p>Several of the nine models can be loaded into <em>one</em> workspace, fed instance data, and indexed, searched and queried together. The run below is a recording: every command and output is copied from it.</p>
+</div>
+
+<h3>One engine, three models: the recorded run</h3>
+<div class="arch" role="img" aria-labelledby="mm-title" aria-describedby="mm-desc">
+<p class="small" id="mm-title">Three gUFO examples in one OntoGraph workspace</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" aria-hidden="true">
+<defs><marker id="mm-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#18362f"/></marker></defs>
+<rect x="0" y="0" width="900" height="380" fill="#fbfaf6"/>
+<g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+<text x="16" y="26" text-anchor="start" fill="#53675f" font-family="Gelasio, Georgia, serif" font-size="13">Models and data in</text>
+<rect x="16" y="40" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="61" fill="#18362f" font-size="13">01 Endurant types</text><text x="111" y="78" fill="#53675f" font-size="11">.tonto → tonto-import</text>
+<rect x="16" y="104" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="125" fill="#18362f" font-size="13">02 Objects and parts</text><text x="111" y="142" fill="#53675f" font-size="11">authored OntoUML JSON</text>
+<rect x="16" y="168" width="190" height="50" rx="5" fill="#edf1e9" stroke="#18362f"/><text x="111" y="189" fill="#18362f" font-size="13">05 Events</text><text x="111" y="206" fill="#53675f" font-size="11">authored OntoUML JSON</text>
+<rect x="16" y="252" width="190" height="62" rx="5" fill="#fff" stroke="#18362f" stroke-dasharray="4 3"/><text x="111" y="275" fill="#18362f" font-size="13">Instance files</text><text x="111" y="292" fill="#53675f" font-size="11">individuals · links · values</text><text x="111" y="306" fill="#53675f" font-size="11">not part of the OntoUML model</text>
+<line x1="206" y1="65" x2="252" y2="120" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<line x1="206" y1="129" x2="252" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<line x1="206" y1="193" x2="252" y2="138" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="258" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="343" y="120" fill="#18362f" font-size="13">ontouml-import</text><text x="343" y="137" fill="#53675f" font-size="11">validate, stage one record</text><text x="343" y="152" fill="#53675f" font-size="11">per model (noncanonical)</text>
+<line x1="428" y1="129" x2="474" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<path d="M206,283 H454 V200 H545 V168" fill="none" stroke="#18362f" stroke-dasharray="4 3" marker-end="url(#mm-arrow)"/>
+<rect x="480" y="96" width="170" height="66" rx="5" fill="#fff" stroke="#18362f"/><text x="565" y="120" fill="#18362f" font-size="13">ontouml-load</text><text x="565" y="137" fill="#53675f" font-size="11">model + --instances feeds</text><text x="565" y="152" fill="#53675f" font-size="11">extracted, evidence-grounded</text>
+<line x1="650" y1="129" x2="690" y2="129" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="696" y="40" width="190" height="186" rx="5" fill="#edf1e9" stroke="#18362f"/>
+<text x="791" y="62" fill="#18362f" font-size="13">One canonical graph</text>
+<rect x="710" y="74" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="96" fill="#18362f" font-size="11">package 01 · source · artifacts</text>
+<rect x="710" y="114" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="136" fill="#18362f" font-size="11">package 02 · source · artifacts</text>
+<rect x="710" y="154" width="162" height="34" rx="4" fill="#fff" stroke="#53675f"/><text x="791" y="176" fill="#18362f" font-size="11">package 05 · source · artifacts</text>
+<text x="791" y="210" fill="#53675f" font-size="11">shared terms, e.g. stereotype kind</text>
+<line x1="791" y1="226" x2="791" y2="262" stroke="#18362f" marker-end="url(#mm-arrow)"/>
+<rect x="480" y="268" width="406" height="84" rx="5" fill="#fff" stroke="#18362f"/>
+<text x="683" y="290" fill="#18362f" font-size="13">status · build-index · search</text>
+<text x="683" y="307" fill="#18362f" font-size="13">query-id / type / traverse / neighborhood / filter</text>
+<text x="683" y="326" fill="#53675f" font-size="11">one query surface across all loaded models;</text>
+<text x="683" y="341" fill="#53675f" font-size="11">per-model provenance kept on every record</text>
+</g>
+</svg>
+<p class="arch-legend" id="mm-desc">Example 01 comes in as Tonto and is lowered by ontograph-dsl-tonto; examples 02 and 05 are authored OntoUML JSON. Each is imported as a staged record, then loaded with its instance data into one canonical graph, where each model keeps its own package, source and artifacts. The existing status, index, search and query commands then work across all of them.</p>
+</div>
+
+<p>These are the commands, in order (exit code shown only where it is not 0). Example 01 is loaded from the Tonto file, not from authored JSON.</p>
+<pre class="command" tabindex="0"><code>ontograph tonto-import fixtures/tonto-dsl/gufo-examples/01-endurant-types.tonto --output demo/01-endurant-types.model.json
+ontograph init demo/workspace
+ontograph ontouml-import demo/workspace demo/01-endurant-types.model.json --serialization-profile ontouml-schema@1.0.2
+ontograph ontouml-import demo/workspace fixtures/gufo-examples-ontouml/02-objects-and-parts/model.json --serialization-profile ontouml-schema@1.0.2
+ontograph ontouml-import demo/workspace fixtures/gufo-examples-ontouml/05-events/model.json --serialization-profile ontouml-schema@1.0.2
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-examples-01-endurant-types --instances fixtures/workspace-multi-model/01-endurant-types-tonto.instances.json
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/gufo-examples-ontouml/02-objects-and-parts/instances.json
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-events --instances fixtures/gufo-examples-ontouml/05-events/instances.json
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-example-objects-and-parts --instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json
+ontograph ontouml-load demo/workspace ontouml-import:project-gufo-examples-01-endurant-types --instances fixtures/gufo-examples-ontouml/01-endurant-types/instances.json   # exit 66: intended refusal, this instance file is for a different model, so nothing is written
+ontograph status demo/workspace
+ontograph build-index demo/workspace
+ontograph search demo/workspace stereotype:kind
+ontograph --json query-filter demo/workspace assertions objectRef ontouml-stereotype:kind
+ontograph --json query-filter demo/workspace assertions predicate rdf:type
+ontograph --json query-filter demo/workspace assertions subjectRef ontouml:project-gufo-example-events:individual:jordan-lee
+ontograph --json query-type demo/workspace Package
+ontograph --json query-id demo/workspace assertion:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013
+ontograph --json query-traverse demo/workspace assertion:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013
+ontograph --json query-neighborhood demo/workspace assertion:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013 1</code></pre>
+
+<p><code>ontouml-load</code> turns a staged import record into records of the workspace's canonical graph. Each model gets its own package, source and model artifact; each class, generalisation, relation, attribute and name becomes an assertion, and each instance file adds its own artifact plus assertions for individuals, their classes, links and values. Every assertion carries one evidence record that points at the source element or instance record it came from. The assertions are <em>extracted</em>, not accepted: no proposal, review, decision or promotion is created, and the instance data is never written into the OntoUML model.</p>
+<pre class="command" tabindex="0"><code>ontouml load ontouml-import:project-gufo-example-events: model loaded (42 assertions added), package=package:ontouml-project-gufo-example-events
+  instances fixtures/gufo-examples-ontouml/05-events/instances.json: loaded individuals=12 links=17 values=1 assertions_added=42 artifact=artifact:ontouml-project-gufo-example-events-instances-f635bfa16d32
+workspace models=3 objects=430
+  package:ontouml-project-gufo-examples-01-endurant-types (gufo-examples-01-endurant-types): 54 assertions
+  package:ontouml-project-gufo-example-objects-and-parts (gUFO example 2: objects and parts): 70 assertions
+  package:ontouml-project-gufo-example-events (gUFO example 05: events): 84 assertions
+boundary: assertions are extracted, not accepted; no proposal, review, decision or promotion is created</code></pre>
+
+<p>Data can be fed into a model that is already loaded. The second feed for example 02 adds a car and its engine and links the car to a fleet loaded by the first feed. Feeding the same file again changes nothing, and an instance file written for a different model is refused with nothing written:</p>
+<pre class="command" tabindex="0"><code>ontouml load ontouml-import:project-gufo-example-objects-and-parts: model unchanged (0 assertions added), package=package:ontouml-project-gufo-example-objects-and-parts
+  instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json: loaded individuals=2 links=2 values=0 assertions_added=6 artifact=artifact:ontouml-project-gufo-example-objects-and-parts-instances-b1baaddee264
+  instances fixtures/workspace-multi-model/02-objects-and-parts-second-feed.instances.json: unchanged individuals=2 links=2 values=0 assertions_added=0 artifact=artifact:ontouml-project-gufo-example-objects-and-parts-instances-b1baaddee264
+
+error[ONTOGRAPH_VALIDATION] category=validation exit_code=66
+instance file fixtures/gufo-examples-ontouml/01-endurant-types/instances.json is for project:gufo-example-endurant-types, not the loaded model project:gufo-examples-01-endurant-types</code></pre>
+<div class="callout scope-note">
+<strong>Why example 01 is fed from its own instance file</strong>
+<p>The refusal above is real and expected: the upstream instance file for example 01 names the hand-authored model, <code>project:gufo-example-endurant-types</code>, while the Tonto lowering produces <code>project:gufo-examples-01-endurant-types</code>. The run therefore feeds example 01 from its own instance file, with the same three individuals.</p>
+</div>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Models loaded into the shared workspace">
+<table class="results">
+<caption>The shared workspace after loading and feeding</caption>
+<thead><tr><th scope="col">Model</th><th scope="col">Package</th><th scope="col">Assertions</th><th scope="col">Instance classifications</th></tr></thead>
+<tbody>
+<tr><th scope="row">01 Endurant types (via Tonto)</th><td><code>package:ontouml-project-gufo-examples-01-endurant-types</code></td><td>54</td><td>10</td></tr>
+<tr><th scope="row">02 Objects and parts</th><td><code>package:ontouml-project-gufo-example-objects-and-parts</code></td><td>76</td><td>13</td></tr>
+<tr><th scope="row">05 Events</th><td><code>package:ontouml-project-gufo-example-events</code></td><td>84</td><td>12</td></tr>
+</tbody>
+</table>
+</div>
+<pre class="command" tabindex="0"><code>workspace status demo/workspace: status=usable, graph_loaded=true, objects=443, sources=3, artifacts=7, evidence=214, assertions=214, provenance_gaps=1, semantic_gaps=0, caveat_refs=1, blockers=0, manual_review=false, validation_artifact=true, exports=0, artifacts=0, commits=0, branches=0, active_versions=0, promotions=0
+built search index demo/workspace/indexes/search-index.json: entries=443, digest=sha256:851994143d6c72eacc33913838ecdb3bf3b6f9ea6bf7eef3d9814fd856318b79</code></pre>
+<p class="small"><code>provenance_gaps=1</code> is one declared record, <code>gap:ontograph-ontouml-loader-self-declared</code>: the canonical graph requires every record to cite a provenance, and nothing upstream vouches for the loader's own system actor or for the three Source records it creates from the staged imports, so <code>ontouml-load</code> cites this declared gap for them instead of leaving them uncited. <code>caveat_refs=1</code> counts that same gap (no record carries other caveats), and every assertion still has its own evidence record. It is not a validation error: <code>blockers=0</code>.</p>
+
+<h3>Queries across the three models</h3>
+<p>One search over the shared index finds every class stereotyped kind, in all three models:</p>
+<pre class="command" tabindex="0"><code>search demo/workspace: 7 results: assertion:ontouml-project-gufo-example-events:class:club:stereotype, assertion:ontouml-project-gufo-example-events:class:player:stereotype, assertion:ontouml-project-gufo-example-objects-and-parts:class:car:stereotype, assertion:ontouml-project-gufo-example-objects-and-parts:class:engine:stereotype, assertion:ontouml-project-gufo-example-objects-and-parts:class:wheel:stereotype, assertion:ontouml-project-gufo-examples-01-endurant-types:class:organization:stereotype, assertion:ontouml-project-gufo-examples-01-endurant-types:class:person:stereotype</code></pre>
+<p>The same question through the query engine (<code>query-filter … assertions objectRef ontouml-stereotype:kind</code>) returns 7 records, grouped here by model:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Kinds across models">
+<table class="results"><thead><tr><th scope="col">Model</th><th scope="col">Classes stereotyped kind</th></tr></thead>
+<tbody>
+<tr><th scope="row">01 Endurant types (via Tonto)</th><td>01:class:organization, 01:class:person</td></tr>
+<tr><th scope="row">02 Objects and parts</th><td>02:class:car, 02:class:engine, 02:class:wheel</td></tr>
+<tr><th scope="row">05 Events</th><td>05:class:club, 05:class:player</td></tr>
+</tbody></table>
+</div>
+<p><code>query-filter … assertions predicate rdf:type</code> returns all 35 instance classifications at once, from all three models. Everything recorded about one individual is one filter on its term; for Jordan Lee from example 05:</p>
+<pre class="command" tabindex="0"><code>ontouml:name                               &quot;JordanLee&quot;
+rdf:type                                   05:class:player
+05:relation:participated-in-match          05:individual:semi-final-1
+05:relation:participant-of                 05:individual:jordan-lee-participation-in-final</code></pre>
+<p><code>query-type … Package</code> lists the 3 model packages; <code>query-id</code> and <code>query-traverse</code> read one assertion and its edges, and a depth-1 <code>query-neighborhood</code> on the link "Jordan Lee participant-of his participation in the final" returns:</p>
+<pre class="command" tabindex="0"><code>evidenceRefs -&gt; evidence:ontouml-project-gufo-example-events:feed-f635bfa16d32:link:013
+objectRef    -&gt; 05:individual:jordan-lee-participation-in-final
+scopeRefs    -&gt; package:ontouml-project-gufo-example-events
+subjectRef   -&gt; 05:individual:jordan-lee</code></pre>
+
+<div class="callout scope-note">
+<strong>What this does not do yet</strong>
+<p>The models coexist; they are not aligned. Nothing states that a person in example 01 and a player in example 05 are the same individual, and instance links stay inside one model, so cross-model answers come from shared terms (such as the stereotype <code>kind</code>) and from one index, not from cross-model links. Classes and individuals are terms inside assertions rather than records of their own, so <code>query-id</code> and <code>query-neighborhood</code> start from an assertion, and neighbourhoods deeper than 1 fan out through the package and evidence records. A changed model is refused rather than re-loaded in place; it goes into a fresh workspace. N-ary relations would be listed as not loaded (these three models have none). The shared graph is OntoGraph's canonical graph, not gUFO: the gUFO projection and its checks above remain one model per request.</p>
+</div>
+<p class="small">Commands and outputs are published; the runtime code is not.</p>
+</section>
+</main>
+<footer>
+<a class="brand" href="../../"><img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span></a>
+<p>Shared-workspace demonstration with three of the nine gUFO examples loaded and queried together.</p>
+<p class="small"><a href="../">Research overview</a> · <a href="https://nemo-ufes.github.io/gufo/examples/">gUFO usage examples</a></p>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "data": {
+    "artifactRef": "artifact:m2:core-time-events:premise.nt",
+    "digest": "sha256:2e399d6df71fe1772f50a9c9c9a644c7fedc2d9a5a64b68a592dbd538df6a359",
+    "path": "core-time-events/premise.nt"
+  },
+  "definition": {
+    "artifactRef": "artifact:m2:core-time-events:gufoshapes.ttl",
+    "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+    "path": "upstream/gufoshapes.ttl"
+  },
+  "limits": {
+    "maxStderrBytes": 262144,
+    "maxStdoutBytes": 1048576,
+    "memoryLimitMib": 512,
+    "networkPolicy": "offline-required",
+    "timeoutMs": 30000
+  },
+  "operation": "shacl-validation",
+  "requestRef": "request:m2:core-time-events:jena",
+  "schemaVersion": "ontograph.shacl-sparql.execution-request.v1",
+  "storePath": ".tmp/core-time-events/jena-store",
+  "toolPinPath": "fixtures/gufo-interoperability/shacl-sparql/apache-jena-6.2.0.tool-pin.json"
+}

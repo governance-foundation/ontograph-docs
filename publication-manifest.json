@@ -1,0 +1,12 @@
+{
+  "publicationKind": "OntoGraphDocumentationPublication",
+  "schemaVersion": "ontograph.documentation-publication.v0.1",
+  "sourceRepository": "governance-foundation/ontograph",
+  "sourceBranch": "develop",
+  "sourceCommit": "dd2d9e4e68c0c1cae6156d3c1a3ccde0f206cad0",
+  "destinationRepository": "governance-foundation/ontograph-docs",
+  "destinationBranch": "develop",
+  "referenceSuiteArtifact": "reference-query-suite-dd2d9e4e68c0c1cae6156d3c1a3ccde0f206cad0",
+  "referenceCaseSuiteArtifact": "reference-case-suite-dd2d9e4e68c0c1cae6156d3c1a3ccde0f206cad0",
+  "compiledSiteArtifact": "docusaurus-site-develop-dd2d9e4e68c0c1cae6156d3c1a3ccde0f206cad0"
+}

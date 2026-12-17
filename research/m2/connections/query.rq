@@ -1,0 +1,41 @@
+PREFIX biz: <https://ontograph.dev/cartridges/business-organisation#>
+PREFIX core: <https://ontograph.dev/cartridges/core-agents#>
+PREFIX proof: <urn:ontograph:m2:lineage:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?input ?status ?answer ?via
+       ?businessStatement ?businessCartridge ?businessVersion ?businessPin
+       ?businessSource ?businessSourceDigest ?businessProjection ?businessProjectionDigest
+       ?coreStatement ?coreCartridge ?coreVersion ?corePin
+       ?coreSource ?coreSourceDigest ?coreProjection ?coreProjectionDigest
+WHERE {
+  VALUES ?input { biz:MissionaryUnit biz:StructuralUnit biz:UnlistedUnit }
+  OPTIONAL {
+    ?input rdfs:subClassOf core:OrganisationalUnit .
+    core:OrganisationalUnit rdfs:subClassOf core:Organisation .
+    ?businessEdge proof:specific ?input ;
+                  proof:general core:OrganisationalUnit ;
+                  proof:statement ?businessStatement ;
+                  proof:cartridge ?businessCartridge ;
+                  proof:version ?businessVersion ;
+                  proof:pin ?businessPin ;
+                  proof:source ?businessSource ;
+                  proof:sourceDigest ?businessSourceDigest ;
+                  proof:projection ?businessProjection ;
+                  proof:projectionDigest ?businessProjectionDigest .
+    ?coreEdge proof:specific core:OrganisationalUnit ;
+              proof:general core:Organisation ;
+              proof:statement ?coreStatement ;
+              proof:cartridge ?coreCartridge ;
+              proof:version ?coreVersion ;
+              proof:pin ?corePin ;
+              proof:source ?coreSource ;
+              proof:sourceDigest ?coreSourceDigest ;
+              proof:projection ?coreProjection ;
+              proof:projectionDigest ?coreProjectionDigest .
+    BIND(core:OrganisationalUnit AS ?via)
+    BIND(core:Organisation AS ?answer)
+  }
+  BIND(IF(BOUND(?answer), "answered", "unknown") AS ?status)
+}
+ORDER BY ?input

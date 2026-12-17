@@ -1,0 +1,266 @@
+{
+  "binary": {
+    "archiveSha256": "sha256:12b192c0e4577014eb35298d0419fb3d046b3577f9bf2fe2590db7aeec275de3",
+    "binarySha256": "sha256:33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369",
+    "manifestSha256": "sha256:f241f5383a320b3860968d49e98b023256c1abd55ffa9a0225c9921a91b44e4a",
+    "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d",
+    "targetTriple": "x86_64-linux"
+  },
+  "cartridgeSourceCommit": "cefaeb9f95352be9430aa9153cb6c872b5206d34",
+  "cases": {
+    "business-organisation": {
+      "blocked": 5,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "contentDigest": "sha256:c26a3b67a38dbf87f50e5eee2b5b1016d1bb8613467c7bc949f6b7c8d5354fee",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "exactContentDigest": "sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-time-events",
+          "exactContentDigest": "sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+          "exactContentDigest": "sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+          "exactContentDigest": "sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-location",
+          "exactContentDigest": "sha256:2a779738b587384992ff35a6d8d2438ea18e7ff5b06c8aa4a476c74629bb78f9",
+          "required": true,
+          "versionReq": "=0.1.0"
+        }
+      ],
+      "wrapperFixtureSha256": "sha256:fc19af35afabb713129dbbfcc53f0021a8b3375dc2daa9637047c636ac41faa2"
+    },
+    "core-agents": {
+      "blocked": 4,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "contentDigest": "sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [],
+      "wrapperFixtureSha256": "sha256:ee1551410ed7a02efb54b01afbbf2a3ffa9ad8e690b877c6b22b9482a1680342"
+    },
+    "core-location": {
+      "blocked": 5,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "contentDigest": "sha256:2a779738b587384992ff35a6d8d2438ea18e7ff5b06c8aa4a476c74629bb78f9",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "exactContentDigest": "sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+          "exactContentDigest": "sha256:d8d5096ec53c5f5ed9030720a3add8b05e3aedc7e4906c17271de4f97a6040d1",
+          "required": true,
+          "versionReq": "=0.1.0"
+        }
+      ],
+      "wrapperFixtureSha256": "sha256:8da3dca4288869519a1fd8ac70f41a0ef41fd7584b3f56d1995de6501b8306c3"
+    },
+    "core-qualities-measurement": {
+      "blocked": 5,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "contentDigest": "sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "exactContentDigest": "sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-time-events",
+          "exactContentDigest": "sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+          "exactContentDigest": "sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df",
+          "required": true,
+          "versionReq": "=0.1.0"
+        }
+      ],
+      "wrapperFixtureSha256": "sha256:151ed0b8ae099ef48f732cfdfbb022ea67552c887ccfb0051a4634c96aad6922"
+    },
+    "core-resources-objects": {
+      "blocked": 5,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "contentDigest": "sha256:d8d5096ec53c5f5ed9030720a3add8b05e3aedc7e4906c17271de4f97a6040d1",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "exactContentDigest": "sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-time-events",
+          "exactContentDigest": "sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+          "exactContentDigest": "sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+          "exactContentDigest": "sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa",
+          "required": true,
+          "versionReq": "=0.1.0"
+        }
+      ],
+      "wrapperFixtureSha256": "sha256:9a0ca98f6003f190c15fe66297a907a8e7c481178e3d384b0bd5f9eb78ec4669"
+    },
+    "core-roles-relators": {
+      "blocked": 5,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "contentDigest": "sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "exactContentDigest": "sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9",
+          "required": true,
+          "versionReq": "=0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-time-events",
+          "exactContentDigest": "sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba",
+          "required": true,
+          "versionReq": "=0.1.0"
+        }
+      ],
+      "wrapperFixtureSha256": "sha256:5437b14be7f072f7c1091a85e844d354da42e67228cfad12f095dec314b732c0"
+    },
+    "core-time-events": {
+      "blocked": 4,
+      "directTemplateInstall": false,
+      "fail": 2,
+      "lifecycleWrapperPin": {
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "contentDigest": "sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba",
+        "version": "0.1.0"
+      },
+      "originalTemplateCheck": true,
+      "pass": 1,
+      "publishedTemplatePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+        "version": "0.1.0"
+      },
+      "wrapperDependencyPins": [],
+      "wrapperFixtureSha256": "sha256:784b4aa13233092aefa96a6feecca82251da58101d91d54af809c6db0dae1fa4"
+    },
+    "ontouml-canon": {
+      "blocked": 0,
+      "fail": 0,
+      "fixtureSha256": "sha256:c6695c7957707bc4ecfbb08da3e08b9fb70afbbf0c38ff5e9c8fb2ea99c99855",
+      "officialBuildInputSha256": "sha256:2ac6d9086c7a45864287af77653ab464ba8ff17306fc38abac71e947d3b8816b",
+      "officialPin": {
+        "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+        "contentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+        "version": "0.36.0"
+      },
+      "pass": 6
+    }
+  },
+  "catalogSha256": "sha256:5d867e98fff8358401e32cd21f47195c05bbf3ded96e6c63bc8a7bcbcd77bf86",
+  "externalStandardsValidationInThisRun": false,
+  "observedAt": "2026-12-14T19:07:03+11:00",
+  "operationsSha256": "sha256:db8594dcd7117e6afc65a1f70c0960c205130190bd691441f1f14c66d0331531",
+  "schemaVersion": "ontograph.m2.cartridge-lifecycle-evidence.v1",
+  "scope": "installed Linux lifecycle and original template verification",
+  "scriptSha256": "sha256:f84ba31d7855b5536163a365858b147574f0f86c9eb32505be2a29fa236e7cb2",
+  "timeZone": "AEDT"
+}

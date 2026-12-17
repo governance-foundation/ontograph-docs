@@ -1,0 +1,72 @@
+@prefix ns1: <http://purl.org/nemo/gufo#> .
+@prefix ns2: <https://purl.org/nemo/gufo-examples/higher-order-types#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+ns2: a owl:Ontology ;
+    owl:imports ns1: .
+
+ns2:Kesi a ns2:Lion ;
+    rdfs:label "Kesi"@en .
+
+ns2:Nia a ns2:Hyena ;
+    rdfs:label "Nia"@en .
+
+ns2:Tembo a ns2:Elephant ;
+    rdfs:label "Tembo"@en .
+
+ns2:hasConservationStatus a owl:ObjectProperty ;
+    rdfs:label "hasConservationStatus"@en ;
+    rdfs:domain ns2:AnimalSpecies ;
+    rdfs:range ns2:ConservationStatus .
+
+ns2:Elephant a ns1:SubKind,
+        owl:Class,
+        ns2:AnimalSpecies ;
+    rdfs:label "Elephant"@en ;
+    rdfs:subClassOf ns2:Animal ;
+    ns2:hasConservationStatus ns2:Vulnerable .
+
+ns2:Endangered a ns2:ConservationStatus ;
+    rdfs:label "Endangered"@en .
+
+ns2:Hyena a ns1:SubKind,
+        owl:Class,
+        ns2:AnimalSpecies ;
+    rdfs:label "Hyena"@en ;
+    rdfs:subClassOf ns2:Animal ;
+    ns2:hasConservationStatus ns2:LeastConcern .
+
+ns2:LeastConcern a ns2:ConservationStatus ;
+    rdfs:label "LeastConcern"@en .
+
+ns2:Lion a ns1:SubKind,
+        owl:Class,
+        ns2:AnimalSpecies ;
+    rdfs:label "Lion"@en ;
+    rdfs:subClassOf ns2:Animal ;
+    ns2:hasConservationStatus ns2:Endangered .
+
+ns2:Vulnerable a ns2:ConservationStatus ;
+    rdfs:label "Vulnerable"@en .
+
+ns2:Animal a ns1:Kind,
+        owl:Class ;
+    rdfs:label "Animal"@en ;
+    rdfs:subClassOf ns1:FunctionalComplex .
+
+ns2:AnimalSpecies a ns1:Type,
+        owl:Class ;
+    rdfs:label "AnimalSpecies"@en ;
+    ns1:partitions ns2:Animal ;
+    rdfs:subClassOf ns1:Type .
+
+ns2:ConservationStatus a owl:Class ;
+    rdfs:label "ConservationStatus"@en ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( ns2:Endangered ns2:Vulnerable ns2:LeastConcern ) ] .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns2:Lion ns2:Hyena ns2:Elephant ) .
+

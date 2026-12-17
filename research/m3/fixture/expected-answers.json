@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "ontograph.ga-1.six-question-oracle.v1",
+  "case": "synthetic-appointment-governance",
+  "target": {
+    "appointmentRef": "appointment:two",
+    "personRef": "person:a",
+    "organizationRef": "organization:one",
+    "assertedEnd": "2024-02-29T13:00:00Z"
+  },
+  "expected": [
+    {
+      "question": "Why is it believed?",
+      "evidenceRole": "supports",
+      "sources": [
+        {"path": "fixtures/giancarlo-demonstration/instances.json", "pointer": "/relators/1", "effectiveEnd": "2024-02-29T13:00:00Z"},
+        {"path": "sources/confirmed-answer.md", "line": 3, "effectiveEnd": "2024-02-29T13:00:00Z"}
+      ],
+      "relations": ["Assertion -> Evidence -> Artifact -> Source", "Preserve the source-local relation and exact digest"]
+    },
+    {
+      "question": "What challenges it?",
+      "evidenceRole": "challenges",
+      "source": {"path": "sources/challenge.md", "line": 3, "claimedEnd": "2024-02-29T11:45:00Z"},
+      "relations": ["Challenge is retained alongside support", "Clarification records the room-access meaning without erasing the original challenge"]
+    },
+    {
+      "question": "Which ChangeSet proposes it?",
+      "select": "The unique ChangeSet creating the accepted appointmentEffectiveEnd assertion in package:ga-1-appointment",
+      "relations": ["Proposal.changeSetRefs contains the selected ChangeSet", "ChangeSet.expectedBaseRef is the pre-promotion version", "Preview leaves current unchanged"]
+    },
+    {
+      "question": "Which validations were required?",
+      "select": "The required ValidationResults linked from the exact Proposal or its reviewed ChangeSet",
+      "requiredChecks": ["source and artifact integrity", "evidence and source locator resolution", "typed appointment and interval validation", "ChangeSet base and lineage validation"],
+      "outcome": "All required checks are successful for the promoted path. Missing or failing checks block promotion."
+    },
+    {
+      "question": "Who reviewed and decided?",
+      "reviewerRef": "actor:ga-1-reviewer",
+      "decidedBy": "actor:ga-1-decider",
+      "outcome": "approve",
+      "relations": ["Review addresses the exact Proposal and its validation results", "Decision cites that Review and the same Proposal"]
+    },
+    {
+      "question": "Which Promotion made it canonical?",
+      "promotedBy": "actor:ga-1-promoter",
+      "select": "The unique Promotion whose source proposal and promoted ChangeSet match question three and whose decision matches question five",
+      "relations": ["Promotion.fromVersionRef is the pre-promotion version", "Promotion.toVersionRef is the current version after durable reopen", "Current version includes the accepted assertion and its lineage"]
+    }
+  ]
+}

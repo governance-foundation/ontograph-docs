@@ -1,0 +1,386 @@
+{
+  "caseRef": "guarino2018rea",
+  "expectedStatus": "projected-with-findings",
+  "linkage": {
+    "cartridges": [
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-agents:class:agent",
+          "core-agents:class:organisation",
+          "core-agents:class:social-agent"
+        ],
+        "matchedModelElementIds": [
+          "NEhdG06GAqACHRW2"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-time-events:class:atomic-event",
+          "core-time-events:class:complex-event",
+          "core-time-events:class:event",
+          "core-time-events:class:participation"
+        ],
+        "matchedModelElementIds": [
+          "T6M9G06GAqACHRZM",
+          "YBK9G06GAqACHRZY"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-roles-relators:class:agent-participation",
+          "core-roles-relators:class:claim",
+          "core-roles-relators:class:commitment",
+          "core-roles-relators:class:employer",
+          "core-roles-relators:class:employment",
+          "core-roles-relators:class:membership",
+          "core-roles-relators:class:social-relator"
+        ],
+        "matchedModelElementIds": [
+          "FhFdG06GAqACHRXS",
+          "NEhdG06GAqACHRW2",
+          "P1HdG06GAqACHRYQ",
+          "T6M9G06GAqACHRZM",
+          "YBK9G06GAqACHRZY",
+          "YGZdG06GAqACHRXG",
+          "lT9dG06GAqACHRX4",
+          "tVLdG06GAqACHRYE",
+          "y5VdG06GAqACHRXi"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-qualities-measurement:class:capability",
+          "core-qualities-measurement:class:disposition"
+        ],
+        "matchedModelElementIds": [
+          "NEhdG06GAqACHRW2",
+          "P1HdG06GAqACHRYQ",
+          "tVLdG06GAqACHRYE"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-resources-objects:class:amount-of-matter",
+          "core-resources-objects:class:artefact",
+          "core-resources-objects:class:function",
+          "core-resources-objects:class:object-collection",
+          "core-resources-objects:class:owned-object",
+          "core-resources-objects:class:owner",
+          "core-resources-objects:class:ownership",
+          "core-resources-objects:class:physical-object",
+          "core-resources-objects:class:resource"
+        ],
+        "matchedModelElementIds": [
+          "FhFdG06GAqACHRXS",
+          "NEhdG06GAqACHRW2",
+          "YGZdG06GAqACHRXG",
+          "y5VdG06GAqACHRXi"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-location:class:place",
+          "core-location:class:spatial-location"
+        ],
+        "matchedModelElementIds": [
+          "NEhdG06GAqACHRW2"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "business-organisation:class:contract",
+          "business-organisation:class:contracting-party",
+          "business-organisation:class:human-capability",
+          "business-organisation:class:line-unit",
+          "business-organisation:class:missionary-assignment",
+          "business-organisation:class:missionary-unit",
+          "business-organisation:class:office-registration",
+          "business-organisation:class:personal-competence",
+          "business-organisation:class:registered-office",
+          "business-organisation:class:site",
+          "business-organisation:class:site-occupancy",
+          "business-organisation:class:skill",
+          "business-organisation:class:staff-unit",
+          "business-organisation:class:structural-assignment",
+          "business-organisation:class:structural-unit",
+          "business-organisation:class:training"
+        ],
+        "matchedModelElementIds": [
+          "FhFdG06GAqACHRXS",
+          "IfB9G06GAqACHRZ6",
+          "NEhdG06GAqACHRW2",
+          "T6M9G06GAqACHRZM",
+          "YBK9G06GAqACHRZY",
+          "YGZdG06GAqACHRXG",
+          "g9e9G06GAqACHRZu",
+          "lT9dG06GAqACHRX4",
+          "y5VdG06GAqACHRXi"
+        ]
+      }
+    ],
+    "expectedEngineSurface": "the observed engine output must be compared against this; a missing surface is reported as a gap"
+  },
+  "oracleGraph": {
+    "disjointPairs": [
+      [
+        "https://w3id.org/ontouml-models/model/guarino2018rea#CashEvent",
+        "https://w3id.org/ontouml-models/model/guarino2018rea#SellEvent"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/guarino2018rea#GoodTransferConditionalCommitment",
+        "https://w3id.org/ontouml-models/model/guarino2018rea#MoneyTransferConditionalCommitment"
+      ]
+    ],
+    "dropped": {},
+    "elementIris": {
+      ".w7DG06GAqACHRc2": "https://w3id.org/ontouml-models/model/guarino2018rea#reciprocitymutualexistentialdependence",
+      "5QOjG06GAqACHReM": "https://w3id.org/ontouml-models/model/guarino2018rea#inheresin",
+      "FhFdG06GAqACHRXS": "https://w3id.org/ontouml-models/model/guarino2018rea#Provider",
+      "IfB9G06GAqACHRZ6": "https://w3id.org/ontouml-models/model/guarino2018rea#CashEvent",
+      "KZ8jG06GAqACHRd1": "https://w3id.org/ontouml-models/model/guarino2018rea#inheresin",
+      "LU4jG06GAqACHRdN": "https://w3id.org/ontouml-models/model/guarino2018rea#fulfills",
+      "LVhjG06GAqACHRe0": "https://w3id.org/ontouml-models/model/guarino2018rea#involves",
+      "NEhdG06GAqACHRW2": "https://w3id.org/ontouml-models/model/guarino2018rea#Agent",
+      "P1HdG06GAqACHRYQ": "https://w3id.org/ontouml-models/model/guarino2018rea#MoneyTransferConditionalCommitment",
+      "T6M9G06GAqACHRZM": "https://w3id.org/ontouml-models/model/guarino2018rea#EconomicExchange",
+      "YBK9G06GAqACHRZY": "https://w3id.org/ontouml-models/model/guarino2018rea#EconomicEvent",
+      "YGZdG06GAqACHRXG": "https://w3id.org/ontouml-models/model/guarino2018rea#EconomicAgent",
+      "Z6UI._6AUB1CSgo2": "https://w3id.org/ontouml-models/model/guarino2018rea#dualityderivedrelation",
+      "g9e9G06GAqACHRZu": "https://w3id.org/ontouml-models/model/guarino2018rea#SellEvent",
+      "lLejG06GAqACHReb": "https://w3id.org/ontouml-models/model/guarino2018rea#involves",
+      "lT9dG06GAqACHRX4": "https://w3id.org/ontouml-models/model/guarino2018rea#BilateralEconomicContract",
+      "pl0jG06GAqACHRdm": "https://w3id.org/ontouml-models/model/guarino2018rea#fulfills",
+      "tVLdG06GAqACHRYE": "https://w3id.org/ontouml-models/model/guarino2018rea#GoodTransferConditionalCommitment",
+      "y5VdG06GAqACHRXi": "https://w3id.org/ontouml-models/model/guarino2018rea#Receiver"
+    },
+    "namespace": "https://w3id.org/ontouml-models/model/guarino2018rea#",
+    "status": "oracle-computed"
+  },
+  "outsideProfile": {
+    "findings": [
+      {
+        "construct": "flagsSetTrue.class",
+        "elementId": "NEhdG06GAqACHRW2",
+        "pointer": "/elements/0/isAbstract",
+        "value": "isAbstract"
+      },
+      {
+        "construct": "flagsSetTrue.class",
+        "elementId": "YGZdG06GAqACHRXG",
+        "pointer": "/elements/1/isAbstract",
+        "value": "isAbstract"
+      },
+      {
+        "construct": "flagsSetTrue.class",
+        "elementId": "FhFdG06GAqACHRXS",
+        "pointer": "/elements/2/isAbstract",
+        "value": "isAbstract"
+      },
+      {
+        "construct": "flagsSetTrue.class",
+        "elementId": "y5VdG06GAqACHRXi",
+        "pointer": "/elements/3/isAbstract",
+        "value": "isAbstract"
+      }
+    ],
+    "perKind": {
+      "flagsSetTrue.class=isAbstract": 4
+    }
+  },
+  "queries": [
+    {
+      "name": "gufo-metaclass-types",
+      "rows": [
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#Agent>",
+          "<http://purl.org/nemo/gufo#Category>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#BilateralEconomicContract>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#CashEvent>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#EconomicAgent>",
+          "<http://purl.org/nemo/gufo#RoleMixin>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#GoodTransferConditionalCommitment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#MoneyTransferConditionalCommitment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#Provider>",
+          "<http://purl.org/nemo/gufo#RoleMixin>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#Receiver>",
+          "<http://purl.org/nemo/gufo#RoleMixin>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#SellEvent>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ]
+      ],
+      "text": "SELECT ?c ?gufoType WHERE { VALUES ?gufoType { <http://purl.org/nemo/gufo#Kind> <http://purl.org/nemo/gufo#SubKind> <http://purl.org/nemo/gufo#Role> <http://purl.org/nemo/gufo#Phase> <http://purl.org/nemo/gufo#Category> <http://purl.org/nemo/gufo#Mixin> <http://purl.org/nemo/gufo#RoleMixin> <http://purl.org/nemo/gufo#PhaseMixin> <http://purl.org/nemo/gufo#Type> } ?c a ?gufoType . }",
+      "variables": [
+        "c",
+        "gufoType"
+      ]
+    },
+    {
+      "name": "model-subclass-edges",
+      "rows": [
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#CashEvent>",
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#EconomicEvent>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#EconomicAgent>",
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#Agent>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#Provider>",
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#EconomicAgent>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#Receiver>",
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#EconomicAgent>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#SellEvent>",
+          "<https://w3id.org/ontouml-models/model/guarino2018rea#EconomicEvent>"
+        ]
+      ],
+      "text": "SELECT ?sub ?super WHERE { ?sub rdfs:subClassOf ?super . ?sub a owl:Class . ?super a owl:Class . FILTER(!STRSTARTS(STR(?sub), \"http://purl.org/nemo/gufo#\")) FILTER(!STRSTARTS(STR(?super), \"http://purl.org/nemo/gufo#\")) FILTER(!STRSTARTS(STR(?super), \"http://www.w3.org/\")) }",
+      "variables": [
+        "sub",
+        "super"
+      ]
+    }
+  ],
+  "schemaVersion": "ontograph.held-out-1.expectations.v1",
+  "ufoRuleErrors": {
+    "perElement": [],
+    "predictedErrorRules": [],
+    "predictions": [
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "GEX-RULE-001: a stereotype that fixes a nature admits only it in restrictedTo",
+        "rule": "OG-UFO-STEREOTYPE-NATURE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "a generalization path from a class back to itself",
+        "rule": "OG-UFO-GENERALIZATION-CYCLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "kinds cannot specialize sortal types (identity principle)",
+        "rule": "OG-UFO-KIND-SUPERTYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "rigid and semi-rigid types cannot specialize anti-rigid types",
+        "rule": "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "CAiSE 2016 Table 3: «instantiation» target bound against generalization-set constraints",
+        "rule": "OG-UFO-INSTANTIATION-GENSET"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the identity-principle trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-SORTAL-IDENTITY"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the non-sortal/sortal trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NONSORTAL-UNDER-SORTAL"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the nature-compatibility matrix precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NATURE-COMPATIBLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the categorizer type constraints precisely enough to predict element-level findings",
+        "rule": "OG-UFO-CATEGORIZER-TYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published pitfall (a partition member missing disjointness) is described but the exact trigger condition is not specified precisely enough to predict element-level findings",
+        "rule": "OG-UFO-PARTITION-DISJOINT"
+      }
+    ]
+  },
+  "validators": {
+    "computed": true,
+    "gufoshapes": {
+      "conforms": false,
+      "results": [
+        {
+          "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+          "focusNode": "https://w3id.org/ontouml-models/model/guarino2018rea#CashEvent",
+          "message": "Sortal types must specialize a kind or some other sortal.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "_:blank",
+          "value": "None"
+        },
+        {
+          "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+          "focusNode": "https://w3id.org/ontouml-models/model/guarino2018rea#SellEvent",
+          "message": "Sortal types must specialize a kind or some other sortal.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "_:blank",
+          "value": "None"
+        }
+      ],
+      "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+    },
+    "pellet": {
+      "consistent": true,
+      "tool": "Pellet via owlready2 0.51",
+      "unsatisfiable": []
+    }
+  }
+}

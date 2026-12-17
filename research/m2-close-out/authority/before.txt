@@ -1,0 +1,28 @@
+{
+  "inventory_rows": 192,
+  "ledger_source_rows": 193,
+  "ledger_only_source_rows": 4,
+  "authority_rows": 190,
+  "external_authoritative_rows": 6,
+  "candidate_rows": 127,
+  "terminology_rows": 8,
+  "matrix_rows": 74,
+  "admission_audit_rows": 231,
+  "evidence_crosswalk_rows": 161,
+  "product_destination_rows": 39,
+  "pending_product_destination_rows": 35,
+  "batch_decision_rows": 47,
+  "pending_batch_decision_rows": 0,
+  "recorded_batch_decision_rows": 47,
+  "represented_families": 20,
+  "supported_rows": 68,
+  "product_adopted_rows": 68,
+  "errors": 7
+}
+ERROR: Source-body ledger is missing inventory source body SB-194
+ERROR: Source-body ledger is missing inventory source body SB-195
+ERROR: Source-body ledger is missing inventory source body SB-196
+ERROR: Authority register is missing source body SB-194
+ERROR: Authority register is missing source body SB-195
+ERROR: Authority register is missing source body SB-196
+ERROR: docs/canon-matrix/coverage-summary.md is stale; rerun with --write-summary

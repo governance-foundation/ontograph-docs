@@ -1,0 +1,446 @@
+{
+  "caseRef": "soares2024fair",
+  "expectedStatus": "projected-with-findings",
+  "linkage": {
+    "cartridges": [
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-agents:class:agent",
+          "core-agents:class:formal-organisation",
+          "core-agents:class:organisation",
+          "core-agents:class:organisational-unit",
+          "core-agents:class:person",
+          "core-agents:class:social-agent"
+        ],
+        "matchedModelElementIds": [
+          ".NH0uxGEEWXUvQ.d",
+          "4ttellGEEWXe8Qsw",
+          "8VZDubGEifh24RgB",
+          "9hN6uxGEEWXUvQ2t",
+          "CJ87ubGEifh24Ryh",
+          "DmC_erGEEWQerw1g",
+          "GI5xVlGEEWXe8RM8",
+          "MzU_ubGEifh24R47",
+          "NilPuvGGAqAChQ6M",
+          "TKAEubGEifh24Qvt",
+          "TcFMuxGEEWXUvRA3",
+          "Xi1MuxGEEWXUvRBF",
+          "dnFvubGEifh24R31",
+          "ndlxVlGEEWXe8RNM"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-roles-relators:class:employee",
+          "core-roles-relators:class:employer",
+          "core-roles-relators:class:employment",
+          "core-roles-relators:class:formal-organisation-member",
+          "core-roles-relators:class:membership",
+          "core-roles-relators:class:organisational-employer",
+          "core-roles-relators:class:personal-employer",
+          "core-roles-relators:class:social-relator"
+        ],
+        "matchedModelElementIds": [
+          "01O_VfGD.AAAAQ1c",
+          "4ttellGEEWXe8Qsw",
+          "5RyyuxGEEWXUvQn6",
+          "OnRcuxGEEWXUvRGn",
+          "T7tsuxGEEWXUvRCS",
+          "VhzsuxGEEWXUvRCc",
+          "dnFvubGEifh24R31",
+          "p4S_ubGEifh24R5f",
+          "vnsHubGEifh24Rzh"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-qualities-measurement:class:capacity",
+          "core-qualities-measurement:class:disposition",
+          "core-qualities-measurement:class:salary"
+        ],
+        "matchedModelElementIds": [
+          "4ttellGEEWXe8Qsw",
+          "coHE1fGD.AAAARMD",
+          "dnFvubGEifh24R31"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-resources-objects:class:amount-of-matter",
+          "core-resources-objects:class:artefact",
+          "core-resources-objects:class:function",
+          "core-resources-objects:class:object-collection",
+          "core-resources-objects:class:owned-object",
+          "core-resources-objects:class:owner",
+          "core-resources-objects:class:ownership",
+          "core-resources-objects:class:physical-object",
+          "core-resources-objects:class:resource"
+        ],
+        "matchedModelElementIds": [
+          "4ttellGEEWXe8Qsw",
+          "OnRcuxGEEWXUvRGn",
+          "dnFvubGEifh24R31"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-location:class:object-location",
+          "core-location:class:person-location",
+          "core-location:class:place",
+          "core-location:class:spatial-location"
+        ],
+        "matchedModelElementIds": [
+          "4ttellGEEWXe8Qsw",
+          "coHE1fGD.AAAARMD",
+          "dnFvubGEifh24R31"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "business-organisation:class:contract",
+          "business-organisation:class:contracting-party",
+          "business-organisation:class:human-capability",
+          "business-organisation:class:line-unit",
+          "business-organisation:class:missionary-assignment",
+          "business-organisation:class:missionary-unit",
+          "business-organisation:class:missionary-unit-member",
+          "business-organisation:class:office-registration",
+          "business-organisation:class:organisational-contracting-party",
+          "business-organisation:class:personal-competence",
+          "business-organisation:class:personal-contracting-party",
+          "business-organisation:class:registered-office",
+          "business-organisation:class:site",
+          "business-organisation:class:site-occupancy",
+          "business-organisation:class:skill",
+          "business-organisation:class:staff-unit",
+          "business-organisation:class:structural-assignment",
+          "business-organisation:class:structural-unit",
+          "business-organisation:class:structural-unit-member"
+        ],
+        "matchedModelElementIds": [
+          "01O_VfGD.AAAAQ1c",
+          "4ttellGEEWXe8Qsw",
+          "5RyyuxGEEWXUvQn6",
+          "Dmi3XDGEifh6biH0",
+          "FzAQTbGEEWQe1Q3i",
+          "OnRcuxGEEWXUvRGn",
+          "T7tsuxGEEWXUvRCS",
+          "VhzsuxGEEWXUvRCc",
+          "dnFvubGEifh24R31",
+          "mbMQTbGEEWQe1Q4A",
+          "p4S_ubGEifh24R5f",
+          "vnsHubGEifh24Rzh"
+        ]
+      }
+    ],
+    "expectedEngineSurface": "the observed engine output must be compared against this; a missing surface is reported as a gap"
+  },
+  "oracleGraph": {
+    "comparison": "not available (oracle stops on untyped attribute or structured datatype)",
+    "dropped": {},
+    "error": "KeyError(None)",
+    "fallback": {
+      "engineGraphValidators": "observed with pinned pySHACL and Pellet; recorded, not judged",
+      "oracleComparison": "gap",
+      "outsideProfile": "exact match with the profile scan"
+    },
+    "namespace": "https://w3id.org/ontouml-models/model/soares2024fair#",
+    "status": "oracle-not-applicable"
+  },
+  "outsideProfile": {
+    "findings": [
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "gGSjubGEifh24RiW",
+        "pointer": "/elements/2/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "90OjubGEifh24Ri1",
+        "pointer": "/elements/3/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "RUqjubGEifh24Rin",
+        "pointer": "/elements/4/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "1QLLubGEifh24Rpk",
+        "pointer": "/elements/5/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "73Y6kkmGAqAeBBKP",
+        "pointer": "/elements/14/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "Wis6kkmGAqAeBBKo",
+        "pointer": "/elements/15/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "yji6kkmGAqAeBBLH",
+        "pointer": "/elements/16/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "Atq6kkmGAqAeBBLi",
+        "pointer": "/elements/17/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "S4u6kkmGAqAeBBL7",
+        "pointer": "/elements/18/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "_5tmubGEifh24RSK",
+        "pointer": "/elements/21/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": ".V9mubGEifh24RST",
+        "pointer": "/elements/22/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "OCfcubGEifh24Q76",
+        "pointer": "/elements/24/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "2iw7ubGEifh24RyB",
+        "pointer": "/elements/25/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "XS_WRbGEifh24SWs",
+        "pointer": "/elements/26/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "71ysubGEifh24Q5E",
+        "pointer": "/elements/28/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "EUGsubGEifh24Q5N",
+        "pointer": "/elements/29/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "N8hsubGEifh24Q54",
+        "pointer": "/elements/30/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "XprsubGEifh24Q6I",
+        "pointer": "/elements/31/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "NB3subGEifh24Q6R",
+        "pointer": "/elements/32/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "8I_subGEifh24Q6a",
+        "pointer": "/elements/33/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "IMocubGEifh24Q6j",
+        "pointer": "/elements/34/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "CvRcubGEifh24Q6s",
+        "pointer": "/elements/35/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "OA7lRbGEifh24SXU",
+        "pointer": "/elements/36/propertyType",
+        "value": null
+      },
+      {
+        "construct": "attributeTypeStereotypes",
+        "elementId": "_cYHQfGGAqAChA1y",
+        "pointer": "/elements/37/propertyType",
+        "value": null
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "b56HubGEifh24R0p",
+        "pointer": "/elements/75/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "PYmHubGEifh24R02",
+        "pointer": "/elements/78/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "p_3qr7GEifh24Qw.",
+        "pointer": "/elements/84/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "filPuvGGAqAChQ6R",
+        "pointer": "/elements/87/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "umxQevGGAqAChRF4",
+        "pointer": "/elements/90/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "UnPQevGGAqAChRIO",
+        "pointer": "/elements/93/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "EEh_VfGD.AAAAQ19",
+        "pointer": "/elements/99/cardinality",
+        "value": "0..*"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "refg1fGD.AAAAQ8b",
+        "pointer": "/elements/105/cardinality",
+        "value": "0..*"
+      }
+    ],
+    "perKind": {
+      "attributeTypeStereotypes=None": 24,
+      "relationEndMultiplicities=0..*": 8
+    }
+  },
+  "queries": [],
+  "schemaVersion": "ontograph.held-out-1.expectations.v1",
+  "ufoRuleErrors": {
+    "perElement": [],
+    "predictedErrorRules": [],
+    "predictions": [
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "GEX-RULE-001: a stereotype that fixes a nature admits only it in restrictedTo",
+        "rule": "OG-UFO-STEREOTYPE-NATURE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "a generalization path from a class back to itself",
+        "rule": "OG-UFO-GENERALIZATION-CYCLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "kinds cannot specialize sortal types (identity principle)",
+        "rule": "OG-UFO-KIND-SUPERTYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "rigid and semi-rigid types cannot specialize anti-rigid types",
+        "rule": "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "CAiSE 2016 Table 3: «instantiation» target bound against generalization-set constraints",
+        "rule": "OG-UFO-INSTANTIATION-GENSET"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the identity-principle trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-SORTAL-IDENTITY"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the non-sortal/sortal trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NONSORTAL-UNDER-SORTAL"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the nature-compatibility matrix precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NATURE-COMPATIBLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the categorizer type constraints precisely enough to predict element-level findings",
+        "rule": "OG-UFO-CATEGORIZER-TYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published pitfall (a partition member missing disjointness) is described but the exact trigger condition is not specified precisely enough to predict element-level findings",
+        "rule": "OG-UFO-PARTITION-DISJOINT"
+      }
+    ]
+  },
+  "validators": {
+    "computed": false
+  }
+}

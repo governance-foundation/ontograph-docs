@@ -1,0 +1,707 @@
+[
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "init",
+      "workspace"
+    ],
+    "cartridge": "shared",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "workspace-init",
+    "stderr": "",
+    "stdout": "{\"boundary\":{\"approvesOrPromotesCanonicalState\":false,\"buildsSearchIndex\":false,\"createsValidationArtifact\":false,\"initializesWorkspaceLayout\":true,\"loadsCanonicalFixture\":false,\"preservesPackageVersionCurrentState\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"workspaceMetadataAndArtifactsAreNotCanonicalTruth\":true},\"canonicalGraphPath\":\"$RUN/workspace/data/canonical.json\",\"diagnosticVersion\":\"ontograph.cli.workspace-init.v1\",\"fixtureInput\":null,\"graphLoaded\":false,\"manifestPath\":\"$RUN/workspace/ontograph-workspace.json\",\"networkContacted\":false,\"objectCount\":0,\"reportKind\":\"OntoGraphWorkspaceInitReport\",\"status\":\"initialized\",\"workspaceRoot\":\"$RUN/workspace\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "ontouml-canon-cartridge-build",
+      "install/ontouml-canon-first-run/fixtures/ontouml-canon-product-contracts/product-canon-cartridge-build-batch-039.json"
+    ],
+    "cartridge": "ontouml-canon",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "official-canon-build",
+    "stderr": "",
+    "stdout": "{\"adoptedCanonIds\":[\"CAN-SB189-008\"],\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridge\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"manifest\":{\"capabilities\":{\"cognitivePackageRefs\":[\"canon-package:canon-manifest:ontouml-canon:0.36.0\"],\"evaluationFixtureRefs\":[\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\"],\"lensRefs\":[\"canon-lens:source-authority-boundary\"],\"mappingRefs\":[\"canon-record:CAN-SB189-008\"],\"questionPatternRefs\":[\"canon-query:explain-source-and-limitation\"],\"sentinelContractRefs\":[\"canon-build-gate:product-adopted-only\"],\"thresholdRefs\":[\"canon-diagnostic:ONTOUML-GUFO-CATEGORY-PROJECTION:batch-039.category-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION:batch-037.iri.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION:batch-037.kind-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION:batch-037.label.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION:batch-037.subkind-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION:batch-038.phase-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION:batch-038.role-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-MIXIN-PROJECTION:batch-039.mixin-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-PHASE-MIXIN-PROJECTION:batch-039.phase-mixin-functional-complex.v1:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS:warning\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-INVALID-SOURCE:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH:error\",\"canon-diagnostic:ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT:error\",\"canon-diagnostic:ONTOUML-GUFO-ROLE-MIXIN-PROJECTION:batch-039.role-mixin-functional-complex.v1:error\"]},\"cartridgeId\":\"cartridge:governance-foundation:ontouml-canon\",\"contentDigest\":\"sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"createdAt\":\"2026-08-12T00:00:00Z\",\"dependencies\":[],\"ontographCompatibility\":\">=0.1.0 <0.2.0\",\"publisher\":\"governance-foundation\",\"sourceRefs\":[\"AUTH-SRC-004\",\"AUTH-SRC-080\",\"AUTH-SRC-190\",\"api:POST:/projections/ontouml/gufo:batch-039\",\"authority-register-digest:sha256:06b2580989be8e45478885163f7c93bcd4a1d271c14bff876fa319df4b8f1d50\",\"cli:ontouml-gufo-projection:batch-039\",\"diagnostic:ONTOUML-GUFO-CATEGORY-PROJECTION\",\"diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\",\"diagnostic:ONTOUML-GUFO-MIXIN-PROJECTION\",\"diagnostic:ONTOUML-GUFO-PHASE-MIXIN-PROJECTION\",\"diagnostic:ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\",\"diagnostic:ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\",\"diagnostic:ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\",\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\",\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\",\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\",\"diagnostic:ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\",\"diagnostic:ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\",\"diagnostic:ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\",\"diagnostic:ONTOUML-GUFO-ROLE-MIXIN-PROJECTION\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\",\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\",\"handoff-batch-digest:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\",\"handoff-batch-ref:ONTOUML-CANON-BATCH-039\",\"https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150\",\"https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971\",\"https://github.com/governance-foundation/ontograph/issues/1829\",\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\",\"https://github.com/governance-foundation/ontograph/pull/1830\",\"predecessor-profile:sha256:d8076729f6bd4c9c1064906a083b9797988970cba271ad92e7beccf64a9d76fd\",\"product-implementation-merge:29f0443cf906fa6d6e463e2913f62a84dfa7fd68\",\"product-specification-artifact:sha256:4e86eecc9f8cc7a021b3b71b100bd8a5cb1a209db69f8f2622ae7a4cece4722b\",\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md\",\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md#input\",\"python-oracle:tests/conformance/test_ontouml_batch_039_projection_oracle.py\",\"research-matrix-digest:sha256:5b210c2375ea4474a4e4b79ae071546cb6eb4e9e31fe5007a382fb9e7a25a710\",\"research-profile-artifact:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\",\"research-profile-merge:96e12f9df5d8139378d556412d1841513154b8b3\",\"research-profile-source:6c1e97aaafb61df624314282d40d880a0f2c3cdb\",\"research-profile:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\",\"research-return-merge:3276e78ceb0a0d5793ee05336552e8f69371fc88\",\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\",\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection-profile.json#mappingRules\",\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#category\",\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\",\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#mixin\",\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#phasemixin\",\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#rolemixin\",\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\",\"rule-bundle:ONTOUML-CANON-BATCH-039:functional-complex-nonsortals-gufo-projection:accepted\",\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\"],\"trust\":{\"decisionRef\":\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\",\"policyRef\":\"specs/ontouml/canon-conformance.md#official-batch-039-cartridge-publication\",\"trusted\":true},\"version\":\"0.36.0\"},\"normalizedPayload\":[{\"content\":\"{\\\"authorityRegisterDigest\\\":\\\"sha256:06b2580989be8e45478885163f7c93bcd4a1d271c14bff876fa319df4b8f1d50\\\",\\\"boundary\\\":{\\\"productEvidenceNotExternalAuthority\\\":true,\\\"researchInterpretationNotProductAdoption\\\":true,\\\"schemasAreStructuralOnly\\\":true,\\\"schemasDoNotDefineOntoumlMeaning\\\":true,\\\"sourceAuthorityNotRewrittenByProduct\\\":true},\\\"canonFamily\\\":\\\"functional-complex-nonsortals-gufo-projection\\\",\\\"canonIds\\\":[\\\"CAN-SB189-008\\\"],\\\"canonManifestId\\\":\\\"canon-manifest:ontouml-canon:0.36.0\\\",\\\"canonVersion\\\":\\\"0.36.0\\\",\\\"coverageRowRefs\\\":[\\\"MATRIX-ITEM-228\\\",\\\"MATRIX-ITEM-229\\\",\\\"MATRIX-ITEM-230\\\",\\\"MATRIX-ITEM-231\\\"],\\\"handoffBatchDigest\\\":\\\"sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"handoffBatchRef\\\":\\\"ONTOUML-CANON-BATCH-039\\\",\\\"researchMatrixDigest\\\":\\\"sha256:5b210c2375ea4474a4e4b79ae071546cb6eb4e9e31fe5007a382fb9e7a25a710\\\"}\",\"path\":\"canon/manifest.json\"},{\"content\":\"{\\\"adoptionDecisionRefs\\\":[\\\"https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1829\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\"],\\\"adoptionState\\\":\\\"product-adopted\\\",\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraintRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md#input\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection-profile.json#mappingRules\\\"],\\\"definition\\\":\\\"A source-declared functional-complex Category is projected only when rigid non-sortality, non-identity-supply, covered-Kind scope, separate evidence references, and explicit covered-Kind Generalizations are supplied.\\\",\\\"definitionRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#category\\\"],\\\"diagnosticRefs\\\":[\\\"diagnostic:ONTOUML-GUFO-CATEGORY-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\"],\\\"exampleRefs\\\":[\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\"],\\\"implementationEvidenceRefs\\\":[\\\"api:POST:/projections/ontouml/gufo:batch-039\\\",\\\"cli:ontouml-gufo-projection:batch-039\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\",\\\"product-specification-artifact:sha256:4e86eecc9f8cc7a021b3b71b100bd8a5cb1a209db69f8f2622ae7a4cece4722b\\\",\\\"python-oracle:tests/conformance/test_ontouml_batch_039_projection_oracle.py\\\",\\\"research-profile-artifact:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"rule-bundle:ONTOUML-CANON-BATCH-039:functional-complex-nonsortals-gufo-projection:accepted\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"],\\\"limitationRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#category\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\"],\\\"recordKind\\\":\\\"functional-complex-category-gufo-projection-profile-row\\\",\\\"rereviewTriggerRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\"],\\\"rowRef\\\":\\\"MATRIX-ITEM-228\\\",\\\"sourceAuthorityRefs\\\":[\\\"AUTH-SRC-004\\\",\\\"AUTH-SRC-080\\\",\\\"AUTH-SRC-190\\\"],\\\"sourceVersionRefs\\\":[\\\"predecessor-profile:sha256:d8076729f6bd4c9c1064906a083b9797988970cba271ad92e7beccf64a9d76fd\\\",\\\"product-implementation-merge:29f0443cf906fa6d6e463e2913f62a84dfa7fd68\\\",\\\"research-profile-merge:96e12f9df5d8139378d556412d1841513154b8b3\\\",\\\"research-profile-source:6c1e97aaafb61df624314282d40d880a0f2c3cdb\\\",\\\"research-profile:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-merge:3276e78ceb0a0d5793ee05336552e8f69371fc88\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"]}\",\"path\":\"canon/records/CAN-SB189-008--MATRIX-ITEM-228.json\"},{\"content\":\"{\\\"adoptionDecisionRefs\\\":[\\\"https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1829\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\"],\\\"adoptionState\\\":\\\"product-adopted\\\",\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraintRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md#input\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection-profile.json#mappingRules\\\"],\\\"definition\\\":\\\"A source-declared functional-complex Mixin is projected only when semi-rigid non-sortality, non-identity-supply, exact rigid and anti-rigid member sets, covered-Kind scope, separate evidence references, and explicit member Generalizations are supplied.\\\",\\\"definitionRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#mixin\\\"],\\\"diagnosticRefs\\\":[\\\"diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-MIXIN-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\"],\\\"exampleRefs\\\":[\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\"],\\\"implementationEvidenceRefs\\\":[\\\"api:POST:/projections/ontouml/gufo:batch-039\\\",\\\"cli:ontouml-gufo-projection:batch-039\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\",\\\"product-specification-artifact:sha256:4e86eecc9f8cc7a021b3b71b100bd8a5cb1a209db69f8f2622ae7a4cece4722b\\\",\\\"python-oracle:tests/conformance/test_ontouml_batch_039_projection_oracle.py\\\",\\\"research-profile-artifact:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"rule-bundle:ONTOUML-CANON-BATCH-039:functional-complex-nonsortals-gufo-projection:accepted\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"],\\\"limitationRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#mixin\\\"],\\\"recordKind\\\":\\\"functional-complex-mixin-gufo-projection-profile-row\\\",\\\"rereviewTriggerRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\"],\\\"rowRef\\\":\\\"MATRIX-ITEM-229\\\",\\\"sourceAuthorityRefs\\\":[\\\"AUTH-SRC-004\\\",\\\"AUTH-SRC-080\\\",\\\"AUTH-SRC-190\\\"],\\\"sourceVersionRefs\\\":[\\\"predecessor-profile:sha256:d8076729f6bd4c9c1064906a083b9797988970cba271ad92e7beccf64a9d76fd\\\",\\\"product-implementation-merge:29f0443cf906fa6d6e463e2913f62a84dfa7fd68\\\",\\\"research-profile-merge:96e12f9df5d8139378d556412d1841513154b8b3\\\",\\\"research-profile-source:6c1e97aaafb61df624314282d40d880a0f2c3cdb\\\",\\\"research-profile:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-merge:3276e78ceb0a0d5793ee05336552e8f69371fc88\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"]}\",\"path\":\"canon/records/CAN-SB189-008--MATRIX-ITEM-229.json\"},{\"content\":\"{\\\"adoptionDecisionRefs\\\":[\\\"https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1829\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\"],\\\"adoptionState\\\":\\\"product-adopted\\\",\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraintRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md#input\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection-profile.json#mappingRules\\\"],\\\"definition\\\":\\\"A source-declared functional-complex RoleMixin is projected only when anti-rigid non-sortality, relational classification basis, exact Role members, covered-Kind scope, separate evidence references, and explicit member Generalizations are supplied.\\\",\\\"definitionRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#rolemixin\\\"],\\\"diagnosticRefs\\\":[\\\"diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\",\\\"diagnostic:ONTOUML-GUFO-ROLE-MIXIN-PROJECTION\\\"],\\\"exampleRefs\\\":[\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\"],\\\"implementationEvidenceRefs\\\":[\\\"api:POST:/projections/ontouml/gufo:batch-039\\\",\\\"cli:ontouml-gufo-projection:batch-039\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\",\\\"product-specification-artifact:sha256:4e86eecc9f8cc7a021b3b71b100bd8a5cb1a209db69f8f2622ae7a4cece4722b\\\",\\\"python-oracle:tests/conformance/test_ontouml_batch_039_projection_oracle.py\\\",\\\"research-profile-artifact:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"rule-bundle:ONTOUML-CANON-BATCH-039:functional-complex-nonsortals-gufo-projection:accepted\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"],\\\"limitationRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#rolemixin\\\"],\\\"recordKind\\\":\\\"functional-complex-role-mixin-gufo-projection-profile-row\\\",\\\"rereviewTriggerRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\"],\\\"rowRef\\\":\\\"MATRIX-ITEM-230\\\",\\\"sourceAuthorityRefs\\\":[\\\"AUTH-SRC-004\\\",\\\"AUTH-SRC-080\\\",\\\"AUTH-SRC-190\\\"],\\\"sourceVersionRefs\\\":[\\\"predecessor-profile:sha256:d8076729f6bd4c9c1064906a083b9797988970cba271ad92e7beccf64a9d76fd\\\",\\\"product-implementation-merge:29f0443cf906fa6d6e463e2913f62a84dfa7fd68\\\",\\\"research-profile-merge:96e12f9df5d8139378d556412d1841513154b8b3\\\",\\\"research-profile-source:6c1e97aaafb61df624314282d40d880a0f2c3cdb\\\",\\\"research-profile:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-merge:3276e78ceb0a0d5793ee05336552e8f69371fc88\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"]}\",\"path\":\"canon/records/CAN-SB189-008--MATRIX-ITEM-230.json\"},{\"content\":\"{\\\"adoptionDecisionRefs\\\":[\\\"https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1829\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\"],\\\"adoptionState\\\":\\\"product-adopted\\\",\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraintRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md#input\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection-profile.json#mappingRules\\\"],\\\"definition\\\":\\\"A source-declared functional-complex PhaseMixin is projected only when anti-rigid non-sortality, intrinsic classification basis, exact Phase members, covered-Kind scope, separate evidence references, and explicit member Generalizations are supplied.\\\",\\\"definitionRefs\\\":[\\\"product:specs/ontouml/functional-complex-nonsortals-gufo-projection.md\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#phasemixin\\\"],\\\"diagnosticRefs\\\":[\\\"diagnostic:ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-PHASE-MIXIN-PROJECTION\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"diagnostic:ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\"],\\\"exampleRefs\\\":[\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\"],\\\"implementationEvidenceRefs\\\":[\\\"api:POST:/projections/ontouml/gufo:batch-039\\\",\\\"cli:ontouml-gufo-projection:batch-039\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-ambiguous-phase-mixin-basis.json#sha256:d4923c9ca5eec52be0481ab00b85919d6e14c2710e568b10a4911bac1d2f6c34\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-category-sortality.json#sha256:e8874b640a4ce4c4ac5846e2fb831645e7280125897c1d77a0effa57874cac76\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-negative-role-mixin-basis.json#sha256:ce6fc7c5c5562a4c44f5859d0c0c889034c4b3035f26d03a5093fb769b48496b\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.json#sha256:5621b81dc20b8062be848dff4cf0c3c7c0318c47ca3a7883babbb793eac1e7f5\\\",\\\"governance-foundation/ontograph@29f0443cf906fa6d6e463e2913f62a84dfa7fd68:fixtures/ontouml-gufo-projection/batch-039-positive.ttl#sha256:768076f0e8cb4e0b68d0832678cb57aa3eeb4075d2d883abae725386f667648c\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\",\\\"product-specification-artifact:sha256:4e86eecc9f8cc7a021b3b71b100bd8a5cb1a209db69f8f2622ae7a4cece4722b\\\",\\\"python-oracle:tests/conformance/test_ontouml_batch_039_projection_oracle.py\\\",\\\"research-profile-artifact:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"rule-bundle:ONTOUML-CANON-BATCH-039:functional-complex-nonsortals-gufo-projection:accepted\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"],\\\"limitationRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\",\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#phasemixin\\\"],\\\"recordKind\\\":\\\"functional-complex-phase-mixin-gufo-projection-profile-row\\\",\\\"rereviewTriggerRefs\\\":[\\\"research:docs/handoffs/ontouml-canon-batch-039-functional-complex-nonsortals-projection.md#limitations-and-re-review\\\"],\\\"rowRef\\\":\\\"MATRIX-ITEM-231\\\",\\\"sourceAuthorityRefs\\\":[\\\"AUTH-SRC-004\\\",\\\"AUTH-SRC-080\\\",\\\"AUTH-SRC-190\\\"],\\\"sourceVersionRefs\\\":[\\\"predecessor-profile:sha256:d8076729f6bd4c9c1064906a083b9797988970cba271ad92e7beccf64a9d76fd\\\",\\\"product-implementation-merge:29f0443cf906fa6d6e463e2913f62a84dfa7fd68\\\",\\\"research-profile-merge:96e12f9df5d8139378d556412d1841513154b8b3\\\",\\\"research-profile-source:6c1e97aaafb61df624314282d40d880a0f2c3cdb\\\",\\\"research-profile:sha256:814b8e582fc62689c70a5f4272116391ffb5b3e685bce9b38cf890c0226a891f\\\",\\\"research-return-merge:3276e78ceb0a0d5793ee05336552e8f69371fc88\\\",\\\"research-return-record:sha256:426bf5a0803640082aa9c8a4b78890b6e63bf6059ebcea39022ff3835305f395\\\",\\\"returned-material:sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"supported-predecessor:cartridge:governance-foundation:ontouml-canon@0.35.0#sha256:73d873cf0b81d6301a916f4a54086cab16c649c0bd0c6ef71bdde1754d1ad8a2\\\"]}\",\"path\":\"canon/records/CAN-SB189-008--MATRIX-ITEM-231.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraints\\\":[\\\"Any unsupported, contradictory, ambiguous, or invalid source construct makes output atomic: no partial Turtle artifact or source-target mapping is emitted.\\\",\\\"Category requires rigid non-sortality, providesIdentity=false, at least two exact covered Kinds, separate metaproperty and scope evidence refs, and one supplied Generalization from each covered Kind.\\\",\\\"Source Artifact, model, version, element, covered Kind, member type, Generalization, metaproperty, basis, Evidence reference, source-target mapping, generated Artifact, typed loss, diagnostic, review state, profile, predecessor, target vocabulary, and canonical state remain separate identities.\\\"]}\",\"path\":\"constraints/CAN-SB189-008--MATRIX-ITEM-228.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraints\\\":[\\\"Any unsupported, contradictory, ambiguous, or invalid source construct makes output atomic: no partial Turtle artifact or source-target mapping is emitted.\\\",\\\"Mixin requires semi-rigid non-sortality, providesIdentity=false, at least two covered Kinds, exact non-empty rigid and anti-rigid member sets, separate evidence refs, and one supplied Generalization from each member.\\\",\\\"Source Artifact, model, version, element, covered Kind, member type, Generalization, metaproperty, basis, Evidence reference, source-target mapping, generated Artifact, typed loss, diagnostic, review state, profile, predecessor, target vocabulary, and canonical state remain separate identities.\\\"]}\",\"path\":\"constraints/CAN-SB189-008--MATRIX-ITEM-229.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraints\\\":[\\\"Any unsupported, contradictory, ambiguous, or invalid source construct makes output atomic: no partial Turtle artifact or source-target mapping is emitted.\\\",\\\"RoleMixin requires anti-rigid non-sortality, providesIdentity=false, relational basis with a non-empty basis ref, at least two covered Kinds, exact Role members, separate evidence refs, and supplied member Generalizations.\\\",\\\"Source Artifact, model, version, element, covered Kind, member type, Generalization, metaproperty, basis, Evidence reference, source-target mapping, generated Artifact, typed loss, diagnostic, review state, profile, predecessor, target vocabulary, and canonical state remain separate identities.\\\"]}\",\"path\":\"constraints/CAN-SB189-008--MATRIX-ITEM-230.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"constraints\\\":[\\\"Any unsupported, contradictory, ambiguous, or invalid source construct makes output atomic: no partial Turtle artifact or source-target mapping is emitted.\\\",\\\"PhaseMixin requires anti-rigid non-sortality, providesIdentity=false, intrinsic basis with a non-empty basis ref, at least two covered Kinds, exact Phase members, separate evidence refs, and supplied member Generalizations.\\\",\\\"Source Artifact, model, version, element, covered Kind, member type, Generalization, metaproperty, basis, Evidence reference, source-target mapping, generated Artifact, typed loss, diagnostic, review state, profile, predecessor, target vocabulary, and canonical state remain separate identities.\\\"]}\",\"path\":\"constraints/CAN-SB189-008--MATRIX-ITEM-231.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"diagnostics\\\":[{\\\"code\\\":\\\"ONTOUML-GUFO-CATEGORY-PROJECTION\\\",\\\"condition\\\":\\\"Category projection does not preserve the exact source-declared metaproperty, evidence, member, hierarchy, IRI, Turtle, or mapping contract.\\\",\\\"ruleId\\\":\\\"batch-039.category-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A target IRI is not determined by the immutable predecessor encoding rule.\\\",\\\"ruleId\\\":\\\"batch-037.iri.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Kind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.kind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A supplied label is not preserved by the immutable predecessor serialization rule.\\\",\\\"ruleId\\\":\\\"batch-037.label.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Subkind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.subkind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Phase drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.phase-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Role drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.role-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"condition\\\":\\\"A RoleMixin or PhaseMixin has unresolved classification-basis evidence.\\\",\\\"severity\\\":\\\"warning\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"condition\\\":\\\"Mandatory source identity, evidence, member, scope, hierarchy, schema, or base-IRI input is missing or invalid.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied Mixin member sets are missing, incomplete, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied covered-Kind scope is missing, insufficient, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied RoleMixin or PhaseMixin member families do not match the selected stereotype.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied non-sortal metaproperties contradict the selected stereotype family.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A PhaseMixin declares a definite classification basis other than intrinsic.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A RoleMixin declares a definite classification basis other than relational.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\",\\\"condition\\\":\\\"A source construct falls outside the exact v1 profile.\\\",\\\"severity\\\":\\\"error\\\"}]}\",\"path\":\"diagnostics/CAN-SB189-008--MATRIX-ITEM-228.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"diagnostics\\\":[{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A target IRI is not determined by the immutable predecessor encoding rule.\\\",\\\"ruleId\\\":\\\"batch-037.iri.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Kind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.kind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A supplied label is not preserved by the immutable predecessor serialization rule.\\\",\\\"ruleId\\\":\\\"batch-037.label.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Subkind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.subkind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Phase drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.phase-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Role drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.role-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-MIXIN-PROJECTION\\\",\\\"condition\\\":\\\"Mixin projection does not preserve the exact source-declared metaproperty, evidence, member, hierarchy, IRI, Turtle, or mapping contract.\\\",\\\"ruleId\\\":\\\"batch-039.mixin-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"condition\\\":\\\"A RoleMixin or PhaseMixin has unresolved classification-basis evidence.\\\",\\\"severity\\\":\\\"warning\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"condition\\\":\\\"Mandatory source identity, evidence, member, scope, hierarchy, schema, or base-IRI input is missing or invalid.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied Mixin member sets are missing, incomplete, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied covered-Kind scope is missing, insufficient, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied RoleMixin or PhaseMixin member families do not match the selected stereotype.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied non-sortal metaproperties contradict the selected stereotype family.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A PhaseMixin declares a definite classification basis other than intrinsic.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A RoleMixin declares a definite classification basis other than relational.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\",\\\"condition\\\":\\\"A source construct falls outside the exact v1 profile.\\\",\\\"severity\\\":\\\"error\\\"}]}\",\"path\":\"diagnostics/CAN-SB189-008--MATRIX-ITEM-229.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"diagnostics\\\":[{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A target IRI is not determined by the immutable predecessor encoding rule.\\\",\\\"ruleId\\\":\\\"batch-037.iri.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Kind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.kind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A supplied label is not preserved by the immutable predecessor serialization rule.\\\",\\\"ruleId\\\":\\\"batch-037.label.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Subkind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.subkind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Phase drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.phase-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Role drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.role-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"condition\\\":\\\"A RoleMixin or PhaseMixin has unresolved classification-basis evidence.\\\",\\\"severity\\\":\\\"warning\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"condition\\\":\\\"Mandatory source identity, evidence, member, scope, hierarchy, schema, or base-IRI input is missing or invalid.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied Mixin member sets are missing, incomplete, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied covered-Kind scope is missing, insufficient, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied RoleMixin or PhaseMixin member families do not match the selected stereotype.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied non-sortal metaproperties contradict the selected stereotype family.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A PhaseMixin declares a definite classification basis other than intrinsic.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A RoleMixin declares a definite classification basis other than relational.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\",\\\"condition\\\":\\\"A source construct falls outside the exact v1 profile.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-ROLE-MIXIN-PROJECTION\\\",\\\"condition\\\":\\\"RoleMixin projection does not preserve the exact source-declared metaproperty, evidence, member, hierarchy, IRI, Turtle, or mapping contract.\\\",\\\"ruleId\\\":\\\"batch-039.role-mixin-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"}]}\",\"path\":\"diagnostics/CAN-SB189-008--MATRIX-ITEM-230.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"diagnostics\\\":[{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A target IRI is not determined by the immutable predecessor encoding rule.\\\",\\\"ruleId\\\":\\\"batch-037.iri.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Kind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.kind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A supplied label is not preserved by the immutable predecessor serialization rule.\\\",\\\"ruleId\\\":\\\"batch-037.label.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Subkind drifts from the immutable Batch 037 projection rule.\\\",\\\"ruleId\\\":\\\"batch-037.subkind-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Phase drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.phase-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-FUNCTIONAL-COMPLEX-SORTALS-PROJECTION\\\",\\\"condition\\\":\\\"A source-declared Role drifts from the immutable Batch 038 projection rule.\\\",\\\"ruleId\\\":\\\"batch-038.role-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PHASE-MIXIN-PROJECTION\\\",\\\"condition\\\":\\\"PhaseMixin projection does not preserve the exact source-declared metaproperty, evidence, member, hierarchy, IRI, Turtle, or mapping contract.\\\",\\\"ruleId\\\":\\\"batch-039.phase-mixin-functional-complex.v1\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-AMBIGUOUS-CLASSIFICATION-BASIS\\\",\\\"condition\\\":\\\"A RoleMixin or PhaseMixin has unresolved classification-basis evidence.\\\",\\\"severity\\\":\\\"warning\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-INVALID-SOURCE\\\",\\\"condition\\\":\\\"Mandatory source identity, evidence, member, scope, hierarchy, schema, or base-IRI input is missing or invalid.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-MIXIN-MEMBER-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied Mixin member sets are missing, incomplete, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-COVERAGE-MISMATCH\\\",\\\"condition\\\":\\\"Supplied covered-Kind scope is missing, insufficient, or inconsistent.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-MEMBER-FAMILY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied RoleMixin or PhaseMixin member families do not match the selected stereotype.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-NONSORTAL-METAPROPERTY-MISMATCH\\\",\\\"condition\\\":\\\"Supplied non-sortal metaproperties contradict the selected stereotype family.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-PHASE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A PhaseMixin declares a definite classification basis other than intrinsic.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-ROLE-MIXIN-BASIS-MISMATCH\\\",\\\"condition\\\":\\\"A RoleMixin declares a definite classification basis other than relational.\\\",\\\"severity\\\":\\\"error\\\"},{\\\"code\\\":\\\"ONTOUML-GUFO-PROJECTION-UNSUPPORTED-CONSTRUCT\\\",\\\"condition\\\":\\\"A source construct falls outside the exact v1 profile.\\\",\\\"severity\\\":\\\"error\\\"}]}\",\"path\":\"diagnostics/CAN-SB189-008--MATRIX-ITEM-231.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"examples\\\":[{\\\"caseKind\\\":\\\"ambiguous\\\",\\\"input\\\":\\\"A PhaseMixin supplies unresolved multiple classification bases.\\\",\\\"requiredResult\\\":\\\"The complete projection remains review-needed with typed ambiguous-source-semantics loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"negative\\\",\\\"input\\\":\\\"A Category with contradictory sortality blocks the complete projection with typed semantic-precondition-violation loss and no output artifact.\\\",\\\"requiredResult\\\":\\\"The complete projection is blocked with typed loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"positive\\\",\\\"input\\\":\\\"The accepted Batch 039 positive source supplies complete Category facts and the shared profile evidence.\\\",\\\"requiredResult\\\":\\\"Ten source-target mappings and byte-identical governed Turtle are emitted as one noncanonical generated Artifact with no loss.\\\"}]}\",\"path\":\"evaluations/CAN-SB189-008--MATRIX-ITEM-228.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"examples\\\":[{\\\"caseKind\\\":\\\"ambiguous\\\",\\\"input\\\":\\\"A PhaseMixin supplies unresolved multiple classification bases.\\\",\\\"requiredResult\\\":\\\"The complete projection remains review-needed with typed ambiguous-source-semantics loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"negative\\\",\\\"input\\\":\\\"A Mixin with incomplete member coverage, mismatched member families, or missing hierarchy evidence blocks atomically with no output artifact.\\\",\\\"requiredResult\\\":\\\"The complete projection is blocked with typed loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"positive\\\",\\\"input\\\":\\\"The accepted Batch 039 positive source supplies complete Mixin facts and the shared profile evidence.\\\",\\\"requiredResult\\\":\\\"Ten source-target mappings and byte-identical governed Turtle are emitted as one noncanonical generated Artifact with no loss.\\\"}]}\",\"path\":\"evaluations/CAN-SB189-008--MATRIX-ITEM-229.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"examples\\\":[{\\\"caseKind\\\":\\\"ambiguous\\\",\\\"input\\\":\\\"A PhaseMixin supplies unresolved multiple classification bases.\\\",\\\"requiredResult\\\":\\\"The complete projection remains review-needed with typed ambiguous-source-semantics loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"negative\\\",\\\"input\\\":\\\"A RoleMixin with contradictory intrinsic basis blocks the complete projection with typed semantic-precondition-violation loss and no output artifact.\\\",\\\"requiredResult\\\":\\\"The complete projection is blocked with typed loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"positive\\\",\\\"input\\\":\\\"The accepted Batch 039 positive source supplies complete RoleMixin facts and the shared profile evidence.\\\",\\\"requiredResult\\\":\\\"Ten source-target mappings and byte-identical governed Turtle are emitted as one noncanonical generated Artifact with no loss.\\\"}]}\",\"path\":\"evaluations/CAN-SB189-008--MATRIX-ITEM-230.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"examples\\\":[{\\\"caseKind\\\":\\\"ambiguous\\\",\\\"input\\\":\\\"A PhaseMixin supplies unresolved multiple classification bases.\\\",\\\"requiredResult\\\":\\\"The complete projection remains review-needed with typed ambiguous-source-semantics loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"negative\\\",\\\"input\\\":\\\"The complete source also contains the accepted RoleMixin negative case with contradictory intrinsic basis, so the profile blocks atomically and emits no PhaseMixin output artifact.\\\",\\\"requiredResult\\\":\\\"The complete projection is blocked with typed loss, zero mappings, and no output Artifact.\\\"},{\\\"caseKind\\\":\\\"positive\\\",\\\"input\\\":\\\"The accepted Batch 039 positive source supplies complete PhaseMixin facts and the shared profile evidence.\\\",\\\"requiredResult\\\":\\\"Ten source-target mappings and byte-identical governed Turtle are emitted as one noncanonical generated Artifact with no loss.\\\"}]}\",\"path\":\"evaluations/CAN-SB189-008--MATRIX-ITEM-231.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"limitations\\\":[\\\"No essential-property discovery, Category inference, covered-Kind discovery, or hierarchy inference is performed.\\\",\\\"The profile does not infer source semantics, project conditions or dependence truthmakers, execute reasoning or SHACL, reimport output, perform backend projection, claim equivalence or conformance, inherit predecessor support, or mutate canonical state.\\\"],\\\"rereviewTriggers\\\":[\\\"OntoUML Schema, gUFO, supporting mapping evidence, research profile, authority role, predecessor, mapping rule, metaproperty evidence, member scope, fixture bytes, Turtle bytes, product implementation, loss policy, output atomicity, or publication evidence changes.\\\"]}\",\"path\":\"limitations/CAN-SB189-008--MATRIX-ITEM-228.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"limitations\\\":[\\\"No semi-rigidity calculation, member discovery, covered-Kind discovery, or hierarchy inference is performed.\\\",\\\"The profile does not infer source semantics, project conditions or dependence truthmakers, execute reasoning or SHACL, reimport output, perform backend projection, claim equivalence or conformance, inherit predecessor support, or mutate canonical state.\\\"],\\\"rereviewTriggers\\\":[\\\"OntoUML Schema, gUFO, supporting mapping evidence, research profile, authority role, predecessor, mapping rule, metaproperty evidence, member scope, fixture bytes, Turtle bytes, product implementation, loss policy, output atomicity, or publication evidence changes.\\\"]}\",\"path\":\"limitations/CAN-SB189-008--MATRIX-ITEM-229.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"limitations\\\":[\\\"No dependence discovery, Relator or Mediation projection, member discovery, or hierarchy inference is performed.\\\",\\\"The profile does not infer source semantics, project conditions or dependence truthmakers, execute reasoning or SHACL, reimport output, perform backend projection, claim equivalence or conformance, inherit predecessor support, or mutate canonical state.\\\"],\\\"rereviewTriggers\\\":[\\\"OntoUML Schema, gUFO, supporting mapping evidence, research profile, authority role, predecessor, mapping rule, metaproperty evidence, member scope, fixture bytes, Turtle bytes, product implementation, loss policy, output atomicity, or publication evidence changes.\\\"]}\",\"path\":\"limitations/CAN-SB189-008--MATRIX-ITEM-230.json\"},{\"content\":\"{\\\"canonId\\\":\\\"CAN-SB189-008\\\",\\\"limitations\\\":[\\\"No intrinsic-condition discovery, phase-partition or temporal projection, member discovery, or hierarchy inference is performed.\\\",\\\"The profile does not infer source semantics, project conditions or dependence truthmakers, execute reasoning or SHACL, reimport output, perform backend projection, claim equivalence or conformance, inherit predecessor support, or mutate canonical state.\\\"],\\\"rereviewTriggers\\\":[\\\"OntoUML Schema, gUFO, supporting mapping evidence, research profile, authority role, predecessor, mapping rule, metaproperty evidence, member scope, fixture bytes, Turtle bytes, product implementation, loss policy, output atomicity, or publication evidence changes.\\\"]}\",\"path\":\"limitations/CAN-SB189-008--MATRIX-ITEM-231.json\"},{\"content\":\"{\\\"adoptionDecisionRefs\\\":[\\\"https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1829\\\",\\\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\\\",\\\"https://github.com/governance-foundation/ontograph/pull/1830\\\"],\\\"authorityRegisterDigest\\\":\\\"sha256:06b2580989be8e45478885163f7c93bcd4a1d271c14bff876fa319df4b8f1d50\\\",\\\"handoffBatchDigest\\\":\\\"sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7\\\",\\\"researchMatrixDigest\\\":\\\"sha256:5b210c2375ea4474a4e4b79ae071546cb6eb4e9e31fe5007a382fb9e7a25a710\\\",\\\"sourceAuthorityRefs\\\":[\\\"AUTH-SRC-004\\\",\\\"AUTH-SRC-080\\\",\\\"AUTH-SRC-190\\\"]}\",\"path\":\"sources/digests.json\"}],\"registry\":{\"activations\":[],\"installed\":[]}},\"diagnostics\":[],\"inputFixtureRef\":\"fixture:ONTOUML-CANON-BATCH-039:product-adopted:official-publication\",\"lifecycleValidation\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"compatibilityEvidence\":{\"compatibilityExtensionApplied\":true,\"currentProductVersion\":\"0.4.0\",\"declaredCompatibilityRange\":\">=0.1.0 <0.2.0\",\"declaredRangeSatisfied\":false,\"evidenceRefs\":[\"fixtures/acceptance/ontouml-canon-installed-coverage-suite-v1.json\",\"rust/ontograph-core/tests/cartridge_product_compatibility.rs\"],\"exactPublicationRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"extensionContractRef\":\"ONTOGRAPH-CARTRIDGE-COMPATIBILITY-0.4.0-OFFICIAL-ONTOUML-CANON-001\",\"extensionIssueRef\":\"governance-foundation/ontograph#1962\",\"publicationCatalogueDigest\":\"sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc\",\"publicationCatalogueRef\":\"catalogue:governance-foundation:ontouml-canon:adopted-publications:v1\"},\"diagnostics\":[],\"ok\":true,\"status\":\"pass\",\"validationResult\":\"passed\"},\"ok\":true,\"reportVersion\":\"ontograph.ontouml-canon.cartridge-build-report.v1\",\"sourceContractDigest\":\"sha256:da1d135e72b1831a195890e12991553086cbc82b7afb0a80c4565479d1c6f6ae\",\"status\":\"built\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/ontouml-canon.json",
+      "--registry",
+      "registry.json"
+    ],
+    "cartridge": "ontouml-canon",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "install",
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":true,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"manifest\"}},\"fixture\":\"packages/ontouml-canon.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"compatibilityEvidence\":{\"compatibilityExtensionApplied\":true,\"currentProductVersion\":\"0.4.0\",\"declaredCompatibilityRange\":\">=0.1.0 <0.2.0\",\"declaredRangeSatisfied\":false,\"evidenceRefs\":[\"fixtures/acceptance/ontouml-canon-installed-coverage-suite-v1.json\",\"rust/ontograph-core/tests/cartridge_product_compatibility.rs\"],\"exactPublicationRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"extensionContractRef\":\"ONTOGRAPH-CARTRIDGE-COMPATIBILITY-0.4.0-OFFICIAL-ONTOUML-CANON-001\",\"extensionIssueRef\":\"governance-foundation/ontograph#1962\",\"publicationCatalogueDigest\":\"sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc\",\"publicationCatalogueRef\":\"catalogue:governance-foundation:ontouml-canon:adopted-publications:v1\"},\"diagnostics\":[],\"ok\":true,\"registryRecord\":{\"cartridgeId\":\"cartridge:governance-foundation:ontouml-canon\",\"compatibilityEvidence\":{\"compatibilityExtensionApplied\":true,\"currentProductVersion\":\"0.4.0\",\"declaredCompatibilityRange\":\">=0.1.0 <0.2.0\",\"declaredRangeSatisfied\":false,\"evidenceRefs\":[\"fixtures/acceptance/ontouml-canon-installed-coverage-suite-v1.json\",\"rust/ontograph-core/tests/cartridge_product_compatibility.rs\"],\"exactPublicationRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"extensionContractRef\":\"ONTOGRAPH-CARTRIDGE-COMPATIBILITY-0.4.0-OFFICIAL-ONTOUML-CANON-001\",\"extensionIssueRef\":\"governance-foundation/ontograph#1962\",\"publicationCatalogueDigest\":\"sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc\",\"publicationCatalogueRef\":\"catalogue:governance-foundation:ontouml-canon:adopted-publications:v1\"},\"contentDigest\":\"sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"dependencyPins\":[],\"publisher\":\"governance-foundation\",\"trustDecisionRef\":\"https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191\",\"version\":\"0.36.0\"},\"status\":\"installed\",\"validationResult\":\"installed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "status",
+      "--workspace",
+      "workspace",
+      "--work-mode",
+      "m2-ontouml-canon"
+    ],
+    "cartridge": "ontouml-canon",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "install-does-not-activate",
+    "stderr": "",
+    "stdout": "{\"extras\":{\"canonicalMutationAttempted\":false,\"persistentActivationState\":true,\"viewpoint\":null,\"workMode\":\"m2-ontouml-canon\",\"workspace\":\"workspace\",\"workspaceStatePath\":\"workspace/metadata/cartridge-registry.json\"},\"fixture\":\"workspace/metadata/cartridge-registry.json\",\"localApi\":{\"method\":\"GET\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/workspaces/{workspace}/cartridge-activations\"},\"operation\":\"status\",\"report\":{\"activeActivations\":[],\"activeCount\":0,\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"diagnostics\":[],\"ok\":true,\"status\":\"inactive\",\"workMode\":\"m2-ontouml-canon\",\"workspaceRef\":\"workspace\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "activate",
+      "cartridge:governance-foundation:ontouml-canon@0.36.0",
+      "--workspace",
+      "workspace",
+      "--work-mode",
+      "m2-ontouml-canon",
+      "--registry",
+      "registry.json",
+      "--reason",
+      "M2 exact cartridge lifecycle proof"
+    ],
+    "cartridge": "ontouml-canon",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "explicit-activation",
+    "stderr": "",
+    "stdout": "{\"extras\":{\"persistentActivationRecord\":true,\"registryPath\":\"$RUN/registry.json\",\"viewpoint\":null,\"workMode\":\"m2-ontouml-canon\",\"workspace\":\"workspace\",\"workspaceStatePath\":\"workspace/metadata/cartridge-registry.json\"},\"fixture\":\"$RUN/registry.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/workspaces/{workspace}/cartridge-activations\"},\"operation\":\"activate\",\"report\":{\"activationRecord\":{\"activatedAt\":\"unix:1797235625\",\"actorRef\":\"tool:ontograph-cli\",\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeId\":\"cartridge:governance-foundation:ontouml-canon\",\"contentDigest\":\"sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"priorActiveRef\":null,\"reason\":\"M2 exact cartridge lifecycle proof\",\"status\":\"active\",\"version\":\"0.36.0\",\"viewpoint\":null,\"workMode\":\"m2-ontouml-canon\",\"workspaceRef\":\"workspace\"},\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"compatibilityEvidence\":{\"compatibilityExtensionApplied\":true,\"currentProductVersion\":\"0.4.0\",\"declaredCompatibilityRange\":\">=0.1.0 <0.2.0\",\"declaredRangeSatisfied\":false,\"evidenceRefs\":[\"fixtures/acceptance/ontouml-canon-installed-coverage-suite-v1.json\",\"rust/ontograph-core/tests/cartridge_product_compatibility.rs\"],\"exactPublicationRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"extensionContractRef\":\"ONTOGRAPH-CARTRIDGE-COMPATIBILITY-0.4.0-OFFICIAL-ONTOUML-CANON-001\",\"extensionIssueRef\":\"governance-foundation/ontograph#1962\",\"publicationCatalogueDigest\":\"sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc\",\"publicationCatalogueRef\":\"catalogue:governance-foundation:ontouml-canon:adopted-publications:v1\"},\"diagnostics\":[],\"ok\":true,\"status\":\"activated\",\"validationResult\":\"activated\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "status",
+      "--workspace",
+      "workspace",
+      "--work-mode",
+      "m2-ontouml-canon"
+    ],
+    "cartridge": "ontouml-canon",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "reopened-exact-pin",
+    "stderr": "",
+    "stdout": "{\"extras\":{\"canonicalMutationAttempted\":false,\"persistentActivationState\":true,\"viewpoint\":null,\"workMode\":\"m2-ontouml-canon\",\"workspace\":\"workspace\",\"workspaceStatePath\":\"workspace/metadata/cartridge-registry.json\"},\"fixture\":\"workspace/metadata/cartridge-registry.json\",\"localApi\":{\"method\":\"GET\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/workspaces/{workspace}/cartridge-activations\"},\"operation\":\"status\",\"report\":{\"activeActivations\":[{\"activatedAt\":\"unix:1797235625\",\"actorRef\":\"tool:ontograph-cli\",\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeId\":\"cartridge:governance-foundation:ontouml-canon\",\"contentDigest\":\"sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"priorActiveRef\":null,\"reason\":\"M2 exact cartridge lifecycle proof\",\"status\":\"active\",\"version\":\"0.36.0\",\"viewpoint\":null,\"workMode\":\"m2-ontouml-canon\",\"workspaceRef\":\"workspace\"}],\"activeCount\":1,\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"diagnostics\":[],\"ok\":true,\"status\":\"active\",\"workMode\":\"m2-ontouml-canon\",\"workspaceRef\":\"workspace\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/ontouml-canon-tampered-payload.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "ontouml-canon",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "tampered-payload",
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/ontouml-canon-tampered-payload.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"compatibilityEvidence\":{\"compatibilityExtensionApplied\":true,\"currentProductVersion\":\"0.4.0\",\"declaredCompatibilityRange\":\">=0.1.0 <0.2.0\",\"declaredRangeSatisfied\":false,\"evidenceRefs\":[\"fixtures/acceptance/ontouml-canon-installed-coverage-suite-v1.json\",\"rust/ontograph-core/tests/cartridge_product_compatibility.rs\"],\"exactPublicationRef\":\"cartridge:governance-foundation:ontouml-canon@0.36.0#sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9\",\"extensionContractRef\":\"ONTOGRAPH-CARTRIDGE-COMPATIBILITY-0.4.0-OFFICIAL-ONTOUML-CANON-001\",\"extensionIssueRef\":\"governance-foundation/ontograph#1962\",\"publicationCatalogueDigest\":\"sha256:17bc952fbb8285604774316ff3130f1e4a65ebbbb39363df4c425f0502ac88dc\",\"publicationCatalogueRef\":\"catalogue:governance-foundation:ontouml-canon:adopted-publications:v1\"},\"diagnostics\":[{\"code\":\"CARTRIDGE_DIGEST_MISMATCH\",\"message\":\"recomputed normalized payload digest differs from manifest digest\",\"refId\":\"manifest=sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9, computed=sha256:cad77146fa03e8ae3d7a71380b39b907829097c88ee74fee84fa61ef071cfc71\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/core-agents",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "core-agents",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:core-agents@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/core-agents/cartridge.json",
+      "--registry",
+      "direct-core-agents.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-agents",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 26 column 1\",\"messages\":[\"missing field `manifest` at line 26 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/core-agents.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-agents",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/core-agents.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:core-agents@0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:core-agents@0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "core-agents",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-agents",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-agents",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-agents",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/core-time-events",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "core-time-events",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:core-time-events@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/core-time-events/cartridge.json",
+      "--registry",
+      "direct-core-time-events.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-time-events",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 25 column 1\",\"messages\":[\"missing field `manifest` at line 25 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/core-time-events.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-time-events",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/core-time-events.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:core-time-events@0.1.0#sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:core-time-events@0.1.0#sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "core-time-events",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-time-events",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-time-events",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-time-events",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/core-roles-relators",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "core-roles-relators",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:core-roles-relators@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[{\"cartridgeId\":\"cartridge:governance-foundation:core-agents\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854\",\"location\":\"core-agents\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-time-events\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a\",\"location\":\"core-time-events\"}],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/core-roles-relators/cartridge.json",
+      "--registry",
+      "direct-core-roles-relators.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-roles-relators",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 40 column 1\",\"messages\":[\"missing field `manifest` at line 40 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/core-roles-relators.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-roles-relators",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/core-roles-relators.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:core-roles-relators@0.1.0#sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:core-roles-relators@0.1.0#sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-agents@=0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-time-events@=0.1.0#sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "core-roles-relators",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-roles-relators",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-roles-relators",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-roles-relators",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-roles-relators",
+    "expectation": "blocked",
+    "operation": "substituted-dependency",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/core-qualities-measurement",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "core-qualities-measurement",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:core-qualities-measurement@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[{\"cartridgeId\":\"cartridge:governance-foundation:core-agents\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854\",\"location\":\"core-agents\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-time-events\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a\",\"location\":\"core-time-events\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-roles-relators\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3\",\"location\":\"core-roles-relators\"}],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/core-qualities-measurement/cartridge.json",
+      "--registry",
+      "direct-core-qualities-measurement.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-qualities-measurement",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 43 column 1\",\"messages\":[\"missing field `manifest` at line 43 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/core-qualities-measurement.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-qualities-measurement",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/core-qualities-measurement.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:core-qualities-measurement@0.1.0#sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:core-qualities-measurement@0.1.0#sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-agents@=0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-time-events@=0.1.0#sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-roles-relators@=0.1.0#sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "core-qualities-measurement",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-qualities-measurement",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-qualities-measurement",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-qualities-measurement",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-qualities-measurement",
+    "expectation": "blocked",
+    "operation": "substituted-dependency",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/core-resources-objects",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "core-resources-objects",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:core-resources-objects@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[{\"cartridgeId\":\"cartridge:governance-foundation:core-agents\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854\",\"location\":\"core-agents\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-time-events\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a\",\"location\":\"core-time-events\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-roles-relators\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3\",\"location\":\"core-roles-relators\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-qualities-measurement\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102\",\"location\":\"core-qualities-measurement\"}],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/core-resources-objects/cartridge.json",
+      "--registry",
+      "direct-core-resources-objects.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-resources-objects",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 47 column 1\",\"messages\":[\"missing field `manifest` at line 47 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/core-resources-objects.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-resources-objects",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/core-resources-objects.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:core-resources-objects@0.1.0#sha256:d8d5096ec53c5f5ed9030720a3add8b05e3aedc7e4906c17271de4f97a6040d1\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:core-resources-objects@0.1.0#sha256:d8d5096ec53c5f5ed9030720a3add8b05e3aedc7e4906c17271de4f97a6040d1\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-agents@=0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-time-events@=0.1.0#sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-roles-relators@=0.1.0#sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-qualities-measurement@=0.1.0#sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "core-resources-objects",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-resources-objects",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-resources-objects",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-resources-objects",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-resources-objects",
+    "expectation": "blocked",
+    "operation": "substituted-dependency",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/core-location",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "core-location",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:core-location@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[{\"cartridgeId\":\"cartridge:governance-foundation:core-agents\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854\",\"location\":\"core-agents\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-time-events\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a\",\"location\":\"core-time-events\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-roles-relators\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3\",\"location\":\"core-roles-relators\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-qualities-measurement\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102\",\"location\":\"core-qualities-measurement\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-resources-objects\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf\",\"location\":\"core-resources-objects\"}],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/core-location/cartridge.json",
+      "--registry",
+      "direct-core-location.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-location",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 38 column 1\",\"messages\":[\"missing field `manifest` at line 38 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/core-location.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "core-location",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/core-location.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:core-location@0.1.0#sha256:2a779738b587384992ff35a6d8d2438ea18e7ff5b06c8aa4a476c74629bb78f9\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:core-location@0.1.0#sha256:2a779738b587384992ff35a6d8d2438ea18e7ff5b06c8aa4a476c74629bb78f9\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-agents@=0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-resources-objects@=0.1.0#sha256:d8d5096ec53c5f5ed9030720a3add8b05e3aedc7e4906c17271de4f97a6040d1\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "core-location",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-location",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-location",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-location",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "core-location",
+    "expectation": "blocked",
+    "operation": "substituted-dependency",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "check",
+      "cartridges/business-organisation",
+      "--catalog",
+      "cartridges/catalog.json"
+    ],
+    "cartridge": "business-organisation",
+    "exitCode": 0,
+    "expectation": "pass",
+    "operation": "original-template-check",
+    "stderr": "",
+    "stdout": "{\"schemaVersion\":\"ontograph.cartridge.check-report.v1\",\"cartridgeRef\":\"cartridge:governance-foundation:business-organisation@0.1.0\",\"status\":\"pass\",\"checks\":[{\"check\":\"CT-MANIFEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LAYOUT\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DIGEST\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-MODELS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEPENDENCIES\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-DEFINE-ONCE\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-LINKS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-CONNECTION-STATUS\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-UFO\",\"status\":\"pass\",\"diagnostics\":[]},{\"check\":\"CT-GUFO\",\"status\":\"pass\",\"diagnostics\":[]}],\"closure\":[{\"cartridgeId\":\"cartridge:governance-foundation:core-agents\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854\",\"location\":\"core-agents\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-time-events\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a\",\"location\":\"core-time-events\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-roles-relators\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3\",\"location\":\"core-roles-relators\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-qualities-measurement\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102\",\"location\":\"core-qualities-measurement\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-resources-objects\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf\",\"location\":\"core-resources-objects\"},{\"cartridgeId\":\"cartridge:governance-foundation:core-location\",\"version\":\"0.1.0\",\"contentDigest\":\"sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766\",\"location\":\"core-location\"}],\"connections\":[]}\n"
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "cartridges/business-organisation/cartridge.json",
+      "--registry",
+      "direct-business-organisation.json",
+      "--trust-local"
+    ],
+    "cartridge": "business-organisation",
+    "exitCode": 65,
+    "expectation": "fail",
+    "operation": "direct-template-install",
+    "registryUnchanged": true,
+    "stderr": "{\"affectedPaths\":[],\"affectedRefs\":[],\"boundary\":{\"certifiesProductTruth\":false,\"claimsValidationSuccess\":false,\"diagnosticOnly\":true,\"preservesSemanticBoundaries\":[\"source/artifact/evidence/assertion\",\"proposal/review/decision/promotion\",\"package/version/current-state\",\"adapter-loss reports\"],\"promotesToCanonicalState\":false},\"category\":\"malformed-fixture\",\"code\":\"ONTOGRAPH_MALFORMED_FIXTURE\",\"diagnosticVersion\":\"ontograph.cli.diagnostic.v1\",\"exitCode\":65,\"message\":\"missing field `manifest` at line 59 column 1\",\"messages\":[\"missing field `manifest` at line 59 column 1\"],\"safeNextAction\":\"Validate the input JSON or fixture shape against the command contract before retrying.\",\"severity\":\"error\"}\n",
+    "stdout": ""
+  },
+  {
+    "arguments": [
+      "--json",
+      "--diagnostic-format=json",
+      "cartridge",
+      "install",
+      "packages/business-organisation.json",
+      "--registry",
+      "registry.json",
+      "--trust-local"
+    ],
+    "cartridge": "business-organisation",
+    "exitCode": 0,
+    "expectation": "fail",
+    "operation": "install",
+    "registryUnchanged": true,
+    "stderr": "",
+    "stdout": "{\"extras\":{\"atomicInstallReport\":true,\"persistentRegistryState\":false,\"registryPath\":\"$RUN/registry.json\",\"trustMode\":{\"mode\":\"trust-local\"}},\"fixture\":\"packages/business-organisation.json\",\"localApi\":{\"method\":\"POST\",\"parity\":\"same validation and lifecycle report payload as CLI\",\"path\":\"/cartridges/install\"},\"operation\":\"install\",\"report\":{\"boundary\":{\"canonicalMutationAttempted\":false,\"createsApproval\":false,\"createsEvidence\":false,\"createsPromotion\":false},\"cartridgeRef\":\"cartridge:governance-foundation:business-organisation@0.1.0#sha256:c26a3b67a38dbf87f50e5eee2b5b1016d1bb8613467c7bc949f6b7c8d5354fee\",\"diagnostics\":[{\"code\":\"CARTRIDGE_CAPABILITIES_INCOMPLETE\",\"message\":\"cartridge must declare package, lens, mapping, threshold, question, Sentinel, and evaluation capabilities\",\"refId\":\"cartridge:governance-foundation:business-organisation@0.1.0#sha256:c26a3b67a38dbf87f50e5eee2b5b1016d1bb8613467c7bc949f6b7c8d5354fee\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-agents@=0.1.0#sha256:70555e8c565000a5160a2ed711f28de85fe939d632730020c4255887af4ecbd9\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-time-events@=0.1.0#sha256:1139f7e666007ae4ff727721cb97445f11c1caf42ac389b2a44d2db1083967ba\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-roles-relators@=0.1.0#sha256:c4e3f8ba1955c79032609c194793d364a27037bc61534a7a4eeb27e48b5b55df\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-qualities-measurement@=0.1.0#sha256:4007449a6fb7f66a1e4f6fd152dda7777c9572631ba39189ee20a5b9c38be1aa\",\"severity\":\"error\"},{\"code\":\"CARTRIDGE_MISSING_DEPENDENCY\",\"message\":\"required dependency digest is not installed\",\"refId\":\"cartridge:governance-foundation:core-location@=0.1.0#sha256:2a779738b587384992ff35a6d8d2438ea18e7ff5b06c8aa4a476c74629bb78f9\",\"severity\":\"error\"}],\"ok\":false,\"status\":\"fail\",\"validationResult\":\"failed\"},\"reportKind\":\"ontograph.cartridge.lifecycle.cli-local-api-report.v0.1\"}\n"
+  },
+  {
+    "cartridge": "business-organisation",
+    "expectation": "blocked",
+    "operation": "install-does-not-activate",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "business-organisation",
+    "expectation": "blocked",
+    "operation": "explicit-activation",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "business-organisation",
+    "expectation": "blocked",
+    "operation": "reopened-exact-pin",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "business-organisation",
+    "expectation": "blocked",
+    "operation": "tampered-payload",
+    "reason": "The predecessor lifecycle install failed."
+  },
+  {
+    "cartridge": "business-organisation",
+    "expectation": "blocked",
+    "operation": "substituted-dependency",
+    "reason": "The predecessor lifecycle install failed."
+  }
+]
