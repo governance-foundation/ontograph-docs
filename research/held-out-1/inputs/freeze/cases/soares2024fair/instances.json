@@ -1,0 +1,8 @@
+{
+  "attributeValues": [],
+  "individuals": [],
+  "links": [],
+  "modelRef": "xlu0uxGEEWXUvQuR",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1",
+  "statement": "OntoGraph-specific instance data. The catalog has no instance level; individuals is empty (default taken, pending owner confirmation)."
+}
