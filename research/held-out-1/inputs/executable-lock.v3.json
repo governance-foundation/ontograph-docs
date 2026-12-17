@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "ontograph.held-out-1.executable-lock.v1",
+  "issue": "https://github.com/governance-foundation/ontograph/issues/4022",
+  "scope": "HELD-OUT-1 (#3813) run-5 onward. Does not change fixtures/ga-1-linux/pins-optimized.json, the GA-7 rights lock, executable-lock.v1.json (#4008), executable-lock.v2.json (#4018) or the freeze (default taken, pending owner confirmation).",
+  "sourceCommit": "dd2d9e4e68c0c1cae6156d3c1a3ccde0f206cad0",
+  "sourceNote": "develop after the #4019 and #4020 merges.",
+  "buildCommand": [
+    "cargo",
+    "build",
+    "-p",
+    "ontograph-cli",
+    "--bin",
+    "ontograph",
+    "--release",
+    "-j",
+    "1"
+  ],
+  "profile": "release (standard optimised)",
+  "binary": {
+    "name": "ontograph",
+    "version": "ontograph 0.4.0",
+    "sha256": "sha256:8d23190590c4ebb6af15208a86eb0d963e410c44d41ce018796ea68331720c98",
+    "bytes": 92965456
+  },
+  "archive": {
+    "name": "ontograph-2026.12.18-dd2d9e4-x86_64-linux.tar.gz",
+    "sha256": "sha256:68466fe64ffa523f90f940d094722fb8aada338422d0036fa63939371c5c8759",
+    "packagedBy": "scripts/build_release_archive.ps1 -Binary <release binary>",
+    "bytesReproducible": false
+  },
+  "releaseManifest": {
+    "version": "2026.12.18-dd2d9e4",
+    "sha256": "sha256:1168230527e6cad452746d07f6a59bd4347d504fd67ac31b7e4758f1369b3467"
+  },
+  "builtAt": "2026-12-18T02:28+11:00",
+  "smoke": {
+    "version": "ontograph 0.4.0",
+    "cliVsLoopbackApi": {
+      "case": "fixtures/gufo-examples-ontouml/04-relators",
+      "request": "constructProfile NINE-1, enforceRules true",
+      "cliStatus": "projected",
+      "apiHttp": 200,
+      "apiStatus": "projected",
+      "reportsEqualAsJson": true,
+      "cartridgeLinkagePresent": true
+    },
+    "admissionRefusalApiHttp": 422
+  },
+  "predecessor": {
+    "lock": "fixtures/held-out-1/executable-lock.v2.json (#4018, merge 8b9f9e227)",
+    "binarySha256": "sha256:b6831ca55bc4035c4238b091772adb5a244dfb2a88052cc40aaf4a1d87b9dfab",
+    "reason": "engine fixes after run-4 (#4019, #4020); run-3 stays the first failure and run-4 stays in the evidence"
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/social-contract#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:collective-social-agent",
+        "core-agents:class:formal-organisation",
+        "core-agents:class:organisational-unit",
+        "core-agents:class:person"
+      ],
+      "matchedModelElementIds": [
+        "2ecUSf6GAqAAbwbE",
+        "5QkUSf6GAqAAbwah",
+        "6RVkSf6GAqAAbwXQ",
+        "929kSf6GAqAAbwX9",
+        "HRiUSf6GAqAAbwba",
+        "I5eUSf6GAqAAbwce",
+        "MLMUSf6GAqAAbwa5",
+        "QlzkSf6GAqAAbwYe",
+        "SK4USf6GAqAAbwaL",
+        "ST8USf6GAqAAbwbP",
+        "Z9rkSf6GAqAAbwYp",
+        "ekgUSf6GAqAAbwZq",
+        "hXSUSf6GAqAAbwbl",
+        "iV0USf6GAqAAbwau",
+        "jsTkSf6GAqAAbwYT",
+        "l6EUSf6GAqAAbwaW",
+        "lNlkSf6GAqAAbwXF",
+        "oNDkSf6GAqAAbwYI",
+        "u3KUSf6GAqAAbwbw",
+        "uwdkSf6GAqAAbwXx",
+        "v_ZkSf6GAqAAbwWv"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:claim",
+        "core-roles-relators:class:commitment",
+        "core-roles-relators:class:employee",
+        "core-roles-relators:class:employment",
+        "core-roles-relators:class:formal-organisation-member",
+        "core-roles-relators:class:membership",
+        "core-roles-relators:class:organisational-employer",
+        "core-roles-relators:class:personal-employer"
+      ],
+      "matchedModelElementIds": [
+        "3l1kSf6GAqAAbwXb",
+        "6RVkSf6GAqAAbwXQ",
+        "KfgUSf6GAqAAbwZ1",
+        "OBIUSf6GAqAAbwaA",
+        "lNlkSf6GAqAAbwXF",
+        "qFNkSf6GAqAAbwXm",
+        "whFkSf6GAqAAbwW6"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:human-capability",
+        "business-organisation:class:line-unit",
+        "business-organisation:class:missionary-assignment",
+        "business-organisation:class:missionary-unit",
+        "business-organisation:class:missionary-unit-member",
+        "business-organisation:class:office-registration",
+        "business-organisation:class:organisational-contracting-party",
+        "business-organisation:class:personal-competence",
+        "business-organisation:class:personal-contracting-party",
+        "business-organisation:class:site-occupancy",
+        "business-organisation:class:skill",
+        "business-organisation:class:staff-unit",
+        "business-organisation:class:structural-assignment",
+        "business-organisation:class:structural-unit",
+        "business-organisation:class:structural-unit-member"
+      ],
+      "matchedModelElementIds": [
+        "3l1kSf6GAqAAbwXb",
+        "5.nkSf6GAqAAbwY8",
+        "9oPkSf6GAqAAbwZS",
+        "KfgUSf6GAqAAbwZ1",
+        "OBIUSf6GAqAAbwaA",
+        "gpWUSf6GAqAAbwcR",
+        "k.mUSf6GAqAAbwcG",
+        "mrvkSf6GAqAAbwZd",
+        "qFNkSf6GAqAAbwXm",
+        "upXkSf6GAqAAbwZH",
+        "whFkSf6GAqAAbwW6",
+        "z96USf6GAqAAbwb7"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "EXAcSf6GAqAAbwxo and wH3sSf6GAqAAbww3 both map to https://w3id.org/ontouml-models/model/social-contract#sign",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/102",
+      "sourceRef": "EXAcSf6GAqAAbwxo"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype Formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/111/stereotype",
+      "sourceRef": "DJhcSf6GAqAAbwz8"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype Formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/105/stereotype",
+      "sourceRef": "DikcSf6GAqAAbwyd"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype Formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/108/stereotype",
+      "sourceRef": "_O6cSf6GAqAAbwzI"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype Formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/63/stereotype",
+      "sourceRef": "iGCMSf6GAqAAbwno"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation flag isDerived=true is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/138/isDerived",
+      "sourceRef": "m_8ytf6GAqACCzzd"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype Formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/114/stereotype",
+      "sourceRef": "sK9cSf6GAqAAbw02"
+    }
+  ],
+  "graphDigest": null,
+  "instanceDigest": "sha256:4b46ee0a411d7fc44a227b585550526858c2c1703cbfb3be88a875f8cb6be0ea",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "v_ZkSf6GAqAAbwWv"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#SocialContract",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "whFkSf6GAqAAbwW6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Claim",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "lNlkSf6GAqAAbwXF"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "6RVkSf6GAqAAbwXQ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Rulee",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "3l1kSf6GAqAAbwXb"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Ruler",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "qFNkSf6GAqAAbwXm"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Individual",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "uwdkSf6GAqAAbwXx"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Society",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "929kSf6GAqAAbwX9"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#StateClaim",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "oNDkSf6GAqAAbwYI"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "jsTkSf6GAqAAbwYT"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#StateCommitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "QlzkSf6GAqAAbwYe"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Z9rkSf6GAqAAbwYp"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#FamiliarSociety",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "5.nkSf6GAqAAbwY8"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#ReligiousSociety",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "upXkSf6GAqAAbwZH"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#EducationalSociety",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "9oPkSf6GAqAAbwZS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#PoliticalSociety",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "mrvkSf6GAqAAbwZd"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#State",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "ekgUSf6GAqAAbwZq"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#PublicAsset",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "KfgUSf6GAqAAbwZ1"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#LegalSystem",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "OBIUSf6GAqAAbwaA"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Principal",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "SK4USf6GAqAAbwaL"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Rule",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "l6EUSf6GAqAAbwaW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Norm",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "5QkUSf6GAqAAbwah"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Population",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "iV0USf6GAqAAbwau"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "MLMUSf6GAqAAbwa5"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#Territory",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2ecUSf6GAqAAbwbE"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "ST8USf6GAqAAbwbP"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "HRiUSf6GAqAAbwba"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "hXSUSf6GAqAAbwbl"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "u3KUSf6GAqAAbwbw"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#SketchedBorder",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "z96USf6GAqAAbwb7"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#LiveBorder",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "k.mUSf6GAqAAbwcG"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#DeadBorder",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "gpWUSf6GAqAAbwcR"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "I5eUSf6GAqAAbwce"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#populationcomposesstate",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "aTT0Sf6GAqAAbwly"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#independentgovermentcomposesstate",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "8.70Sf6GAqAAbwmV"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#territrio-compe-Estado",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "N3IMSf6GAqAAbwnJ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#subjects",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "JY9MSf6GAqAAbwp5"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#waivestherightofprivaterevenge",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "S6rsSf6GAqAAbwwR"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/social-contract#sign",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "wH3sSf6GAqAAbww3"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:34598cce321004fd6d76999b1e247c614f62d611b78feef8b4a6b2da4f341da4",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0,
+  "turtle": null
+}

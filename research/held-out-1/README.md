@@ -1,6 +1,6 @@
 # HELD-OUT-1: eight unseen catalog models through OntoGraph (#3813)
 
-**Result: not met.** run-4, on the relocked binary after the engine fixes ontograph#4013 to #4017, passes **1 of 8** models (it-infrastructure) on both surfaces. The CLI and the loopback API agree on every case in every attempt. run-3 (0 of 8) is the first failure and stays below unchanged, as do the two runner failures before it. Strict cartridge linkage passes on all 8 models in run-4.
+**Result: not met.** run-5, on the binary relocked after the engine fixes ontograph#4019 and #4020, passes **1 of 8** models (it-infrastructure) on both surfaces, the same as run-4. The two fixes removed the `OG-GUFO-DEPENDENT-END` refusals in bank-account2013 and the `OG-GUFO-DERIVATION` refusal in social-contract, but the seven other models are still rejected or have a gap. The CLI and the loopback API agree on every case in every attempt. run-3 (0 of 8) is the first failure and stays below unchanged, as do the two runner failures and run-4. Strict cartridge linkage passes on all 8 models in run-4 and run-5.
 
 ## Bindings
 
@@ -10,6 +10,7 @@
 - Converter: `scripts/convert_ontouml_catalog.py` (#4006, merge `3e836143f`).
 - Engine: source `91eae8cc695ad4e990cd5655ff7e8b08ca4ce1d2` (develop after #4007), optimised release, binary `sha256:8c6369bb229aa8579a6a373ea7e74f3b8e43e86887a7ae3d73773dfe2c4ea4e0`, archive `ontograph-2026.12.17-91eae8c-x86_64-linux.tar.gz` `sha256:9bf87e53331d6a751cef6113b46c15997b857ac01ef08de893e8f906cd54ed01` (#4008, `inputs/executable-lock.v1.json`).
 - Engine for run-4: source `a3a3746fb76da2641b9f473615f7a72c7354c78c` (develop after #4013, #4014, #4015, #4016 and #4017), optimised release, binary `sha256:b6831ca55bc4035c4238b091772adb5a244dfb2a88052cc40aaf4a1d87b9dfab`, archive `ontograph-2026.12.18-a3a3746-x86_64-linux.tar.gz` `sha256:3fec66e2f32a4f2344cc7e49994ffc3e6ba2b7883f30adf2b0d8f76345dbfd82` (#4018, merge `8b9f9e227`, `inputs/executable-lock.v2.json`). The engine line above applies to run-1 to run-3.
+- Engine for run-5: source `dd2d9e4e68c0c1cae6156d3c1a3ccde0f206cad0` (develop after #4019 and #4020), optimised release, binary `sha256:8d23190590c4ebb6af15208a86eb0d963e410c44d41ce018796ea68331720c98`, archive `ontograph-2026.12.18-dd2d9e4-x86_64-linux.tar.gz` `sha256:68466fe64ffa523f90f940d094722fb8aada338422d0036fa63939371c5c8759` (#4022, merge `2f57adfa3`, `inputs/executable-lock.v3.json`).
 - Surfaces: the CLI `ontograph --json ontouml-gufo-project` and the loopback API `POST /ontouml/gufo/project` (`ontograph serve --bind 127.0.0.1`).
 - Request options: `profileRef ontograph.gufo.ontouml-examples.v1`, `iriPolicy name`, `enforceRules true`, `constructProfile NINE-1`, and `baseIri` set to the catalog namespace.
 - Tools: gUFO and gufoshapes `f412254`, pySHACL 0.40.2 with rdflib 7.6.0, and Pellet via owlready2 0.51 on Java 25.
@@ -22,8 +23,59 @@
 | run-2, 22:08 AEDT | `24858292` | Every case on both surfaces was refused: "base IRI must be an absolute http(s) IRI ending in # or /". The converted models have no namespace. Fixed in #4012: the runner now passes the frozen catalog namespace as `baseIri`. |
 | run-3, 22:09 AEDT | `db97fc9f6` | First failure: 0 of 8. Kept below as published. |
 | run-4, 2026-12-18 01:42 AEDT | `d66919e46` (runner file unchanged since `db97fc9f6`) | 1 of 8 on the relocked binary (lock v2). See "Per-model result (run-4)". |
+| run-5, 2026-12-18 02:29 AEDT | `2f57adfa3` (runner file unchanged since `db97fc9f6`) | 1 of 8 on the relocked binary (lock v3). See "Per-model result (run-5)". |
 
 Times are AEDT (UTC+11); run-1 to run-3 were on 2026-12-17. No frozen file was changed between attempts.
+
+## Per-model result (run-5)
+
+Same columns as run-4. Per-case details are in `outputs/run-5/results.v1.json`.
+
+<!-- table:run-5:begin -->
+| Model | Surface | Status exp / obs | Refusals exp / obs | SHACL exp / obs | Pellet exp / obs | Oracle | Linkage exp / obs | In-profile |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| bank-account2013 | CLI | projected-with-findings / rejected | 2 / 2 | observe / no graph | observe / no graph | not-available | 3 proposed / produced | FAIL |
+| bank-account2013 | API | projected-with-findings / rejected | 2 / 2 | observe / no graph | observe / no graph | not-available | 3 proposed / produced | FAIL |
+| oliveira2026mortgage | CLI | projected-with-findings / projected-with-findings | 2 / 2 | observe / conforms | observe / consistent | not-available | 6 proposed / produced | pass |
+| oliveira2026mortgage | API | projected-with-findings / projected-with-findings | 2 / 2 | observe / conforms | observe / consistent | not-available | 6 proposed / produced | pass |
+| guarino2018rea | CLI | projected-with-findings / rejected | 4 / 4 | violations / no graph | consistent / no graph | not-available | 7 proposed / produced | FAIL |
+| guarino2018rea | API | projected-with-findings / rejected | 4 / 4 | violations / no graph | consistent / no graph | not-available | 7 proposed / produced | FAIL |
+| internship | CLI | projected-with-findings / rejected | 3 / 3 | observe / no graph | observe / no graph | not-available | 3 proposed / produced | FAIL |
+| internship | API | projected-with-findings / rejected | 3 / 3 | observe / no graph | observe / no graph | not-available | 3 proposed / produced | FAIL |
+| soares2024fair | CLI | projected-with-findings / rejected | 32 / 32 | observe / no graph | observe / no graph | not-available | 6 proposed / produced | FAIL |
+| soares2024fair | API | projected-with-findings / rejected | 32 / 32 | observe / no graph | observe / no graph | not-available | 6 proposed / produced | FAIL |
+| it-infrastructure | CLI | projected-with-findings / projected-with-findings | 4 / 4 | conforms / conforms | consistent / consistent | compared | 3 proposed / produced | pass |
+| it-infrastructure | API | projected-with-findings / projected-with-findings | 4 / 4 | conforms / conforms | consistent / consistent | compared | 3 proposed / produced | pass |
+| chartered-service | CLI | projected-with-findings / rejected | 6 / 6 | violations / no graph | consistent / no graph | not-available | 6 proposed / produced | FAIL |
+| chartered-service | API | projected-with-findings / rejected | 6 / 6 | violations / no graph | consistent / no graph | not-available | 6 proposed / produced | FAIL |
+| social-contract | CLI | projected-with-findings / rejected | 6 / 6 | conforms / no graph | inconsistent / no graph | not-available | 3 proposed / produced | FAIL |
+| social-contract | API | projected-with-findings / rejected | 6 / 6 | conforms / no graph | inconsistent / no graph | not-available | 3 proposed / produced | FAIL |
+<!-- table:run-5:end -->
+
+### Strict cartridge linkage (run-5)
+
+Same check as for run-4. Output: `outputs/run-5/linkage-strict.v1.json`.
+
+<!-- linkage:run-5:begin -->
+| Model | Expected proposed | CLI | API |
+| --- | --- | --- | --- |
+| bank-account2013 | 3 | exact | exact |
+| oliveira2026mortgage | 6 | exact | exact |
+| guarino2018rea | 7 | exact | exact |
+| internship | 3 | exact | exact |
+| soares2024fair | 6 | exact | exact |
+| it-infrastructure | 3 | exact | exact |
+| chartered-service | 6 | exact | exact |
+| social-contract | 3 | exact | exact |
+
+Strict linkage: 8 of 8 models pass on both surfaces.
+<!-- linkage:run-5:end -->
+
+### What changed from run-4 and what still fails
+
+- Fixed by engine changes, each under its own issue, with no frozen file changed: a mediation between two relators now takes one relator as the dependent end instead of refusing the relation (#4019), and the ends of a derivation are read by type (material relation and truthmaker class), not by position (#4020). This removed `OG-GUFO-DEPENDENT-END` (2) in bank-account2013 and `OG-GUFO-DERIVATION` (1) in social-contract.
+- Still failing, rejected under enforceRules where the freeze expects projected-with-findings: bank-account2013 (`OG-UFO-KIND-SUPERTYPE` 6, `OG-GUFO-IRI-COLLISION` 4), internship (`OG-UFO-KIND-SUPERTYPE` 4, `OG-UFO-SORTAL-IDENTITY` 1), guarino2018rea (`OG-GUFO-IRI-COLLISION` 3, `OG-GUFO-MISSING-NAME` 2, `OG-UFO-SORTAL-IDENTITY` 2), soares2024fair (`OG-GUFO-IRI-COLLISION` 5, `OG-GUFO-MISSING-NAME` 5), chartered-service (`OG-UFO-SORTAL-IDENTITY` 4, `OG-GUFO-IRI-COLLISION` 1) and social-contract (`OG-GUFO-IRI-COLLISION` 1). oliveira2026mortgage is in-profile but fails on the oracle gap.
+- Two decisions are still open and were not changed for run-5: whether `OG-GUFO-MISSING-NAME` and `OG-GUFO-IRI-COLLISION` stay blocking under `iriPolicy name`, and whether «event» and «situation» count as identity providers for `OG-UFO-SORTAL-IDENTITY`. Both stay as they were (default taken, pending owner confirmation).
 
 ## Per-model result (run-4)
 
@@ -129,10 +181,10 @@ oliveira2026mortgage is the only model that projected. Its engine graph conforms
 
 ## Contents and checks
 
-- `inputs/`: the frozen cases, expectations and manifest, plus the executable locks (v1 for run-1 to run-3, v2 for run-4).
-- `outputs/run-1..4/`: the runner log, `results.v1.json`, `table.md` and the raw CLI and API reports for each attempt.
+- `inputs/`: the frozen cases, expectations and manifest, plus the executable locks (v1 for run-1 to run-3, v2 for run-4, v3 for run-5).
+- `outputs/run-1..5/`: the runner log, `results.v1.json`, `table.md` and the raw CLI and API reports for each attempt.
 - `diagnostics/`: engine admission reports for the three refused models.
 - `scripts/`: the converter and its tests, the freeze builder, the runner, the unit tests, the unchanged oracle, `check_held_out_1_linkage_strict.py`, and `check_published.py`.
-- To check: `python3 scripts/check_published.py` verifies `SHA256SUMS`, re-derives the run-3 and run-4 tables from `outputs/run-3/results.v1.json` and `outputs/run-4/results.v1.json`, and re-runs the strict linkage check on `outputs/run-4`.
+- To check: `python3 scripts/check_published.py` verifies `SHA256SUMS`, re-derives the run-3, run-4 and run-5 tables from their `results.v1.json`, and re-runs the strict linkage check on `outputs/run-4` and `outputs/run-5`.
 
 Nothing here has been reviewed by anyone outside the repositories.
