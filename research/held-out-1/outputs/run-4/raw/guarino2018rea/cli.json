@@ -1,0 +1,371 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/guarino2018rea#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:agent",
+        "core-agents:class:organisation",
+        "core-agents:class:social-agent"
+      ],
+      "matchedModelElementIds": [
+        "NEhdG06GAqACHRW2"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [
+        "core-time-events:class:atomic-event",
+        "core-time-events:class:complex-event",
+        "core-time-events:class:event",
+        "core-time-events:class:participation"
+      ],
+      "matchedModelElementIds": [
+        "T6M9G06GAqACHRZM",
+        "YBK9G06GAqACHRZY"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:agent-participation",
+        "core-roles-relators:class:claim",
+        "core-roles-relators:class:commitment",
+        "core-roles-relators:class:employer",
+        "core-roles-relators:class:employment",
+        "core-roles-relators:class:membership",
+        "core-roles-relators:class:social-relator"
+      ],
+      "matchedModelElementIds": [
+        "FhFdG06GAqACHRXS",
+        "NEhdG06GAqACHRW2",
+        "P1HdG06GAqACHRYQ",
+        "T6M9G06GAqACHRZM",
+        "YBK9G06GAqACHRZY",
+        "YGZdG06GAqACHRXG",
+        "lT9dG06GAqACHRX4",
+        "tVLdG06GAqACHRYE",
+        "y5VdG06GAqACHRXi"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [
+        "core-qualities-measurement:class:capability",
+        "core-qualities-measurement:class:disposition"
+      ],
+      "matchedModelElementIds": [
+        "NEhdG06GAqACHRW2",
+        "P1HdG06GAqACHRYQ",
+        "tVLdG06GAqACHRYE"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [
+        "core-resources-objects:class:amount-of-matter",
+        "core-resources-objects:class:artefact",
+        "core-resources-objects:class:function",
+        "core-resources-objects:class:object-collection",
+        "core-resources-objects:class:owned-object",
+        "core-resources-objects:class:owner",
+        "core-resources-objects:class:ownership",
+        "core-resources-objects:class:physical-object",
+        "core-resources-objects:class:resource"
+      ],
+      "matchedModelElementIds": [
+        "FhFdG06GAqACHRXS",
+        "NEhdG06GAqACHRW2",
+        "YGZdG06GAqACHRXG",
+        "y5VdG06GAqACHRXi"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [
+        "core-location:class:place",
+        "core-location:class:spatial-location"
+      ],
+      "matchedModelElementIds": [
+        "NEhdG06GAqACHRW2"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:contract",
+        "business-organisation:class:contracting-party",
+        "business-organisation:class:human-capability",
+        "business-organisation:class:line-unit",
+        "business-organisation:class:missionary-assignment",
+        "business-organisation:class:missionary-unit",
+        "business-organisation:class:office-registration",
+        "business-organisation:class:personal-competence",
+        "business-organisation:class:registered-office",
+        "business-organisation:class:site",
+        "business-organisation:class:site-occupancy",
+        "business-organisation:class:skill",
+        "business-organisation:class:staff-unit",
+        "business-organisation:class:structural-assignment",
+        "business-organisation:class:structural-unit",
+        "business-organisation:class:training"
+      ],
+      "matchedModelElementIds": [
+        "FhFdG06GAqACHRXS",
+        "IfB9G06GAqACHRZ6",
+        "NEhdG06GAqACHRW2",
+        "T6M9G06GAqACHRZM",
+        "YBK9G06GAqACHRZY",
+        "YGZdG06GAqACHRXG",
+        "g9e9G06GAqACHRZu",
+        "lT9dG06GAqACHRX4",
+        "y5VdG06GAqACHRXi"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "5QOjG06GAqACHReM and KZ8jG06GAqACHRd1 both map to https://w3id.org/ontouml-models/model/guarino2018rea#inheresin",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/35",
+      "sourceRef": "5QOjG06GAqACHReM"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "LVhjG06GAqACHRe0 and lLejG06GAqACHReb both map to https://w3id.org/ontouml-models/model/guarino2018rea#involves",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/41",
+      "sourceRef": "LVhjG06GAqACHRe0"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "pl0jG06GAqACHRdm and LU4jG06GAqACHRdN both map to https://w3id.org/ontouml-models/model/guarino2018rea#fulfills",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/29",
+      "sourceRef": "pl0jG06GAqACHRdm"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model Mzz9G06GAqACHRbI has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/17",
+      "sourceRef": "Mzz9G06GAqACHRbI"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model x279G06GAqACHRbb has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/20",
+      "sourceRef": "x279G06GAqACHRbb"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«subkind» IfB9G06GAqACHRZ6 reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/10",
+      "sourceRef": "IfB9G06GAqACHRZ6"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«subkind» g9e9G06GAqACHRZu reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/9",
+      "sourceRef": "g9e9G06GAqACHRZu"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "class flag isAbstract=true is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/2/isAbstract",
+      "sourceRef": "FhFdG06GAqACHRXS"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "class flag isAbstract=true is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/0/isAbstract",
+      "sourceRef": "NEhdG06GAqACHRW2"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "class flag isAbstract=true is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/1/isAbstract",
+      "sourceRef": "YGZdG06GAqACHRXG"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "class flag isAbstract=true is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/3/isAbstract",
+      "sourceRef": "y5VdG06GAqACHRXi"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/16/isComplete",
+      "sourceRef": "QNd9G06GAqACHRa3"
+    }
+  ],
+  "graphDigest": null,
+  "instanceDigest": "sha256:55606c9a28f2f6d994feb72b65dcc00b45d05f4fcb202eb95fde0f102fbced21",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#Agent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "NEhdG06GAqACHRW2"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#EconomicAgent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "YGZdG06GAqACHRXG"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#Provider",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "FhFdG06GAqACHRXS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#Receiver",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "y5VdG06GAqACHRXi"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#BilateralEconomicContract",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "lT9dG06GAqACHRX4"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#GoodTransferConditionalCommitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "tVLdG06GAqACHRYE"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#MoneyTransferConditionalCommitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "P1HdG06GAqACHRYQ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#EconomicExchange",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "T6M9G06GAqACHRZM"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#EconomicEvent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "YBK9G06GAqACHRZY"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#SellEvent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "g9e9G06GAqACHRZu"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#CashEvent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "IfB9G06GAqACHRZ6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#reciprocitymutualexistentialdependence",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".w7DG06GAqACHRc2"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#fulfills",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "LU4jG06GAqACHRdN"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#inheresin",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "KZ8jG06GAqACHRd1"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#involves",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "lLejG06GAqACHReb"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/guarino2018rea#dualityderivedrelation",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Z6UI._6AUB1CSgo2"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:821874b926df4f6a2cdd103faafb9c8b4a4d7cd32454b877e72fa98820827efe",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0,
+  "turtle": null
+}
