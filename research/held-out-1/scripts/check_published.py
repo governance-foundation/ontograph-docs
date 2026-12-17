@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Check the published HELD-OUT-1 evidence: every file listed in SHA256SUMS
 matches, the per-model tables in README.md are the ones derived from
-outputs/run-3/results.v1.json and outputs/run-4/results.v1.json and the frozen
-expectations, and the strict linkage check re-run on outputs/run-4 gives the
-published outputs/run-4/linkage-strict.v1.json."""
+outputs/run-3, run-4 and run-5 results.v1.json and the frozen expectations,
+and the strict linkage check re-run on outputs/run-4 and outputs/run-5 gives
+the published linkage-strict.v1.json of each."""
 import hashlib
 import json
 import subprocess
@@ -13,8 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BEGIN, END = '<!-- table:begin -->', '<!-- table:end -->'
-BEGIN4, END4 = '<!-- table:run-4:begin -->', '<!-- table:run-4:end -->'
-LBEGIN, LEND = '<!-- linkage:run-4:begin -->', '<!-- linkage:run-4:end -->'
+LINKED_RUNS = ('run-4', 'run-5')
 
 
 def table(run='run-3'):
@@ -53,8 +52,8 @@ def table(run='run-3'):
     return '\n'.join(rows)
 
 
-def linkage_table():
-    data = json.loads((ROOT / 'outputs/run-4/linkage-strict.v1.json').read_text(encoding='utf-8'))
+def linkage_table(run='run-4'):
+    data = json.loads((ROOT / 'outputs' / run / 'linkage-strict.v1.json').read_text(encoding='utf-8'))
     rows = ['| Model | Expected proposed | CLI | API |', '| --- | --- | --- | --- |']
     for case in data['cases']:
         def cell(s):
@@ -84,24 +83,28 @@ def main():
     if current != table():
         print('README table differs from outputs/run-3/results.v1.json')
         ok = False
-    if section(readme, BEGIN4, END4) != table('run-4'):
-        print('README run-4 table differs from outputs/run-4/results.v1.json')
-        ok = False
-    if section(readme, LBEGIN, LEND) != linkage_table():
-        print('README run-4 linkage table differs from outputs/run-4/linkage-strict.v1.json')
-        ok = False
-    with tempfile.TemporaryDirectory() as tmp:
-        out = Path(tmp) / 'linkage-strict.v1.json'
-        subprocess.run([sys.executable, str(ROOT / 'scripts/check_held_out_1_linkage_strict.py'),
-                        '--freeze', str(ROOT / 'inputs/freeze'), '--run', str(ROOT / 'outputs/run-4'),
-                        '--output', str(out)], capture_output=True)
-        if json.loads(out.read_text(encoding='utf-8')) != json.loads((ROOT / 'outputs/run-4/linkage-strict.v1.json').read_text(encoding='utf-8')):
-            print('strict linkage re-run differs from outputs/run-4/linkage-strict.v1.json')
+    for run in LINKED_RUNS:
+        tb, te = '<!-- table:%s:begin -->' % run, '<!-- table:%s:end -->' % run
+        lb, le = '<!-- linkage:%s:begin -->' % run, '<!-- linkage:%s:end -->' % run
+        if section(readme, tb, te) != table(run):
+            print('README %s table differs from outputs/%s/results.v1.json' % (run, run))
             ok = False
+        if section(readme, lb, le) != linkage_table(run):
+            print('README %s linkage table differs from outputs/%s/linkage-strict.v1.json' % (run, run))
+            ok = False
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / 'linkage-strict.v1.json'
+            subprocess.run([sys.executable, str(ROOT / 'scripts/check_held_out_1_linkage_strict.py'),
+                            '--freeze', str(ROOT / 'inputs/freeze'), '--run', str(ROOT / 'outputs' / run),
+                            '--output', str(out)], capture_output=True)
+            if json.loads(out.read_text(encoding='utf-8')) != json.loads((ROOT / 'outputs' / run / 'linkage-strict.v1.json').read_text(encoding='utf-8')):
+                print('strict linkage re-run differs from outputs/%s/linkage-strict.v1.json' % run)
+                ok = False
     if '--print-table' in sys.argv:
         print(table())
-        print(table('run-4'))
-        print(linkage_table())
+        for run in LINKED_RUNS:
+            print(table(run))
+            print(linkage_table(run))
     print('PASS' if ok else 'FAIL')
     return 0 if ok else 1
 
