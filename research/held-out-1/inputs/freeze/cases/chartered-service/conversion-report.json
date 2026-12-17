@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "ontograph.held-out-1.catalog-conversion-report.v1",
+  "sourceBasename": "ontology.json",
+  "sourceSha256": "sha256:4fe604244d56a575ace6c6d02c7a911789b9655ab8819bea363a7414a424b758",
+  "outputSha256": "sha256:2cb1c49ce156e0c455d5dadf86607f66f4a1c89c993310f84f8729cc37cc3fd6",
+  "inputElementCounts": {
+    "Class": 11,
+    "Package": 1,
+    "Property": 28,
+    "Relation": 14
+  },
+  "outputElementCounts": {
+    "BinaryRelation": 14,
+    "Class": 11,
+    "Property": 28
+  },
+  "emptyName": [],
+  "customProperties": [],
+  "orderNullReadAsFirstOrder": [
+    {
+      "id": "i4FZ2X6GAqACAxi2"
+    },
+    {
+      "id": "aV1Z2X6GAqACAxjC"
+    },
+    {
+      "id": "VofZ2X6GAqACAxkJ"
+    },
+    {
+      "id": "j7S52X6GAqACAxkg"
+    },
+    {
+      "id": "6ea52X6GAqACAxkv"
+    },
+    {
+      "id": "3gR52X6GAqACAxlm"
+    },
+    {
+      "id": "Oi352X6GAqACAxnA"
+    },
+    {
+      "id": "_qgl2X6GAqACAxok"
+    },
+    {
+      "id": "nYOl2X6GAqACAxpc"
+    },
+    {
+      "id": "MXmV2X6GAqACAxrw"
+    },
+    {
+      "id": "IGJV2X6GAqACAxsJ"
+    }
+  ],
+  "isPowertypeNullReadAsFalse": [
+    {
+      "id": "i4FZ2X6GAqACAxi2"
+    },
+    {
+      "id": "aV1Z2X6GAqACAxjC"
+    },
+    {
+      "id": "VofZ2X6GAqACAxkJ"
+    },
+    {
+      "id": "j7S52X6GAqACAxkg"
+    },
+    {
+      "id": "6ea52X6GAqACAxkv"
+    },
+    {
+      "id": "3gR52X6GAqACAxlm"
+    },
+    {
+      "id": "Oi352X6GAqACAxnA"
+    },
+    {
+      "id": "_qgl2X6GAqACAxok"
+    },
+    {
+      "id": "nYOl2X6GAqACAxpc"
+    },
+    {
+      "id": "MXmV2X6GAqACAxrw"
+    },
+    {
+      "id": "IGJV2X6GAqACAxsJ"
+    }
+  ],
+  "packages": [
+    {
+      "id": "x52Z2X6GAqACAxTS_root",
+      "name": "cservice2015ontology",
+      "parentPackageId": null,
+      "memberElementIds": [
+        "i4FZ2X6GAqACAxi2",
+        "aV1Z2X6GAqACAxjC",
+        "VofZ2X6GAqACAxkJ",
+        "j7S52X6GAqACAxkg",
+        "6ea52X6GAqACAxkv",
+        "3gR52X6GAqACAxlm",
+        "Oi352X6GAqACAxnA",
+        "_qgl2X6GAqACAxok",
+        "nYOl2X6GAqACAxpc",
+        "MXmV2X6GAqACAxrw",
+        "IGJV2X6GAqACAxsJ",
+        "pfXZ2X6GAqACAxjs",
+        "AA252X6GAqACAxlD",
+        "SEl52X6GAqACAxl_",
+        "2PD52X6GAqACAxmd",
+        "rxAF2X6GAqACAxnW",
+        "pxXF2X6GAqACAxoB",
+        "R.0l2X6GAqACAxo7",
+        "5H5l2X6GAqACAxpt",
+        "P0Nl2X6GAqACAxp_",
+        "doMV2X6GAqACAxrH",
+        "89NV2X6GAqACAxsm",
+        "XZHV2X6GAqACAxtJ",
+        "anw12X6GAqACAxt.",
+        "o4q12X6GAqACAxum"
+      ]
+    }
+  ],
+  "diagramsNotCarried": {
+    "count": 1,
+    "ids": [
+      "J.eZ2X6GAqACAxit"
+    ]
+  },
+  "unrepresentedField": [],
+  "createdValue": "2013",
+  "createdSource": "catalog-metadata-issued:metadata.yaml"
+}
