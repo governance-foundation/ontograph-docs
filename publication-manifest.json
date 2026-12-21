@@ -3,10 +3,10 @@
   "schemaVersion": "ontograph.documentation-publication.v0.1",
   "sourceRepository": "governance-foundation/ontograph",
   "sourceBranch": "develop",
-  "sourceCommit": "9acd610e80c606ee581e0158798d73d69586f2e2",
+  "sourceCommit": "d6610c34ad5aa21e976bc8a78e4fcdcf7f079483",
   "destinationRepository": "governance-foundation/ontograph-docs",
   "destinationBranch": "develop",
-  "referenceSuiteArtifact": "reference-query-suite-9acd610e80c606ee581e0158798d73d69586f2e2",
-  "referenceCaseSuiteArtifact": "reference-case-suite-9acd610e80c606ee581e0158798d73d69586f2e2",
-  "compiledSiteArtifact": "docusaurus-site-develop-9acd610e80c606ee581e0158798d73d69586f2e2"
+  "referenceSuiteArtifact": "reference-query-suite-d6610c34ad5aa21e976bc8a78e4fcdcf7f079483",
+  "referenceCaseSuiteArtifact": "reference-case-suite-d6610c34ad5aa21e976bc8a78e4fcdcf7f079483",
+  "compiledSiteArtifact": "docusaurus-site-develop-d6610c34ad5aa21e976bc8a78e4fcdcf7f079483"
 }
