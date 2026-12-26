@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "ontograph.cartridge.package.v1",
+  "cartridgeId": "cartridge:governance-foundation:m2-decision-bridge",
+  "version": "0.1.0",
+  "kind": "bridge",
+  "title": "M2 decision control",
+  "publisher": "governance-foundation",
+  "license": "CC0-1.0",
+  "sourceRefs": [
+    "readme:README.md"
+  ],
+  "ontographCompatibility": ">=0.4.0 <0.5.0",
+  "baseIri": "https://ontograph.dev/cartridges/m2-decision-bridge#",
+  "models": [],
+  "dependencies": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:example-staffing",
+      "versionReq": "=0.1.0",
+      "exactContentDigest": "sha256:e2964cd9894ab21412d3f0f9481211a153afb5aaf923f37ddea3df531ad76286"
+    }
+  ],
+  "contentDigest": "sha256:25e2ea52a95b8cf5dbf03f0e1c93825011888f308d98fa1500db03c38293f390"
+}

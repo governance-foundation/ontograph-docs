@@ -1,0 +1,11 @@
+{
+  "auditSha256": "sha256:a3c3255ff22c72d6ef4bb07745bb953a45b6681da0337fd976b39b3304033863",
+  "developerRegression": {
+    "sourceCommit": "e692054ead0f89055c888b752d81b49edabfa82f",
+    "testTarget": "temporal_evidence",
+    "executableSha256": "sha256:26b8cb323f781fa8b1c62363f841eaec0af3f7d7bc55fb6b7818f5ccd4fe57a9",
+    "executableBytes": 52626648,
+    "stage": "explicit-candidate-promotion",
+    "outcome": "refused"
+  }
+}

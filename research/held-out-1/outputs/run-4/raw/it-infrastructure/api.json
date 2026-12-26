@@ -1,0 +1,395 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/it-infrastructure#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:active-formal-organisation",
+        "core-agents:class:collective-social-agent",
+        "core-agents:class:deceased-person",
+        "core-agents:class:extinct-formal-organisation",
+        "core-agents:class:formal-organisation",
+        "core-agents:class:living-person",
+        "core-agents:class:organisational-unit",
+        "core-agents:class:person"
+      ],
+      "matchedModelElementIds": [
+        ".zFyfy6GAqACHRFS",
+        ".zFyfy6GAqACHRFT",
+        "2TFyfy6GAqACHRE5",
+        "3TFyfy6GAqACHRFA",
+        "7TFyfy6GAqACHRE9",
+        "BzFyfy6GAqACHRFU",
+        "HTFyfy6GAqACHRE.",
+        "JzFyfy6GAqACHRFX",
+        "KzFyfy6GAqACHRFG",
+        "OzFyfy6GAqACHRFO",
+        "OzFyfy6GAqACHRFP",
+        "PTFyfy6GAqACHRFB",
+        "XTFyfy6GAqACHRE_",
+        "_TFyfy6GAqACHRFC",
+        "ezFyfy6GAqACHRFR",
+        "gzFyfy6GAqACHRFD",
+        "mzFyfy6GAqACHRFK",
+        "uzFyfy6GAqACHRFQ"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:employee",
+        "core-roles-relators:class:formal-organisation-member",
+        "core-roles-relators:class:organisational-employer",
+        "core-roles-relators:class:personal-employer"
+      ],
+      "matchedModelElementIds": [
+        "2zFyfy6GAqACHRFN",
+        "RzFyfy6GAqACHRFW",
+        "WzFyfy6GAqACHRFM",
+        "hzFyfy6GAqACHRFV",
+        "mzFyfy6GAqACHRFL"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:human-capability",
+        "business-organisation:class:line-unit",
+        "business-organisation:class:missionary-unit",
+        "business-organisation:class:missionary-unit-member",
+        "business-organisation:class:organisational-contracting-party",
+        "business-organisation:class:personal-competence",
+        "business-organisation:class:personal-contracting-party",
+        "business-organisation:class:skill",
+        "business-organisation:class:staff-unit",
+        "business-organisation:class:structural-unit",
+        "business-organisation:class:structural-unit-member"
+      ],
+      "matchedModelElementIds": [
+        "2zFyfy6GAqACHRFN",
+        "GzFyfy6GAqACHRFJ",
+        "NTFyfy6GAqACHRE7",
+        "RzFyfy6GAqACHRFW",
+        "WzFyfy6GAqACHRFM",
+        "azFyfy6GAqACHRFI",
+        "hzFyfy6GAqACHRFV",
+        "mzFyfy6GAqACHRFL",
+        "ozFyfy6GAqACHRFE",
+        "qzFyfy6GAqACHRFH",
+        "tTFyfy6GAqACHRE8",
+        "uTFyfy6GAqACHRE6",
+        "yzFyfy6GAqACHRFF"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype Formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/84/stereotype",
+      "sourceRef": "Xftyfy6GAqACHSzT"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity * is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/64/cardinality",
+      "sourceRef": "ePtyfy6GAqACHSyn"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity * is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/65/cardinality",
+      "sourceRef": "ePtyfy6GAqACHSyp"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity * is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/80/cardinality",
+      "sourceRef": "tftyfy6GAqACHSzM"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/49/isComplete",
+      "sourceRef": "UHjEo6GGAqFkCwsf"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/53/isComplete",
+      "sourceRef": "fLh0o6GGAqFkCwtE"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/48/isComplete",
+      "sourceRef": "i91Eo6GGAqFkCwsR"
+    }
+  ],
+  "graphDigest": "sha256:02c7180f02cb4289e50b14da7adc3839db12f1e405200bc64b9690235faf5bab",
+  "instanceDigest": "sha256:3c929a872cf7d9c421ebaa6110690d7e6660b4c417389ef4b2e9b6c31880111d",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Channel",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2TFyfy6GAqACHRE5"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#LAN",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "uTFyfy6GAqACHRE6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#MAN",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "NTFyfy6GAqACHRE7"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#WAN",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "tTFyfy6GAqACHRE8"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#DataCenter",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "7TFyfy6GAqACHRE9"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Switch-core",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "HTFyfy6GAqACHRE."
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Server",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "XTFyfy6GAqACHRE_"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "3TFyfy6GAqACHRFA"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalModule",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "PTFyfy6GAqACHRFB"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveModule",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "_TFyfy6GAqACHRFC"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "gzFyfy6GAqACHRFD"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#_1GbpsPort",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "ozFyfy6GAqACHRFE"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#_10GbpsPort",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "yzFyfy6GAqACHRFF"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#ITService",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "KzFyfy6GAqACHRFG"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#DBMS",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "qzFyfy6GAqACHRFH"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Email",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "azFyfy6GAqACHRFI"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#ApplicationSystem",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "GzFyfy6GAqACHRFJ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Database",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "mzFyfy6GAqACHRFK"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#DatabaseFile",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "mzFyfy6GAqACHRFL"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#ExecutableFile",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "WzFyfy6GAqACHRFM"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#ConventionalFile",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2zFyfy6GAqACHRFN"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "OzFyfy6GAqACHRFO"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Mailbox",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "OzFyfy6GAqACHRFP"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Storage",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "uzFyfy6GAqACHRFQ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Disk",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "ezFyfy6GAqACHRFR"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalDisk",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".zFyfy6GAqACHRFS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveDisk",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".zFyfy6GAqACHRFT"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#ITTeam",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "BzFyfy6GAqACHRFU"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Technician",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "hzFyfy6GAqACHRFV"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Manager",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "RzFyfy6GAqACHRFW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/it-infrastructure#Person",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "JzFyfy6GAqACHRFX"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:65daf9b1f65aa2c7ca42f702a34f5ab33f2812e48fcc0230f2e682983aa837c3",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "projected-with-findings",
+  "tripleCount": 181,
+  "turtle": "# Generated by OntoGraph profile ontograph.gufo.ontouml-examples.v1 from an OntoUML model; noncanonical.\n<https://w3id.org/ontouml-models/model/it-infrastructure#ApplicationSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ApplicationSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ApplicationSystem> <http://www.w3.org/2000/01/rdf-schema#label> \"Application System\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ApplicationSystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#ITService> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Channel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Channel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Channel> <http://www.w3.org/2000/01/rdf-schema#label> \"Channel\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Channel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> <http://www.w3.org/2000/01/rdf-schema#label> \"Communication Module\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> <http://www.w3.org/2000/01/rdf-schema#label> \"Communication Port\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ConventionalFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ConventionalFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ConventionalFile> <http://www.w3.org/2000/01/rdf-schema#label> \"Conventional File\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ConventionalFile> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DBMS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DBMS> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DBMS> <http://www.w3.org/2000/01/rdf-schema#label> \"DBMS\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DBMS> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#ITService> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DataCenter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DataCenter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DataCenter> <http://www.w3.org/2000/01/rdf-schema#label> \"Data Center\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DataCenter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Database> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Database> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Database> <http://www.w3.org/2000/01/rdf-schema#label> \"Database\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Database> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DatabaseFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DatabaseFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DatabaseFile> <http://www.w3.org/2000/01/rdf-schema#label> \"Database File\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DatabaseFile> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveDisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Phase> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveDisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveDisk> <http://www.w3.org/2000/01/rdf-schema#label> \"Defective Disk\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveDisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Disk> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveModule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Phase> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveModule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveModule> <http://www.w3.org/2000/01/rdf-schema#label> \"Defective Module\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveModule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveModule> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalModule> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Disk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Disk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Disk> <http://www.w3.org/2000/01/rdf-schema#label> \"Disk\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Disk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Email> <http://www.w3.org/2000/01/rdf-schema#label> \"Email\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Email> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#ITService> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ExecutableFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ExecutableFile> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ExecutableFile> <http://www.w3.org/2000/01/rdf-schema#label> \"Executable File\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ExecutableFile> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> <http://www.w3.org/2000/01/rdf-schema#label> \"File in Disk\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalDisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Phase> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalDisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalDisk> <http://www.w3.org/2000/01/rdf-schema#label> \"Functional Disk\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalDisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Disk> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalDisk> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ontouml-models/model/it-infrastructure#DefectiveDisk> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalModule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Phase> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalModule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalModule> <http://www.w3.org/2000/01/rdf-schema#label> \"Functional Module\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#FunctionalModule> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITService> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITService> <http://www.w3.org/2000/01/rdf-schema#label> \"IT Service\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITService> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITTeam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITTeam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITTeam> <http://www.w3.org/2000/01/rdf-schema#label> \"IT Team\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#ITTeam> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#Collection> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#LAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#LAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#LAN> <http://www.w3.org/2000/01/rdf-schema#label> \"LAN\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#LAN> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Channel> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#MAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#MAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#MAN> <http://www.w3.org/2000/01/rdf-schema#label> \"MAN\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#MAN> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Channel> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Mailbox> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Mailbox> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Mailbox> <http://www.w3.org/2000/01/rdf-schema#label> \"Mailbox\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Mailbox> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Manager> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Manager> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Manager> <http://www.w3.org/2000/01/rdf-schema#label> \"Manager\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Manager> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Person> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Person> <http://www.w3.org/2000/01/rdf-schema#label> \"Person\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Person> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Server> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Server> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Server> <http://www.w3.org/2000/01/rdf-schema#label> \"Server\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Server> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Storage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Storage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Storage> <http://www.w3.org/2000/01/rdf-schema#label> \"Storage\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Storage> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Switch-core> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Switch-core> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Switch-core> <http://www.w3.org/2000/01/rdf-schema#label> \"Switch-core\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Switch-core> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Technician> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Technician> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Technician> <http://www.w3.org/2000/01/rdf-schema#label> \"Technician\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#Technician> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Person> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#WAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#WAN> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#WAN> <http://www.w3.org/2000/01/rdf-schema#label> \"WAN\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#WAN> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#Channel> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_10GbpsPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_10GbpsPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_10GbpsPort> <http://www.w3.org/2000/01/rdf-schema#label> \"10 Gbps Port\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_10GbpsPort> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_1GbpsPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#SubKind> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_1GbpsPort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_1GbpsPort> <http://www.w3.org/2000/01/rdf-schema#label> \"1 Gbps Port\"@en .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_1GbpsPort> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> .\n<https://w3id.org/ontouml-models/model/it-infrastructure#_1GbpsPort> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ontouml-models/model/it-infrastructure#_10GbpsPort> .\n<https://w3id.org/ontouml-models/model/it-infrastructure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .\n<https://w3id.org/ontouml-models/model/it-infrastructure> <http://www.w3.org/2002/07/owl#imports> <http://purl.org/nemo/gufo#> .\n_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b1 <http://www.w3.org/2002/07/owl#members> _:b2 .\n_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#FileinDisk> .\n_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .\n_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Mailbox> .\n_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .\n_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Storage> .\n_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b13 .\n_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Disk> .\n_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b14 .\n_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Person> .\n_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b15 <http://www.w3.org/2002/07/owl#members> _:b16 .\n_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#MAN> .\n_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b17 .\n_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#LAN> .\n_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b18 .\n_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#WAN> .\n_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b19 <http://www.w3.org/2002/07/owl#members> _:b20 .\n_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Channel> .\n_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .\n_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#DBMS> .\n_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .\n_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#ApplicationSystem> .\n_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b22 .\n_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Email> .\n_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b23 <http://www.w3.org/2002/07/owl#members> _:b24 .\n_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#ExecutableFile> .\n_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .\n_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#DatabaseFile> .\n_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .\n_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#ConventionalFile> .\n_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#DataCenter> .\n_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .\n_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Switch-core> .\n_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .\n_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Server> .\n_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .\n_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationModule> .\n_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .\n_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#CommunicationPort> .\n_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .\n_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#ITService> .\n_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .\n_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/it-infrastructure#Database> .\n_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .\n"
+}

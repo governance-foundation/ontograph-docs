@@ -1,0 +1,691 @@
+{
+  "recordedAt": "2026-12-15T00:27:09+11:00",
+  "platform": "x86_64-linux",
+  "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121",
+  "pinLockDigest": "sha256:942d2934bea58563c169c0c0d80491c19a8a16862f418c4f9f238d53ac2b569c",
+  "custodyBefore": {
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4"
+  },
+  "custodyAfter": {
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4"
+  },
+  "driver": {
+    "path": "scripts/run_installed_ontouml_regeneration_acceptance.py",
+    "sha256": "sha256:3507f1a59fecdee388d5fdc081f620db13245ea2f08f9daa8749f0fd95c637ba",
+    "exit": 0
+  },
+  "tools": {
+    "hostFiles": {
+      "expected": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      },
+      "observed": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      }
+    },
+    "node": "sha256:7fde7b8afa198da66257f42ee2001d874c7355631e6d1579a5fb5ef1f246df4c",
+    "typescript": "sha512:cb64efbb14993c3c906a490544f6472859be28a56a222b1d83dfc26709bd7edbca5cb3fc3515a3dfcfce0e335baf8dd2b285ea36e022b047f519d0b1a9671d07"
+  },
+  "rawAcceptanceDigest": "sha256:5271d0fbb3101c24c0fb969faa5ed029794a1d081ed84c617d9313884137c5ff",
+  "outcome": "passed",
+  "oracle": {
+    "bytes": "sha256:df5ef75e8bcaf2186cadf69b89d39f924b904fbe993727d48db1cbc8d9a53344",
+    "http": "sha256:f6ad743e4b170a337613632320b677f6accbb8020c6411168ab18e15e9fade3d"
+  },
+  "hostDescriptorDigest": "sha256:33a2a8205664d77a0a48a6512bfc5fd8c66622e40c1504236fdd6c8f152b53fa",
+  "available": true,
+  "controls": {
+    "authority": [
+      "anonymousArtifact",
+      "changedReplay",
+      "foreignArtifact",
+      "foreignExistingReceipt",
+      "foreignMissingReceipt"
+    ],
+    "base": {
+      "disposition": "succeeded",
+      "artifactDigest": "sha256:cea66944bfd8f25f68c67654ed899352b43b36c76b59b559b1241a2a79bb434d",
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "succeeded"
+        }
+      ]
+    },
+    "cancel": {
+      "disposition": "cancelled",
+      "artifactDigest": null,
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "cancelled"
+        }
+      ]
+    },
+    "drift": {
+      "disposition": "failed",
+      "artifactDigest": null,
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "generatedCodeDrift"
+        }
+      ]
+    },
+    "interrupt": {
+      "disposition": "succeeded",
+      "artifactDigest": "sha256:44d5f2ac257b04c64b312bb533db2325ce03f5e859c6dfb09fe8d462b060f43c",
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "expired"
+        },
+        {
+          "generation": 2,
+          "disposition": "succeeded"
+        }
+      ]
+    },
+    "required": {
+      "disposition": "succeeded",
+      "artifactDigest": "sha256:44d5f2ac257b04c64b312bb533db2325ce03f5e859c6dfb09fe8d462b060f43c",
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "succeeded"
+        }
+      ]
+    },
+    "unsupported": {
+      "disposition": "failed",
+      "artifactDigest": null,
+      "attempts": [
+        {
+          "generation": 1,
+          "disposition": "unsupportedMapping"
+        }
+      ]
+    }
+  },
+  "rawSemanticDigest": "sha256:48dc99bdb5aa950be5249c5cd7a50b25cfcbbc6e6c60397c80f42389076dbb96",
+  "semantic": {
+    "base": {
+      "http": [
+        {
+          "body": "",
+          "input": "{\"reference\":\"P-17\"}",
+          "status": 204
+        },
+        {
+          "body": "",
+          "input": "{}",
+          "status": 204
+        },
+        {
+          "body": "{\"error\":\"reference_type\"}",
+          "input": "{\"reference\":17}",
+          "status": 400
+        },
+        {
+          "body": "{\"error\":\"request_type\"}",
+          "input": "null",
+          "status": 400
+        }
+      ],
+      "buildArtifactDigest": "sha256:173a6e74b0fe0be92bc6a0b0b21d3a0b67671a1c5d006374c60c9ab90431793c",
+      "generatedDigest": "sha256:6ef8e762c5369bfe252dc84d6caf19e1e67926841843337a559c49567ef429f2",
+      "generatedLineage": {
+        "digest": "sha256:6ef8e762c5369bfe252dc84d6caf19e1e67926841843337a559c49567ef429f2",
+        "mapping": {
+          "artifact": {
+            "artifact": "artifact:s05-mapping",
+            "content_digest": "sha256:2126dff1b60be7361c86f20e3bbb5ba340f466d825e5d3e0f3237572f72e9a98"
+          },
+          "revision": "mapping:permit-preview:1"
+        },
+        "path": "src/generated/preview-request.ts",
+        "rows": [
+          {
+            "kind": "field",
+            "lines": [
+              3,
+              3
+            ],
+            "mapped_property": {
+              "key": "reference",
+              "mapping": {
+                "entry": "mapping:preview-reference:1",
+                "locator": "/entries/0"
+              },
+              "multiplicity": "0..1",
+              "owner": {
+                "artifact": {
+                  "artifact": "artifact:s05-base-selected",
+                  "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+                },
+                "element": "class:preview-request",
+                "locator": "/elements/0",
+                "revision": "model:base"
+              },
+              "source": {
+                "artifact": {
+                  "artifact": "artifact:s05-base-selected",
+                  "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+                },
+                "element": "property:reference",
+                "locator": "/elements/2",
+                "revision": "model:base"
+              },
+              "value_type": {
+                "artifact": {
+                  "artifact": "artifact:s05-base-selected",
+                  "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+                },
+                "element": "class:string",
+                "locator": "/elements/1",
+                "revision": "model:base"
+              }
+            },
+            "mapping": {
+              "entry": "mapping:preview-reference:1",
+              "locator": "/entries/0"
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-base-selected",
+                "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+              },
+              "element": "property:reference",
+              "locator": "/elements/2",
+              "revision": "model:base"
+            },
+            "symbol": "PreviewRequest.reference"
+          },
+          {
+            "kind": "declaration",
+            "lines": [
+              2,
+              4
+            ],
+            "mapping": {
+              "entry": "mapping:permit-preview:1",
+              "locator": ""
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-base-selected",
+                "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+              },
+              "element": "class:preview-request",
+              "locator": "/elements/0",
+              "revision": "model:base"
+            },
+            "symbol": "PreviewRequest"
+          },
+          {
+            "kind": "validation",
+            "lines": [
+              7,
+              9
+            ],
+            "mapping": {
+              "entry": "mapping:permit-preview:1",
+              "locator": ""
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-base-selected",
+                "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+              },
+              "element": "class:preview-request",
+              "locator": "/elements/0",
+              "revision": "model:base"
+            },
+            "symbol": "validatePreviewRequest.request_type"
+          },
+          {
+            "kind": "validation",
+            "lines": [
+              11,
+              13
+            ],
+            "mapped_property": {
+              "key": "reference",
+              "mapping": {
+                "entry": "mapping:preview-reference:1",
+                "locator": "/entries/0"
+              },
+              "multiplicity": "0..1",
+              "owner": {
+                "artifact": {
+                  "artifact": "artifact:s05-base-selected",
+                  "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+                },
+                "element": "class:preview-request",
+                "locator": "/elements/0",
+                "revision": "model:base"
+              },
+              "source": {
+                "artifact": {
+                  "artifact": "artifact:s05-base-selected",
+                  "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+                },
+                "element": "property:reference",
+                "locator": "/elements/2",
+                "revision": "model:base"
+              },
+              "value_type": {
+                "artifact": {
+                  "artifact": "artifact:s05-base-selected",
+                  "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+                },
+                "element": "class:string",
+                "locator": "/elements/1",
+                "revision": "model:base"
+              }
+            },
+            "mapping": {
+              "entry": "mapping:preview-reference:1",
+              "locator": "/entries/0"
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-base-selected",
+                "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+              },
+              "element": "property:reference",
+              "locator": "/elements/2",
+              "revision": "model:base"
+            },
+            "symbol": "validatePreviewRequest.reference_type"
+          },
+          {
+            "kind": "declaration",
+            "lines": [
+              6,
+              15
+            ],
+            "mapping": {
+              "entry": "mapping:permit-preview:1",
+              "locator": ""
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-base-selected",
+                "content_digest": "sha256:72efaac50f6160bff1bfe6e544004747f4d04799b16f7ca12c6fdbae7beac6b0"
+              },
+              "element": "class:preview-request",
+              "locator": "/elements/0",
+              "revision": "model:base"
+            },
+            "symbol": "validatePreviewRequest"
+          }
+        ],
+        "template": {
+          "artifact": {
+            "artifact": "artifact:s05-template",
+            "content_digest": "sha256:6a47f8515d93169db489f263d792dc418d441df2655afd70fd9f285e6bdc7ef1"
+          },
+          "revision": "template:preview-request:1"
+        }
+      },
+      "handwrittenLineage": {
+        "commit": "4440a1fb63cd6202befba363b09ed11c07e9a9df",
+        "files": {
+          "http-proof.cjs": "sha256:3e3f738205cf1e9ff95d76eba802f89ad6f6455bc1918862b85454d61f91c2d8",
+          "package-lock.json": "sha256:ddd11f1e95a8d6b4b00d05fd0f101e71923e73553c5bddd36f39d600834c657c",
+          "package.json": "sha256:a291c836c24809922e3c7166e66f779524a56bace638e2aa820ac3a6943c2930",
+          "src/server.ts": "sha256:6dbb416e40b5673b969e393a86d694b0c6ca9f16b4b1303b047b3aa4f47d1107",
+          "tsconfig.json": "sha256:332096bd0efd9d3e9b9b5ad33cb9a899dcb1a19ec84adfdf5c276798bbe9fdf1"
+        },
+        "symbols": [
+          {
+            "digest": "sha256:6dbb416e40b5673b969e393a86d694b0c6ca9f16b4b1303b047b3aa4f47d1107",
+            "lines": [
+              19,
+              49
+            ],
+            "path": "src/server.ts",
+            "symbol": "createPreviewServer"
+          },
+          {
+            "digest": "sha256:6dbb416e40b5673b969e393a86d694b0c6ca9f16b4b1303b047b3aa4f47d1107",
+            "lines": [
+              51,
+              55
+            ],
+            "path": "src/server.ts",
+            "symbol": "respondWithError"
+          }
+        ]
+      }
+    },
+    "required": {
+      "http": [
+        {
+          "body": "",
+          "input": "{\"reference\":\"P-17\"}",
+          "status": 204
+        },
+        {
+          "body": "{\"error\":\"reference_required\"}",
+          "input": "{}",
+          "status": 400
+        },
+        {
+          "body": "{\"error\":\"reference_type\"}",
+          "input": "{\"reference\":17}",
+          "status": 400
+        },
+        {
+          "body": "{\"error\":\"request_type\"}",
+          "input": "null",
+          "status": 400
+        }
+      ],
+      "buildArtifactDigest": "sha256:ba285432d3aa4bc9e261afbf57755dab649887e9dde1940f41e2c04c2d1f5af8",
+      "generatedDigest": "sha256:4d773e0215f44cd45210ef0fdc2faa98b7563bef9a1b1cbeec4a2a6af05d9ecc",
+      "generatedLineage": {
+        "digest": "sha256:4d773e0215f44cd45210ef0fdc2faa98b7563bef9a1b1cbeec4a2a6af05d9ecc",
+        "mapping": {
+          "artifact": {
+            "artifact": "artifact:s05-mapping",
+            "content_digest": "sha256:2126dff1b60be7361c86f20e3bbb5ba340f466d825e5d3e0f3237572f72e9a98"
+          },
+          "revision": "mapping:permit-preview:1"
+        },
+        "path": "src/generated/preview-request.ts",
+        "rows": [
+          {
+            "kind": "field",
+            "lines": [
+              3,
+              3
+            ],
+            "mapped_property": {
+              "key": "reference",
+              "mapping": {
+                "entry": "mapping:preview-reference:1",
+                "locator": "/entries/0"
+              },
+              "multiplicity": "1..1",
+              "owner": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "class:preview-request",
+                "locator": "/elements/0",
+                "revision": "model:required-reference"
+              },
+              "source": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "property:reference",
+                "locator": "/elements/2",
+                "revision": "model:required-reference"
+              },
+              "value_type": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "class:string",
+                "locator": "/elements/1",
+                "revision": "model:required-reference"
+              }
+            },
+            "mapping": {
+              "entry": "mapping:preview-reference:1",
+              "locator": "/entries/0"
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-required",
+                "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+              },
+              "element": "property:reference",
+              "locator": "/elements/2",
+              "revision": "model:required-reference"
+            },
+            "symbol": "PreviewRequest.reference"
+          },
+          {
+            "kind": "declaration",
+            "lines": [
+              2,
+              4
+            ],
+            "mapping": {
+              "entry": "mapping:permit-preview:1",
+              "locator": ""
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-required",
+                "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+              },
+              "element": "class:preview-request",
+              "locator": "/elements/0",
+              "revision": "model:required-reference"
+            },
+            "symbol": "PreviewRequest"
+          },
+          {
+            "kind": "validation",
+            "lines": [
+              7,
+              9
+            ],
+            "mapping": {
+              "entry": "mapping:permit-preview:1",
+              "locator": ""
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-required",
+                "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+              },
+              "element": "class:preview-request",
+              "locator": "/elements/0",
+              "revision": "model:required-reference"
+            },
+            "symbol": "validatePreviewRequest.request_type"
+          },
+          {
+            "kind": "validation",
+            "lines": [
+              11,
+              13
+            ],
+            "mapped_property": {
+              "key": "reference",
+              "mapping": {
+                "entry": "mapping:preview-reference:1",
+                "locator": "/entries/0"
+              },
+              "multiplicity": "1..1",
+              "owner": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "class:preview-request",
+                "locator": "/elements/0",
+                "revision": "model:required-reference"
+              },
+              "source": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "property:reference",
+                "locator": "/elements/2",
+                "revision": "model:required-reference"
+              },
+              "value_type": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "class:string",
+                "locator": "/elements/1",
+                "revision": "model:required-reference"
+              }
+            },
+            "mapping": {
+              "entry": "mapping:preview-reference:1",
+              "locator": "/entries/0"
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-required",
+                "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+              },
+              "element": "property:reference",
+              "locator": "/elements/2",
+              "revision": "model:required-reference"
+            },
+            "symbol": "validatePreviewRequest.reference_required"
+          },
+          {
+            "kind": "validation",
+            "lines": [
+              14,
+              16
+            ],
+            "mapped_property": {
+              "key": "reference",
+              "mapping": {
+                "entry": "mapping:preview-reference:1",
+                "locator": "/entries/0"
+              },
+              "multiplicity": "1..1",
+              "owner": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "class:preview-request",
+                "locator": "/elements/0",
+                "revision": "model:required-reference"
+              },
+              "source": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "property:reference",
+                "locator": "/elements/2",
+                "revision": "model:required-reference"
+              },
+              "value_type": {
+                "artifact": {
+                  "artifact": "artifact:s05-required",
+                  "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+                },
+                "element": "class:string",
+                "locator": "/elements/1",
+                "revision": "model:required-reference"
+              }
+            },
+            "mapping": {
+              "entry": "mapping:preview-reference:1",
+              "locator": "/entries/0"
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-required",
+                "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+              },
+              "element": "property:reference",
+              "locator": "/elements/2",
+              "revision": "model:required-reference"
+            },
+            "symbol": "validatePreviewRequest.reference_type"
+          },
+          {
+            "kind": "declaration",
+            "lines": [
+              6,
+              18
+            ],
+            "mapping": {
+              "entry": "mapping:permit-preview:1",
+              "locator": ""
+            },
+            "source": {
+              "artifact": {
+                "artifact": "artifact:s05-required",
+                "content_digest": "sha256:4fb54b5eaaf341df1258f4ef2df489a921c002046d743f8a08ea6fbf90e12770"
+              },
+              "element": "class:preview-request",
+              "locator": "/elements/0",
+              "revision": "model:required-reference"
+            },
+            "symbol": "validatePreviewRequest"
+          }
+        ],
+        "template": {
+          "artifact": {
+            "artifact": "artifact:s05-template",
+            "content_digest": "sha256:6a47f8515d93169db489f263d792dc418d441df2655afd70fd9f285e6bdc7ef1"
+          },
+          "revision": "template:preview-request:1"
+        }
+      },
+      "handwrittenLineage": {
+        "commit": "4440a1fb63cd6202befba363b09ed11c07e9a9df",
+        "files": {
+          "http-proof.cjs": "sha256:3e3f738205cf1e9ff95d76eba802f89ad6f6455bc1918862b85454d61f91c2d8",
+          "package-lock.json": "sha256:ddd11f1e95a8d6b4b00d05fd0f101e71923e73553c5bddd36f39d600834c657c",
+          "package.json": "sha256:a291c836c24809922e3c7166e66f779524a56bace638e2aa820ac3a6943c2930",
+          "src/server.ts": "sha256:6dbb416e40b5673b969e393a86d694b0c6ca9f16b4b1303b047b3aa4f47d1107",
+          "tsconfig.json": "sha256:332096bd0efd9d3e9b9b5ad33cb9a899dcb1a19ec84adfdf5c276798bbe9fdf1"
+        },
+        "symbols": [
+          {
+            "digest": "sha256:6dbb416e40b5673b969e393a86d694b0c6ca9f16b4b1303b047b3aa4f47d1107",
+            "lines": [
+              19,
+              49
+            ],
+            "path": "src/server.ts",
+            "symbol": "createPreviewServer"
+          },
+          {
+            "digest": "sha256:6dbb416e40b5673b969e393a86d694b0c6ca9f16b4b1303b047b3aa4f47d1107",
+            "lines": [
+              51,
+              55
+            ],
+            "path": "src/server.ts",
+            "symbol": "respondWithError"
+          }
+        ]
+      }
+    }
+  }
+}

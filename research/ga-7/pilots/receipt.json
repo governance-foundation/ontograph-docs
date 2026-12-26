@@ -1,0 +1,1489 @@
+{
+  "binary": {
+    "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "targetTriple": "x86_64-linux"
+  },
+  "cases": {
+    "business-organisation": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-business-organisation-project:feed-b17bdeacc929:pilot:business-organisation-snapshot-a:type:business-organisation:class:missionary-unit",
+            "class": "ontouml:business-organisation-project:business-organisation:class:missionary-unit",
+            "evidence": "evidence:ontouml-business-organisation-project:feed-b17bdeacc929:pilot:business-organisation-snapshot-a:type:business-organisation:class:missionary-unit",
+            "source": {
+              "artifact": "artifact:ontouml-business-organisation-project-instances-b17bdeacc929",
+              "feed": "firstFeed",
+              "record": "pilot:business-organisation-snapshot-a",
+              "sha256": "sha256:b17bdeacc92951ec9f69442c73859d81522d44381b901982901dbd3f0b746303"
+            },
+            "subject": "ontouml:business-organisation-project:pilot:business-organisation-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-business-organisation-project:feed-32a863284aa9:pilot:business-organisation-snapshot-b:type:business-organisation:class:missionary-unit",
+            "class": "ontouml:business-organisation-project:business-organisation:class:missionary-unit",
+            "evidence": "evidence:ontouml-business-organisation-project:feed-32a863284aa9:pilot:business-organisation-snapshot-b:type:business-organisation:class:missionary-unit",
+            "source": {
+              "artifact": "artifact:ontouml-business-organisation-project-instances-32a863284aa9",
+              "feed": "secondFeed",
+              "record": "pilot:business-organisation-snapshot-b",
+              "sha256": "sha256:32a863284aa9f2912162389181992b221c222aca69c13479646a272536efbc7b"
+            },
+            "subject": "ontouml:business-organisation-project:pilot:business-organisation-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:business-organisation-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "business-organisation"
+      },
+      "exportContentSha256": "sha256:6baafb784a8cc540efa681a1e53f4ffbf8ce460b997aa5a5293de52bede1c4d6",
+      "model": "cartridges/business-organisation/models/business-organisation.json",
+      "modelSha256": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "questions": [
+        "Which missionary units were supplied in the service register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "6baafb784a8cc540efa681a1e53f4ffbf8ce460b997aa5a5293de52bede1c4d6",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "6baafb784a8cc540efa681a1e53f4ffbf8ce460b997aa5a5293de52bede1c4d6",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "58f9b1a5ab5d643b870f7c247bfbc7fc51c63d9dbfd10651493b13f36ead27ad",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "58f9b1a5ab5d643b870f7c247bfbc7fc51c63d9dbfd10651493b13f36ead27ad",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-business-organisation-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 21,
+        "findings": [
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:contract--social-relator",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:contracting-party--agent",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:human-capability--capability",
+            "target": "core-qualities-measurement:class:capability"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:missionary-assignment--social-relator",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:missionary-unit--organisational-unit",
+            "target": "core-agents:class:organisational-unit"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:missionary-unit-member--formal-organisation-member",
+            "target": "core-roles-relators:class:formal-organisation-member"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:office-registration--social-relator",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:organisational-contracting-party--active-formal-organisation",
+            "target": "core-agents:class:active-formal-organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:personal-contracting-party--living-person",
+            "target": "core-agents:class:living-person"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:registered-office--place",
+            "target": "core-location:class:place"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:site--place",
+            "target": "core-location:class:place"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:site-occupancy--social-relator",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:structural-assignment--social-relator",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:structural-unit--organisational-unit",
+            "target": "core-agents:class:organisational-unit"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:structural-unit-member--formal-organisation-member",
+            "target": "core-roles-relators:class:formal-organisation-member"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:generalization:training--event",
+            "target": "core-time-events:class:event"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:property:has-registered-office:source",
+            "target": "core-agents:class:formal-organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:property:has-site:source",
+            "target": "core-agents:class:organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:property:human-capability-bearer:target",
+            "target": "core-agents:class:person"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:property:occupancy-occupant:target",
+            "target": "core-agents:class:organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "business-organisation:property:registration-organisation:target",
+            "target": "core-agents:class:formal-organisation"
+          }
+        ],
+        "stagedLosses": 111,
+        "status": "violated"
+      },
+      "standalonePopulationProjection": {
+        "diagnostic": {
+          "affectedPaths": [],
+          "affectedRefs": [],
+          "boundary": {
+            "certifiesProductTruth": false,
+            "claimsValidationSuccess": false,
+            "diagnosticOnly": true,
+            "preservesSemanticBoundaries": [
+              "source/artifact/evidence/assertion",
+              "proposal/review/decision/promotion",
+              "package/version/current-state",
+              "adapter-loss reports"
+            ],
+            "promotesToCanonicalState": false
+          },
+          "category": "validation",
+          "code": "ONTOGRAPH_VALIDATION",
+          "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+          "exitCode": 66,
+          "message": "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize",
+          "messages": [
+            "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize"
+          ],
+          "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+          "severity": "error"
+        },
+        "reason": "Stand-alone population projection rejected the source",
+        "requestSha256": "sha256:40ef5231088aaca2754076576a415e9c004b0c4f1139d6166a5336403cfc3890",
+        "status": "fail"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:business-organisation-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:business-organisation-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "core-agents": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-core-agents-project:feed-ec7b2e2bd369:pilot:core-agents-snapshot-a:type:core-agents:class:person",
+            "class": "ontouml:core-agents-project:core-agents:class:person",
+            "evidence": "evidence:ontouml-core-agents-project:feed-ec7b2e2bd369:pilot:core-agents-snapshot-a:type:core-agents:class:person",
+            "source": {
+              "artifact": "artifact:ontouml-core-agents-project-instances-ec7b2e2bd369",
+              "feed": "firstFeed",
+              "record": "pilot:core-agents-snapshot-a",
+              "sha256": "sha256:ec7b2e2bd369520e5a393aba77a02cd264b4de7915b736e110614cd8733bf47f"
+            },
+            "subject": "ontouml:core-agents-project:pilot:core-agents-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-core-agents-project:feed-67a953bd4504:pilot:core-agents-snapshot-b:type:core-agents:class:person",
+            "class": "ontouml:core-agents-project:core-agents:class:person",
+            "evidence": "evidence:ontouml-core-agents-project:feed-67a953bd4504:pilot:core-agents-snapshot-b:type:core-agents:class:person",
+            "source": {
+              "artifact": "artifact:ontouml-core-agents-project-instances-67a953bd4504",
+              "feed": "secondFeed",
+              "record": "pilot:core-agents-snapshot-b",
+              "sha256": "sha256:67a953bd450496254dde242c5cd7c8ae93ad3ceb1aa2c3ec69445dbc03a0e45f"
+            },
+            "subject": "ontouml:core-agents-project:pilot:core-agents-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:core-agents-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "core-agents"
+      },
+      "exportContentSha256": "sha256:aed497d4e5c82f775dd2290688c9ff79971e02b7b8ee15e9dafc7a1d69ae22df",
+      "model": "cartridges/core-agents/models/core-agents.json",
+      "modelSha256": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "questions": [
+        "Which people are recorded in the contact register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "aed497d4e5c82f775dd2290688c9ff79971e02b7b8ee15e9dafc7a1d69ae22df",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "aed497d4e5c82f775dd2290688c9ff79971e02b7b8ee15e9dafc7a1d69ae22df",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "2aa4f2630b66bfe49e25d1755fa9f51093b8c947ea941270f0c84e5238fd35d3",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "2aa4f2630b66bfe49e25d1755fa9f51093b8c947ea941270f0c84e5238fd35d3",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-core-agents-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 0,
+        "findings": [],
+        "stagedLosses": 29,
+        "status": "satisfied"
+      },
+      "standalonePopulationProjection": {
+        "findings": [],
+        "requestSha256": "sha256:5eb07dfa3e1a82325eb4e5333107a4761fd47f7e9ae471ebea2b63e23c66c9b8",
+        "ruleEnforcement": "enforced",
+        "status": "pass"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:core-agents-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:core-agents-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "core-location": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-core-location-project:feed-9959f9590b92:pilot:core-location-snapshot-a:type:core-location:class:spatial-location",
+            "class": "ontouml:core-location-project:core-location:class:spatial-location",
+            "evidence": "evidence:ontouml-core-location-project:feed-9959f9590b92:pilot:core-location-snapshot-a:type:core-location:class:spatial-location",
+            "source": {
+              "artifact": "artifact:ontouml-core-location-project-instances-9959f9590b92",
+              "feed": "firstFeed",
+              "record": "pilot:core-location-snapshot-a",
+              "sha256": "sha256:9959f9590b92bf28d3ed0d50fd5a3dbc5124fb01203ef70addc882a849bb696b"
+            },
+            "subject": "ontouml:core-location-project:pilot:core-location-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-core-location-project:feed-7f7fd085703d:pilot:core-location-snapshot-b:type:core-location:class:spatial-location",
+            "class": "ontouml:core-location-project:core-location:class:spatial-location",
+            "evidence": "evidence:ontouml-core-location-project:feed-7f7fd085703d:pilot:core-location-snapshot-b:type:core-location:class:spatial-location",
+            "source": {
+              "artifact": "artifact:ontouml-core-location-project-instances-7f7fd085703d",
+              "feed": "secondFeed",
+              "record": "pilot:core-location-snapshot-b",
+              "sha256": "sha256:7f7fd085703db62424323965db9a5b169f2a8690877d03596507d7556ebe7732"
+            },
+            "subject": "ontouml:core-location-project:pilot:core-location-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:core-location-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "core-location"
+      },
+      "exportContentSha256": "sha256:f0232729339bcb8d15a738918ca99afad8180a69b5ae41bd95c64b44ff1e1dd6",
+      "model": "cartridges/core-location/models/core-location.json",
+      "modelSha256": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "questions": [
+        "Which spatial locations are recorded in the depot register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "f0232729339bcb8d15a738918ca99afad8180a69b5ae41bd95c64b44ff1e1dd6",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "f0232729339bcb8d15a738918ca99afad8180a69b5ae41bd95c64b44ff1e1dd6",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "9f90e31b4b2c52cef51334c62f423595d8776a677974145c91de4c2362ca09a0",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "9f90e31b4b2c52cef51334c62f423595d8776a677974145c91de4c2362ca09a0",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-core-location-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 5,
+        "findings": [
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-location:generalization:place--physical-object",
+            "target": "core-resources-objects:class:physical-object"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-location:property:object-located-in:source",
+            "target": "core-resources-objects:class:physical-object"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-location:property:object-location-bearer:target",
+            "target": "core-resources-objects:class:physical-object"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-location:property:person-located-in:source",
+            "target": "core-agents:class:person"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-location:property:person-location-bearer:target",
+            "target": "core-agents:class:person"
+          }
+        ],
+        "stagedLosses": 27,
+        "status": "violated"
+      },
+      "standalonePopulationProjection": {
+        "diagnostic": {
+          "affectedPaths": [],
+          "affectedRefs": [],
+          "boundary": {
+            "certifiesProductTruth": false,
+            "claimsValidationSuccess": false,
+            "diagnosticOnly": true,
+            "preservesSemanticBoundaries": [
+              "source/artifact/evidence/assertion",
+              "proposal/review/decision/promotion",
+              "package/version/current-state",
+              "adapter-loss reports"
+            ],
+            "promotesToCanonicalState": false
+          },
+          "category": "validation",
+          "code": "ONTOGRAPH_VALIDATION",
+          "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+          "exitCode": 66,
+          "message": "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize",
+          "messages": [
+            "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize"
+          ],
+          "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+          "severity": "error"
+        },
+        "reason": "Stand-alone population projection rejected the source",
+        "requestSha256": "sha256:c13f58e2892f974f98f8b4e5f4eb7a31e6ece3b86770920fe8e7ac87bc13ed91",
+        "status": "fail"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:core-location-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:core-location-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "core-qualities-measurement": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-core-qualities-measurement-project:feed-e62c7c8aeddf:pilot:core-qualities-measurement-snapshot-a:type:core-qualities-measurement:class:salary",
+            "class": "ontouml:core-qualities-measurement-project:core-qualities-measurement:class:salary",
+            "evidence": "evidence:ontouml-core-qualities-measurement-project:feed-e62c7c8aeddf:pilot:core-qualities-measurement-snapshot-a:type:core-qualities-measurement:class:salary",
+            "source": {
+              "artifact": "artifact:ontouml-core-qualities-measurement-project-instances-e62c7c8aeddf",
+              "feed": "firstFeed",
+              "record": "pilot:core-qualities-measurement-snapshot-a",
+              "sha256": "sha256:e62c7c8aeddf68a29aee89e07ccf307648bbd7d7889398eeb95fa5e43756e584"
+            },
+            "subject": "ontouml:core-qualities-measurement-project:pilot:core-qualities-measurement-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-core-qualities-measurement-project:feed-664b74705429:pilot:core-qualities-measurement-snapshot-b:type:core-qualities-measurement:class:salary",
+            "class": "ontouml:core-qualities-measurement-project:core-qualities-measurement:class:salary",
+            "evidence": "evidence:ontouml-core-qualities-measurement-project:feed-664b74705429:pilot:core-qualities-measurement-snapshot-b:type:core-qualities-measurement:class:salary",
+            "source": {
+              "artifact": "artifact:ontouml-core-qualities-measurement-project-instances-664b74705429",
+              "feed": "secondFeed",
+              "record": "pilot:core-qualities-measurement-snapshot-b",
+              "sha256": "sha256:664b747054295d2ec3ec46e115fb1bd7bd459f605afbf92a1867d18a4b79cced"
+            },
+            "subject": "ontouml:core-qualities-measurement-project:pilot:core-qualities-measurement-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:core-qualities-measurement-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "core-qualities-measurement"
+      },
+      "exportContentSha256": "sha256:563763e918c10bcc79b68d2d15d93b1d70dc9b1dd67587d6a9aa6ccf21650bf6",
+      "model": "cartridges/core-qualities-measurement/models/core-qualities-measurement.json",
+      "modelSha256": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "questions": [
+        "Which salary occurrences were supplied in the payroll register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "563763e918c10bcc79b68d2d15d93b1d70dc9b1dd67587d6a9aa6ccf21650bf6",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "563763e918c10bcc79b68d2d15d93b1d70dc9b1dd67587d6a9aa6ccf21650bf6",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "e3fca16fc41c793ac9d14f645ee10ac264fc91d3142f3f126dba88bcd4b5b62d",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "e3fca16fc41c793ac9d14f645ee10ac264fc91d3142f3f126dba88bcd4b5b62d",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-core-qualities-measurement-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 5,
+        "findings": [
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-qualities-measurement:property:capability-bearer:target",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-qualities-measurement:property:disposition-manifestation:target",
+            "target": "core-time-events:class:event"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-qualities-measurement:property:relator-manifestation:source",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-qualities-measurement:property:relator-manifestation:target",
+            "target": "core-time-events:class:event"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-qualities-measurement:property:salary-bearer:target",
+            "target": "core-roles-relators:class:employment"
+          }
+        ],
+        "stagedLosses": 18,
+        "status": "violated"
+      },
+      "standalonePopulationProjection": {
+        "diagnostic": {
+          "affectedPaths": [],
+          "affectedRefs": [],
+          "boundary": {
+            "certifiesProductTruth": false,
+            "claimsValidationSuccess": false,
+            "diagnosticOnly": true,
+            "preservesSemanticBoundaries": [
+              "source/artifact/evidence/assertion",
+              "proposal/review/decision/promotion",
+              "package/version/current-state",
+              "adapter-loss reports"
+            ],
+            "promotesToCanonicalState": false
+          },
+          "category": "validation",
+          "code": "ONTOGRAPH_VALIDATION",
+          "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+          "exitCode": 66,
+          "message": "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize",
+          "messages": [
+            "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize"
+          ],
+          "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+          "severity": "error"
+        },
+        "reason": "Stand-alone population projection rejected the source",
+        "requestSha256": "sha256:90ae851a762998075216bc82ecc2a952d82607936d5638d5bea94993229ff179",
+        "status": "fail"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:core-qualities-measurement-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:core-qualities-measurement-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "core-resources-objects": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-core-resources-objects-project:feed-a9c0e6bf9c33:pilot:core-resources-objects-snapshot-a:type:core-resources-objects:class:resource",
+            "class": "ontouml:core-resources-objects-project:core-resources-objects:class:resource",
+            "evidence": "evidence:ontouml-core-resources-objects-project:feed-a9c0e6bf9c33:pilot:core-resources-objects-snapshot-a:type:core-resources-objects:class:resource",
+            "source": {
+              "artifact": "artifact:ontouml-core-resources-objects-project-instances-a9c0e6bf9c33",
+              "feed": "firstFeed",
+              "record": "pilot:core-resources-objects-snapshot-a",
+              "sha256": "sha256:a9c0e6bf9c33a996a2fd39d9251457ffdac6fdbb3a0b29248b456d70fb654987"
+            },
+            "subject": "ontouml:core-resources-objects-project:pilot:core-resources-objects-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-core-resources-objects-project:feed-785bb4d2e0ff:pilot:core-resources-objects-snapshot-b:type:core-resources-objects:class:resource",
+            "class": "ontouml:core-resources-objects-project:core-resources-objects:class:resource",
+            "evidence": "evidence:ontouml-core-resources-objects-project:feed-785bb4d2e0ff:pilot:core-resources-objects-snapshot-b:type:core-resources-objects:class:resource",
+            "source": {
+              "artifact": "artifact:ontouml-core-resources-objects-project-instances-785bb4d2e0ff",
+              "feed": "secondFeed",
+              "record": "pilot:core-resources-objects-snapshot-b",
+              "sha256": "sha256:785bb4d2e0fff1836f3ee1935d1e3f09ef192cb4e4098fa7dac731f07d7f55cc"
+            },
+            "subject": "ontouml:core-resources-objects-project:pilot:core-resources-objects-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:core-resources-objects-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "core-resources-objects"
+      },
+      "exportContentSha256": "sha256:75ac006df2811cdc2289cc967b816d7d34f4c3d958646e42935e772232cbe990",
+      "model": "cartridges/core-resources-objects/models/core-resources-objects.json",
+      "modelSha256": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "questions": [
+        "Which records were supplied as workshop resources?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "75ac006df2811cdc2289cc967b816d7d34f4c3d958646e42935e772232cbe990",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "75ac006df2811cdc2289cc967b816d7d34f4c3d958646e42935e772232cbe990",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "4be789c42bd56ef8e3468aab029939cd31d163ee6a5cf451ea1406233df35bd5",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "4be789c42bd56ef8e3468aab029939cd31d163ee6a5cf451ea1406233df35bd5",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-core-resources-objects-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 5,
+        "findings": [
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-resources-objects:generalization:function--disposition",
+            "target": "core-qualities-measurement:class:disposition"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-resources-objects:generalization:owner--agent",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-resources-objects:generalization:ownership--social-relator",
+            "target": "core-roles-relators:class:social-relator"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-resources-objects:property:artefact-making:target",
+            "target": "core-time-events:class:event"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-resources-objects:property:resource-usage:target",
+            "target": "core-time-events:class:event"
+          }
+        ],
+        "stagedLosses": 35,
+        "status": "violated"
+      },
+      "standalonePopulationProjection": {
+        "diagnostic": {
+          "affectedPaths": [],
+          "affectedRefs": [],
+          "boundary": {
+            "certifiesProductTruth": false,
+            "claimsValidationSuccess": false,
+            "diagnosticOnly": true,
+            "preservesSemanticBoundaries": [
+              "source/artifact/evidence/assertion",
+              "proposal/review/decision/promotion",
+              "package/version/current-state",
+              "adapter-loss reports"
+            ],
+            "promotesToCanonicalState": false
+          },
+          "category": "validation",
+          "code": "ONTOGRAPH_VALIDATION",
+          "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+          "exitCode": 66,
+          "message": "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize",
+          "messages": [
+            "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize"
+          ],
+          "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+          "severity": "error"
+        },
+        "reason": "Stand-alone population projection rejected the source",
+        "requestSha256": "sha256:c0610c64f59f5d8fdd28c6ef510edc5364feddb8c94af5e4ff7451305f94a033",
+        "status": "fail"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:core-resources-objects-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:core-resources-objects-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "core-roles-relators": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-core-roles-relators-project:feed-faba1951e1f2:pilot:core-roles-relators-snapshot-a:type:core-roles-relators:class:employment",
+            "class": "ontouml:core-roles-relators-project:core-roles-relators:class:employment",
+            "evidence": "evidence:ontouml-core-roles-relators-project:feed-faba1951e1f2:pilot:core-roles-relators-snapshot-a:type:core-roles-relators:class:employment",
+            "source": {
+              "artifact": "artifact:ontouml-core-roles-relators-project-instances-faba1951e1f2",
+              "feed": "firstFeed",
+              "record": "pilot:core-roles-relators-snapshot-a",
+              "sha256": "sha256:faba1951e1f2df9861fdf072ed6b130160033bd5e05a2399ad03bdab414ca6e0"
+            },
+            "subject": "ontouml:core-roles-relators-project:pilot:core-roles-relators-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-core-roles-relators-project:feed-300f9c59b482:pilot:core-roles-relators-snapshot-b:type:core-roles-relators:class:employment",
+            "class": "ontouml:core-roles-relators-project:core-roles-relators:class:employment",
+            "evidence": "evidence:ontouml-core-roles-relators-project:feed-300f9c59b482:pilot:core-roles-relators-snapshot-b:type:core-roles-relators:class:employment",
+            "source": {
+              "artifact": "artifact:ontouml-core-roles-relators-project-instances-300f9c59b482",
+              "feed": "secondFeed",
+              "record": "pilot:core-roles-relators-snapshot-b",
+              "sha256": "sha256:300f9c59b482a49c2be2c7e323ea831742119dae7dac3dcadc3dbdbb2a51ce7a"
+            },
+            "subject": "ontouml:core-roles-relators-project:pilot:core-roles-relators-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:core-roles-relators-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "core-roles-relators"
+      },
+      "exportContentSha256": "sha256:656870860139645a943c5d83b4b42a3fba4ffdc9ad882ed67229b1dbf03273ad",
+      "model": "cartridges/core-roles-relators/models/core-roles-relators.json",
+      "modelSha256": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "questions": [
+        "Which employment occurrences were supplied in the contract register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "656870860139645a943c5d83b4b42a3fba4ffdc9ad882ed67229b1dbf03273ad",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "656870860139645a943c5d83b4b42a3fba4ffdc9ad882ed67229b1dbf03273ad",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "8ca43405b4c9a3c6fb89d7319fb699347c9ed0586d55f2d034f0c0286b107657",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "8ca43405b4c9a3c6fb89d7319fb699347c9ed0586d55f2d034f0c0286b107657",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-core-roles-relators-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 17,
+        "findings": [
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:generalization:agent-participation--participation",
+            "target": "core-time-events:class:participation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:generalization:employee--living-person",
+            "target": "core-agents:class:living-person"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:generalization:employer--agent",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:generalization:formal-organisation-member--living-person",
+            "target": "core-agents:class:living-person"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:generalization:organisational-employer--active-formal-organisation",
+            "target": "core-agents:class:active-formal-organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:generalization:personal-employer--living-person",
+            "target": "core-agents:class:living-person"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:agent-event:source",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:agent-event:target",
+            "target": "core-time-events:class:event"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:agent-participation:source",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:claim-bearer:target",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:claim-committed:target",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:commitment-bearer:target",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:commitment-claimant:target",
+            "target": "core-agents:class:agent"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:member-organisation:target",
+            "target": "core-agents:class:formal-organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:membership-organisation:target",
+            "target": "core-agents:class:formal-organisation"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:social-relator-ending:target",
+            "target": "core-time-events:class:event"
+          },
+          {
+            "blocksPromotion": true,
+            "code": "ontouml-reference.missing-target",
+            "owner": "core-roles-relators:property:social-relator-founding:target",
+            "target": "core-time-events:class:event"
+          }
+        ],
+        "stagedLosses": 71,
+        "status": "violated"
+      },
+      "standalonePopulationProjection": {
+        "diagnostic": {
+          "affectedPaths": [],
+          "affectedRefs": [],
+          "boundary": {
+            "certifiesProductTruth": false,
+            "claimsValidationSuccess": false,
+            "diagnosticOnly": true,
+            "preservesSemanticBoundaries": [
+              "source/artifact/evidence/assertion",
+              "proposal/review/decision/promotion",
+              "package/version/current-state",
+              "adapter-loss reports"
+            ],
+            "promotesToCanonicalState": false
+          },
+          "category": "validation",
+          "code": "ONTOGRAPH_VALIDATION",
+          "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+          "exitCode": 66,
+          "message": "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize",
+          "messages": [
+            "OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize"
+          ],
+          "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+          "severity": "error"
+        },
+        "reason": "Stand-alone population projection rejected the source",
+        "requestSha256": "sha256:c3c51b3e7646e7065cd46cd78b507bc1f98ec71fac26025f25c32fbe9099d333",
+        "status": "fail"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:core-roles-relators-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:core-roles-relators-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "core-time-events": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-core-time-events-project:feed-84935963c637:pilot:core-time-events-snapshot-a:type:core-time-events:class:atomic-event",
+            "class": "ontouml:core-time-events-project:core-time-events:class:atomic-event",
+            "evidence": "evidence:ontouml-core-time-events-project:feed-84935963c637:pilot:core-time-events-snapshot-a:type:core-time-events:class:atomic-event",
+            "source": {
+              "artifact": "artifact:ontouml-core-time-events-project-instances-84935963c637",
+              "feed": "firstFeed",
+              "record": "pilot:core-time-events-snapshot-a",
+              "sha256": "sha256:84935963c6377d5e14d92cf09846cc043d7d95945b08688c1364e5c9d1e66945"
+            },
+            "subject": "ontouml:core-time-events-project:pilot:core-time-events-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-core-time-events-project:feed-21823b129ec0:pilot:core-time-events-snapshot-b:type:core-time-events:class:atomic-event",
+            "class": "ontouml:core-time-events-project:core-time-events:class:atomic-event",
+            "evidence": "evidence:ontouml-core-time-events-project:feed-21823b129ec0:pilot:core-time-events-snapshot-b:type:core-time-events:class:atomic-event",
+            "source": {
+              "artifact": "artifact:ontouml-core-time-events-project-instances-21823b129ec0",
+              "feed": "secondFeed",
+              "record": "pilot:core-time-events-snapshot-b",
+              "sha256": "sha256:21823b129ec06521d1e0389ee564472c11fd1472946e636766364dbbd2d2418c"
+            },
+            "subject": "ontouml:core-time-events-project:pilot:core-time-events-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:core-time-events-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+        "version": "0.1.0",
+        "viewpoint": null,
+        "workMode": "core-time-events"
+      },
+      "exportContentSha256": "sha256:a5923e9b55e7f4bda3bea8872f62fc33d1ff47ddce64a8a579f47f225e4d5775",
+      "model": "cartridges/core-time-events/models/core-time-events.json",
+      "modelSha256": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "questions": [
+        "Which atomic opening occurrences were recorded?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "a5923e9b55e7f4bda3bea8872f62fc33d1ff47ddce64a8a579f47f225e4d5775",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "a5923e9b55e7f4bda3bea8872f62fc33d1ff47ddce64a8a579f47f225e4d5775",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "1d99cfdf3d34c42335fb980655451414d2210e3cb5b488aa31777c7a92fd4c79",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "1d99cfdf3d34c42335fb980655451414d2210e3cb5b488aa31777c7a92fd4c79",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-core-time-events-project",
+      "sourceReferenceIntegrity": {
+        "findingCount": 0,
+        "findings": [],
+        "stagedLosses": 11,
+        "status": "satisfied"
+      },
+      "standalonePopulationProjection": {
+        "findings": [],
+        "requestSha256": "sha256:ed3d4f9aba24ce8450fb27b21e10fdd6884d25387fba594d945f3adb7d171830",
+        "ruleEnforcement": "enforced",
+        "status": "pass"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:core-time-events-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:core-time-events-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    },
+    "ontouml-canon": {
+      "answers": {
+        "documented": [
+          {
+            "assertion": "assertion:ontouml-project-gufo-example-endurant-types:feed-00387cae50c4:pilot:ontouml-canon-snapshot-a:type:class:person",
+            "class": "ontouml:project-gufo-example-endurant-types:class:person",
+            "evidence": "evidence:ontouml-project-gufo-example-endurant-types:feed-00387cae50c4:pilot:ontouml-canon-snapshot-a:type:class:person",
+            "source": {
+              "artifact": "artifact:ontouml-project-gufo-example-endurant-types-instances-00387cae50c4",
+              "feed": "firstFeed",
+              "record": "pilot:ontouml-canon-snapshot-a",
+              "sha256": "sha256:00387cae50c473b0a01d799487a7121958519bcaed562faec8828858705bdb62"
+            },
+            "subject": "ontouml:project-gufo-example-endurant-types:pilot:ontouml-canon-snapshot-a"
+          },
+          {
+            "assertion": "assertion:ontouml-project-gufo-example-endurant-types:feed-a6d093db5210:pilot:ontouml-canon-snapshot-b:type:class:person",
+            "class": "ontouml:project-gufo-example-endurant-types:class:person",
+            "evidence": "evidence:ontouml-project-gufo-example-endurant-types:feed-a6d093db5210:pilot:ontouml-canon-snapshot-b:type:class:person",
+            "source": {
+              "artifact": "artifact:ontouml-project-gufo-example-endurant-types-instances-a6d093db5210",
+              "feed": "secondFeed",
+              "record": "pilot:ontouml-canon-snapshot-b",
+              "sha256": "sha256:a6d093db52101f80a89ac6691527abc43e0ae98e02f6c73e580622cda67e8a74"
+            },
+            "subject": "ontouml:project-gufo-example-endurant-types:pilot:ontouml-canon-snapshot-b"
+          }
+        ],
+        "missing": {
+          "record": "pilot:ontouml-canon-unrecorded",
+          "status": "unknown"
+        }
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+        "contentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+        "version": "0.36.0"
+      },
+      "exportContentSha256": "sha256:131b644f182b2d3054be9e281a737f03fbfb843cc0d65a66439d677728c6d9d3",
+      "model": "fixtures/gufo-examples-ontouml/01-endurant-types/model.json",
+      "modelSha256": "sha256:36a734a67d04fcd1647f23ebccddec48c0b9be9b5fcde7cab39c642ab07f7c38",
+      "questions": [
+        "Which supplied records instantiate Person in the calibration model?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ],
+      "reimportPreview": {
+        "acceptedCurrentState": false,
+        "applySupported": false,
+        "downgradeReasons": [
+          "provenance gaps remain sidecar caveats during reimport: gap:ontograph-ontouml-loader-self-declared"
+        ],
+        "driftReports": [
+          {
+            "actual": "gap:ontograph-ontouml-loader-self-declared",
+            "cleanCurrentState": false,
+            "driftKind": "lossy",
+            "expected": "gap:ontograph-ontouml-loader-self-declared",
+            "reason": "loss, semantic gap, or provenance gap remains explicit during reimport",
+            "subject": "gap:ontograph-ontouml-loader-self-declared"
+          },
+          {
+            "actual": "131b644f182b2d3054be9e281a737f03fbfb843cc0d65a66439d677728c6d9d3",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "131b644f182b2d3054be9e281a737f03fbfb843cc0d65a66439d677728c6d9d3",
+            "reason": "content digest matches the exported bundle integrity record",
+            "subject": "content/canonical.json"
+          },
+          {
+            "actual": "e88f30c644c0606ba14388ccb0163c379fdbb2cc0d342658725ef35f8b40965a",
+            "cleanCurrentState": true,
+            "driftKind": "unchanged",
+            "expected": "e88f30c644c0606ba14388ccb0163c379fdbb2cc0d342658725ef35f8b40965a",
+            "reason": "manifest digest matches the exported bundle integrity record",
+            "subject": "manifest.json"
+          }
+        ],
+        "status": "downgrade"
+      },
+      "sameFeedAndReopen": "pass",
+      "sourcePackage": "package:ontouml-project-gufo-example-endurant-types",
+      "sourceReferenceIntegrity": {
+        "findingCount": 0,
+        "findings": [],
+        "stagedLosses": 27,
+        "status": "satisfied"
+      },
+      "standalonePopulationProjection": {
+        "findings": [],
+        "requestSha256": "sha256:36d7180fd82158eb0510741189b96e7ff4617b339207e1dfffa9d52d9603c2a0",
+        "ruleEnforcement": "enforced",
+        "status": "pass"
+      },
+      "status": "pass",
+      "unknownClassRefusal": {
+        "affectedPaths": [],
+        "affectedRefs": [],
+        "boundary": {
+          "certifiesProductTruth": false,
+          "claimsValidationSuccess": false,
+          "diagnosticOnly": true,
+          "preservesSemanticBoundaries": [
+            "source/artifact/evidence/assertion",
+            "proposal/review/decision/promotion",
+            "package/version/current-state",
+            "adapter-loss reports"
+          ],
+          "promotesToCanonicalState": false
+        },
+        "category": "validation",
+        "code": "ONTOGRAPH_VALIDATION",
+        "diagnosticVersion": "ontograph.cli.diagnostic.v1",
+        "exitCode": 66,
+        "message": "instance pilot:ontouml-canon-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model",
+        "messages": [
+          "instance pilot:ontouml-canon-unrecorded classRef pilot:class:not-in-model is not a class of the loaded model"
+        ],
+        "safeNextAction": "Fix the reported product validation findings before treating the output as usable evidence.",
+        "severity": "error"
+      },
+      "workspaceValidation": "pass"
+    }
+  },
+  "checkScriptSha256": "sha256:c3d92263ce8247119acac1a9da21d817bbac34ece8c141fb3efe751679b58d1c",
+  "expectationsCommit": "ddb9d5ac5ba2b6fd63452b54d7adf753fed7a490",
+  "expectationsSha256": "sha256:28fd495b6a45d367b821ed94d7827f834d02da8668287c61260ca5bc612225bf",
+  "fullPilotGate": {
+    "reasons": [
+      "Owner confirmation of the frozen representative population and mapping is outstanding.",
+      "Five source projects have unresolved external references in stand-alone projection.",
+      "The native export preview preserves the loader provenance gap and cannot apply."
+    ],
+    "status": "blocked"
+  },
+  "nativeLockCommit": "e799b8d0429a8fdb24c7d8a152832fa944961366",
+  "observedAt": "2026-12-15T18:52:19.685975+11:00",
+  "restoration": {
+    "canonicalBeforeSha256": "sha256:131b644f182b2d3054be9e281a737f03fbfb843cc0d65a66439d677728c6d9d3",
+    "canonicalRestoredSha256": "sha256:131b644f182b2d3054be9e281a737f03fbfb843cc0d65a66439d677728c6d9d3",
+    "health": "healthy",
+    "readbackCounts": {
+      "business-organisation": 2,
+      "core-agents": 2,
+      "core-location": 2,
+      "core-qualities-measurement": 2,
+      "core-resources-objects": 2,
+      "core-roles-relators": 2,
+      "core-time-events": 2,
+      "ontouml-canon": 2
+    },
+    "status": "pass"
+  },
+  "reviewStatus": "default taken, pending owner confirmation",
+  "scope": "installed CLI extracted population, validation, export comparison and restore",
+  "sourceCommit": "ed50f9d97a87d8d83d69980a988bfabc1be029cb"
+}

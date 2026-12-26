@@ -1,0 +1,184 @@
+{
+  "modelSourceCommit": "cefaeb9f95352be9430aa9153cb6c872b5206d34",
+  "cases": [
+    {
+      "cartridge": "core-time-events",
+      "fixture": "dated-event.json",
+      "present": [
+        [
+          "fixture:opening",
+          "rdf:type",
+          "core-time-events:class:atomic-event"
+        ],
+        [
+          "fixture:opening",
+          "gufo:hasBeginPointInXSDDateTimeStamp",
+          {
+            "literal": "2026-04-03T12:00:00+00:00",
+            "datatype": "dateTimeStamp"
+          }
+        ],
+        [
+          "fixture:opening",
+          "gufo:hasEndPointInXSDDateTimeStamp",
+          {
+            "literal": "2026-04-03T12:30:00+00:00",
+            "datatype": "dateTimeStamp"
+          }
+        ]
+      ],
+      "absent": [],
+      "distinct": [],
+      "adverse": {
+        "path": [
+          "temporalValues",
+          0,
+          "valueLiteral"
+        ],
+        "value": "2026-04-03T12:00:00",
+        "finding": "OG-GUFO-TEMPORAL-VALUE"
+      }
+    },
+    {
+      "cartridge": "core-agents",
+      "fixture": "agents-situations.json",
+      "present": [
+        [
+          "fixture:sam-1",
+          "rdf:type",
+          "core-agents:class:person"
+        ],
+        [
+          "fixture:sam-2",
+          "rdf:type",
+          "core-agents:class:person"
+        ],
+        [
+          "fixture:sam-1",
+          "gufo:standsInQualifiedInstantiation",
+          "fixture:living"
+        ],
+        [
+          "fixture:sam-1",
+          "gufo:standsInQualifiedInstantiation",
+          "fixture:deceased"
+        ],
+        [
+          "fixture:living",
+          "gufo:concernsNonRigidType",
+          "core-agents:class:living-person"
+        ],
+        [
+          "fixture:deceased",
+          "gufo:concernsNonRigidType",
+          "core-agents:class:deceased-person"
+        ],
+        [
+          "fixture:living",
+          "gufo:hasEndPointInXSDDate",
+          {
+            "literal": "2026-01-03",
+            "datatype": "date"
+          }
+        ],
+        [
+          "fixture:deceased",
+          "gufo:hasBeginPointInXSDDate",
+          {
+            "literal": "2026-01-04",
+            "datatype": "date"
+          }
+        ],
+        [
+          "fixture:sam-1",
+          "gufo:standsInQualifiedParthood",
+          "fixture:membership-1"
+        ],
+        [
+          "fixture:sam-2",
+          "gufo:standsInQualifiedParthood",
+          "fixture:membership-2"
+        ],
+        [
+          "fixture:membership-1",
+          "gufo:concernsTemporaryWhole",
+          "fixture:collective"
+        ],
+        [
+          "fixture:membership-2",
+          "gufo:concernsTemporaryWhole",
+          "fixture:collective"
+        ],
+        [
+          "fixture:membership-1",
+          "gufo:hasBeginPointInXSDDate",
+          {
+            "literal": "2025-02-01",
+            "datatype": "date"
+          }
+        ],
+        [
+          "fixture:membership-1",
+          "gufo:hasEndPointInXSDDate",
+          {
+            "literal": "2025-03-01",
+            "datatype": "date"
+          }
+        ]
+      ],
+      "absent": [
+        [
+          "fixture:sam-1",
+          "rdf:type",
+          "core-agents:class:living-person"
+        ],
+        [
+          "fixture:sam-1",
+          "rdf:type",
+          "core-agents:class:deceased-person"
+        ],
+        [
+          "fixture:sam-1",
+          "gufo:isCollectionMemberOf",
+          "fixture:collective"
+        ],
+        [
+          "fixture:sam-1",
+          "owl:sameAs",
+          "fixture:sam-2"
+        ],
+        [
+          "fixture:sam-1",
+          "core-agents:relation:member-of-collective",
+          "fixture:collective"
+        ],
+        [
+          "fixture:sam-2",
+          "core-agents:relation:member-of-collective",
+          "fixture:collective"
+        ],
+        [
+          "fixture:sam-2",
+          "owl:sameAs",
+          "fixture:sam-1"
+        ]
+      ],
+      "distinct": [
+        [
+          "fixture:sam-1",
+          "fixture:sam-2"
+        ]
+      ],
+      "adverse": {
+        "path": [
+          "individuals",
+          5,
+          "situation",
+          "wholeRef"
+        ],
+        "value": "fixture:sam-2",
+        "finding": "OG-GUFO-SITUATION"
+      }
+    }
+  ]
+}

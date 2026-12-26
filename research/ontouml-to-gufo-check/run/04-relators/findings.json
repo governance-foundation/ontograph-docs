@@ -1,0 +1,17 @@
+{
+  "baseIri": "https://ontograph.dev/examples/gufo-examples/relators#",
+  "findings": [],
+  "graphDigest": "sha256:c9241e090cd7eb0614a4cfbe988c4c1043f890938e058496e1d77409df79c45e",
+  "instanceDigest": "sha256:0dfdca6fd5490af2188ca687379274e7603c3992e54d5b66e329e437543d89be",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification."
+  ],
+  "modelDigest": "sha256:577d24c9769b091efefd218e49332599d5636b8f4a22bdb466a5a7b4c0ec80d7",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "projected",
+  "tripleCount": 116
+}

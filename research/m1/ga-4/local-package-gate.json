@@ -1,0 +1,2438 @@
+{
+  "sourceCommit": "ebd0c6c7efd1cf10aee033ef9ea49fe92715c4b2",
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-unknown-linux-gnu\nrelease: 1.99.0\nLLVM version: 23.1.1",
+  "rustfmt": "rustfmt 1.10.0-stable (b940084d7e 2026-09-28)",
+  "results": [
+    {
+      "name": "fmt-ontograph-cli",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-cli/src/bin/ontograph.rs",
+        "rust/ontograph-cli/src/conformance.rs",
+        "rust/ontograph-cli/src/lib.rs",
+        "rust/ontograph-cli/src/regeneration.rs",
+        "rust/ontograph-cli/src/tonto.rs",
+        "rust/ontograph-cli/tests/active_canon_model_review.rs",
+        "rust/ontograph-cli/tests/active_canon_model_validation.rs",
+        "rust/ontograph-cli/tests/canon_catalogue_input.rs",
+        "rust/ontograph-cli/tests/conformance_command.rs",
+        "rust/ontograph-cli/tests/conformance_source_operations.rs",
+        "rust/ontograph-cli/tests/full_owl_reasoner.rs",
+        "rust/ontograph-cli/tests/gufo_aspects_relators.rs",
+        "rust/ontograph-cli/tests/gufo_batch_005_evidence.rs",
+        "rust/ontograph-cli/tests/gufo_batch_006_expressivity.rs",
+        "rust/ontograph-cli/tests/gufo_batch_007_taxonomy.rs",
+        "rust/ontograph-cli/tests/gufo_batch_008_reification.rs",
+        "rust/ontograph-cli/tests/gufo_batch_009_validation_output.rs",
+        "rust/ontograph-cli/tests/gufo_catalog_persisted_consumer.rs",
+        "rust/ontograph-cli/tests/gufo_catalog_roundtrip.rs",
+        "rust/ontograph-cli/tests/gufo_events_situations.rs",
+        "rust/ontograph-cli/tests/gufo_higher_order_types.rs",
+        "rust/ontograph-cli/tests/gufo_mereology.rs",
+        "rust/ontograph-cli/tests/installed_regeneration.rs",
+        "rust/ontograph-cli/tests/nine1_profile_fail_closed.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_010_evidence_kind.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_011_stratum_scope.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_012_method_output.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_013_source_local_extension.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_014_type_individual_source_role.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_015_kind_identity_provider.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_018_event_current_state_lineage.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_019_identity_projection_lineage.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_020_phase_partition_lifecycle.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_021_antipattern_diagnostics.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_022_versioning_supersession.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_034_import_identity_rigidity.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_035_spec_diagnostic_evidence.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_036_foundational_partition_evidence.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_037_gufo_projection.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_038_gufo_projection.rs",
+        "rust/ontograph-cli/tests/ontouml_batch_039_gufo_projection.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_002.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_003.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_005.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_006.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_007.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_008.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_009.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_010.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_011.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_012.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_013.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_014.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_015.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_018.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_019.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_020.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_021.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_022.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_023.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_024.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_024_correction.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_025.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_026.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_027a.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_027b.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_027c.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_027d.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_029.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_030.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_031.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_034.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_035.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_036.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_037.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_038.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_cartridge_batch_039.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_guidance.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_readiness.rs",
+        "rust/ontograph-cli/tests/ontouml_canon_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_classifier_family_acceptance.rs",
+        "rust/ontograph-cli/tests/ontouml_classifier_family_evidence.rs",
+        "rust/ontograph-cli/tests/ontouml_component_parthood_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_composition_ufo_rule_findings.rs",
+        "rust/ontograph-cli/tests/ontouml_dependence_relator_foundation_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_engine_readiness.rs",
+        "rust/ontograph-cli/tests/ontouml_event_foundation_evidence.rs",
+        "rust/ontograph-cli/tests/ontouml_event_normative_acceptance.rs",
+        "rust/ontograph-cli/tests/ontouml_exchange_normalization.rs",
+        "rust/ontograph-cli/tests/ontouml_generalization_set_evidence.rs",
+        "rust/ontograph-cli/tests/ontouml_gufo_examples.rs",
+        "rust/ontograph-cli/tests/ontouml_gufo_projection_acceptance.rs",
+        "rust/ontograph-cli/tests/ontouml_member_parthood_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_mereology_generalization_acceptance.rs",
+        "rust/ontograph-cli/tests/ontouml_nonsortal_classifier_evidence.rs",
+        "rust/ontograph-cli/tests/ontouml_patterns_antipatterns_acceptance.rs",
+        "rust/ontograph-cli/tests/ontouml_persisted_composition_consistency.rs",
+        "rust/ontograph-cli/tests/ontouml_persisted_composition_readback.rs",
+        "rust/ontograph-cli/tests/ontouml_positive_pattern_review.rs",
+        "rust/ontograph-cli/tests/ontouml_qualified_time.rs",
+        "rust/ontograph-cli/tests/ontouml_relation_family_acceptance.rs",
+        "rust/ontograph-cli/tests/ontouml_relation_family_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_relator_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_source_composition.rs",
+        "rust/ontograph-cli/tests/ontouml_source_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_subcollection_parthood_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_subquantity_parthood_validation.rs",
+        "rust/ontograph-cli/tests/ontouml_ufo_rules_table3.rs",
+        "rust/ontograph-cli/tests/ontouml_validator_candidates.rs",
+        "rust/ontograph-cli/tests/serve_diagnostics.rs",
+        "rust/ontograph-cli/tests/source_finding_budget.rs",
+        "rust/ontograph-cli/tests/source_refinement_resources.rs",
+        "rust/ontograph-cli/tests/strict_rdf_graph_comparison.rs",
+        "rust/ontograph-cli/tests/tonto_commands.rs",
+        "rust/ontograph-cli/tests/ufo_moment_quality_evidence.rs",
+        "rust/ontograph-cli/tests/workspace_multi_model.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:39.286084+11:00",
+      "endAedt": "2026-12-14T02:52:39.621465+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-core",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-core/build.rs",
+        "rust/ontograph-core/src/active_canon_import_governance_query.rs",
+        "rust/ontograph-core/src/active_canon_import_plan.rs",
+        "rust/ontograph-core/src/active_canon_import_plan_validation.rs",
+        "rust/ontograph-core/src/active_canon_import_promotion.rs",
+        "rust/ontograph-core/src/active_canon_import_proposal.rs",
+        "rust/ontograph-core/src/active_canon_import_review_result.rs",
+        "rust/ontograph-core/src/active_canon_import_validation.rs",
+        "rust/ontograph-core/src/active_canon_model_review.rs",
+        "rust/ontograph-core/src/active_canon_model_validation.rs",
+        "rust/ontograph-core/src/adapter_load_evidence_bundle.rs",
+        "rust/ontograph-core/src/adapters.rs",
+        "rust/ontograph-core/src/answer_source_admission.rs",
+        "rust/ontograph-core/src/architecture_framework_external_model_adapter.rs",
+        "rust/ontograph-core/src/artifact_api.rs",
+        "rust/ontograph-core/src/authority_overclaim_diagnostics.rs",
+        "rust/ontograph-core/src/authority_registry.rs",
+        "rust/ontograph-core/src/backend_adapter_loss_remediation.rs",
+        "rust/ontograph-core/src/backend_capability_certification.rs",
+        "rust/ontograph-core/src/backend_capability_loss_report.rs",
+        "rust/ontograph-core/src/backend_parity_report.rs",
+        "rust/ontograph-core/src/benchmark.rs",
+        "rust/ontograph-core/src/bin/ontograph_role_history_test_child.rs",
+        "rust/ontograph-core/src/blocker_summary.rs",
+        "rust/ontograph-core/src/bpmn_external_model_adapter.rs",
+        "rust/ontograph-core/src/brain_run.rs",
+        "rust/ontograph-core/src/candidate_application.rs",
+        "rust/ontograph-core/src/candidate_application_adoption_tests.rs",
+        "rust/ontograph-core/src/candidate_change_set_validation.rs",
+        "rust/ontograph-core/src/candidate_promotion.rs",
+        "rust/ontograph-core/src/candidate_promotion_capture.rs",
+        "rust/ontograph-core/src/candidate_promotion_capture_tests.rs",
+        "rust/ontograph-core/src/candidate_promotion_history.rs",
+        "rust/ontograph-core/src/candidate_promotion_portability.rs",
+        "rust/ontograph-core/src/candidate_promotion_receipt.rs",
+        "rust/ontograph-core/src/candidate_promotion_store.rs",
+        "rust/ontograph-core/src/candidate_proposal.rs",
+        "rust/ontograph-core/src/candidate_review.rs",
+        "rust/ontograph-core/src/candidate_semantic_dependencies.rs",
+        "rust/ontograph-core/src/candidate_validation_check.rs",
+        "rust/ontograph-core/src/candidate_workspace_controls.rs",
+        "rust/ontograph-core/src/canon_catalog.rs",
+        "rust/ontograph-core/src/canon_catalogue_input.rs",
+        "rust/ontograph-core/src/canon_conformance.rs",
+        "rust/ontograph-core/src/canon_explain.rs",
+        "rust/ontograph-core/src/canon_update_apply.rs",
+        "rust/ontograph-core/src/canon_update_impact.rs",
+        "rust/ontograph-core/src/canon_update_rollback.rs",
+        "rust/ontograph-core/src/canon_version_diff.rs",
+        "rust/ontograph-core/src/canonical.rs",
+        "rust/ontograph-core/src/canonical_schema_drift.rs",
+        "rust/ontograph-core/src/cartridge_lifecycle.rs",
+        "rust/ontograph-core/src/cartridge_product_compatibility.rs",
+        "rust/ontograph-core/src/cartridge_store.rs",
+        "rust/ontograph-core/src/cartridge_template.rs",
+        "rust/ontograph-core/src/certification.rs",
+        "rust/ontograph-core/src/certification_assessment_evidence.rs",
+        "rust/ontograph-core/src/certification_bundle_readiness.rs",
+        "rust/ontograph-core/src/cli.rs",
+        "rust/ontograph-core/src/cognitive_model_package.rs",
+        "rust/ontograph-core/src/command_catalog_consistency.rs",
+        "rust/ontograph-core/src/console_workflow_capture.rs",
+        "rust/ontograph-core/src/context_active_constraints.rs",
+        "rust/ontograph-core/src/context_open_loops.rs",
+        "rust/ontograph-core/src/context_packet.rs",
+        "rust/ontograph-core/src/contextual_relation_constraints.rs",
+        "rust/ontograph-core/src/coverage_staleness_projection.rs",
+        "rust/ontograph-core/src/cpa_mapping_alternatives.rs",
+        "rust/ontograph-core/src/demo_walkthrough_script.rs",
+        "rust/ontograph-core/src/dev_issue_readiness.rs",
+        "rust/ontograph-core/src/dgraph_projection_fixture.rs",
+        "rust/ontograph-core/src/diagram_artifact_state_transition.rs",
+        "rust/ontograph-core/src/domain_classifier_inheritance.rs",
+        "rust/ontograph-core/src/domain_instances.rs",
+        "rust/ontograph-core/src/domain_mapping_adoption.rs",
+        "rust/ontograph-core/src/domain_mapping_adoption_tests.rs",
+        "rust/ontograph-core/src/domain_mapping_bootstrap.rs",
+        "rust/ontograph-core/src/domain_mapping_bootstrap_inputs.rs",
+        "rust/ontograph-core/src/domain_mapping_evaluator.rs",
+        "rust/ontograph-core/src/domain_profile_adoption_evidence.rs",
+        "rust/ontograph-core/src/domain_relations.rs",
+        "rust/ontograph-core/src/error.rs",
+        "rust/ontograph-core/src/evaluation_harness.rs",
+        "rust/ontograph-core/src/evaluation_scoring.rs",
+        "rust/ontograph-core/src/evidence_api.rs",
+        "rust/ontograph-core/src/evidence_record.rs",
+        "rust/ontograph-core/src/export_bundle.rs",
+        "rust/ontograph-core/src/external_model_adapter.rs",
+        "rust/ontograph-core/src/external_model_import_preservation.rs",
+        "rust/ontograph-core/src/external_model_projection_export.rs",
+        "rust/ontograph-core/src/external_model_round_trip_comparison.rs",
+        "rust/ontograph-core/src/external_model_sidecar.rs",
+        "rust/ontograph-core/src/extraction_evaluation_rubric.rs",
+        "rust/ontograph-core/src/fingerprint.rs",
+        "rust/ontograph-core/src/framework_lens.rs",
+        "rust/ontograph-core/src/full_owl_process.rs",
+        "rust/ontograph-core/src/full_owl_reasoner.rs",
+        "rust/ontograph-core/src/genealogy_compiler.rs",
+        "rust/ontograph-core/src/genealogy_records.rs",
+        "rust/ontograph-core/src/gold_corpus_artifact.rs",
+        "rust/ontograph-core/src/governance_actor_decision_scope.rs",
+        "rust/ontograph-core/src/governance_calculus.rs",
+        "rust/ontograph-core/src/governance_state_flow.rs",
+        "rust/ontograph-core/src/governance_state_history.rs",
+        "rust/ontograph-core/src/governed_authority.rs",
+        "rust/ontograph-core/src/governed_write.rs",
+        "rust/ontograph-core/src/graph_engine.rs",
+        "rust/ontograph-core/src/graph_engine_api_compatibility.rs",
+        "rust/ontograph-core/src/gufo_aspects_relators.rs",
+        "rust/ontograph-core/src/gufo_catalog_persisted_consumer.rs",
+        "rust/ontograph-core/src/gufo_catalog_roundtrip.rs",
+        "rust/ontograph-core/src/gufo_enterprise_demo_selector.rs",
+        "rust/ontograph-core/src/gufo_events_situations.rs",
+        "rust/ontograph-core/src/gufo_evidence_backlog_report.rs",
+        "rust/ontograph-core/src/gufo_evidence_chain.rs",
+        "rust/ontograph-core/src/gufo_evidence_coverage_map.rs",
+        "rust/ontograph-core/src/gufo_evidence_fixture_index.rs",
+        "rust/ontograph-core/src/gufo_evidence_report_api.rs",
+        "rust/ontograph-core/src/gufo_evidence_report_schema_snapshot.rs",
+        "rust/ontograph-core/src/gufo_higher_order_types.rs",
+        "rust/ontograph-core/src/gufo_interoperability.rs",
+        "rust/ontograph-core/src/gufo_mereology.rs",
+        "rust/ontograph-core/src/gufo_owl_expressivity_evidence.rs",
+        "rust/ontograph-core/src/gufo_reification_pattern_evidence.rs",
+        "rust/ontograph-core/src/gufo_source_admission.rs",
+        "rust/ontograph-core/src/gufo_transformation_catalog_registry.rs",
+        "rust/ontograph-core/src/gufo_transformation_run_evidence.rs",
+        "rust/ontograph-core/src/gufo_type_taxonomy_evidence.rs",
+        "rust/ontograph-core/src/gufo_validation_output_evidence.rs",
+        "rust/ontograph-core/src/human_review_gate.rs",
+        "rust/ontograph-core/src/import_conflict_preview.rs",
+        "rust/ontograph-core/src/import_lifecycle.rs",
+        "rust/ontograph-core/src/import_promotion_readiness.rs",
+        "rust/ontograph-core/src/import_provenance_gap_detector.rs",
+        "rust/ontograph-core/src/inter_agent_evidence.rs",
+        "rust/ontograph-core/src/issue_evidence_traceability.rs",
+        "rust/ontograph-core/src/layered_confidence_profile.rs",
+        "rust/ontograph-core/src/lib.rs",
+        "rust/ontograph-core/src/load_test_comparison.rs",
+        "rust/ontograph-core/src/machine_review_advisory.rs",
+        "rust/ontograph-core/src/main.rs",
+        "rust/ontograph-core/src/measured_time.rs",
+        "rust/ontograph-core/src/memory_file_certification_promotion_gate.rs",
+        "rust/ontograph-core/src/memory_file_load_baseline.rs",
+        "rust/ontograph-core/src/method_profile.rs",
+        "rust/ontograph-core/src/model_aware_question_generation.rs",
+        "rust/ontograph-core/src/neo4j_projection_fixture.rs",
+        "rust/ontograph-core/src/nine1_profile.rs",
+        "rust/ontograph-core/src/object_api.rs",
+        "rust/ontograph-core/src/ontouml_antipattern_diagnostics.rs",
+        "rust/ontograph-core/src/ontouml_canon_authority_corpus.rs",
+        "rust/ontograph-core/src/ontouml_canon_cartridge.rs",
+        "rust/ontograph-core/src/ontouml_canon_catalogue.rs",
+        "rust/ontograph-core/src/ontouml_canon_guidance.rs",
+        "rust/ontograph-core/src/ontouml_canon_product_contracts.rs",
+        "rust/ontograph-core/src/ontouml_canon_readiness.rs",
+        "rust/ontograph-core/src/ontouml_canon_release_evidence.rs",
+        "rust/ontograph-core/src/ontouml_canon_validation.rs",
+        "rust/ontograph-core/src/ontouml_classifier_family_evidence.rs",
+        "rust/ontograph-core/src/ontouml_engine_readiness.rs",
+        "rust/ontograph-core/src/ontouml_event_current_state_lineage.rs",
+        "rust/ontograph-core/src/ontouml_event_foundation_evidence.rs",
+        "rust/ontograph-core/src/ontouml_evidence_kind_boundary.rs",
+        "rust/ontograph-core/src/ontouml_exchange_normalization.rs",
+        "rust/ontograph-core/src/ontouml_exchange_normalization/relations.rs",
+        "rust/ontograph-core/src/ontouml_exchange_schema.rs",
+        "rust/ontograph-core/src/ontouml_external_model_adapter.rs",
+        "rust/ontograph-core/src/ontouml_generalization_set_evidence.rs",
+        "rust/ontograph-core/src/ontouml_gufo_examples.rs",
+        "rust/ontograph-core/src/ontouml_gufo_projection.rs",
+        "rust/ontograph-core/src/ontouml_identity_projection_lineage.rs",
+        "rust/ontograph-core/src/ontouml_implementation_profile_evidence_contract.rs",
+        "rust/ontograph-core/src/ontouml_import_api.rs",
+        "rust/ontograph-core/src/ontouml_import_identity_rigidity.rs",
+        "rust/ontograph-core/src/ontouml_import_source_inventory.rs",
+        "rust/ontograph-core/src/ontouml_kind_identity_provider.rs",
+        "rust/ontograph-core/src/ontouml_method_output.rs",
+        "rust/ontograph-core/src/ontouml_nonsortal_classifier_evidence.rs",
+        "rust/ontograph-core/src/ontouml_persisted_composition_consistency.rs",
+        "rust/ontograph-core/src/ontouml_persisted_composition_readback.rs",
+        "rust/ontograph-core/src/ontouml_phase_partition_lifecycle.rs",
+        "rust/ontograph-core/src/ontouml_positive_pattern_review.rs",
+        "rust/ontograph-core/src/ontouml_project_reference_integrity.rs",
+        "rust/ontograph-core/src/ontouml_qualified_time.rs",
+        "rust/ontograph-core/src/ontouml_role_membership_history.rs",
+        "rust/ontograph-core/src/ontouml_source_composition.rs",
+        "rust/ontograph-core/src/ontouml_source_composition/generalization_sets.rs",
+        "rust/ontograph-core/src/ontouml_source_composition/material.rs",
+        "rust/ontograph-core/src/ontouml_source_composition/numeric_properties.rs",
+        "rust/ontograph-core/src/ontouml_source_composition/numeric_validation.rs",
+        "rust/ontograph-core/src/ontouml_source_composition/participation_population.rs",
+        "rust/ontograph-core/src/ontouml_source_composition/property_closure.rs",
+        "rust/ontograph-core/src/ontouml_source_local_extension.rs",
+        "rust/ontograph-core/src/ontouml_spec_diagnostic_evidence.rs",
+        "rust/ontograph-core/src/ontouml_type_individual_import.rs",
+        "rust/ontograph-core/src/ontouml_type_individual_source_role.rs",
+        "rust/ontograph-core/src/ontouml_ufo_rules.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/cardinality.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/datatype_values.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/datatypes.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/enumerations.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/kinds.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/properties.rs",
+        "rust/ontograph-core/src/ontouml_validator_candidates/property_kinds.rs",
+        "rust/ontograph-core/src/ontouml_validator_compatibility.rs",
+        "rust/ontograph-core/src/ontouml_versioning_supersession.rs",
+        "rust/ontograph-core/src/ontouml_workspace_load.rs",
+        "rust/ontograph-core/src/original_source_language_mapping.rs",
+        "rust/ontograph-core/src/owl_bridge.rs",
+        "rust/ontograph-core/src/owl_import_api.rs",
+        "rust/ontograph-core/src/owl_rdf_external_ontology_adapter.rs",
+        "rust/ontograph-core/src/p0_release_capability_matrix.rs",
+        "rust/ontograph-core/src/pinned_owl_reasoner.rs",
+        "rust/ontograph-core/src/pinned_revision_impact.rs",
+        "rust/ontograph-core/src/pinned_shacl_sparql.rs",
+        "rust/ontograph-core/src/product_readiness.rs",
+        "rust/ontograph-core/src/projection_loss_taxonomy.rs",
+        "rust/ontograph-core/src/projection_sidecar_integrity.rs",
+        "rust/ontograph-core/src/promotion_audit.rs",
+        "rust/ontograph-core/src/promotion_proposal.rs",
+        "rust/ontograph-core/src/promotion_readiness_checker.rs",
+        "rust/ontograph-core/src/proposal_promotion_transition.rs",
+        "rust/ontograph-core/src/query_catalog_completeness.rs",
+        "rust/ontograph-core/src/query_engine.rs",
+        "rust/ontograph-core/src/query_load_benchmark.rs",
+        "rust/ontograph-core/src/raw_claim_lifecycle.rs",
+        "rust/ontograph-core/src/rdf_graph_comparison.rs",
+        "rust/ontograph-core/src/rdf_term.rs",
+        "rust/ontograph-core/src/regeneration_custody.rs",
+        "rust/ontograph-core/src/regeneration_custody/host.rs",
+        "rust/ontograph-core/src/regeneration_custody/tests.rs",
+        "rust/ontograph-core/src/release.rs",
+        "rust/ontograph-core/src/review_authority_status.rs",
+        "rust/ontograph-core/src/review_decision.rs",
+        "rust/ontograph-core/src/review_lifecycle.rs",
+        "rust/ontograph-core/src/reviewer_authority.rs",
+        "rust/ontograph-core/src/runtime_workspace_handoff.rs",
+        "rust/ontograph-core/src/sample_workspace_pack.rs",
+        "rust/ontograph-core/src/saved_query_result_regression.rs",
+        "rust/ontograph-core/src/scale_profile_fixture.rs",
+        "rust/ontograph-core/src/second_backend_first_slice_plan.rs",
+        "rust/ontograph-core/src/semantic_context_extraction.rs",
+        "rust/ontograph-core/src/semantic_gap_escalation.rs",
+        "rust/ontograph-core/src/sentinel_task_output.rs",
+        "rust/ontograph-core/src/sentinel_task_runner.rs",
+        "rust/ontograph-core/src/source_acquisition.rs",
+        "rust/ontograph-core/src/source_acquisition_evidence_report.rs",
+        "rust/ontograph-core/src/source_artifact_fingerprint_policy.rs",
+        "rust/ontograph-core/src/source_artifact_record.rs",
+        "rust/ontograph-core/src/source_bundle.rs",
+        "rust/ontograph-core/src/source_bundle_manifest_validator.rs",
+        "rust/ontograph-core/src/source_bundle_version_compare.rs",
+        "rust/ontograph-core/src/source_context_chunk.rs",
+        "rust/ontograph-core/src/source_import.rs",
+        "rust/ontograph-core/src/source_import/console.rs",
+        "rust/ontograph-core/src/source_import/console_custody_tests.rs",
+        "rust/ontograph-core/src/source_import_gap_summary.rs",
+        "rust/ontograph-core/src/source_indeterminate_observation.rs",
+        "rust/ontograph-core/src/source_material_admission.rs",
+        "rust/ontograph-core/src/source_profile_identity.rs",
+        "rust/ontograph-core/src/source_to_canonical_pipeline.rs",
+        "rust/ontograph-core/src/source_url_artifact_identity.rs",
+        "rust/ontograph-core/src/source_validity.rs",
+        "rust/ontograph-core/src/storage_adapter_config.rs",
+        "rust/ontograph-core/src/telemetry_sidecar_event.rs",
+        "rust/ontograph-core/src/topology_inventory_boundary_report.rs",
+        "rust/ontograph-core/src/training_readiness_report.rs",
+        "rust/ontograph-core/src/typed_storage.rs",
+        "rust/ontograph-core/src/ufo_foundational_partition_evidence.rs",
+        "rust/ontograph-core/src/ufo_moment_quality_evidence.rs",
+        "rust/ontograph-core/src/ufo_stratum_scope.rs",
+        "rust/ontograph-core/src/unreviewed_region_dependency.rs",
+        "rust/ontograph-core/src/user_visible_limitations.rs",
+        "rust/ontograph-core/src/validation.rs",
+        "rust/ontograph-core/src/validation_artifact_evidence.rs",
+        "rust/ontograph-core/src/validation_classification.rs",
+        "rust/ontograph-core/src/visual_evidence_caveat_report.rs",
+        "rust/ontograph-core/src/visual_reviewer_disagreement_state.rs",
+        "rust/ontograph-core/src/visualization_source.rs",
+        "rust/ontograph-core/src/workspace.rs",
+        "rust/ontograph-core/src/workspace_capture.rs",
+        "rust/ontograph-core/src/workspace_demo_readiness.rs",
+        "rust/ontograph-core/src/workspace_lane.rs",
+        "rust/ontograph-core/src/workspace_lane_closure.rs",
+        "rust/ontograph-core/src/workspace_readiness_delta.rs",
+        "rust/ontograph-core/src/workspace_recovery.rs",
+        "rust/ontograph-core/src/workspace_write_ownership.rs",
+        "rust/ontograph-core/tests/active_canon_import_plan_validation.rs",
+        "rust/ontograph-core/tests/active_canon_model_review.rs",
+        "rust/ontograph-core/tests/active_canon_model_validation.rs",
+        "rust/ontograph-core/tests/binary_acceptance_contract.rs",
+        "rust/ontograph-core/tests/brain_run_contract_spec.rs",
+        "rust/ontograph-core/tests/candidate_assertion_supersession.rs",
+        "rust/ontograph-core/tests/canon_catalogue_input.rs",
+        "rust/ontograph-core/tests/cartridge_lifecycle_spec.rs",
+        "rust/ontograph-core/tests/cartridge_product_compatibility.rs",
+        "rust/ontograph-core/tests/cartridge_template.rs",
+        "rust/ontograph-core/tests/certification_assessment_evidence.rs",
+        "rust/ontograph-core/tests/cli_command_coverage.rs",
+        "rust/ontograph-core/tests/cli_diagnostics.rs",
+        "rust/ontograph-core/tests/cli_output_snapshots.rs",
+        "rust/ontograph-core/tests/console_public_imports.rs",
+        "rust/ontograph-core/tests/console_source_import_canonical.rs",
+        "rust/ontograph-core/tests/console_workflow_starter.rs",
+        "rust/ontograph-core/tests/contextual_relation_constraints.rs",
+        "rust/ontograph-core/tests/core_cartridges.rs",
+        "rust/ontograph-core/tests/current_file_capture.rs",
+        "rust/ontograph-core/tests/domain_classifier_bootstrap.rs",
+        "rust/ontograph-core/tests/domain_classifier_inheritance.rs",
+        "rust/ontograph-core/tests/domain_instances.rs",
+        "rust/ontograph-core/tests/domain_mapping_bootstrap.rs",
+        "rust/ontograph-core/tests/domain_profile_adoption_evidence.rs",
+        "rust/ontograph-core/tests/domain_relation_bootstrap.rs",
+        "rust/ontograph-core/tests/domain_relation_semantics.rs",
+        "rust/ontograph-core/tests/file_native_handoff.rs",
+        "rust/ontograph-core/tests/first_test_workspace_pack.rs",
+        "rust/ontograph-core/tests/full_owl_reasoner.rs",
+        "rust/ontograph-core/tests/genealogy_compiler.rs",
+        "rust/ontograph-core/tests/genealogy_records.rs",
+        "rust/ontograph-core/tests/governance_state_flow.rs",
+        "rust/ontograph-core/tests/governance_state_history.rs",
+        "rust/ontograph-core/tests/governed_write_command.rs",
+        "rust/ontograph-core/tests/gufo_aspects_relators.rs",
+        "rust/ontograph-core/tests/gufo_batch_005_evidence.rs",
+        "rust/ontograph-core/tests/gufo_batch_006_expressivity.rs",
+        "rust/ontograph-core/tests/gufo_batch_007_taxonomy.rs",
+        "rust/ontograph-core/tests/gufo_batch_008_reification.rs",
+        "rust/ontograph-core/tests/gufo_batch_009_validation_output.rs",
+        "rust/ontograph-core/tests/gufo_catalog_persisted_consumer.rs",
+        "rust/ontograph-core/tests/gufo_catalog_roundtrip.rs",
+        "rust/ontograph-core/tests/gufo_events_situations.rs",
+        "rust/ontograph-core/tests/gufo_evidence_coverage_map.rs",
+        "rust/ontograph-core/tests/gufo_external_corpus_fixture_lane.rs",
+        "rust/ontograph-core/tests/gufo_higher_order_types.rs",
+        "rust/ontograph-core/tests/gufo_interoperability_foundation.rs",
+        "rust/ontograph-core/tests/gufo_mereology.rs",
+        "rust/ontograph-core/tests/gufo_source_admission.rs",
+        "rust/ontograph-core/tests/gufo_transformation_catalog_registry.rs",
+        "rust/ontograph-core/tests/gufo_transformation_run_evidence.rs",
+        "rust/ontograph-core/tests/module_architecture_docs.rs",
+        "rust/ontograph-core/tests/ontological_validation_calculus.rs",
+        "rust/ontograph-core/tests/ontouml_batch_010_evidence_kind.rs",
+        "rust/ontograph-core/tests/ontouml_batch_011_stratum_scope.rs",
+        "rust/ontograph-core/tests/ontouml_batch_012_method_output.rs",
+        "rust/ontograph-core/tests/ontouml_batch_013_source_local_extension.rs",
+        "rust/ontograph-core/tests/ontouml_batch_014_type_individual_source_role.rs",
+        "rust/ontograph-core/tests/ontouml_batch_015_kind_identity_provider.rs",
+        "rust/ontograph-core/tests/ontouml_batch_018_event_current_state_lineage.rs",
+        "rust/ontograph-core/tests/ontouml_batch_019_identity_projection_lineage.rs",
+        "rust/ontograph-core/tests/ontouml_batch_020_phase_partition_lifecycle.rs",
+        "rust/ontograph-core/tests/ontouml_batch_021_antipattern_diagnostics.rs",
+        "rust/ontograph-core/tests/ontouml_batch_022_versioning_supersession.rs",
+        "rust/ontograph-core/tests/ontouml_batch_034_import_identity_rigidity.rs",
+        "rust/ontograph-core/tests/ontouml_batch_035_spec_diagnostic_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_batch_036_foundational_partition_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_batch_037_gufo_projection.rs",
+        "rust/ontograph-core/tests/ontouml_batch_038_gufo_projection.rs",
+        "rust/ontograph-core/tests/ontouml_batch_039_gufo_projection.rs",
+        "rust/ontograph-core/tests/ontouml_canon_authority_corpus.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_002.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_003.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_005.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_006.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_007.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_008.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_009.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_010.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_011.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_012.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_013.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_014.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_015.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_018.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_019.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_020.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_021.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_022.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_023.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_024.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_024_correction.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_025.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_026.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_027a.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_027b.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_027c.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_027d.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_029.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_030.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_031.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_034.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_035.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_036.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_037.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_038.rs",
+        "rust/ontograph-core/tests/ontouml_canon_cartridge_batch_039.rs",
+        "rust/ontograph-core/tests/ontouml_canon_product_contracts.rs",
+        "rust/ontograph-core/tests/ontouml_canon_readiness.rs",
+        "rust/ontograph-core/tests/ontouml_canon_release_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_canon_validation.rs",
+        "rust/ontograph-core/tests/ontouml_classifier_family_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_component_parthood_validation.rs",
+        "rust/ontograph-core/tests/ontouml_dependence_relator_foundation_validation.rs",
+        "rust/ontograph-core/tests/ontouml_engine_readiness.rs",
+        "rust/ontograph-core/tests/ontouml_event_foundation_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_exchange_normalization.rs",
+        "rust/ontograph-core/tests/ontouml_generalization_set_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_implementation_profile_evidence_contract.rs",
+        "rust/ontograph-core/tests/ontouml_import_command.rs",
+        "rust/ontograph-core/tests/ontouml_import_source_inventory.rs",
+        "rust/ontograph-core/tests/ontouml_member_parthood_validation.rs",
+        "rust/ontograph-core/tests/ontouml_nonsortal_classifier_evidence.rs",
+        "rust/ontograph-core/tests/ontouml_participation_population.rs",
+        "rust/ontograph-core/tests/ontouml_positive_pattern_review.rs",
+        "rust/ontograph-core/tests/ontouml_qualified_time.rs",
+        "rust/ontograph-core/tests/ontouml_relation_family_validation.rs",
+        "rust/ontograph-core/tests/ontouml_relator_validation.rs",
+        "rust/ontograph-core/tests/ontouml_role_membership_history.rs",
+        "rust/ontograph-core/tests/ontouml_source_composition.rs",
+        "rust/ontograph-core/tests/ontouml_source_validation.rs",
+        "rust/ontograph-core/tests/ontouml_subcollection_parthood_validation.rs",
+        "rust/ontograph-core/tests/ontouml_subquantity_parthood_validation.rs",
+        "rust/ontograph-core/tests/ontouml_type_individual_import.rs",
+        "rust/ontograph-core/tests/ontouml_ufo_rules_table3.rs",
+        "rust/ontograph-core/tests/ontouml_validator_candidates.rs",
+        "rust/ontograph-core/tests/ordered_relation_bindings.rs",
+        "rust/ontograph-core/tests/packaged_cli_smoke.rs",
+        "rust/ontograph-core/tests/pinned_owl_reasoner.rs",
+        "rust/ontograph-core/tests/pinned_shacl_sparql.rs",
+        "rust/ontograph-core/tests/product_json_output_contracts.rs",
+        "rust/ontograph-core/tests/product_workflow_example.rs",
+        "rust/ontograph-core/tests/promotion_readiness_checker.rs",
+        "rust/ontograph-core/tests/proposal_promotion_transition.rs",
+        "rust/ontograph-core/tests/release_smoke_gate_docs.rs",
+        "rust/ontograph-core/tests/runtime_handoff_gate.rs",
+        "rust/ontograph-core/tests/rust_core_parity.rs",
+        "rust/ontograph-core/tests/sb189_bridge_demo_workflow.rs",
+        "rust/ontograph-core/tests/semantic_review_2128.rs",
+        "rust/ontograph-core/tests/source_cardinality.rs",
+        "rust/ontograph-core/tests/source_class_classification.rs",
+        "rust/ontograph-core/tests/source_composition_gufo_alignment.rs",
+        "rust/ontograph-core/tests/source_datatype_values.rs",
+        "rust/ontograph-core/tests/source_enumeration_literals.rs",
+        "rust/ontograph-core/tests/source_generalization_set_transformation.rs",
+        "rust/ontograph-core/tests/source_generalization_sets.rs",
+        "rust/ontograph-core/tests/source_hierarchy_identity.rs",
+        "rust/ontograph-core/tests/source_hierarchy_premises.rs",
+        "rust/ontograph-core/tests/source_historical_dependence.rs",
+        "rust/ontograph-core/tests/source_indeterminate_observation.rs",
+        "rust/ontograph-core/tests/source_inherited_natures.rs",
+        "rust/ontograph-core/tests/source_material_derivation.rs",
+        "rust/ontograph-core/tests/source_mereology_closure.rs",
+        "rust/ontograph-core/tests/source_metamodel_kinds.rs",
+        "rust/ontograph-core/tests/source_multi_mediation.rs",
+        "rust/ontograph-core/tests/source_nature_compatibility.rs",
+        "rust/ontograph-core/tests/source_numeric_properties.rs",
+        "rust/ontograph-core/tests/source_optional_stereotypes.rs",
+        "rust/ontograph-core/tests/source_property_kinds.rs",
+        "rust/ontograph-core/tests/source_property_refinement.rs",
+        "rust/ontograph-core/tests/source_property_structure.rs",
+        "rust/ontograph-core/tests/source_rdf_lexical_spaces.rs",
+        "rust/ontograph-core/tests/source_refinement_context.rs",
+        "rust/ontograph-core/tests/source_semirigid_hierarchy.rs",
+        "rust/ontograph-core/tests/source_tma_a01_characterization.rs",
+        "rust/ontograph-core/tests/source_tma_aspects_relators.rs",
+        "rust/ontograph-core/tests/source_to_canonical_proof_suite.rs",
+        "rust/ontograph-core/tests/source_typed_facet_order.rs",
+        "rust/ontograph-core/tests/source_validation_resources.rs",
+        "rust/ontograph-core/tests/source_validity.rs",
+        "rust/ontograph-core/tests/strict_rdf_graph_comparison.rs",
+        "rust/ontograph-core/tests/support/domain_classifier_inheritance.rs",
+        "rust/ontograph-core/tests/support/domain_instances.rs",
+        "rust/ontograph-core/tests/support/domain_relation_semantics.rs",
+        "rust/ontograph-core/tests/support/file_native_handoff_fixture.rs",
+        "rust/ontograph-core/tests/support/full_owl_process_fixture.rs",
+        "rust/ontograph-core/tests/support/genealogy_compiler.rs",
+        "rust/ontograph-core/tests/support/native_byte_exit_tests.rs",
+        "rust/ontograph-core/tests/support/native_launch_arguments.rs",
+        "rust/ontograph-core/tests/support/native_launch_assertions.rs",
+        "rust/ontograph-core/tests/support/native_launch_pure.rs",
+        "rust/ontograph-core/tests/support/native_lifecycle_tests.rs",
+        "rust/ontograph-core/tests/support/native_setup_caller_tests.rs",
+        "rust/ontograph-core/tests/support/native_setup_report_tests.rs",
+        "rust/ontograph-core/tests/support/workspace_lane_registration_fixture.rs",
+        "rust/ontograph-core/tests/topology_inventory_linked_record_query_packets.rs",
+        "rust/ontograph-core/tests/topology_inventory_scoped_use_blockers.rs",
+        "rust/ontograph-core/tests/ufo_moment_quality_evidence.rs",
+        "rust/ontograph-core/tests/validation_artifact_evidence.rs",
+        "rust/ontograph-core/tests/workspace_capture.rs",
+        "rust/ontograph-core/tests/workspace_capture_validation.rs",
+        "rust/ontograph-core/tests/workspace_control_history.rs",
+        "rust/ontograph-core/tests/workspace_lane_registration.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:39.634879+11:00",
+      "endAedt": "2026-12-14T02:52:48.302244+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-dsl-tonto",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-dsl-tonto/src/ast.rs",
+        "rust/ontograph-dsl-tonto/src/ast_json.rs",
+        "rust/ontograph-dsl-tonto/src/corrections.rs",
+        "rust/ontograph-dsl-tonto/src/docs.rs",
+        "rust/ontograph-dsl-tonto/src/error.rs",
+        "rust/ontograph-dsl-tonto/src/lexer.rs",
+        "rust/ontograph-dsl-tonto/src/lib.rs",
+        "rust/ontograph-dsl-tonto/src/lower.rs",
+        "rust/ontograph-dsl-tonto/src/parser.rs",
+        "rust/ontograph-dsl-tonto/src/resolve.rs",
+        "rust/ontograph-dsl-tonto/src/writer.rs",
+        "rust/ontograph-dsl-tonto/tests/common/mod.rs",
+        "rust/ontograph-dsl-tonto/tests/corrections.rs",
+        "rust/ontograph-dsl-tonto/tests/gufo_round_trip.rs",
+        "rust/ontograph-dsl-tonto/tests/lowering.rs",
+        "rust/ontograph-dsl-tonto/tests/tonto_ast_conformance.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:48.311200+11:00",
+      "endAedt": "2026-12-14T02:52:48.471297+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-engine",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-engine/build.rs",
+        "rust/ontograph-engine/src/console.rs",
+        "rust/ontograph-engine/src/installed_regeneration.rs",
+        "rust/ontograph-engine/src/lib.rs",
+        "rust/ontograph-engine/src/ontouml_execution.rs",
+        "rust/ontograph-engine/src/ontouml_execution/linux.rs",
+        "rust/ontograph-engine/src/ontouml_execution/linux/tests.rs",
+        "rust/ontograph-engine/src/ontouml_execution/portable.rs",
+        "rust/ontograph-engine/src/ontouml_execution/test_fixtures.rs",
+        "rust/ontograph-engine/src/ontouml_execution/windows.rs",
+        "rust/ontograph-engine/src/ontouml_execution/windows/native.rs",
+        "rust/ontograph-engine/src/ontouml_execution/windows/tests.rs",
+        "rust/ontograph-engine/src/ontouml_regeneration.rs",
+        "rust/ontograph-engine/tests/ontouml_regeneration.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:48.481455+11:00",
+      "endAedt": "2026-12-14T02:52:48.634918+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-import-export",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-import-export/src/lib.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:48.649152+11:00",
+      "endAedt": "2026-12-14T02:52:48.692955+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-query",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-query/src/lib.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:48.702192+11:00",
+      "endAedt": "2026-12-14T02:52:48.719207+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-server",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-server/examples/canon_operator_reference_metadata.rs",
+        "rust/ontograph-server/examples/prepare_installed_receipt_workspace.rs",
+        "rust/ontograph-server/src/console.rs",
+        "rust/ontograph-server/src/console/promotion.rs",
+        "rust/ontograph-server/src/console_live_imports.rs",
+        "rust/ontograph-server/src/console_workflows.rs",
+        "rust/ontograph-server/src/folder_admission.rs",
+        "rust/ontograph-server/src/lib.rs",
+        "rust/ontograph-server/src/main.rs",
+        "rust/ontograph-server/src/regeneration_routes.rs",
+        "rust/ontograph-server/src/visualization_contract.rs",
+        "rust/ontograph-server/tests/c0_v01_admission.rs",
+        "rust/ontograph-server/tests/console_boundary.rs",
+        "rust/ontograph-server/tests/console_guarded_promotion.rs",
+        "rust/ontograph-server/tests/console_guarded_validation.rs",
+        "rust/ontograph-server/tests/console_live_imports.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:48.734076+11:00",
+      "endAedt": "2026-12-14T02:52:49.150129+11:00",
+      "executables": []
+    },
+    {
+      "name": "fmt-ontograph-storage",
+      "command": [
+        "rustfmt",
+        "--check",
+        "--edition",
+        "2021",
+        "rust/ontograph-storage/src/lib.rs",
+        "rust/ontograph-storage/src/runtime_backend.rs",
+        "rust/ontograph-storage/src/runtime_maintenance.rs",
+        "rust/ontograph-storage/src/runtime_native_adapter.rs",
+        "rust/ontograph-storage/src/runtime_native_backend.rs",
+        "rust/ontograph-storage/src/runtime_native_closed_profile.rs",
+        "rust/ontograph-storage/src/runtime_native_custody.rs",
+        "rust/ontograph-storage/src/runtime_native_factory.rs",
+        "rust/ontograph-storage/src/runtime_native_factory_control.rs",
+        "rust/ontograph-storage/src/runtime_native_production_component_codec.rs",
+        "rust/ontograph-storage/src/runtime_native_production_custody.rs",
+        "rust/ontograph-storage/src/runtime_native_production_journal.rs",
+        "rust/ontograph-storage/src/runtime_native_production_profile.rs",
+        "rust/ontograph-storage/src/runtime_native_worker.rs",
+        "rust/ontograph-storage/src/runtime_publication.rs",
+        "rust/ontograph-storage/src/runtime_query.rs",
+        "rust/ontograph-storage/src/runtime_receipts.rs",
+        "rust/ontograph-storage/tests/runtime_core_lifetime.rs",
+        "rust/ontograph-storage/tests/runtime_native_adapter/controls.rs",
+        "rust/ontograph-storage/tests/runtime_native_backend.rs",
+        "rust/ontograph-storage/tests/runtime_native_worker.rs",
+        "rust/ontograph-storage/tests/runtime_publication.rs"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:49.163796+11:00",
+      "endAedt": "2026-12-14T02:52:50.454070+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-core",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-core",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:52:50.454554+11:00",
+      "endAedt": "2026-12-14T02:58:34.505073+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-cli",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-cli",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:58:34.505532+11:00",
+      "endAedt": "2026-12-14T03:01:31.377558+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-dsl-tonto",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-dsl-tonto",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:01:31.377869+11:00",
+      "endAedt": "2026-12-14T03:03:53.689543+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-engine",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-engine",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:03:53.689884+11:00",
+      "endAedt": "2026-12-14T03:06:09.556469+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-import-export",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-import-export",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:06:09.556919+11:00",
+      "endAedt": "2026-12-14T03:08:25.870459+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-query",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-query",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:08:25.870934+11:00",
+      "endAedt": "2026-12-14T03:10:51.229887+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-server",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-server",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:10:51.230353+11:00",
+      "endAedt": "2026-12-14T03:13:26.322484+11:00",
+      "executables": []
+    },
+    {
+      "name": "lint-ontograph-storage",
+      "command": [
+        "cargo",
+        "clippy",
+        "-p",
+        "ontograph-storage",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:13:26.323048+11:00",
+      "endAedt": "2026-12-14T03:15:44.400828+11:00",
+      "executables": []
+    },
+    {
+      "name": "test-ontograph-cli",
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "ontograph-cli",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--message-format=json"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:15:44.401452+11:00",
+      "endAedt": "2026-12-14T03:20:38.206803+11:00",
+      "executables": [
+        {
+          "name": "ontouml_persisted_composition_readback-3302500c39d590b8",
+          "sha256": "ce80e2cb8861acc0819987944fca8df57fcb10c93a7b423a970f061342ef42b3"
+        },
+        {
+          "name": "ontouml_batch_038_gufo_projection-0c1e713be044949e",
+          "sha256": "c5b0c5d87715397432081ccf08774e12dd37a3ac3465d5281f5f4506d241bb9b"
+        },
+        {
+          "name": "ontouml_batch_019_identity_projection_lineage-5ba0b380024158d0",
+          "sha256": "e2a0b5c78322a02c0396dc0d074f046b1be2982113ed3d664b99c62724d33b9b"
+        },
+        {
+          "name": "ontouml_generalization_set_evidence-e82e2e5ace8c08f9",
+          "sha256": "ea308958ca581bd6e995e17a2e43e34bee811cdd990788cc75ecb1f78d4f9cc4"
+        },
+        {
+          "name": "ontouml_classifier_family_evidence-8e4ddcbeb06668d5",
+          "sha256": "292bb4e4eef0036fdeb1984c1b8d90ab4ac32b7d4648a22e6750b148d7ee271b"
+        },
+        {
+          "name": "ontouml_batch_012_method_output-db817c3890f77623",
+          "sha256": "30a6fa5882c5720a9d4983818ef7e9571eb1c872dd5724c15ccdd84cf45d0daa"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_036-34e4e69ea012b07c",
+          "sha256": "fdd185ba55ef46ba854b1f238f35628c4b8412bcd623a94555a678e21fbb3327"
+        },
+        {
+          "name": "gufo_catalog_roundtrip-015ff31abda7e877",
+          "sha256": "34d420079a65e6e3039acb5fa0f8d7ac3d5c3fa0298c28ec0608df9911708cdb"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027b-83d63ba739bdd525",
+          "sha256": "d57f5a5d22d834778d84e865c9cb2bafcea3c9d1496d54b9a159d1cd7f94730d"
+        },
+        {
+          "name": "full_owl_reasoner-a196dd5bdf5d0a1b",
+          "sha256": "1f9a829f8239b623860452400503e3fea74bdb71c4a94a9c66fdfb6e3c1370b6"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_021-655f269d5f798e58",
+          "sha256": "e776be3aa4e132e7ccfe72cf5f6f47f4389c9c4518402dfe7fd6c873a3c8b686"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_003-76e5fbefa1f20b76",
+          "sha256": "7e81c10b80d3c96ac75a8c6fb94186a2fb0f0e48c46bc939f6563b60e40eb5f0"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_011-c80e6974951afe2a",
+          "sha256": "d1a90790953c8b2755810849f1d8cca89ec4eaa82ee2766f24ad48d902d5317a"
+        },
+        {
+          "name": "ontouml_validator_candidates-86d2feab067f6250",
+          "sha256": "57c491cd316961806e01edc2e2b1012671bcdc37e56b9a4d4b96fd77c646fd2c"
+        },
+        {
+          "name": "ontouml_relation_family_acceptance-8f494aaad1b48ce2",
+          "sha256": "79fc6cf81e07cd7c606d57f332479e73c672b77749892a436fb2bda7fef67e34"
+        },
+        {
+          "name": "ontouml_batch_022_versioning_supersession-8d47ef6fbd893728",
+          "sha256": "1e41f4741bfe776128a5f1268df242727a3e131d8f56acfadfffc0cd6ec0bee8"
+        },
+        {
+          "name": "ontouml_member_parthood_validation-ece57c85089bab5e",
+          "sha256": "1881314ecfee9fd0aff6ee7386ce6c7bb651a84e009f13f4ca934c50789fe333"
+        },
+        {
+          "name": "ontouml_dependence_relator_foundation_validation-8c194bb223f3c992",
+          "sha256": "3a18d44e6fc7aebca65e388bf91139f9732799e8a9deec44cba87eb02c5693bb"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_039-0a3e9d6d40ddbac5",
+          "sha256": "14493859a64b6cf8e5ddaa0c634fea257bc76ef5b04d2cc83efbfc0ea4009155"
+        },
+        {
+          "name": "gufo_mereology-7c43316cb6812d26",
+          "sha256": "9aed18433775227c85e2061488ae7985a707d7b398cf48295412e929da4356f9"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_029-6844792d4f886588",
+          "sha256": "57687c0b7d592bae6552b6fff05e15a9f0ec45f2cb625eda1481a41ee982c5b9"
+        },
+        {
+          "name": "gufo_batch_006_expressivity-7e397f34f7c0f35a",
+          "sha256": "950b96d24cca5eb7ff4bf2774edc9f4b9ba9906bb25eb51383b2edfa13c9319a"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_024-58ba6ba1e4ff2ba7",
+          "sha256": "920ed63a295708facdb1cf0170834c6f62f228fcfac907ad05e17ce419f8d0a7"
+        },
+        {
+          "name": "source_refinement_resources-6f787d2b3a89a966",
+          "sha256": "ed036f5507047af6a6ff9a8fdc13d39e5b06b3755aa040245d493c29144f166b"
+        },
+        {
+          "name": "active_canon_model_review-203d7e65636414c4",
+          "sha256": "84a565b9d7824669c8fa99393bfae2da9801e53fd0c2a525a2c6b404a1dc2c70"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_014-6f0c65cfb4d68e62",
+          "sha256": "26334b8f3b334aadee1842df6f2f390dfb35b047dd05e7cdfd63b55885175000"
+        },
+        {
+          "name": "ontouml_source_composition-fb1fadc118fb9acd",
+          "sha256": "a89d274d354c710552438913a81532f610bd63108918eab3400f2e53c266aae0"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_006-607a88aae6935118",
+          "sha256": "cffdb957c277cf85fdc4e2ffbdf31fd28152a157a0c2ee2feecbc49d31690a01"
+        },
+        {
+          "name": "ontouml_batch_036_foundational_partition_evidence-4c6488f58688ebef",
+          "sha256": "e4d8c2d31bb0bfc4eb4ab99dfedf8f72b8c296cd5ac328f3c3d765fcf775c7fa"
+        },
+        {
+          "name": "ontouml_patterns_antipatterns_acceptance-fdbaebd25acd638a",
+          "sha256": "3eccc28b8ed6c836b2640fa9bbd19bf15dc01d93729531277bc45b0731bd04ef"
+        },
+        {
+          "name": "ontouml_event_normative_acceptance-a4010726be996b38",
+          "sha256": "fb41352e94f51478089d8fc35257651542f280a29e2e2fae2cea460a931f51cb"
+        },
+        {
+          "name": "ontouml_canon_validation-9c430aa9dd2c32ab",
+          "sha256": "e12ac46fb73173397b753630e744b974d95da832635a90162af4c4c8ea039506"
+        },
+        {
+          "name": "ontouml_batch_010_evidence_kind-f451b6aa7314be0b",
+          "sha256": "0da488b7ed380fd072f1a22d0df6a61d34d765aed0c9df09192f47342db152ae"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_034-b391361fb730a831",
+          "sha256": "770efc5df855aa3d358eba8865632319bf790b06ba601ea6723c5730863a9398"
+        },
+        {
+          "name": "gufo_batch_009_validation_output-999c4c8477d84a9f",
+          "sha256": "7a3124ea9ebc396ceddd28a9ca5458949f3cf0951c76d82bf79a79effba9bdb3"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_026-fea7548df6976eeb",
+          "sha256": "5c195f2a908e176c165ce7e1e3830be2883ca03fe023339bd2952d622d806b88"
+        },
+        {
+          "name": "ufo_moment_quality_evidence-4641568e359e0038",
+          "sha256": "0c19d233e9d39363f10a32f8102fcd6ad08da0bf1102055b4e9b433e5a35038b"
+        },
+        {
+          "name": "conformance_command-5c6eca7f3b340ba8",
+          "sha256": "ca5591cebdebe357ec17c07eec79cbe0f0665a114f120ff1572ddce43bcdec33"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_019-4c69bf42cfc478cd",
+          "sha256": "cde0e298a5f89c72a4092c9217d6b2ded39dde1e88cccc1ea2b993046e30485b"
+        },
+        {
+          "name": "ontouml_subquantity_parthood_validation-f65565fa07643449",
+          "sha256": "8031c361d8443c73aacbc69bf48a7712bc5274d4975f3abe1a2b0ad0bca20b1c"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_009-b62dd244abcf06e1",
+          "sha256": "27b12ec67ed1178149c3b48ccbc5aa67e91139fa15048d7fb503a087bd3b7879"
+        },
+        {
+          "name": "ontouml_positive_pattern_review-ffff9ef65bb2947e",
+          "sha256": "a6c7fc2e0160cc7451f3111b5e2bd31b4e4ed510f86a996f5550527653f30e0b"
+        },
+        {
+          "name": "ontouml_batch_039_gufo_projection-fb4c14227f2ca105",
+          "sha256": "8de21d6ec37bf051e664f9c7cbe46eecfc08120baac4f762dafe4bdfc00e4e00"
+        },
+        {
+          "name": "ontouml_batch_020_phase_partition_lifecycle-769f94dd36596d0e",
+          "sha256": "2c6e1d8245d9fa8395f46221695562383366672836c598c18f72c205c73ef628"
+        },
+        {
+          "name": "ontouml_gufo_examples-de9dbb86a659af31",
+          "sha256": "d4e39a2659ff694d967d2e54d3f7673b110a4d52e043863001624ab2a03dcb36"
+        },
+        {
+          "name": "ontouml_component_parthood_validation-0a59ada0c3ca7cd1",
+          "sha256": "95e916a98e6e0c920cf0978b48dc0bdce229ed93d3015cf09a513e65a83fbde3"
+        },
+        {
+          "name": "ontouml_batch_013_source_local_extension-8b1a152ec8b343a5",
+          "sha256": "7e7cd92e4f3b29914a8321709ef3c7ebe52985010ccb9edd2cc9f9219bd4b101"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_037-a1c3f765370c25ba",
+          "sha256": "03fb39777ccfce0b772454787582eddae7487f568cf0bd5f4f1b631c691f0a99"
+        },
+        {
+          "name": "gufo_events_situations-4635c560d4859cde",
+          "sha256": "b468767a173ff7353daf71e78089445b10703a812d22841ea8f8990891c38d7a"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027c-50e1d6e1656530e5",
+          "sha256": "9406557bed7fdfa35e75f7969993590e25dbd07f97c98f47f37256264864e6bf"
+        },
+        {
+          "name": "gufo_aspects_relators-1acacde98ea1d0b0",
+          "sha256": "afe44d3b4a83e2f1e1b92280f998d77f4e006e609205421ad1087e129f4c338a"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_022-0f7f2395e28421ad",
+          "sha256": "f3a86c6d5ca8494fa0f03b6aad778c0e330b8c11172f86acf0a69d626026e4fd"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_005-1c186092c6b2a94b",
+          "sha256": "721be563991615551003bfde19e70e28a572fd548528635739736ba22588c391"
+        },
+        {
+          "name": "ontouml_batch_018_event_current_state_lineage-5ea67085339dff5b",
+          "sha256": "f6a2f8ec23ca83bb73308769628f3faf515f1a840df686b5af3192d173e064a3"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_012-a53b0018e3cb6b8a",
+          "sha256": "db5016943b007c1d8a12f2eab5d79ff90a9081892668247913d61ce91cde6ec5"
+        },
+        {
+          "name": "serve_diagnostics-83822caf70c55b31",
+          "sha256": "0a6e00b926612f56c77fc2dc6ce964ffc7f4dbf0af315938a556d5b8b018616d"
+        },
+        {
+          "name": "ontouml_relation_family_validation-020a564706f42d9c",
+          "sha256": "2b7c0b7a39826e4ecc1a1133e008af93ef4005fd44b9ae8c2a31e31dc4a97b9f"
+        },
+        {
+          "name": "ontouml_batch_034_import_identity_rigidity-a15e85fcccec5281",
+          "sha256": "2acef7c31a99fcb7f6520745991c615d2a0ee5898a8902559f2ed12a937c198b"
+        },
+        {
+          "name": "ontouml_mereology_generalization_acceptance-d343365ed7f0acc0",
+          "sha256": "92966744166c29957ba6ce76044a0cedd8b5f248e83e5488a3a02d3a99529219"
+        },
+        {
+          "name": "ontouml_engine_readiness-a227be353021e5a3",
+          "sha256": "738196320609ca3763f649a33d0df5975241694bd5d07bec3d320ab5e5ff4f28"
+        },
+        {
+          "name": "ontouml_canon_guidance-b079b98b84a5e311",
+          "sha256": "ddb8eaa4962024233839cb89cb0c7cbd767ae48bb3380716eb45082266e35ae6"
+        },
+        {
+          "name": "installed_regeneration-c712d4b9f3c41f5a",
+          "sha256": "24a61b7d2d6977ce535fd6cd2eccc45688fde6c1cbdb452a3611c51ca1dc2fbc"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_030-b56ac41d170b4ea6",
+          "sha256": "fae2ccad4498a453ec5a6f0c895b400e9aae3471ae20e8ca30df73555dd97bbf"
+        },
+        {
+          "name": "gufo_batch_007_taxonomy-cc615fe04989d80b",
+          "sha256": "1cfe9b917d276f10cd05da86b556521b7dff1f784b8f9c5f227a65863c46f854"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_024_correction-e8deb66a7e45dd32",
+          "sha256": "86de744ca1489d00c4348aab41c4330c92b843ca3b9d83f94dafa7cfb2aa6f2f"
+        },
+        {
+          "name": "strict_rdf_graph_comparison-89eb6dfd6abceff9",
+          "sha256": "252b0b937bc71f80f36c79340ddd4d37c3655be24ace7f1f9a8dfc5e4889f9b7"
+        },
+        {
+          "name": "active_canon_model_validation-998111534e165932",
+          "sha256": "c0005f26a2d910d4aac5bc5e1021e85fe1fa9d43ac6179355bbf09c1062dd7b9"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_015-99bf289635b3248b",
+          "sha256": "18ad352809a808985b5e83495c355592514a8721737a2a6e4411f9af251fe7ea"
+        },
+        {
+          "name": "ontouml_source_validation-a60d726c790beeea",
+          "sha256": "6250353adece6bcdf4ca9b3e941b566f432ef5537a67eb8eb0c77f9747e146c5"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_007-696e584321fd4373",
+          "sha256": "f37404921e4b37cc67f831189d0b953eadf315582976f48e509309fb9a1f2c1e"
+        },
+        {
+          "name": "ontouml_batch_037_gufo_projection-5524c1acf545b32d",
+          "sha256": "00f9fccc2aadea4e9c60c0df6545a743e4dad63076fed3314c2d55b78dbe8138"
+        },
+        {
+          "name": "ontouml_persisted_composition_consistency-7393623052dd2ad9",
+          "sha256": "5f365a9fff23d9675fcc9bb6c840c8646bea0a662352dbff6a8ddb070076cfc2"
+        },
+        {
+          "name": "ontograph",
+          "sha256": "fca6caa713785a3c3170a89893faab6528978718b9614239736715e7a7a1d8a8"
+        },
+        {
+          "name": "ontouml_exchange_normalization-ee1315214eb562c6",
+          "sha256": "ae1768fbf97302534e537660f1469122d6316f5f736a81ff3616f053b0f8af69"
+        },
+        {
+          "name": "ontouml_classifier_family_acceptance-81ccb650819e4ba5",
+          "sha256": "173f4359b5c789a95df033fb0b524584908d4bcb5bd3219ff572043598eba882"
+        },
+        {
+          "name": "ontouml_batch_011_stratum_scope-de2c45c5cb9021a0",
+          "sha256": "bdfc00cfa83e06214b4fcac358f04315cab4a0d48886c1b4e7b82bc3aa0ca743"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_035-575ab782bc92af7c",
+          "sha256": "61e6d03694f9806efa732c6027e55bc459f85f034a4dac6df60280a91e7322cd"
+        },
+        {
+          "name": "gufo_catalog_persisted_consumer-dd19293ec05e7844",
+          "sha256": "b3adc1c8054c8a085bebaa0bd24c8b45e3219eb8f206c4567b8e858164945325"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027a-9adad905bd87137c",
+          "sha256": "50dee1b35b8f3054b7bef339500c1cb42e8194d934a7630615dbf17897cb583f"
+        },
+        {
+          "name": "conformance_source_operations-ab7d303ef2a2ac01",
+          "sha256": "9d054560b2ea28baf1a79264a61a941e118d7519d6d94dd4c50757a93e16ed1b"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_020-d0e6319c1292d1d4",
+          "sha256": "ddd4a8b90097e7500d98086c4b05962b1ca9bd353b6b846734d43882b7ec4d80"
+        },
+        {
+          "name": "workspace_multi_model-b5aa0f4d6670fc87",
+          "sha256": "be19354886a73f15cc62c6dd2d3c7f3ad9b050aa9afb194373fbb148f59c3afc"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_002-3d0df4b044e556fb",
+          "sha256": "4087cf2e384d78124bee19c8cabe00b43f1f27bd3b2e67d45a5a91f69368ea82"
+        },
+        {
+          "name": "ontouml_ufo_rules_table3-7f895e26b88f0a71",
+          "sha256": "36854f09e1431e1a976c2dcb9717bcc60bdb2928fd8b08e3fade900e72865913"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_010-3b90d367ae07f2ac",
+          "sha256": "08c585b31572ac2c125fd4dafdcebe3db026edac38c6bca366257848b7a84328"
+        },
+        {
+          "name": "ontouml_qualified_time-dcd277bcd39f7399",
+          "sha256": "3a535e71502299740ea067163f640de4847aab054977576f88b6e27f2ec4f03c"
+        },
+        {
+          "name": "ontouml_batch_021_antipattern_diagnostics-b45e57444a503c60",
+          "sha256": "34227440f5be5d9ef97991789ce1f5dc36b06cc7d81e2eb49c84cccbd6cfa6f5"
+        },
+        {
+          "name": "ontouml_gufo_projection_acceptance-b2cbc786ed4cdc0e",
+          "sha256": "be04b630ed49fa2ef9823575d7fddb5e56a520308b8b5376fcdf2e7f96d49cff"
+        },
+        {
+          "name": "ontouml_composition_ufo_rule_findings-59638bf06cf95bcd",
+          "sha256": "a8b881f4caf3906c812293597586df7d6cfaa2f7d2f54ba0a294c69d1485d064"
+        },
+        {
+          "name": "ontouml_batch_014_type_individual_source_role-de7b55a6424bc1a3",
+          "sha256": "f5b120be3a4e5a7581050f3c69da2de6d052cf5cea7035ceab143be2c6a3a3f3"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_038-39e3e659a8242c77",
+          "sha256": "1d83e888860b9c321cb1c5b1ffcae70091e99e61c6d723376d2c5009d5ddec9d"
+        },
+        {
+          "name": "gufo_higher_order_types-fd9a7df4984f81f3",
+          "sha256": "59d1e48bb7c6913e41d99bd9ba4efa267430fe31fc72f456ff941a80440fd9ee"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027d-ac58ae1202679755",
+          "sha256": "8f0709ddc4780e1e80042c1f3da4542e09a7f8b55993e697a2bf482ea8f4a86d"
+        },
+        {
+          "name": "gufo_batch_005_evidence-59419e070b1b774f",
+          "sha256": "cfcf91528924d276d9bbaedebcc45f20324c81b98a916eb38c6bfab33fca6c59"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_023-ae3024ce130a939e",
+          "sha256": "eb44df5169c043ea917f32422b62e257e01d252062d1c605c1721d1239b7181f"
+        },
+        {
+          "name": "source_finding_budget-268fe6b53ffe45fe",
+          "sha256": "322cd6920bd6b0fd2d125334670da8d21a482c659d05d303738fa6d8ef2dfae6"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_013-1c37b714e5e5dca2",
+          "sha256": "2776869a7a63b2d78b8ed991971ec98e640928e2c7e2d675d077d854c404385b"
+        },
+        {
+          "name": "ontouml_relator_validation-a21abd92fc14a241",
+          "sha256": "6572c9b7dbe8a94eff0b5315d8f5384ce151792e3c7e2e3f44b156baab9e863f"
+        },
+        {
+          "name": "ontograph-95131743c2132e41",
+          "sha256": "54edfba7cfb40881db09e79bccc6a151d786b402906947b9019cd3f15f1540b1"
+        },
+        {
+          "name": "ontouml_batch_035_spec_diagnostic_evidence-74042aa9855fc073",
+          "sha256": "741b7bc1160e40049394c7f805458478c9edec61899a880d90abaa05fc6fb81e"
+        },
+        {
+          "name": "ontouml_nonsortal_classifier_evidence-75cb9f62cc5e9209",
+          "sha256": "bf35b6790b59b723303443555ff5b129d56fc9f4832d915551156de74389d09e"
+        },
+        {
+          "name": "ontouml_batch_015_kind_identity_provider-bde39f1115ff3fdf",
+          "sha256": "1e9774e54980fbe0b7309684b419eff1d71eb87de0cb5446b20de8eff1e20509"
+        },
+        {
+          "name": "ontouml_event_foundation_evidence-22189a1a5c9c70b4",
+          "sha256": "e626eebeefb1ea9af0634beaf62d7114c0ea068937a20553f0a9bb5e3ca45237"
+        },
+        {
+          "name": "ontouml_canon_readiness-b0cacf60f499d5d0",
+          "sha256": "db78db8cddaf1234c7468ecdeb78e835d3015e4ec9b76c1af774c404cbcae2d0"
+        },
+        {
+          "name": "nine1_profile_fail_closed-5956bab4e91b15e2",
+          "sha256": "435599ee485382fee095e334ae4c9ffaadd7a011abc9ec1b5e02a019730c1771"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_031-2277c23204b1cec2",
+          "sha256": "26caebe02e1ebe9ffbb6e91a63381a9e617e3d046011a7c65225546ffbce9385"
+        },
+        {
+          "name": "gufo_batch_008_reification-d61b42bb4bc7a9e2",
+          "sha256": "52d69452a394c379a8118ff2eb0e693dac5de671e471cb10d6b560c7b140cc68"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_025-3236c5fa626acc43",
+          "sha256": "7ea3c049310572c3dddfb0f231d03308f21df027e00dcec9ed257b8b440126fb"
+        },
+        {
+          "name": "tonto_commands-cbff1e260c3bfa3f",
+          "sha256": "2a6725dc0020bdaab3d204bbc964af3bcfc472276aa0ae612a903bfffa41ac40"
+        },
+        {
+          "name": "canon_catalogue_input-a2490082a7297ec7",
+          "sha256": "fc18bcc009d475bade1e47c1164f4b15a2ef2d8ce9c7a1fcf36e65f7576dcd92"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_018-c328f1741192adbd",
+          "sha256": "12648433f0a7ce8c599b931c6a5ef092069f0d4e922d8f439b93828a23e2ca1c"
+        },
+        {
+          "name": "ontouml_subcollection_parthood_validation-71289563214ce24f",
+          "sha256": "8d089c4369b32157b7485804ad80b1f2a6678428943ba5c3b49cf752cac6d432"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_008-3881f6b0a7330a75",
+          "sha256": "b367f493f7af531e28eae1c3423faaa56c154cf951bd4af051b56e65915411db"
+        },
+        {
+          "name": "ontograph_cli-f9114bfa72d06158",
+          "sha256": "8232d9f121e532348fd1efd19dcb9d5e0f0dc3e79fba24645644efa39908517f"
+        }
+      ],
+      "reportedTestTotals": {
+        "pass": 220,
+        "fail": 0,
+        "ignored": 1
+      }
+    },
+    {
+      "name": "test-ontograph-core",
+      "command": [
+        "cargo",
+        "test",
+        "-p",
+        "ontograph-core",
+        "-j",
+        "1",
+        "--locked",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--message-format=json"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:20:38.207244+11:00",
+      "endAedt": "2026-12-14T03:48:22.475950+11:00",
+      "executables": [
+        {
+          "name": "candidate_assertion_supersession-6b428c8aa150580b",
+          "sha256": "b844b3104aca1e7f57a220d88a77181189d610c5da1114ca5d00ce336043ba19"
+        },
+        {
+          "name": "ontouml_batch_010_evidence_kind-fd679d6575df1cf7",
+          "sha256": "4aa54a1ce0f8020bec089aced11e85e49a0b6d57448595531c3a5b6a7874e0a4"
+        },
+        {
+          "name": "ontouml_dependence_relator_foundation_validation-5dcd96db13598d8d",
+          "sha256": "9df15cec0c2d5f9b2da4e796787d7b2099aa6b750a5d18a978b9727953f09c55"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_002-9d6a6fdb62c51134",
+          "sha256": "6e7ce6a0cbeaa25a6601789e3a326ae1b603481dff682d256878f5aa7ca0b3a4"
+        },
+        {
+          "name": "source_tma_a01_characterization-85eb58dacac7595d",
+          "sha256": "222a08e937964c38848c72c26068276f3df86ccae63a45052cc70f6e00ec69ba"
+        },
+        {
+          "name": "domain_profile_adoption_evidence-bef6bc1fbd5ae84a",
+          "sha256": "30cca52262fe01bdf78cc3e4f87e8bc4f48bdf28bda47e69363ebac740b510bf"
+        },
+        {
+          "name": "ontouml_subquantity_parthood_validation-226ca3c549769853",
+          "sha256": "0ad61c8cf8107cc87d7acb1ab31d2bef3f8be8635fba41ebb83bc25477c15d64"
+        },
+        {
+          "name": "gufo_catalog_persisted_consumer-e3fe4852f7138785",
+          "sha256": "a1ed1311c5a86412ac6ff182fa25f2e068fc109650e8a092ee14020d8068b384"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_024-838b24f06290fc25",
+          "sha256": "877dbc67c4ca9452b88d6a2fee066eddf3fd31cac35f6945c797a0161ae7993a"
+        },
+        {
+          "name": "source_composition_gufo_alignment-575be05a8e85e647",
+          "sha256": "de7f7998e65f4e39c919c9dcb42ba35124e198f57b1ce38ea59c58baaa2d8447"
+        },
+        {
+          "name": "gufo_transformation_catalog_registry-b2521719591fecf8",
+          "sha256": "60001c8adaa68254aa9545fed6adc08cf077e33ab95f17302bd70e6a53eb5950"
+        },
+        {
+          "name": "active_canon_model_review-08188b870d4d6ed6",
+          "sha256": "e56d220cf86359b792fa3290abf23025f2c8e17b100d8b53e8fddbd3c5e21e2a"
+        },
+        {
+          "name": "ontouml_canon_release_evidence-56ce86bc826ad9e0",
+          "sha256": "eec9a3fc4fc25d03c9e351bbc2c274a88746538fd625ea718500bed1c7f0ac13"
+        },
+        {
+          "name": "ontouml_batch_038_gufo_projection-534b9892d85e3d61",
+          "sha256": "d3013d00d64b7a14151128c92d52bdde9c58a895c0867435e92251d62bc3fa53"
+        },
+        {
+          "name": "source_property_structure-1dfa111bd94ec519",
+          "sha256": "f575a478d8847988dbafbb9315c66f08843a7c5eaea4074736476eb3809e50ab"
+        },
+        {
+          "name": "domain_classifier_bootstrap-6613866be524af8f",
+          "sha256": "a863b4619a6f7c5b67db8edfc0f93c82a6224411db45367b7af05c3e8d888118"
+        },
+        {
+          "name": "ontouml_role_membership_history-eb3d79243f9cd850",
+          "sha256": "7ab910060aa4a4c15e17ee3626e8a72dc60da961a581f8f2fdd917d0d11480d1"
+        },
+        {
+          "name": "gufo_batch_006_expressivity-97040a7ac92f98a1",
+          "sha256": "33792e05e3637d1d71c77375a61aab941d24b2db031b6ae31b4afff63b277102"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_020-555776dc60a5a1ad",
+          "sha256": "0c8a2acd29330fdeccd3611eab866ffcf42810bfc1b43083bcb5837b605fd257"
+        },
+        {
+          "name": "gufo_higher_order_types-78b28f1bb0b81673",
+          "sha256": "b4d9e88c80c2c216285e6aababff41876490c0276e3384753a7821c2e63db818"
+        },
+        {
+          "name": "sb189_bridge_demo_workflow-323c93b65cd13ee3",
+          "sha256": "4570bc24fca6dd005d17e2ae832d30f75cd98ff83e95b8a980ea396a802d965b"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_038-db1f46902987957f",
+          "sha256": "ad64f65c692fe33c9eb852ddd8823a80b1a248fb2c84a1876d4650f5a4bbfd15"
+        },
+        {
+          "name": "ontouml_batch_034_import_identity_rigidity-69be3b257a5cfba3",
+          "sha256": "cf6301f392174daf540c5cd93bd002d143d632fa55f03a714aac038ea662529d"
+        },
+        {
+          "name": "source_numeric_properties-4397a22b46a6a258",
+          "sha256": "8f9c641d002dcc4821375814ef30b88820c8b520d41196af50ef50988d584368"
+        },
+        {
+          "name": "console_workflow_starter-3c5791d0f07e0618",
+          "sha256": "f3c7ab222449b608a7c00b0b4ccf80e890ac1d70aa78a8938bea2d5a78e45510"
+        },
+        {
+          "name": "ontouml_positive_pattern_review-b63754cbfe1fad39",
+          "sha256": "8fb8531800d8e5d1fbb94c9bde1655153ed12eb7cc913edad205a31d548a381b"
+        },
+        {
+          "name": "governance_state_history-4b31fe05255c1720",
+          "sha256": "ac3ec41d785315a44de726a48ed013616f9fffc5df639ade387f8cff1bf159b7"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_014-cb001caa775487fb",
+          "sha256": "c5c9dae3bf0c617ef50706e068043a913dcf35cd664ae78e539a2e4813d70322"
+        },
+        {
+          "name": "proposal_promotion_transition-7c75c4e74deac61b",
+          "sha256": "ce9050c8516bfe4cb0b7a3b79e4d4c7da66b79d2999f0655723aade696a0bc48"
+        },
+        {
+          "name": "workspace_capture-f663d93951d31817",
+          "sha256": "ab1e4ca93c5fb0b2d89b3743c2dc8575d5aadf6eec277e60ff46f208f3fa889c"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_034-468f252025bb7f87",
+          "sha256": "5a7f8b0ad8d7875fa88d83d26ea3d9eca95e9858ef2816ec0a46a3167a10ddf9"
+        },
+        {
+          "name": "ontouml_batch_019_identity_projection_lineage-2ee171ba22304322",
+          "sha256": "c7a413f8a29a681f5278119c3a26f850fe8df2ab3e47728081b14692a00aea0e"
+        },
+        {
+          "name": "source_mereology_closure-37d8e1fcde78d6d7",
+          "sha256": "8b58b0c973d0105e6b0d92df085ec98d0b217b6c804650b50c19de9ad7aa361f"
+        },
+        {
+          "name": "cli_diagnostics-64a76fe52fe2b33c",
+          "sha256": "d525c8bd78e7212890d8b9ad1a66e023c371ec452acc68f521a668d1cc4d5be7"
+        },
+        {
+          "name": "ontouml_import_source_inventory-1a0352e701f80637",
+          "sha256": "4e33d68a3d6d7bdd6698927c0d366903e668e187990c8b0f00539e8375305bdb"
+        },
+        {
+          "name": "topology_inventory_linked_record_query_packets-8136950453ce6644",
+          "sha256": "2b134ca5588afd5cac66c79057bc265bcd417ba16607bc219dbcf2f035417a7d"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_010-14a6a20485e05264",
+          "sha256": "ada69cfed546a21a39aa3db62036db5d71138f752afa94e0aaa94d5afc7ebf6f"
+        },
+        {
+          "name": "genealogy_records-7314d049fd0da2b8",
+          "sha256": "0d7a6abf7d68281c8e58801afcdcdc39904c334f7e38ff44b09682f219ceffd7"
+        },
+        {
+          "name": "pinned_shacl_sparql-23199be1db873a20",
+          "sha256": "02956d8943188a4e138dea1e822366e9da8c68f1705d709502b665bc040990e1"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027d-df8619bdb4846eba",
+          "sha256": "32852c8f2ca996efe3007d2793db0a053cf5373f2518fe0e458a69dd2997f84c"
+        },
+        {
+          "name": "ontouml_batch_013_source_local_extension-e450b0617f534522",
+          "sha256": "01be7f0d91c693bd3d2bc06d53c232b565dc3f09f7528ebd94f948c9af8e6feb"
+        },
+        {
+          "name": "source_historical_dependence-33aec49b1fbe4a41",
+          "sha256": "bb40bf7a12c6b5e815e7e626e2eebfdb7dc8de172bf2c8d46f4158b760ac038c"
+        },
+        {
+          "name": "cartridge_product_compatibility-fce4ddd662426735",
+          "sha256": "37303ef508eaa0223ed1aa5337d3791f1530533f2f763f6288be05a1906f95cc"
+        },
+        {
+          "name": "ontouml_exchange_normalization-df2e62826e09d3b9",
+          "sha256": "ef15ab56036c3a9176dd8af53375a59a7e0ff7238a738725171274f8df7f314d"
+        },
+        {
+          "name": "ontograph_core-30a3ab1143c27b7f",
+          "sha256": "83c6b6b1cb9cc5bb4967ea6b1919e31370bc18178f731bd99df3d91c2ba6c96f"
+        },
+        {
+          "name": "source_typed_facet_order-2a776d13f6a2863c",
+          "sha256": "22cc0ee732e9a48a384345a584e50a2e477ebac5be81e6bb4e2740b24e15f859"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_006-94034c159e36108b",
+          "sha256": "93032aa96ea18ae168b49308e3531b7672575a988038ac9ab37710645ba48441"
+        },
+        {
+          "name": "file_native_handoff-aee24438df341dd0",
+          "sha256": "3a9463a2201b0bc725ed6ada6347984d26ba42b748593e55de6f16b1d789b68e"
+        },
+        {
+          "name": "ontouml_validator_candidates-1649292a4f6642b8",
+          "sha256": "4a6e76c0dfaaf9766f68eedbf9dcfb583ab77c06ca010870c7ea2246a5af5c12"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_026-33c8bac6959e0c5f",
+          "sha256": "5e17778269a3bf079a893308b9cdb3645900b143081fb111451d0ee15b83456b"
+        },
+        {
+          "name": "brain_run_contract_spec-528bc6441d53f308",
+          "sha256": "e3bbfbf25adae1195c2d1a1b5a544edaaab7086175060074e7a9bf42f206e067"
+        },
+        {
+          "name": "ontological_validation_calculus-1a3d6daf92ca2da6",
+          "sha256": "f598af0de9911b6d2b497cb3915ccfcae96137f06f62a44ba4410252267685dc"
+        },
+        {
+          "name": "ontouml_component_parthood_validation-f536915801bc07a0",
+          "sha256": "dda02bd6b72798cd69f500e72fff90b72f3235c5d1c8cfe7db04989787122d46"
+        },
+        {
+          "name": "source_generalization_set_transformation-c2c87c3e12eac00f",
+          "sha256": "2a404c9c1066e395dac843ff17c33a9fdd05c13901e33acc1aa02b3047c76a2c"
+        },
+        {
+          "name": "source_semirigid_hierarchy-bfea75d144c233b5",
+          "sha256": "c441adaa42af54dcdf82773f8cf8454cfe0c4b53ce5159b5414126457c21b697"
+        },
+        {
+          "name": "ontouml_canon_cartridge-47a9dda51c52f5e8",
+          "sha256": "cfee3f2e1d52ab02d166db9d468c6f9c50fe91d1a7a17fa8e8d25b35bd27249e"
+        },
+        {
+          "name": "domain_mapping_bootstrap-6be5b554b948d39e",
+          "sha256": "ff1a71889dd0fe7fae703a42092c5b79e2410f688cd644c49b696c3fcc3ce305"
+        },
+        {
+          "name": "ontouml_subcollection_parthood_validation-8dddf8435ef3ba4c",
+          "sha256": "67b5a7ff51f0f591257053b79bdc8479714687f4c8ade1c0e8c5e6cb1822589d"
+        },
+        {
+          "name": "gufo_batch_009_validation_output-c8ed818a5da238f3",
+          "sha256": "c8c198c373ebf4b098d8be55971b2d2ee82f65dc452eb86ae97c9e278be59e21"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_023-cddda828d24e12b3",
+          "sha256": "093c536ffbc3a68e39ec21180315a6f09e893260eb4cd8e0bce25cf398d595db"
+        },
+        {
+          "name": "source_class_classification-4132dd43352167ad",
+          "sha256": "56ecf84b9e2b246768a5e71ed621b0b24a0c59cbb40cd4e5b0a0f8d17feb88e9"
+        },
+        {
+          "name": "gufo_source_admission-85c961abd1e86224",
+          "sha256": "075b657dc7a45a42e65a9995853a63c724fd063b5369e3dff644a36f3b679675"
+        },
+        {
+          "name": "active_canon_import_plan_validation-1b766fb1688f269c",
+          "sha256": "aa5b0c43f1c5e077398fc0fc2db0d35ffb1d4277e4600d8a8e03a0afc76f65cd"
+        },
+        {
+          "name": "ontouml_canon_readiness-1b457a57324c76fe",
+          "sha256": "7635a3f249789c0e00cf8f946306bcc992701ed6203a7db13755b62305ceb9d7"
+        },
+        {
+          "name": "ontouml_batch_037_gufo_projection-1a8d9cd968f90bb2",
+          "sha256": "97da55dfee1eadcb26b093427de952cbbc057d0bbd70179c042a2ca27adb1b42"
+        },
+        {
+          "name": "current_file_capture-d4f47b62b6252898",
+          "sha256": "e2a8bf269bddf8ad562382b772e3b95aa3c3fecfe2428decbf8bf4bdced214eb"
+        },
+        {
+          "name": "ontouml_relator_validation-5397b8e3f3bd8dce",
+          "sha256": "39daa0f0ed5ccd4e9420b69b59f9f94321877c7bb84de6f8456f370f1637bd3f"
+        },
+        {
+          "name": "source_property_refinement-8bc46e50f780774f",
+          "sha256": "5bd22e280f93123aa73687423d5f7e0e8841e589cba306964368b96e53c72272"
+        },
+        {
+          "name": "gufo_batch_005_evidence-1e93543d0cb1eed2",
+          "sha256": "30d6390f65ac51f3c87f4b9c52edb1f230013377bd1770a50dffbecbba88c4c5"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_019-dc2f5beb0280c292",
+          "sha256": "921195d5a0038ffc67fe37034e1b0e53c9daf97f208851ee07ebf47f138577ba"
+        },
+        {
+          "name": "workspace_lane_registration-ae63ce983daca454",
+          "sha256": "ee872d322d3b7ee5d19474bb6ed0c094bca299a70fb5378396ba9a68fab45b62"
+        },
+        {
+          "name": "rust_core_parity-b8dc6e87d8f05db5",
+          "sha256": "a85c069188d649ef5f643a7741d8a9a19a96fdbcd582bac2413376319a642937"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_037-c9ebe50107b6c421",
+          "sha256": "eb8ba259571feb5db9f84fc56c9ec328398c2d85654e6165ef5b72751beba96d"
+        },
+        {
+          "name": "source_nature_compatibility-4f0d6121c6a89988",
+          "sha256": "3414804a075cf5f010efd59508e02658fab608e3f6704eacc1706df98b45ac9a"
+        },
+        {
+          "name": "ontouml_batch_022_versioning_supersession-0683f1e027548d3d",
+          "sha256": "f95b555b38241aa835aedd8e6923ca7da24f57f104478d6465214225dc77bb04"
+        },
+        {
+          "name": "console_source_import_canonical-26bc6c4e5accf089",
+          "sha256": "6d921d4c7601d7c95b40240586ce787d97d2b6196d456261f8e19a4ddf21c6bc"
+        },
+        {
+          "name": "ontouml_participation_population-4323cb488efb2fd3",
+          "sha256": "2ea43fc60b37f04df7252d0a0123038bcaa08a642643002f5e9e6a7c942365c6"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_013-c28c520fd040f5db",
+          "sha256": "ecf06c19dd7c1f20605fa113286c3cea26b46c7bd027d01cb0d7d308576f74b5"
+        },
+        {
+          "name": "validation_artifact_evidence-a2abe16bd8b05c4e",
+          "sha256": "75cb15f3e946d47b2752eb607161af90d5650f8695a8f2eb0e12c94817930452"
+        },
+        {
+          "name": "promotion_readiness_checker-10f87d5846b83ced",
+          "sha256": "09e4332c0929150e0ca6f90c3274b131e42d1488d50835953d9ece7b86b0873b"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_031-9b9354f6681e006a",
+          "sha256": "6bd789734172728ab80ad0467a95baeaa8d112e921d38692dfc17c687139d58f"
+        },
+        {
+          "name": "source_material_derivation-e0239b188d3b5827",
+          "sha256": "628569f959361bd59135e858278e46e8c92a6f174b9f0441b27c6fd2f5fa0f3d"
+        },
+        {
+          "name": "cli_command_coverage-0bde29a2699abacb",
+          "sha256": "dffe882fa619c12a7ce621fc77793e2e8c841eb160cf19bb3313b6b1d03049fc"
+        },
+        {
+          "name": "ontouml_batch_018_event_current_state_lineage-fff7f86c5dce77b5",
+          "sha256": "f3e9de0ab8f1273b18b7c08b1f47f262e9a966dfdbfe4d4ac4833bbe4d9fcd9f"
+        },
+        {
+          "name": "ontouml_import_command-5f2f63e1ac844948",
+          "sha256": "d5fde3014189343c47add8fd1e2c682d0c29ba5b3c9c0f5da87e00f27fcf61ac"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_009-7f9fdf72247c81c0",
+          "sha256": "7dd42a0836bf4e8595073c41aa8afbc2c35eb3c446808a99874e1676b937011a"
+        },
+        {
+          "name": "strict_rdf_graph_comparison-772dee3975fb0c3c",
+          "sha256": "936499be138228f1a223a8314668746280aefe3e83b8e002d3667ec0b379ca40"
+        },
+        {
+          "name": "genealogy_compiler-355d5fd8272ea4e8",
+          "sha256": "9878264759b394435766f355cd8b7002e460b236d718dbc82d2086845e80d4dc"
+        },
+        {
+          "name": "pinned_owl_reasoner-188a846ee30e3fdb",
+          "sha256": "664f30e6c6f0407c2e3e5f8d90ab12ba1d9bceeb49440ff5b85c7bb8a3080a10"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027c-47f0de7612edf58f",
+          "sha256": "d371ff6e928adf319d54631d5eecf889ce3e7144a241144445a42857b65b4e7a"
+        },
+        {
+          "name": "source_hierarchy_premises-285815f0382d5348",
+          "sha256": "c6cc7dfd18c7c9166f639b37346ec8d5f783116d34542d1c0c3c80ee203d35c1"
+        },
+        {
+          "name": "ontouml_batch_012_method_output-61519960f9991222",
+          "sha256": "1ba3b93e39d0c29b44eb7875cf9862ff6d7b15f8cb8d135ec2ebc8a541468727"
+        },
+        {
+          "name": "cartridge_lifecycle_spec-d483b46293a4e922",
+          "sha256": "df5f272e030a752ca1d70bed614cfa985dc73fc78b3a5762a04c471c2dcbf9df"
+        },
+        {
+          "name": "ontouml_event_foundation_evidence-5692760f9a1b927a",
+          "sha256": "e37cac40bdb3a8ef51894004fb76a862b36e1d44a02b84a3b9fac3eec1fd9482"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_005-97d2ec78493a11e6",
+          "sha256": "165c508611a18437fee79e7f385b84bffbca2132c58612aba1f5e09222653df3"
+        },
+        {
+          "name": "domain_relation_semantics-29a8ff17cd4b6eb4",
+          "sha256": "c004b0cfe17f4501cc7763d5a573c144a077a54178d3d3ec898123f0681235af"
+        },
+        {
+          "name": "source_to_canonical_proof_suite-a3667cfbc7f4192f",
+          "sha256": "a38919fd10c7b7475a82523c0eeb7cc9c6dea8703b0e60b38bcdecf6fd26234f"
+        },
+        {
+          "name": "ontouml_ufo_rules_table3-4ff60730e5c718cf",
+          "sha256": "2dbf370f307dcabcdb8f04807d130ef007ea8b6de702a69f5f3f92856c5a5480"
+        },
+        {
+          "name": "gufo_events_situations-719b495fc96173fd",
+          "sha256": "a777c99da6fa2fc9fb95b0bd98f0cc67152a76fc406181eb14bd949485f0c2be"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_025-2583657cfb0b4111",
+          "sha256": "d446583e27e4536472916e9ebbd7ed995b34a4b80552fc71da76fcd53e64f6c2"
+        },
+        {
+          "name": "source_enumeration_literals-a23a40aa5e35484d",
+          "sha256": "7d90601e8134b77a0d7300e6a9bf95195affbcc56c2d63bb9c36f6b518ed8280"
+        },
+        {
+          "name": "module_architecture_docs-f70eac0fe9570156",
+          "sha256": "6a3f969ee887c13a52766420c4c318ee32364eda4b02d330f97233f0ab8328db"
+        },
+        {
+          "name": "binary_acceptance_contract-ef8715b43f2c2db4",
+          "sha256": "fd1b2ed4e5cfb116bec8b7c155e6d1e385ff65f0d070ad405bc43172d27026c8"
+        },
+        {
+          "name": "ontouml_classifier_family_evidence-ed2f920827540c90",
+          "sha256": "1b2c793e52d32291e63ee8b244992220d22f7f0f13f1a972801e012ea359eb09"
+        },
+        {
+          "name": "source_refinement_context-54d9900c77e1ad78",
+          "sha256": "e3eaa1a00d8d203e388fa2c80aa2f667ed4d84971189157e3d874607e4f129e8"
+        },
+        {
+          "name": "ontouml_canon_authority_corpus-ae5e85d43d6186d4",
+          "sha256": "38fb9c20fe980078baeb5a4883b5afc4fac21a7354fb4fa041f45c002d90d8cb"
+        },
+        {
+          "name": "domain_instances-f8bbc813c5abe365",
+          "sha256": "51b2bcd141b4bf5fd927012635f4f5c34d518a8b7db3ae268389af1eebe7dda7"
+        },
+        {
+          "name": "ontouml_source_validation-73ea960d842800b4",
+          "sha256": "045ab2e919debb1af60e2122104b551aec0998d7955eab2babf5d5e2385f99f3"
+        },
+        {
+          "name": "ontograph-core",
+          "sha256": "91741cffa2cb6bec3f59cd0df96683d826352f16f5304e0883346a36efa2ebee"
+        },
+        {
+          "name": "gufo_batch_008_reification-6a3a9e9872bf0b98",
+          "sha256": "7d27da19de2679ce21b2356eafed6e42ed52797e34c59b1fc3d608f8df8f6b7a"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_022-7217415098bb30d2",
+          "sha256": "6efee9c265f54e66ca22ff433808531aa7add601248b0e570ed400c9cd412a28"
+        },
+        {
+          "name": "source_cardinality-c878b7a975b6a398",
+          "sha256": "74ba75891e761e7977434b3c0082c18b79c4325ce02955297f3ed49b33d20252"
+        },
+        {
+          "name": "gufo_mereology-f1591c4d43da1061",
+          "sha256": "fcee7769c51bc26869e75abcbbdb9d59d0fff4b39272c40653c46edf89fd9db8"
+        },
+        {
+          "name": "ontouml_canon_product_contracts-b1e9a20d82c8c825",
+          "sha256": "93936dc3c495ac99f4b2653ef8dd31201cb2122ca0b2b929767488118756dc94"
+        },
+        {
+          "name": "source_property_kinds-f915aa490e01651b",
+          "sha256": "f0db3fb28eab6013ec238649370dcaf76373e85a1257129a8c0c90e95f677a3b"
+        },
+        {
+          "name": "ontouml_batch_036_foundational_partition_evidence-c5600013cfcc4836",
+          "sha256": "212f57890cbb5c963521d94c5479799b6a8177536a7bdf563d1648564786004a"
+        },
+        {
+          "name": "core_cartridges-ba6cd901c1008976",
+          "sha256": "6e8c68ea9356667048911eb4918c3fac8a2cc361e3052125829ffe8f999f7e00"
+        },
+        {
+          "name": "gufo_aspects_relators-57e1d8dda94a9352",
+          "sha256": "a98665184340534f35498dda781be12d743036c955fd13b912a95c934ee49371"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_018-f0dafe69b213aba7",
+          "sha256": "399c31e19864cb09b5077ed7eae16770643e1e97cb4e3328153bfb502ec96d4b"
+        },
+        {
+          "name": "ontouml_relation_family_validation-a1fb67546bd3a9e7",
+          "sha256": "b9aa6c5b71e318387c302c6adc74c68c3f001e46d8ca7f6401abbe12df535fb1"
+        },
+        {
+          "name": "runtime_handoff_gate-4f208001f4f02ebe",
+          "sha256": "4845df9336a199695c02ac56340e545e235da6c3c4eeaec7cb1c025b9810c0af"
+        },
+        {
+          "name": "workspace_control_history-17682620f5cbdff3",
+          "sha256": "4d94a57bc3794481848c369f1092f2e8c1fdb2006a329c8c08da3b1188d08bcb"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_036-0c95754051b75970",
+          "sha256": "1d6e8d21f62ac045b2690e31d91ca415e531dc64db86f29f9ca9cdaf27cce446"
+        },
+        {
+          "name": "ontouml_batch_021_antipattern_diagnostics-eb4a1ff4faa6dee2",
+          "sha256": "e19c7f1d42601757ea72ef804d2b74eb6d28191dda109b85c0027a28d8b9ffa2"
+        },
+        {
+          "name": "console_public_imports-190508b69fe128b2",
+          "sha256": "904cb858146de2d7a1c9847b94f9e7c009b19042fa1e733d84e137b98e1d8c2e"
+        },
+        {
+          "name": "ontouml_nonsortal_classifier_evidence-7869f164d6bfdfbf",
+          "sha256": "855fa5eda0587d4b701537134545078befe3c7c5f7146f77334cd1bdb096f42f"
+        },
+        {
+          "name": "source_multi_mediation-54a5f8ffe6bf6105",
+          "sha256": "82cbadc35e667979551ff06e26f6f741f7e21a9727353d3b4f700198a9f1563b"
+        },
+        {
+          "name": "ufo_moment_quality_evidence-9c3696a182e5657b",
+          "sha256": "b281f6cb67786bb627be751dc0e1ced764f2b755e70fb3fed149dabc1102f26c"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_012-faec9ffa97e49163",
+          "sha256": "57130bea74a19af8b2107ab97ffc6c675457778634323dcd195e4aefdc9c5766"
+        },
+        {
+          "name": "product_workflow_example-a1d4ac5ebe1c01bc",
+          "sha256": "5fba7bf9e84a5f29c8c5b0c2a39a212b5426849581eabe6e0d3c89a328c7fede"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_030-c5582f9c4745a2eb",
+          "sha256": "e3d1dfd11a3354cd49a5dbdea5dbad45ebac3ea9bbfb44a3c57985c1031945cd"
+        },
+        {
+          "name": "ontouml_batch_015_kind_identity_provider-00e952862f54bc4b",
+          "sha256": "ba89b575b632154d30813e968c7f6ea6874c19c194c309886f9a4f3a542e70d0"
+        },
+        {
+          "name": "source_inherited_natures-606d071b9488e9fc",
+          "sha256": "01856243315b9797247ca2af4d60ba2e083d61ec6f01104ef5031e3b572469df"
+        },
+        {
+          "name": "certification_assessment_evidence-80b85fd09b0a67c9",
+          "sha256": "b36ac0efc5bcd48dc4ac9b57c6731f4713ec4b10d6df3f1f5bb62687d47eb475"
+        },
+        {
+          "name": "ontouml_implementation_profile_evidence_contract-19acb6afa6fc15d7",
+          "sha256": "a36368c8aa77d7d1bb0338f754abcbb380c77051969e5e135be4b06b2166d665"
+        },
+        {
+          "name": "source_validity-20fa00a07c3ea1e6",
+          "sha256": "5971f6196559ff54995e977d73bf29a9736f747c77065167741788f9ef6f250f"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_008-102f2564790aa876",
+          "sha256": "959c273d7cd1c4a3fa73d32a0771b18d79eb711dc816576c5d0beb80dec57907"
+        },
+        {
+          "name": "full_owl_reasoner-ad8aad1b446cbe6a",
+          "sha256": "8a34d682f0b919c2e28c384d688a37ae88e888cfc7fa00708cf1488b8b2fcac6"
+        },
+        {
+          "name": "packaged_cli_smoke-26b6cd0d278bee58",
+          "sha256": "74ac9d0a9ab239a2726562b906cfd6878e19e638c6ff084a642399ee521b34a0"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027b-ffb0ddb097812681",
+          "sha256": "13596428edca6e74b9566f555ccdfbde6d9ccc0704e0dbf504c61fb67c0eab0e"
+        },
+        {
+          "name": "gufo_external_corpus_fixture_lane-68a2557b508580dd",
+          "sha256": "c50b27192a147df6a795e4effd1d47d18a70b578a0fe9fdccd61ee87649ca862"
+        },
+        {
+          "name": "ontouml_batch_011_stratum_scope-aae5be0e33271fdb",
+          "sha256": "0616f8dcb73e7a428712c2b6298484d81582911055685cc0583738fc0ed5681c"
+        },
+        {
+          "name": "source_hierarchy_identity-2a9ead9076d5cc15",
+          "sha256": "a37d2a72df82a3245aa140cb2769aafe36541bdef0bc15c16300b171e2c9eadb"
+        },
+        {
+          "name": "canon_catalogue_input-272d12c2b365ff8c",
+          "sha256": "15599b1435bbd4016b0bd21ffe95de4cd09248ad71b38be2229cf087ff6f917e"
+        },
+        {
+          "name": "ontouml_engine_readiness-51e78070953b3ba0",
+          "sha256": "6d78c9bb09e90f942ed56d0c38d53613b3d1692867c56bba2c43271bfd449638"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_003-eee170f9a30c51c1",
+          "sha256": "7b622add1956b384050178ee2ddd7aceb733f78909f2440c3ef34521beb72ff2"
+        },
+        {
+          "name": "source_tma_aspects_relators-48110b1c89c9a14c",
+          "sha256": "01cd505946f80aa95cd6b47b35ae0879488bec2fef5e4ce38c6ecdea06500b00"
+        },
+        {
+          "name": "domain_relation_bootstrap-b09e088866f22eb7",
+          "sha256": "34d572c3a5be802653e1bbbd7de344e1521a123f1fea5d1b36e636288314ecb4"
+        },
+        {
+          "name": "ontouml_type_individual_import-68c10fbda12a779a",
+          "sha256": "4e983fa8a87b661073f6401e8bb5434a0176fe54686d61cbe0ddb1c94b572687"
+        },
+        {
+          "name": "gufo_catalog_roundtrip-2e997a1392ff2d29",
+          "sha256": "6b9a7c697f32a87ab7357561071101fafff3ac45c8b10cd77587ea2f13897277"
+        },
+        {
+          "name": "gufo_evidence_coverage_map-de10690a47da6a14",
+          "sha256": "6c22202dc84ad983cb55562eb4213a3ea5fe841117aabf8e8db4c88fb0761c50"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_024_correction-fc13129fae0ae945",
+          "sha256": "e6e189fe3c38d1a239f82b3451884251a2332b4b0a7418f47881d411755204df"
+        },
+        {
+          "name": "source_datatype_values-6c7403b1c0b9698e",
+          "sha256": "4438ed3c54b9deac62d4c93e5a5755bf8da30cb0bff6dd4ec63deaf23b141101"
+        },
+        {
+          "name": "gufo_transformation_run_evidence-ce61f7ddad359010",
+          "sha256": "d77b638b3f0ebaecbf881b75427af0301c14dc8f6964e0b683fe235207acc2b4"
+        },
+        {
+          "name": "active_canon_model_validation-052f85f43c94f850",
+          "sha256": "eb8c177264d3918657bccd7c8883dc65d9f94c5fc3ba78291a7ffaaea78db16f"
+        },
+        {
+          "name": "ontouml_canon_validation-17b71aecc3c79ce4",
+          "sha256": "6d938bc4af863576e598f84a69c511f0fad905a5188b72614eab9f4a87e2d453"
+        },
+        {
+          "name": "source_rdf_lexical_spaces-b148933b18db3baf",
+          "sha256": "0b39b11e70e7ed483d6dee4f76d5eab97f5bbb256b11a7b62980911b35b2d9d8"
+        },
+        {
+          "name": "ontouml_batch_039_gufo_projection-347e93510312f936",
+          "sha256": "555c5633a27513e050c403c59de4c94084f12f6878257a3d8baba6cb83ebac94"
+        },
+        {
+          "name": "domain_classifier_inheritance-f02e5853c84e993a",
+          "sha256": "b32b440b5b410ed26ea3dbc610d2097813efc3376de6c0daa1741c969d4d51af"
+        },
+        {
+          "name": "ontouml_source_composition-505112895c27d5d6",
+          "sha256": "7201c1ad6f370db54c7fbcb896ec8b20b6db29a773ffb3e828369784d90159a9"
+        },
+        {
+          "name": "gufo_batch_007_taxonomy-f6ba3554237592d0",
+          "sha256": "896589a56aedab59d931035b9436d6100002889a1637fad1d446abe124c43df6"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_021-547e770e77fe1683",
+          "sha256": "412ef471874c76fbb6d4d0c27303f03852720b79919f2f8667add867a14d54d0"
+        },
+        {
+          "name": "semantic_review_2128-51594d4467c1fca1",
+          "sha256": "4b86fe26293d5dd4c1871cffa4b6290326146b07460622be1e822479daf7574b"
+        },
+        {
+          "name": "gufo_interoperability_foundation-cab441a65b30c886",
+          "sha256": "efeb8e644ac18731506c37cc7c3cb78c14d694f1e932b3c83c83f8bde5a566ff"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_039-4f49ad22968f103c",
+          "sha256": "0dbe7e5b321b133b5357683e38f0e078924f9c80de56222ab5ec0fbb0c2641e9"
+        },
+        {
+          "name": "ontouml_batch_035_spec_diagnostic_evidence-6a247188a8b44eb5",
+          "sha256": "12d071479eeb70cf9a84bab5d6371ef35ab52e85e6a0df42c7c08146d33b238c"
+        },
+        {
+          "name": "contextual_relation_constraints-7e3560516e71febe",
+          "sha256": "cb874a8ca292755aa2da65cf55d6c495f3aa90b13088775fee916e162aa6e2bb"
+        },
+        {
+          "name": "ontouml_qualified_time-042646100bf9a36d",
+          "sha256": "a620933d0154586612636b7567f1891c4b932d4bb9ac77a93258501ccc044d91"
+        },
+        {
+          "name": "source_optional_stereotypes-50cecac401650473",
+          "sha256": "908b308a3306c5fdc0240c172f6381848c3d73c86348a6d327ebb04c1de4b244"
+        },
+        {
+          "name": "governed_write_command-d4b1374913f3993e",
+          "sha256": "132d034a909abeaaf12e75009d50f4ee9f46e54854ad010ad97eb2a606bae06d"
+        },
+        {
+          "name": "workspace_capture_validation-cf0a9098560715e7",
+          "sha256": "a7d09edf37114ae48adb939a6959783c84ea7384edc17fb45cd202f4224d09db"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_015-8312df282274d350",
+          "sha256": "f5db45aed0c8507aa13353e9de5fb78e3d55cdf8680351baa0eb6e0544a479ed"
+        },
+        {
+          "name": "release_smoke_gate_docs-e2738b67f821be2d",
+          "sha256": "a768d6464ade945d5dd25efc14f8d90c427f6c094328593c72afc35f971d418f"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_035-4e6c4c655fa1c4e6",
+          "sha256": "e8abc0efd7452e235a6de1513638c9e59ec86c2c746a58e212c85701c236f126"
+        },
+        {
+          "name": "source_metamodel_kinds-5d844d5b4e6b1dd9",
+          "sha256": "e4c39721719155a8aa59675cb99c543e014fcf8580a74b7b5d990125f5d8cbf9"
+        },
+        {
+          "name": "ontouml_batch_020_phase_partition_lifecycle-22d026d98f923cb8",
+          "sha256": "d6114328236e35f4e1a779a1bd8232ae8f7370252c04e0ca32e9373ae3177856"
+        },
+        {
+          "name": "cli_output_snapshots-1259ff8f8f3fc851",
+          "sha256": "81fbbbd80eab3cf17ecf8e35f9cd447a9322371c6ebb9f06d40f36a018470a71"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_011-31cb8abcdfcba7af",
+          "sha256": "6e977076864bfb544521d55d14de84236fc47b5cb09ee4b6e82e65f1ee056dc6"
+        },
+        {
+          "name": "ontouml_member_parthood_validation-f8e745b6451f6421",
+          "sha256": "63661d1dd0ca7599d9101e7c532b59b4417097ed278a6b0d88516356d6b48976"
+        },
+        {
+          "name": "product_json_output_contracts-8395d0e875ee64fb",
+          "sha256": "c379bc710834d54a292fdde6629b9d296452f86ed22c533d892f205c4e3bbcbd"
+        },
+        {
+          "name": "topology_inventory_scoped_use_blockers-f5afefa9451f1fa1",
+          "sha256": "62827b36d330cb853aadbc6812668046b98cce1905076fe5c8d237edd4168aa8"
+        },
+        {
+          "name": "governance_state_flow-f4d0f8d0213e2ca4",
+          "sha256": "be756d2ffa574e90629b7ec6a29af3e5d1473fb8b8e03179844aa14813b2f7ef"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_029-9397037fde962fe1",
+          "sha256": "87097fd7fa0f7240b5d5b011a86a1292b93c1251c53949cf340e74b86520e423"
+        },
+        {
+          "name": "source_indeterminate_observation-8fe71088009da538",
+          "sha256": "2291ff3bfbd6efee1fd4d3350b73296b5a056e1b2a2303cc901965c07067b0a4"
+        },
+        {
+          "name": "ontouml_batch_014_type_individual_source_role-64433d9b605461bc",
+          "sha256": "8f4925e746c4d9ecabccfc7a1a7432bd186c45a29a4b4c1e4794053067c52227"
+        },
+        {
+          "name": "cartridge_template-c33949abf39b7e16",
+          "sha256": "2f9206109cdb4c4bc22c2c78aa450b9665ddabc81ef94084bb98b080d60e648c"
+        },
+        {
+          "name": "ontouml_generalization_set_evidence-68d7424e6515af73",
+          "sha256": "0a96d7332f000022155d2ddecc69acc023d8ddcebefb7c25ba8de7134e7e2879"
+        },
+        {
+          "name": "source_validation_resources-00b3c8fdba69ab44",
+          "sha256": "1ba49bcf0d3844999994a666f5eeaa11e96854b7d661028cc5d1434b00156adf"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_007-6b52242bbb69f838",
+          "sha256": "7ef1e33bace9d950b096b89065fa3bf6ba7d312140ee662f742190f7cdb8592e"
+        },
+        {
+          "name": "first_test_workspace_pack-f0c49792c8890ed5",
+          "sha256": "d4dda7fe1c4e9c8106d42120592fb8288b4196a79ca5527e7b16e44ed62a3ea3"
+        },
+        {
+          "name": "ordered_relation_bindings-cebbd604fb3181d4",
+          "sha256": "d57319d248c0457815fabd5e8e769bfb25b42afb66a3e72a663178f48c30d91b"
+        },
+        {
+          "name": "ontouml_canon_cartridge_batch_027a-62b8fa4b44112b91",
+          "sha256": "ab511d1f29cd50b05910e0a70d12c310619fc2a9f7903e4ef06a9354594c43c1"
+        },
+        {
+          "name": "source_generalization_sets-9db24a51a8cab16a",
+          "sha256": "ec2b4ffed7abf32c2e719fe047612e13cee33e2403634e2784b94e769de5f572"
+        },
+        {
+          "name": "ontograph_core-654e38c0fd02920f",
+          "sha256": "5709158dda86b1c5e4d385227d4edcc7a951bc026eba487d3a5401db337106af"
+        }
+      ],
+      "reportedTestTotals": {
+        "pass": 2537,
+        "fail": 0,
+        "ignored": 7
+      }
+    }
+  ],
+  "testTotalsNote": "Totals summarize emitted libtest result lines, including nested test processes.",
+  "remainingNamedPackageTests": {
+    "sourceCommit": "ebd0c6c7efd1cf10aee033ef9ea49fe92715c4b2",
+    "packages": [
+      "ontograph-dsl-tonto",
+      "ontograph-engine",
+      "ontograph-import-export",
+      "ontograph-query",
+      "ontograph-server",
+      "ontograph-storage"
+    ],
+    "command": [
+      "cargo",
+      "test",
+      "-p",
+      "ontograph-dsl-tonto",
+      "-p",
+      "ontograph-engine",
+      "-p",
+      "ontograph-import-export",
+      "-p",
+      "ontograph-query",
+      "-p",
+      "ontograph-server",
+      "-p",
+      "ontograph-storage",
+      "-j",
+      "1",
+      "--locked",
+      "--no-fail-fast",
+      "--target-dir",
+      "/dev/shm/.tmp/ontograph-m1/target",
+      "--message-format=json"
+    ],
+    "exitCode": 0,
+    "startAedt": "2026-12-14T03:50:07.399028+11:00",
+    "endAedt": "2026-12-14T03:54:04.382394+11:00",
+    "executables": [
+      {
+        "name": "ontograph_import_export-257dd76dde6123af",
+        "sha256": "14f385803d5b047b4ec8e50786cfd0aa15b7d897189bf8977238a7d8c7b244fb"
+      },
+      {
+        "name": "tonto_ast_conformance-48b6048c4f61dbee",
+        "sha256": "a472c0e0c8d32ae4a7d188db3385540fb42364ed2a09e933e0c6d8127cfb11dd"
+      },
+      {
+        "name": "corrections-0c231f874eeb7eb9",
+        "sha256": "b1f980967b9e3cc833127df460fc19531caf0eb889a6589158826a1ff265ae34"
+      },
+      {
+        "name": "gufo_round_trip-e1180e0cf0f86a4f",
+        "sha256": "178db8355be27200730f31aa4fa49b95fb8a1ef60d8e4068a5c8aa6ef6b6a3a6"
+      },
+      {
+        "name": "lowering-4be802f630f82e51",
+        "sha256": "886b2c57dcc0c9e956bdcdafe1cb3a003ff13dc333ba54c0fc98e663d138322c"
+      },
+      {
+        "name": "console_guarded_validation-35898bee887b370b",
+        "sha256": "79dc94ccdbc8a86d67bf8811a7b9e145eff17edcce27546de0637b6c56555bb6"
+      },
+      {
+        "name": "c0_v01_admission-0b694deec3628ac5",
+        "sha256": "bd252f97f2d717c657eee60873733e41651d46c0e0abdfee84e38878d1d4494d"
+      },
+      {
+        "name": "canon_operator_reference_metadata",
+        "sha256": "b15753e643d1410e9af8d5fd358b7623a091465139ce14c7dcd84d77dfebe808"
+      },
+      {
+        "name": "console_live_imports-e66134f6689c8856",
+        "sha256": "0d08aaaafd9ffae2170dde825e518e0278c0cf661fab72526342070ad525eede"
+      },
+      {
+        "name": "ontograph-server",
+        "sha256": "84b8213b6ad0878aea1320b1b38f0dac3046b27cdca52aad8b8401741cecf48e"
+      },
+      {
+        "name": "console_boundary-c249221297f981a4",
+        "sha256": "6783494fef976bd38be210a2369c5ff79f7f1c8550bee3fa988b37e3055d3817"
+      },
+      {
+        "name": "prepare_installed_receipt_workspace",
+        "sha256": "927ec0ace3e83e07f361605f7270594093f686dbefde0f7e30c3e275562e65bc"
+      },
+      {
+        "name": "ontograph_server-3236c30622cd663d",
+        "sha256": "4b7d7b1132611aeb9fb90f2efd938986c943e5b309458ae439635abb89cf12a1"
+      },
+      {
+        "name": "console_guarded_promotion-34fddb2ea8b38c7c",
+        "sha256": "43114ae9bdf121068237edb797a01deb1d7729c12f7da68082905b6e0f7ac4cf"
+      },
+      {
+        "name": "ontograph_server-5157521a554781d7",
+        "sha256": "3bf4a1f9165f58b8bc4c76523dd567374475d274e2074014b373599e270fcfca"
+      },
+      {
+        "name": "ontouml_regeneration-31234045726b5517",
+        "sha256": "5964a3543d6f8835ba534d27adf653f3f9dc73d1353b79c1e1e1cd7fc7d1625f"
+      },
+      {
+        "name": "ontograph_engine-f8990c58a7302890",
+        "sha256": "7ddc52008bc106201467c7562c28e5b5793ebf8c13f356374e6c63d947f73283"
+      },
+      {
+        "name": "runtime_native_worker-a6f5b319aa6bb982",
+        "sha256": "ab0e58286a3c5781fb0a15240447ae4832a07f10759ab2d98b0929064921172a"
+      },
+      {
+        "name": "runtime_native_backend-f117a2ced39beabd",
+        "sha256": "c41cb4ecf41032ae382ef1b0f04fa054a333e80e2b749ff81a920cc242f8f6fa"
+      },
+      {
+        "name": "runtime_core_lifetime-58bde9f0a1b0580d",
+        "sha256": "5b562d4f4a91fe5d0114506e68462f2bce4d04c04456c3bae4fd60f0e13082d3"
+      },
+      {
+        "name": "runtime_publication-adf3e74ccc271f2a",
+        "sha256": "ee312f5c233474fb7a9a813f199ca6c899aeb12483f13fdb91ae2cbd5f57c24d"
+      },
+      {
+        "name": "ontograph_query-b0367745b4417701",
+        "sha256": "7f64acbf3468a85c216b063c3fe84696e69cf54c2bc5fd3973ffb7feccde1d32"
+      },
+      {
+        "name": "ontograph_storage-d927b22c46ea25e5",
+        "sha256": "0d897b6371e373602c925bb002e57b23c2ce929d98f3c9254ea4fc8fe2221a6e"
+      },
+      {
+        "name": "ontograph_dsl_tonto-2fdbcbf37ac923ae",
+        "sha256": "408957d5a2f424fcc5c8abf4a508118b8dab251f9214a15f05e7bed222e98752"
+      }
+    ]
+  },
+  "independentReleaseBuilds": [
+    {
+      "package": "ontograph-cli",
+      "command": [
+        "cargo",
+        "build",
+        "-p",
+        "ontograph-cli",
+        "-j",
+        "1",
+        "--locked",
+        "--release",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--message-format=json"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T02:55:04.468315+11:00",
+      "endAedt": "2026-12-14T03:10:20.765047+11:00",
+      "executables": [
+        {
+          "name": "ontograph",
+          "sha256": "46d74cafe8f6275b66e1f3cd144075b6b9a1c4cacb23f14c86ffe4a22bb2c54d"
+        }
+      ]
+    },
+    {
+      "package": "ontograph-server",
+      "command": [
+        "cargo",
+        "build",
+        "-p",
+        "ontograph-server",
+        "-j",
+        "1",
+        "--locked",
+        "--release",
+        "--target-dir",
+        "/dev/shm/.tmp/ontograph-m1/target",
+        "--message-format=json"
+      ],
+      "exitCode": 0,
+      "startAedt": "2026-12-14T03:10:20.765220+11:00",
+      "endAedt": "2026-12-14T03:22:53.569384+11:00",
+      "executables": [
+        {
+          "name": "ontograph-server",
+          "sha256": "745afefbe9eba25a4d55a90f4fc7dac57f0be958dd6a165568c5b85b3ee47dd9"
+        }
+      ]
+    }
+  ],
+  "status": "pass",
+  "rawLogArchiveSha256": "3e1782c62d0e969ead20818b7d52d64c5cb49b8dc15a0ab500010cec451ebc2f"
+}

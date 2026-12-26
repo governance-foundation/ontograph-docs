@@ -1,0 +1,24 @@
+{
+  "buildCommand": [
+    "cargo",
+    "build",
+    "-p",
+    "ontograph-cli",
+    "-j",
+    "1",
+    "--locked",
+    "--release"
+  ],
+  "cargoProfileReleaseOptLevel": 0,
+  "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "defaultStatus": "default taken, pending owner confirmation",
+  "fallback": "Build and qualify the standard optimized release profile separately.",
+  "binary": {
+    "archiveSha256": "sha256:dc6cf0a45544c9c60a0da363eda454bc325ac0424b0fcf219d0517575b2a6335",
+    "binarySha256": "sha256:9ea7b7f46ff184637d2eeb9fc7368efb7972cd156e5e9e683adcfe960f34279c",
+    "manifestSha256": "sha256:5f7da7cd2c706dc96d93efffbf8fd1952a9d9f90872ca4e8c0801d5c9672888f",
+    "sourceCommit": "b85a18aa672da4b022ab6dc12a79b438967d848d",
+    "targetTriple": "x86_64-linux"
+  },
+  "premergeAndPostmergeQueryFilesByteIdentical": true
+}

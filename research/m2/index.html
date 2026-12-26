@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linux M2 cartridge evidence · OntoGraph research</title>
+<meta name="description" content="Linux M2 cartridge lifecycle, external validation, cross-cartridge query and population evidence from OntoGraph.">
+<link rel="canonical" href="https://governance-foundation.github.io/ontograph-docs/research/m2/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="masthead">
+<a class="brand" href="../">
+<img class="brand-mark brand-mark-light" src="../brand/mark-small-light-bare.svg" alt="" width="32" height="32"><img class="brand-mark brand-mark-dark" src="../brand/mark-small-dark-bare.svg" alt="" width="32" height="32">OntoGraph <span>Research</span>
+</a>
+<nav aria-label="Primary"><a href="../">Research</a><a href="#checks">Cartridge checks</a><a href="#evidence">Evidence files</a></nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<h1 id="title">Linux M2 cartridge evidence</h1>
+<p class="lead">The seven sealed catalogue cartridges passed native package validation, SHACL and OWL consistency checks. All seven failed the lifecycle installation attempts. The official OntoUML canon package installed and activated at its pinned version.</p>
+<p>GA-7 remains open for template installation and activation, supported active-cartridge queries and the remaining pilot and distribution requirements.</p>
+</section>
+<section class="section" id="checks" aria-labelledby="check-title">
+<h2 id="check-title">Cartridge checks</h2>
+<div class="table-wrap">
+<table>
+<caption>Linux lifecycle and standards observations</caption>
+<thead><tr><th scope="col">Cartridge</th><th scope="col">Lifecycle pass / fail / blocked</th><th scope="col">Standards pass / fail</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>ontouml-canon</code></th><td>6 / 0 / 0</td><td>4 / 0 (Batch 039 witness)</td></tr>
+<tr><th scope="row"><code>business-organisation</code></th><td>1 / 2 / 5</td><td>4 / 0</td></tr>
+<tr><th scope="row"><code>core-agents</code></th><td>1 / 2 / 4</td><td>4 / 0</td></tr>
+<tr><th scope="row"><code>core-location</code></th><td>1 / 2 / 5</td><td>4 / 0</td></tr>
+<tr><th scope="row"><code>core-qualities-measurement</code></th><td>1 / 2 / 5</td><td>4 / 0</td></tr>
+<tr><th scope="row"><code>core-resources-objects</code></th><td>1 / 2 / 5</td><td>4 / 0</td></tr>
+<tr><th scope="row"><code>core-roles-relators</code></th><td>1 / 2 / 5</td><td>4 / 0</td></tr>
+<tr><th scope="row"><code>core-time-events</code></th><td>1 / 2 / 4</td><td>4 / 0</td></tr>
+</tbody>
+</table>
+</div>
+<p>Standards checks used gUFO and gufoshapes at <code>f412254</code>, pySHACL 0.40.2, Apache Jena 6.2.0 and the pinned Pellet 2.3.1 bridge. The canon projection witness is one fixture.</p>
+</section>
+<section class="section" aria-labelledby="query-title">
+<h2 id="query-title">Cross-cartridge query with lineage</h2>
+<p>The installed CLI and loopback API gave the same SPARQL results over a sealed, source-declared projection. Both answers connect Business Organisation to Core Agents and retain the version, digest and source statements for every hop.</p>
+<ul>
+<li><code>MissionaryUnit</code> → <code>OrganisationalUnit</code> → <code>Organisation</code></li>
+<li><code>StructuralUnit</code> → <code>OrganisationalUnit</code> → <code>Organisation</code></li>
+<li><code>UnlistedUnit</code> returned <code>unknown</code>.</li>
+</ul>
+<p>The projection proof leaves supported active-cartridge traversal and persisted instance identity open. <a href="connections/receipt.json">Query receipt</a></p>
+</section>
+<section class="section" aria-labelledby="family-title">
+<h2 id="family-title">FAMILY populations</h2>
+<p>The Core Time Events and Core Agents populations projected their supplied dates, temporary situations, distinct identifiers for two same-label people and temporary memberships. Both adverse controls were refused with their expected diagnostics. Unit-bearing values, independent-load identity, modal parthood, subcollections, subquantities, modeled situation relations and chronology remain open. <a href="family/receipt.json">Population receipt</a></p>
+</section>
+<section class="section" id="evidence" aria-labelledby="evidence-title">
+<h2 id="evidence-title">Evidence files</h2>
+<ul>
+<li><a href="README.md">Reproduction and result notes</a> · <a href="SHA256SUMS">File checksums</a></li>
+<li><a href="sealed-template-cartridges.zip">Exact catalogue and seven sealed templates</a> · <a href="sources/receipt.json">Source reconciliation</a></li>
+<li><a href="lifecycle/receipt.json">Lifecycle receipt</a> · <a href="lifecycle/portable-operations.json">Native observations</a></li>
+<li><a href="standards/portable-receipt.json">Standards receipt</a> · <a href="standards/observations.zip">Premises, requests and SHACL results</a></li>
+<li><a href="connections/query.rq">Cross-cartridge query</a> · <a href="connections/cli.json">CLI output</a> · <a href="connections/api.json">API output</a></li>
+</ul>
+</section>
+</main>
+</body>
+</html>

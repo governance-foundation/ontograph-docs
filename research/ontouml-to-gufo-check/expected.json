@@ -1,0 +1,604 @@
+{
+  "cases": [
+    {
+      "comparison": "comparison/01-endurant-types.ttl",
+      "comparisonSha256": "cdb35fe7bbabd106dd93f80c896494feccf98984e14de6b88fdbfb5a746de616",
+      "diff": "diffs/01-endurant-types.diff.json",
+      "diffSummary": {
+        "extra": 5,
+        "matched": 57,
+        "missing": 32,
+        "ontographTriples": 62,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 4,
+            "ONTOLOGY-HEADER": 1
+          },
+          "missing": {
+            "ANNOTATION": 21,
+            "INSTANCE-NOT-IN-PROSE": 8,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 89
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/01-endurant-types.json",
+      "id": "01-endurant-types",
+      "instances": "models/01-endurant-types/instances.json",
+      "instancesSha256": "4be484831d3ba225183449a85db20b5d10d27dfab19d51f4323e5158b16f5329",
+      "iriMappedOutput": "outputs/01-endurant-types.iri-mapped.ttl",
+      "iriMappedOutputSha256": "5d72ea43f94388855b3694d7925438cf98e70d73d2592fce320fe870147968a5",
+      "model": "models/01-endurant-types/model.json",
+      "modelSha256": "67ebdfaee5ae0b9be2661d176ef57cd21f5b3eee9a2d39e89bc6353213904c7e",
+      "output": "outputs/01-endurant-types.ttl",
+      "outputSha256": "060186f0e029eea0c77bbff6a6ca5546d226a310f234011e64edb36b14a06eb5",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Endurant types (people & organisations)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/01-endurant-types/index.html"
+    },
+    {
+      "comparison": "comparison/02-objects-and-parts.ttl",
+      "comparisonSha256": "e52d62105fca80dece016706444532bbe43430841785556ba0e0e45a9b2731b0",
+      "diff": "diffs/02-objects-and-parts.diff.json",
+      "diffSummary": {
+        "extra": 52,
+        "matched": 95,
+        "missing": 58,
+        "ontographTriples": 147,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 21,
+            "AXIOM-FORM-DIFFERENCE": 16,
+            "ONTOLOGY-HEADER": 1,
+            "UFO-DERIVED-AXIOM": 14
+          },
+          "missing": {
+            "ANNOTATION": 37,
+            "AXIOM-FORM-DIFFERENCE": 12,
+            "INSTANCE-NOT-IN-PROSE": 6,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 153
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/02-objects-and-parts.json",
+      "id": "02-objects-and-parts",
+      "instances": "models/02-objects-and-parts/instances.json",
+      "instancesSha256": "9dfa6fa5d759f4e4dcd6577e4e7a3408d49f48fb4081467dd0110cdb5186edcb",
+      "iriMappedOutput": "outputs/02-objects-and-parts.iri-mapped.ttl",
+      "iriMappedOutputSha256": "e0814cc51b005a60ccc7b3cd5bd7b10f468d72781bc5ee4d9a47f8aa9c4d807e",
+      "model": "models/02-objects-and-parts/model.json",
+      "modelSha256": "508b3523ce5430e8b52f79523150969e14f0f391e42827a96f10b62a87a2205f",
+      "output": "outputs/02-objects-and-parts.ttl",
+      "outputSha256": "353f2dda06689ec1ff0041699414bd585c63ef46ae0dadd4f145c8a740a60b24",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Objects and their parts (car fleet)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/02-objects-and-parts/index.html"
+    },
+    {
+      "comparison": "comparison/03-qualities.ttl",
+      "comparisonSha256": "debe9e6a87f8bb49e586d4cdb2112caad82afb54bb0761752c09f6b67eb05b83",
+      "diff": "diffs/03-qualities.diff.json",
+      "diffSummary": {
+        "extra": 59,
+        "matched": 81,
+        "missing": 44,
+        "ontographTriples": 140,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 18,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 3,
+            "STRUCTURALLY-EQUAL": 15,
+            "UFO-DERIVED-AXIOM": 22
+          },
+          "missing": {
+            "ANNOTATION": 21,
+            "ENTAILED-BY-ONTOGRAPH": 5,
+            "ONTOLOGY-HEADER": 3,
+            "STRUCTURALLY-EQUAL": 15
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 125
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/03-qualities.json",
+      "id": "03-qualities",
+      "instances": "models/03-qualities/instances.json",
+      "instancesSha256": "e0c77780805982de0a7cbb92cea72193898b1af299f833d9da1dfb50e726c9fd",
+      "iriMappedOutput": "outputs/03-qualities.iri-mapped.ttl",
+      "iriMappedOutputSha256": "90084e1a8123188a62a4a5d4be5a7aadd59faa5673688517c2f016a116bb3500",
+      "model": "models/03-qualities/model.json",
+      "modelSha256": "5696d582456f70ae085e5ab9f0cb9fbd29c2339e08fe73af8a4a4a41ed93afd6",
+      "output": "outputs/03-qualities.ttl",
+      "outputSha256": "33519d1fa0a021eee6d41697f749d4dd6ad7956b293e3a85fc969b9dc758d2cd",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Qualities and quality values (retail products)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/03-qualities/index.html"
+    },
+    {
+      "comparison": "comparison/04-relators.ttl",
+      "comparisonSha256": "bc1a0647fae3a2453ddfaaa6ebe5faa068ca0c7bb324bbd4d74739680723c64e",
+      "diff": "diffs/04-relators.diff.json",
+      "diffSummary": {
+        "extra": 36,
+        "matched": 80,
+        "missing": 24,
+        "ontographTriples": 116,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 13,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 6,
+            "UFO-DERIVED-AXIOM": 16
+          },
+          "missing": {
+            "ANNOTATION": 17,
+            "ENTAILED-BY-ONTOGRAPH": 4,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 104
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/04-relators.json",
+      "id": "04-relators",
+      "instances": "models/04-relators/instances.json",
+      "instancesSha256": "0dfdca6fd5490af2188ca687379274e7603c3992e54d5b66e329e437543d89be",
+      "iriMappedOutput": "outputs/04-relators.iri-mapped.ttl",
+      "iriMappedOutputSha256": "98a842c350bc5b72aedb491cb0d85f6f7143dc4c3b6f59a38bbbdd93304ef8d8",
+      "model": "models/04-relators/model.json",
+      "modelSha256": "577d24c9769b091efefd218e49332599d5636b8f4a22bdb466a5a7b4c0ec80d7",
+      "output": "outputs/04-relators.ttl",
+      "outputSha256": "c9241e090cd7eb0614a4cfbe988c4c1043f890938e058496e1d77409df79c45e",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Relators and extrinsic aspects (employment & marriage)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/04-relators/index.html"
+    },
+    {
+      "comparison": "comparison/05-events.ttl",
+      "comparisonSha256": "638576bccd669938c885f1430c140063ceac4763e4da4086bba450bcfd272212",
+      "diff": "diffs/05-events.diff.json",
+      "diffSummary": {
+        "extra": 25,
+        "matched": 61,
+        "missing": 28,
+        "ontographTriples": 86,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 18,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 1,
+            "REVIEWED-MODELLING-DIFFERENCE": 4,
+            "UFO-DERIVED-AXIOM": 1
+          },
+          "missing": {
+            "ANNOTATION": 23,
+            "ENTAILED-BY-ONTOGRAPH": 1,
+            "ONTOLOGY-HEADER": 3,
+            "REVIEWED-MODELLING-DIFFERENCE": 1
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 89
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/05-events.json",
+      "id": "05-events",
+      "instances": "models/05-events/instances.json",
+      "instancesSha256": "f635bfa16d32b4276c73f98a9c4ee28a0398bb6cf8f83adb5f5616fbce103686",
+      "iriMappedOutput": "outputs/05-events.iri-mapped.ttl",
+      "iriMappedOutputSha256": "92f0926f82df13a50becae549308b8818519ca001420772cb9761691fc0b0d3f",
+      "model": "models/05-events/model.json",
+      "modelSha256": "f1715e1e149573b81f6b18e329c9e310b1ff3253391eb5ba7b54567876cfefdd",
+      "output": "outputs/05-events.ttl",
+      "outputSha256": "6c71b528d20a4a4da33fef240ae03cdd55f54913a7deb313f6119ee296c46e5f",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Events (a football tournament)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/05-events/index.html"
+    },
+    {
+      "comparison": "comparison/06-situations.ttl",
+      "comparisonSha256": "3c55284119272ad88d42fad84e0c3ce2264a263f11a83339a4558e29c9f49235",
+      "diff": "diffs/06-situations.diff.json",
+      "diffSummary": {
+        "extra": 39,
+        "matched": 97,
+        "missing": 40,
+        "ontographTriples": 136,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 28,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 1,
+            "UFO-DERIVED-AXIOM": 9
+          },
+          "missing": {
+            "ANNOTATION": 36,
+            "ONTOLOGY-HEADER": 3,
+            "REVIEWED-MODELLING-DIFFERENCE": 1
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 137
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/06-situations.json",
+      "id": "06-situations",
+      "instances": "models/06-situations/instances.json",
+      "instancesSha256": "41b602a74088d31a241612bf6dd31bca36094d09e75eda8577e9a52a643b79c0",
+      "iriMappedOutput": "outputs/06-situations.iri-mapped.ttl",
+      "iriMappedOutputSha256": "6d13c4374b589096c395002b8f26e588c2d1f36c2027b1c0a2579528a53fb4ab",
+      "model": "models/06-situations/model.json",
+      "modelSha256": "d2db21b156e8deee39ee140bd0fc3cbb57656e1d0da19ccd9184fb534ed143a8",
+      "output": "outputs/06-situations.ttl",
+      "outputSha256": "1a981dbbf0a7b73757a512ada9df685f21b83978cf2b7f8dc86a31716508d9e2",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Situations (a hospital stay)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/06-situations/index.html"
+    },
+    {
+      "comparison": "comparison/07-higher-order-types.ttl",
+      "comparisonSha256": "edadb42beb25ba28390c0bd6cd05e9b2ac27a8a3fe842e98426974bccd6d8b96",
+      "diff": "diffs/07-higher-order-types.diff.json",
+      "diffSummary": {
+        "extra": 8,
+        "matched": 56,
+        "missing": 10,
+        "ontographTriples": 64,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 4,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 3
+          },
+          "missing": {
+            "ANNOTATION": 7,
+            "ONTOLOGY-HEADER": 3
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 66
+      },
+      "expectedConforms": true,
+      "expectedUfoFindingCount": 0,
+      "expectedUfoFindingRuleIds": [],
+      "expectedValid": true,
+      "expectedViolations": [],
+      "findings": "findings/07-higher-order-types.json",
+      "id": "07-higher-order-types",
+      "instances": "models/07-higher-order-types/instances.json",
+      "instancesSha256": "0553df15bcd48fc385035e65606dc005dc743179d6036f65954e6c7f9e6c9489",
+      "iriMappedOutput": "outputs/07-higher-order-types.iri-mapped.ttl",
+      "iriMappedOutputSha256": "b3ed09415453d22fdcf07f1b580c23be51637cbf330a2b534c60c7b6c776a01c",
+      "model": "models/07-higher-order-types/model.json",
+      "modelSha256": "74794e9878042f8d72f807a593db7653d8ecf6ce0c2a8c37f8e1ec159ddcfdb6",
+      "output": "outputs/07-higher-order-types.ttl",
+      "outputSha256": "bdd5fc57dc886ba9ea09c6f4ce814359c96d17992ba64b457fa63998bccedb5b",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": true,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Higher-order types (animal species)",
+      "upstreamPage": "https://nemo-ufes.github.io/gufo/examples/07-higher-order-types/index.html"
+    },
+    {
+      "comparison": "comparison/invalid-01-endurant-types.ttl",
+      "comparisonSha256": "8d72ddfb3228a5c06a6dfc571e75c35c24bb49f9949fd51f24b4d58c52bd7463",
+      "diff": "diffs/invalid-01-endurant-types.diff.json",
+      "diffSummary": {
+        "extra": 47,
+        "matched": 14,
+        "missing": 6,
+        "ontographTriples": 61,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 11,
+            "INVALID-CASE-SCOPE": 24,
+            "ONTOLOGY-HEADER": 1,
+            "UFO-DERIVED-AXIOM": 11
+          },
+          "missing": {
+            "ANNOTATION": 1,
+            "INSTANCE-NOT-IN-PROSE": 3,
+            "ONTOLOGY-HEADER": 2
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 20
+      },
+      "expectedConforms": false,
+      "expectedUfoFindingCount": 2,
+      "expectedUfoFindingRuleIds": [
+        "OG-UFO-KIND-SUPERTYPE",
+        "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      ],
+      "expectedValid": false,
+      "expectedViolations": [
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+          "message": "Kinds cannot specialize sortal types (i.e., types that already set or inherit an identity principle).",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Manager",
+          "message": "Rigid and semi-rigid types can't specialize anti-rigid types.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "value": "https://ontograph.dev/examples/gufo-examples/endurant-types-invalid#Employee"
+        }
+      ],
+      "findings": "findings/invalid-01-endurant-types.json",
+      "id": "invalid-01-endurant-types",
+      "instances": "models/invalid-01-endurant-types/instances.json",
+      "instancesSha256": "0284624e4963e7f25ef181419306fbef8156e4cbf611b33ad8dd28810f16da65",
+      "iriMappedOutput": "outputs/invalid-01-endurant-types.iri-mapped.ttl",
+      "iriMappedOutputSha256": "7d763a15db6c79a6dd7db68c8a28537f2956c72a184e7327a8ab972ab10aedcc",
+      "model": "models/invalid-01-endurant-types/model.json",
+      "modelSha256": "7ce30153dd136dc96b6bbfa92d42f8e54651cacd344c7ccc53efebd2962dbb16",
+      "output": "outputs/invalid-01-endurant-types.ttl",
+      "outputSha256": "7c3240257d37bbc7ab3140eb0de90d0415c1db11a6d8c196631fef05f8fee367",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": false,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [
+        "https://purl.org/nemo/gufo-examples/endurant-types-invalid#Manager"
+      ],
+      "title": "Endurant types, invalid variant",
+      "upstreamPage": "https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/01-endurant-types/invalid-example.ttl"
+    },
+    {
+      "comparison": "comparison/invalid-07-higher-order-types.ttl",
+      "comparisonSha256": "6363d815e6d110580ecf436bd8b320b762a12a676629bfa11b7db66184d5a417",
+      "diff": "diffs/invalid-07-higher-order-types.diff.json",
+      "diffSummary": {
+        "extra": 52,
+        "matched": 21,
+        "missing": 4,
+        "ontographTriples": 73,
+        "reasons": {
+          "extra": {
+            "ANNOTATION": 13,
+            "INVALID-CASE-SCOPE": 26,
+            "ONTOLOGY-HEADER": 1,
+            "ONTOUML-STEREOTYPE-REQUIRED": 3,
+            "REVIEWED-MODELLING-DIFFERENCE": 1,
+            "UFO-DERIVED-AXIOM": 8
+          },
+          "missing": {
+            "ANNOTATION": 1,
+            "AXIOM-FORM-DIFFERENCE": 1,
+            "ONTOLOGY-HEADER": 2
+          }
+        },
+        "unclassified": 0,
+        "upstreamTriples": 25
+      },
+      "expectedConforms": false,
+      "expectedUfoFindingCount": 1,
+      "expectedUfoFindingRuleIds": [
+        "OG-UFO-PARTITION-DISJOINT"
+      ],
+      "expectedValid": false,
+      "expectedViolations": [
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": "None",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": "None",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": "None",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Elephant of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": "None",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Hyena of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": "None",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        },
+        {
+          "focusNode": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies",
+          "message": "Instances https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Tiger and https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#Lion of the partitioning type https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies are not declared disjoint.",
+          "resultPath": "None",
+          "value": "https://ontograph.dev/examples/gufo-examples/higher-order-types-invalid#AnimalSpecies"
+        }
+      ],
+      "findings": "findings/invalid-07-higher-order-types.json",
+      "id": "invalid-07-higher-order-types",
+      "instances": "models/invalid-07-higher-order-types/instances.json",
+      "instancesSha256": "4cef404acebedf18d3389efbf5b6f60180f808abb8c847da87e2a7bb2b58192c",
+      "iriMappedOutput": "outputs/invalid-07-higher-order-types.iri-mapped.ttl",
+      "iriMappedOutputSha256": "88d442ab136e0b40c23d3b5837d0006e49328bfcd9f0d0d3ba954e033aaa4b53",
+      "model": "models/invalid-07-higher-order-types/model.json",
+      "modelSha256": "4e89c795854b1a1e2352fde9b814efca5e082cb1e4cacd974a212c84aaec086a",
+      "output": "outputs/invalid-07-higher-order-types.ttl",
+      "outputSha256": "11999f2d5032e20462ea7fe94686421667cf563ee159bb537795bb944789cb19",
+      "recordedJenaAgrees": true,
+      "recordedJenaConforms": false,
+      "recordedOwlConsistent": true,
+      "recordedOwlTool": "Pellet via owlready2 0.51",
+      "recordedOwlUnsatisfiable": [],
+      "title": "Higher-order types, invalid variant",
+      "upstreamPage": "https://github.com/nemo-ufes/gufo/blob/f4122544133544eb4c6c467ba316302ab20b754a/examples/07-higher-order-types/invalid-example.ttl"
+    }
+  ],
+  "description": "Expected results for the portable re-check of OntoGraph's OntoUML-to-gUFO projection of the nine gUFO usage examples. Numbers come from the retained installed run. The portable script does not run OntoGraph, Jena, or Pellet.",
+  "extensions": {
+    "cases": [
+      {
+        "expectedExtensionShaclConforms": true,
+        "expectedExtensionViolations": [],
+        "expectedGufoshapesConforms": true,
+        "expectedValid": true,
+        "extends": "05-events",
+        "id": "05-events-ordering-ext",
+        "instances": "extensions/05-events-ordering-ext/instances.json",
+        "instancesSha256": "3266dc3dc3729ea21b855a0fb2f1bbf3bae09481264457cff1ef28f08092323c",
+        "model": "extensions/05-events-ordering-ext/model.json",
+        "modelSha256": "7ec6eb75c8d36e4c79f0ca14b09c92c9034f468c139a5693a4ad877a80007559",
+        "output": "extensions/05-events-ordering-ext/output.ttl",
+        "outputSha256": "4d911c22868dee85fcbe232ddff62e4af64c198b9dfa7484e99cd2cec38b4cd0",
+        "recordedAcceptanceCasePreserved": true,
+        "recordedOwlConsistent": true,
+        "recordedShaclJenaAgrees": true
+      },
+      {
+        "expectedExtensionShaclConforms": false,
+        "expectedExtensionViolations": [
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#SPARQLConstraintComponent",
+            "focusNode": "https://ontograph.dev/examples/gufo-examples/events#SemiFinal2",
+            "message": "https://ontograph.dev/examples/gufo-examples/events#SemiFinal2 occurs before https://ontograph.dev/examples/gufo-examples/events#Final2026, but its dates do not: it begins or ends (2026-07-21) after https://ontograph.dev/examples/gufo-examples/events#Final2026 begins (2026-07-19).",
+            "resultPath": "None",
+            "sourceShape": "https://ontograph.dev/ns/gufo-ext-shapes#BeforeDatesShape",
+            "value": "https://ontograph.dev/examples/gufo-examples/events#Final2026"
+          }
+        ],
+        "expectedGufoshapesConforms": true,
+        "expectedValid": false,
+        "extends": "05-events",
+        "id": "invalid-05-events-ordering-ext",
+        "instances": "extensions/invalid-05-events-ordering-ext/instances.json",
+        "instancesSha256": "1d9472d8ba90e611335c61fadf5b29355313d0322d7a0db41adbafd7d9bdab63",
+        "model": "extensions/invalid-05-events-ordering-ext/model.json",
+        "modelSha256": "7ec6eb75c8d36e4c79f0ca14b09c92c9034f468c139a5693a4ad877a80007559",
+        "output": "extensions/invalid-05-events-ordering-ext/output.ttl",
+        "outputSha256": "43d1f8d7602452d7be9cd104a31cd58b9bad30b2843aff1f445ede27da9e044d",
+        "recordedAcceptanceCasePreserved": true,
+        "recordedOwlConsistent": true,
+        "recordedShaclJenaAgrees": true
+      }
+    ],
+    "extensionShapes": {
+      "file": "vendor/ontograph-temporal-shapes.ttl",
+      "sha256": "23b9d460980837fd64aa4bf3834937def104c5af2d6338ae87c3216c45eb935d"
+    },
+    "note": "Not part of the acceptance suite. An OntoGraph extension of example 05 that records temporal order as ogx:before, because gUFO has no before."
+  },
+  "gufo": {
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "file": "vendor/gufo.ttl",
+    "repository": "https://github.com/nemo-ufes/gufo",
+    "sha256": "0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66"
+  },
+  "gufoshapes": {
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "file": "vendor/gufoshapes.ttl",
+    "pathInPin": "examples/common/gufoshapes.ttl",
+    "sha256": "84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+    "sourceRepository": "https://github.com/nemo-ufes/gufo"
+  },
+  "recordedRun": {
+    "binarySha256": "sha256:4eef39c6d67c3f17f3511a39815e5fb8b09774776d5da50b9de2a7ee5930d2ef",
+    "builtFromCommit": "f68dea2f5059958e513a484b0a7eb356c49e739f",
+    "completedAt": "2026-12-03T02:01:08+11:00",
+    "gufoPin": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "gufoshapes": {
+      "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+      "note": "This is gufoshapes as shipped inside the gUFO pin, not the separate nemo-ufes/gufoshapes repository pin used in the Turtle round-trip check.",
+      "pathInPin": "examples/common/gufoshapes.ttl",
+      "sha256": "84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+      "sourceRepository": "https://github.com/nemo-ufes/gufo"
+    },
+    "install": {
+      ".crates.toml": "[v1]\n\"ontograph-cli 0.4.0 (path+file:///D:/projects/governance-foundation/ontograph/.tmp/worktrees/3810-installed/rust/ontograph-cli)\" = [\"ontograph.exe\"]\n",
+      "crates2": {
+        "ontograph-cli 0.4.0 (path+file:///D:/projects/governance-foundation/ontograph/.tmp/worktrees/3810-installed/rust/ontograph-cli)": {
+          "all_features": false,
+          "bins": [
+            "ontograph.exe"
+          ],
+          "features": [],
+          "no_default_features": false,
+          "profile": "release",
+          "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)\nbinary: rustc\ncommit-hash: 48a229ceaefd4985c50990b14116b6d856af0985\ncommit-date: 2026-09-01\nhost: x86_64-pc-windows-msvc\nrelease: 1.98.1\nLLVM version: 22.1.8\n",
+          "target": "x86_64-pc-windows-msvc",
+          "version_req": null
+        }
+      }
+    },
+    "issue": 3810,
+    "timeZone": "Australia/Melbourne",
+    "tools": {
+      "fullOwlJava": "java version \"17.0.6\" 2023-01-17 LTS",
+      "jena": "Apache Jena 6.2.0 (fixtures/gufo-interoperability/shacl-sparql/apache-jena-6.2.0.tool-pin.json)",
+      "jenaJava": "java version \"21.0.7\" 2025-04-15 LTS",
+      "owlready2": "0.51",
+      "owlreadyJava": "openjdk version \"25.0.1\" 2025-10-21 LTS",
+      "pyshacl": "0.40.2",
+      "rdflib": "7.6.0"
+    }
+  },
+  "schemaVersion": "ontograph.ontouml-to-gufo-check.expected.v1"
+}

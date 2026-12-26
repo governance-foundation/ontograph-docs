@@ -1,0 +1,18 @@
+{
+  "connections": [
+    {
+      "decision": {
+        "decidedAt": "2026-12-14",
+        "decidedBy": "operator:m2-control",
+        "note": "Local control fixture decision.",
+        "state": "rejected"
+      },
+      "from": "business-organisation:class:structural-unit",
+      "id": "m2-model-override:connection:structural-unit",
+      "kind": "specialization",
+      "rationale": "Exercise GA traversal with recorded declarations from a higher layer.",
+      "to": "core-agents:class:organisational-unit"
+    }
+  ],
+  "schemaVersion": "ontograph.cartridge.connections.v1"
+}

@@ -1,0 +1,6 @@
+substituted-binary 2
+changed-template 2
+known-reference 3
+unknown-source 3
+changed-canon 2
+release 3

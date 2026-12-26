@@ -1,0 +1,17 @@
+{
+  "baseIri": "https://ontograph.dev/examples/gufo-examples/endurant-types#",
+  "findings": [],
+  "graphDigest": "sha256:060186f0e029eea0c77bbff6a6ca5546d226a310f234011e64edb36b14a06eb5",
+  "instanceDigest": "sha256:4be484831d3ba225183449a85db20b5d10d27dfab19d51f4323e5158b16f5329",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification."
+  ],
+  "modelDigest": "sha256:67ebdfaee5ae0b9be2661d176ef57cd21f5b3eee9a2d39e89bc6353213904c7e",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "projected",
+  "tripleCount": 62
+}

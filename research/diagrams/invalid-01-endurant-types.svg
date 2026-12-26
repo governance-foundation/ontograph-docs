@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 915 692" width="915" height="692" role="img" aria-labelledby="t-invalid-01-endurant-types d-invalid-01-endurant-types">
+<title id="t-invalid-01-endurant-types">1, invalid variant</title>
+<desc id="d-invalid-01-endurant-types">Class diagram of 1, invalid variant, drawn from the authored OntoUML JSON. Classes: Agent (category); Person (kind); Organization (kind); University (subkind); Child (phase); Adult (phase); Student (role); Employee (role); Customer (roleMixin); ActiveAgent (phaseMixin); InactiveAgent (phaseMixin); Manager (kind). Generalisations: Person specialises Agent; Organization specialises Agent; University specialises Organization; Child specialises Person; Adult specialises Person; Student specialises Person; Employee specialises Person; Customer specialises Agent; ActiveAgent specialises Agent; InactiveAgent specialises Agent; Manager specialises Employee. Generalization sets: Agent kinds {disjoint}: Person, Organization specialise Agent; Person age phases {disjoint}: Child, Adult specialise Person; Agent activity {disjoint}: ActiveAgent, InactiveAgent specialise Agent.</desc>
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<defs><marker id="gen-invalid-01-endurant-types" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker></defs>
+<text x="28" y="18" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#b94d30">Invalid variant — drawn from the authored OntoUML JSON</text>
+<g transform="translate(0,20)">
+<polyline class="edge generalization" points="359.0,288.0 359.0,268.0 513.0,268.0 513.0,236.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="515.0,288.0 515.0,236.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="533.0,392.0 533.0,372.0 515.0,372.0 515.0,340.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization" points="388.0,592.0 388.0,529.3" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="544.0,592.0 544.0,572.0 390.0,572.0 390.0,529.3" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="88.0,392.0 88.0,360.0 329.0,360.0 329.0,340.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization" points="244.0,392.0 244.0,372.0 359.0,372.0 359.0,340.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization" points="726.0,128.0 726.0,108.0 625.0,108.0 625.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization" points="671.0,288.0 671.0,268.0 594.0,268.0 594.0,236.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="827.0,288.0 827.0,256.0 596.0,256.0 596.0,236.0" fill="none" stroke="#18362f" stroke-width="1.2"/>
+<polyline class="edge generalization" points="244.0,492.0 244.0,444.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization-set" points="514.0,228.0 514.0,108.0 565.0,108.0 565.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization-set" points="389.0,521.3 389.0,340.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<polyline class="edge generalization-set" points="595.0,228.0 595.0,80.0" fill="none" stroke="#18362f" stroke-width="1.2" marker-end="url(#gen-invalid-01-endurant-types)"/>
+<circle class="junction" cx="514.0" cy="232.0" r="3.5" fill="#18362f"/>
+<circle class="junction" cx="389.0" cy="525.3" r="3.5" fill="#18362f"/>
+<circle class="junction" cx="595.0" cy="232.0" r="3.5" fill="#18362f"/>
+<g class="label"><rect x="482.0" y="139.5" width="63.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="513.5" y="151.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">Agent kinds</text><text x="513.5" y="164.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">{disjoint}</text></g>
+<g class="label"><rect x="340.0" y="403.5" width="97.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="388.5" y="415.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">Person age phases</text><text x="388.5" y="428.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">{disjoint}</text></g>
+<g class="label"><rect x="559.0" y="139.5" width="71.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="594.5" y="151.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">Agent activity</text><text x="594.5" y="164.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">{disjoint}</text></g>
+<rect class="class" x="535.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="595.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«category»</text>
+<text x="595.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Agent</text>
+<rect class="class" x="299.0" y="288.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="359.0" y="308.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="359.0" y="326.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Person</text>
+<rect class="class" x="455.0" y="288.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="515.0" y="308.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="515.0" y="326.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Organization</text>
+<rect class="class" x="473.0" y="392.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="533.0" y="412.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«subkind»</text>
+<text x="533.0" y="430.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">University</text>
+<rect class="class" x="328.0" y="592.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="388.0" y="612.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«phase»</text>
+<text x="388.0" y="630.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Child</text>
+<rect class="class" x="484.0" y="592.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="544.0" y="612.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«phase»</text>
+<text x="544.0" y="630.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Adult</text>
+<rect class="class" x="28.0" y="392.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="88.0" y="412.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«role»</text>
+<text x="88.0" y="430.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Student</text>
+<rect class="class" x="184.0" y="392.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="244.0" y="412.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«role»</text>
+<text x="244.0" y="430.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Employee</text>
+<rect class="class" x="666.0" y="128.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="726.0" y="148.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«roleMixin»</text>
+<text x="726.0" y="166.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Customer</text>
+<rect class="class" x="611.0" y="288.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="671.0" y="308.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«phaseMixin»</text>
+<text x="671.0" y="326.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">ActiveAgent</text>
+<rect class="class" x="767.0" y="288.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="827.0" y="308.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«phaseMixin»</text>
+<text x="827.0" y="326.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">InactiveAgent</text>
+<rect class="class" x="184.0" y="492.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="244.0" y="512.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="244.0" y="530.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Manager</text>
+</g>
+</svg>

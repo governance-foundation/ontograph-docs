@@ -1,0 +1,520 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:agent",
+        "core-agents:class:formal-organisation",
+        "core-agents:class:organisation",
+        "core-agents:class:organisational-unit",
+        "core-agents:class:person",
+        "core-agents:class:social-agent"
+      ],
+      "matchedModelElementIds": [
+        ".55V0LmGAqACkA.6",
+        "0Ue10LmGAqACkA_l",
+        "AlVF0LmGAqACkA5F",
+        "Eh.F0LmGAqACkA4r",
+        "Gw.10LmGAqACkA_3",
+        "I_e10LmGAqACkA_u",
+        "PbZwSzmGAqACkBC5",
+        "Sz.10LmGAqACkBAA",
+        "TFodiZmD.AAAAQeR",
+        "Uf0m0LmGAqACkAtB",
+        "dLyV0LmGAqACkA9x",
+        "lROl0LmGAqACkA6w",
+        "nUJV0LmGAqACkA.r",
+        "siCV0LmGAqACkA9i",
+        "w4WV0LmGAqACkA.D",
+        "yCeV0LmGAqACkA.S"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:employee",
+        "core-roles-relators:class:employer",
+        "core-roles-relators:class:employment",
+        "core-roles-relators:class:formal-organisation-member",
+        "core-roles-relators:class:membership",
+        "core-roles-relators:class:organisational-employer",
+        "core-roles-relators:class:personal-employer",
+        "core-roles-relators:class:social-relator"
+      ],
+      "matchedModelElementIds": [
+        "8W3ZiZmD.AAAAQW0",
+        "AlVF0LmGAqACkA5F",
+        "Eh.F0LmGAqACkA4r",
+        "PbZwSzmGAqACkBC5",
+        "Tan1iZmD.AAAAQcm",
+        "Uf0m0LmGAqACkAtB",
+        "X829iZmD.AAAAQf7",
+        "cChjiZmD.AAAAQhS",
+        "fBJgSzmGAqACkBAP",
+        "fNXZiZmD.AAAAQWt",
+        "lROl0LmGAqACkA6w",
+        "no8t0LmGAqACkBFp",
+        "tZA9iZmD.AAAAQfm"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [
+        "core-qualities-measurement:class:capacity",
+        "core-qualities-measurement:class:disposition",
+        "core-qualities-measurement:class:salary"
+      ],
+      "matchedModelElementIds": [
+        "AlVF0LmGAqACkA5F",
+        "Eh.F0LmGAqACkA4r",
+        "EqIsWLmGAqACkBaS",
+        "PbZwSzmGAqACkBC5",
+        "Uf0m0LmGAqACkAtB",
+        "lROl0LmGAqACkA6w"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [
+        "core-resources-objects:class:amount-of-matter",
+        "core-resources-objects:class:artefact",
+        "core-resources-objects:class:function",
+        "core-resources-objects:class:object-collection",
+        "core-resources-objects:class:owned-object",
+        "core-resources-objects:class:owner",
+        "core-resources-objects:class:ownership",
+        "core-resources-objects:class:physical-object",
+        "core-resources-objects:class:resource"
+      ],
+      "matchedModelElementIds": [
+        "8W3ZiZmD.AAAAQW0",
+        "AlVF0LmGAqACkA5F",
+        "Eh.F0LmGAqACkA4r",
+        "PbZwSzmGAqACkBC5",
+        "Tan1iZmD.AAAAQcm",
+        "Uf0m0LmGAqACkAtB",
+        "X829iZmD.AAAAQf7",
+        "lROl0LmGAqACkA6w",
+        "no8t0LmGAqACkBFp",
+        "tZA9iZmD.AAAAQfm"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [
+        "core-location:class:object-location",
+        "core-location:class:person-location",
+        "core-location:class:place",
+        "core-location:class:spatial-location"
+      ],
+      "matchedModelElementIds": [
+        "AlVF0LmGAqACkA5F",
+        "Eh.F0LmGAqACkA4r",
+        "EqIsWLmGAqACkBaS",
+        "PbZwSzmGAqACkBC5",
+        "Uf0m0LmGAqACkAtB",
+        "lROl0LmGAqACkA6w"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:contract",
+        "business-organisation:class:contracting-party",
+        "business-organisation:class:missionary-assignment",
+        "business-organisation:class:missionary-unit-member",
+        "business-organisation:class:office-registration",
+        "business-organisation:class:organisational-contracting-party",
+        "business-organisation:class:personal-contracting-party",
+        "business-organisation:class:registered-office",
+        "business-organisation:class:site",
+        "business-organisation:class:site-occupancy",
+        "business-organisation:class:structural-assignment",
+        "business-organisation:class:structural-unit-member"
+      ],
+      "matchedModelElementIds": [
+        "8W3ZiZmD.AAAAQW0",
+        "AlVF0LmGAqACkA5F",
+        "Eh.F0LmGAqACkA4r",
+        "PbZwSzmGAqACkBC5",
+        "Tan1iZmD.AAAAQcm",
+        "Uf0m0LmGAqACkAtB",
+        "X829iZmD.AAAAQf7",
+        "cChjiZmD.AAAAQhS",
+        "fBJgSzmGAqACkBAP",
+        "fNXZiZmD.AAAAQWt",
+        "lROl0LmGAqACkA6w",
+        "no8t0LmGAqACkBFp",
+        "tZA9iZmD.AAAAQfm"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "attribute type stereotype (unspecified) is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/2/propertyType",
+      "sourceRef": "E1cPizmGAqACkA.g"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 2..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/26/cardinality",
+      "sourceRef": "Ve4sSZmD.AAAAQtj"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/2",
+      "sourceRef": "E1cPizmGAqACkA.g"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/20/isComplete",
+      "sourceRef": "NEHd0LmGAqACkBHg"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/1",
+      "sourceRef": "i7_3izmGAqACkA.e"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "a structured «datatype» is mapped only as the value type of a quality attribute",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/78",
+      "sourceRef": "tAFZiZmD.AAAAQBV"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/19/isComplete",
+      "sourceRef": "xV1ziZmD.AAAAQkq"
+    }
+  ],
+  "graphDigest": "sha256:43891c0a4bd5ca0393cf06366eddc1f6fc2e592491ca0ae1918f98da6bdc6ad8",
+  "instanceDigest": "sha256:10cf0229b54f247932fc58a1e76f3b829c120f80dff1b6012df8bac5f4377553",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "fNXZiZmD.AAAAQWt"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "8W3ZiZmD.AAAAQW0"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Tan1iZmD.AAAAQcm"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheekgever",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "tZA9iZmD.AAAAQfm"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheeknemer",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "X829iZmD.AAAAQf7"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "cChjiZmD.AAAAQhS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "no8t0LmGAqACkBFp"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "EqIsWLmGAqACkBaS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "3FbMSZmD.AAAAQsi"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Ve4sSZmD.AAAAQtg"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "QgtsWLmGAqACkBbV"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "TFodiZmD.AAAAQeR"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#HandelingsbekwaamPersoon",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "fBJgSzmGAqACkBAP"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "PbZwSzmGAqACkBC5"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Uf0m0LmGAqACkAtB"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Eh.F0LmGAqACkA4r"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "AlVF0LmGAqACkA5F"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Kerkgenootschap",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "lROl0LmGAqACkA6w"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "siCV0LmGAqACkA9i"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "dLyV0LmGAqACkA9x"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "w4WV0LmGAqACkA.D"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "yCeV0LmGAqACkA.S"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "nUJV0LmGAqACkA.r"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".55V0LmGAqACkA.6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "0Ue10LmGAqACkA_l"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "I_e10LmGAqACkA_u"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Gw.10LmGAqACkA_3"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Sz.10LmGAqACkBAA"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#int",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "tAFZiZmD.AAAAQBV"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#geboren",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".4yTiZmD.AAAAQj4"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireNaam",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "0y0ISzmGAqACkBDc"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#volledigeNaam",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1v0TiZmD.AAAAQj0"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragInclusiefOpslag",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "BpPFiZmD.AAAAQXW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#referentiedatum",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "E1cPizmGAqACkA.g"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#bezoekadres",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "QqXISzmGAqACkBDi"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#persoonAdres",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "VofTiZmD.AAAAQj."
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireZetel",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Y_eISzmGAqACkBDg"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#geslacht",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "eENTiZmD.AAAAQj6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragOpslag",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "gQlFiZmD.AAAAQXU"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#referentienummer",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "i7_3izmGAqACkA.e"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#onderpandAdres",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "nSWliZmD.AAAAQXn"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#soort",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "oSaliZmD.AAAAQXl"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedrag",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "pnc5iZmD.AAAAQXS"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:813e237c9629b18651e5815d08ac8bbac1d724a1da429a6f9faf9aedf2be2e08",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "projected-with-findings",
+  "tripleCount": 263,
+  "turtle": "# Generated by OntoGraph profile ontograph.gufo.ontouml-examples.v1 from an OntoUML model; noncanonical.\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> <http://www.w3.org/2000/01/rdf-schema#label> \"Bedrag\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#Quality> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b35 .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap> <http://www.w3.org/2000/01/rdf-schema#label> \"Besloten Vennootschap\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie> <http://www.w3.org/2000/01/rdf-schema#label> \"Coöperatie\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat> <http://www.w3.org/2000/01/rdf-schema#label> \"De Staat\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente> <http://www.w3.org/2000/01/rdf-schema#label> \"Gemeente\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#HandelingsbekwaamPersoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#HandelingsbekwaamPersoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#HandelingsbekwaamPersoon> <http://www.w3.org/2000/01/rdf-schema#label> \"Handelingsbekwaam Persoon\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#HandelingsbekwaamPersoon> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/2000/01/rdf-schema#label> \"Hypotheek\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#Relator> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b29 .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b32 .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b36 .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheekgever> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#RoleMixin> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheekgever> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheekgever> <http://www.w3.org/2000/01/rdf-schema#label> \"Hypotheekgever\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheekgever> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheekgever> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheeknemer> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheeknemer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#RoleMixin> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheeknemer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheeknemer> <http://www.w3.org/2000/01/rdf-schema#label> \"Hypotheeknemer\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheeknemer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Kerkgenootschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Category> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Kerkgenootschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Kerkgenootschap> <http://www.w3.org/2000/01/rdf-schema#label> \"Kerkgenootschap\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Kerkgenootschap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap> <http://www.w3.org/2000/01/rdf-schema#label> \"Naamloze Vennootschap\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> <http://www.w3.org/2000/01/rdf-schema#label> \"Natuurlijk Persoon\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij> <http://www.w3.org/2000/01/rdf-schema#label> \"Onderlinge Waarborgmaatschappij\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#RoleMixin> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> <http://www.w3.org/2000/01/rdf-schema#label> \"Onderpand\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b30 .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#RoleMixin> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> <http://www.w3.org/2000/01/rdf-schema#label> \"Partij\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:b33 .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Role> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij> <http://www.w3.org/2000/01/rdf-schema#label> \"Persoon Partij\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#HandelingsbekwaamPersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PersoonPartij> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Category> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> <http://www.w3.org/2000/01/rdf-schema#label> \"Privaatrechtelijke Rechtsperson\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie> <http://www.w3.org/2000/01/rdf-schema#label> \"Provincie\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Category> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> <http://www.w3.org/2000/01/rdf-schema#label> \"Publiekrechtelijke Rechtsperson\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Category> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> <http://www.w3.org/2000/01/rdf-schema#label> \"Rechtspersoon\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#RoleMixin> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij> <http://www.w3.org/2000/01/rdf-schema#label> \"Rechtspersoon Partij\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#RechtspersoonPartij> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Category> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject> <http://www.w3.org/2000/01/rdf-schema#label> \"Rechtssubject\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtssubject> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.org/nemo/gufo#FunctionalComplex> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting> <http://www.w3.org/2000/01/rdf-schema#label> \"Stichting\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging> <http://www.w3.org/2000/01/rdf-schema#label> \"Vereniging\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://purl.org/nemo/gufo#Kind> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap> <http://www.w3.org/2000/01/rdf-schema#label> \"Waterschap\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#bezoekadres> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#bezoekadres> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#bezoekadres> <http://www.w3.org/2000/01/rdf-schema#label> \"bezoekadres\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#bezoekadres> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geboren> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geboren> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geboren> <http://www.w3.org/2000/01/rdf-schema#label> \"geboren\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geboren> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> <http://www.w3.org/2000/01/rdf-schema#label> \"gegarandeerd door\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/nemo/gufo#mediates> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geslacht> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geslacht> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geslacht> <http://www.w3.org/2000/01/rdf-schema#label> \"geslacht\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#geslacht> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedrag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedrag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedrag> <http://www.w3.org/2000/01/rdf-schema#label> \"inschrijvingsbedrag\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedrag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedrag> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/nemo/gufo#hasQualityValue> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragInclusiefOpslag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragInclusiefOpslag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragInclusiefOpslag> <http://www.w3.org/2000/01/rdf-schema#label> \"inschrijvingsbedragInclusiefOpslag\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragInclusiefOpslag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragInclusiefOpslag> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/nemo/gufo#hasQualityValue> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragOpslag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragOpslag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragOpslag> <http://www.w3.org/2000/01/rdf-schema#label> \"inschrijvingsbedragOpslag\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragOpslag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#float> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#inschrijvingsbedragOpslag> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/nemo/gufo#hasQualityValue> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> <http://www.w3.org/2000/01/rdf-schema#label> \"is toegewezen aan\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/nemo/gufo#inheresIn> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> <http://www.w3.org/2000/01/rdf-schema#label> \"omvat\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://purl.org/nemo/gufo#mediates> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#onderpandAdres> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#onderpandAdres> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#onderpandAdres> <http://www.w3.org/2000/01/rdf-schema#label> \"onderpandAdres\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#onderpandAdres> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#persoonAdres> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#persoonAdres> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#persoonAdres> <http://www.w3.org/2000/01/rdf-schema#label> \"persoonAdres\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#persoonAdres> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#soort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#soort> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#soort> <http://www.w3.org/2000/01/rdf-schema#label> \"soort\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#soort> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireNaam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireNaam> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireNaam> <http://www.w3.org/2000/01/rdf-schema#label> \"statutaireNaam\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireNaam> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireZetel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireZetel> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Rechtspersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireZetel> <http://www.w3.org/2000/01/rdf-schema#label> \"statutaireZetel\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#statutaireZetel> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#volledigeNaam> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#volledigeNaam> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#volledigeNaam> <http://www.w3.org/2000/01/rdf-schema#label> \"volledigeNaam\"@en .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage#volledigeNaam> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .\n<https://w3id.org/ontouml-models/model/oliveira2026mortgage> <http://www.w3.org/2002/07/owl#imports> <http://purl.org/nemo/gufo#> .\n_:b1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b1 <http://www.w3.org/2002/07/owl#members> _:b2 .\n_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente> .\n_:b10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b11 .\n_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie> .\n_:b11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b12 .\n_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat> .\n_:b12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b13 <http://www.w3.org/2002/07/owl#members> _:b14 .\n_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PubliekrechtelijkeRechtsperson> .\n_:b14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b15 .\n_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Kerkgenootschap> .\n_:b15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b16 .\n_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#PrivaatrechtelijkeRechtsperson> .\n_:b16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b17 <http://www.w3.org/2002/07/owl#members> _:b18 .\n_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Gemeente> .\n_:b18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b19 .\n_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap> .\n_:b19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b20 .\n_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NatuurlijkPersoon> .\n_:b2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b3 .\n_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Provincie> .\n_:b20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b21 .\n_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#DeStaat> .\n_:b21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .\n_:b22 <http://www.w3.org/2002/07/owl#members> _:b23 .\n_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap> .\n_:b23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b24 .\n_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij> .\n_:b24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b25 .\n_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie> .\n_:b25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b26 .\n_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting> .\n_:b26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b27 .\n_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging> .\n_:b27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b28 .\n_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap> .\n_:b28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .\n_:b29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .\n_:b29 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> \"1\"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .\n_:b29 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Onderpand> .\n_:b29 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> .\n_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Vereniging> .\n_:b3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b4 .\n_:b30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .\n_:b30 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> \"1\"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .\n_:b30 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> .\n_:b30 <http://www.w3.org/2002/07/owl#onProperty> _:b31 .\n_:b31 <http://www.w3.org/2002/07/owl#inverseOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#gegarandeerddoor> .\n_:b32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .\n_:b32 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> \"2\"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .\n_:b32 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Partij> .\n_:b32 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> .\n_:b33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .\n_:b33 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> \"1\"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .\n_:b33 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> .\n_:b33 <http://www.w3.org/2002/07/owl#onProperty> _:b34 .\n_:b34 <http://www.w3.org/2002/07/owl#inverseOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#omvat> .\n_:b35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .\n_:b35 <http://www.w3.org/2002/07/owl#minQualifiedCardinality> \"1\"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .\n_:b35 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Hypotheek> .\n_:b35 <http://www.w3.org/2002/07/owl#onProperty> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> .\n_:b36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .\n_:b36 <http://www.w3.org/2002/07/owl#onClass> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Bedrag> .\n_:b36 <http://www.w3.org/2002/07/owl#onProperty> _:b37 .\n_:b36 <http://www.w3.org/2002/07/owl#qualifiedCardinality> \"1\"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .\n_:b37 <http://www.w3.org/2002/07/owl#inverseOf> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#istoegewezenaan> .\n_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Coperatie> .\n_:b4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b5 .\n_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#OnderlingeWaarborgmaatschappij> .\n_:b5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b6 .\n_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#NaamlozeVennootschap> .\n_:b6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b7 .\n_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#BeslotenVennootschap> .\n_:b7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b8 .\n_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Stichting> .\n_:b8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b9 .\n_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://w3id.org/ontouml-models/model/oliveira2026mortgage#Waterschap> .\n_:b9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:b10 .\n"
+}

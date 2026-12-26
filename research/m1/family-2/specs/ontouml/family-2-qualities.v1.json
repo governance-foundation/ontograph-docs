@@ -1,0 +1,697 @@
+{
+  "schemaVersion": "ontograph.family-profile.v1",
+  "profile": "FAMILY-2",
+  "issue": 3914,
+  "default": "default taken, pending owner confirmation",
+  "sourceCommit": "30fd4cea7915543f03f884c84d9033733080dc80",
+  "gufo": {
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "files": {
+      "gufo.ttl": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+      "examples/common/gufoshapes.ttl": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+    }
+  },
+  "catalog": {
+    "path": "cartridges/catalog.json",
+    "sha256": "sha256:5d867e98fff8358401e32cd21f47195c05bbf3ded96e6c63bc8a7bcbcd77bf86"
+  },
+  "cases": [
+    {
+      "id": "core-qualities-measurement",
+      "modelPath": "cartridges/core-qualities-measurement/models/core-qualities-measurement.json",
+      "graphPath": "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-qualities-measurement:class:disposition",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-qualities-measurement:class:capability",
+          "type": "Class",
+          "stereotype": "mode",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-qualities-measurement:generalization:capability--disposition",
+          "type": "Generalization",
+          "specific": "core-qualities-measurement:class:capability",
+          "general": "core-qualities-measurement:class:disposition"
+        },
+        {
+          "id": "core-qualities-measurement:class:capacity",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-qualities-measurement:class:salary",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-qualities-measurement:relation:capability-bearer",
+          "type": "BinaryRelation",
+          "stereotype": "characterization",
+          "properties": [
+            "core-qualities-measurement:property:capability-bearer:source",
+            "core-qualities-measurement:property:capability-bearer:target"
+          ]
+        },
+        {
+          "id": "core-qualities-measurement:property:capability-bearer:source",
+          "type": "Property",
+          "propertyType": "core-qualities-measurement:class:capability",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-qualities-measurement:property:capability-bearer:target",
+          "type": "Property",
+          "propertyType": "core-agents:class:agent",
+          "cardinality": "1",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-qualities-measurement:relation:capacity-bearer",
+          "type": "BinaryRelation",
+          "stereotype": "characterization",
+          "properties": [
+            "core-qualities-measurement:property:capacity-bearer:source",
+            "core-qualities-measurement:property:capacity-bearer:target"
+          ]
+        },
+        {
+          "id": "core-qualities-measurement:property:capacity-bearer:source",
+          "type": "Property",
+          "propertyType": "core-qualities-measurement:class:capacity",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-qualities-measurement:property:capacity-bearer:target",
+          "type": "Property",
+          "propertyType": "core-qualities-measurement:class:capability",
+          "cardinality": "1",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-qualities-measurement:relation:salary-bearer",
+          "type": "BinaryRelation",
+          "stereotype": "characterization",
+          "properties": [
+            "core-qualities-measurement:property:salary-bearer:source",
+            "core-qualities-measurement:property:salary-bearer:target"
+          ]
+        },
+        {
+          "id": "core-qualities-measurement:property:salary-bearer:source",
+          "type": "Property",
+          "propertyType": "core-qualities-measurement:class:salary",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-qualities-measurement:property:salary-bearer:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employment",
+          "cardinality": "1",
+          "isReadOnly": true
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "disposition",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> a owl:Class, gufo:Category ; rdfs:subClassOf gufo:IntrinsicMode . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> a gufo:Kind . }",
+          "expected": true
+        },
+        {
+          "id": "capability",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Capability> a owl:Class, gufo:Kind ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> .",
+          "expected": true
+        },
+        {
+          "id": "capacity",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> a owl:Class, gufo:Kind ; rdfs:subClassOf gufo:Quality .",
+          "expected": true
+        },
+        {
+          "id": "salary",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Salary> a owl:Class, gufo:Kind ; rdfs:subClassOf gufo:Quality .",
+          "expected": true
+        },
+        {
+          "id": "capability-bearer",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#capabilityInheresIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-qualities-measurement#Capability> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#Agent> . <https://ontograph.dev/cartridges/core-qualities-measurement#capabilityInheresIn> a owl:FunctionalProperty ; rdfs:subPropertyOf gufo:inheresIn . <https://ontograph.dev/cartridges/core-qualities-measurement#Capability> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-qualities-measurement#capabilityInheresIn> ; owl:onClass <https://ontograph.dev/cartridges/core-agents#Agent> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#capabilityInheresIn> rdfs:domain ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-qualities-measurement#Capability>) } FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#capabilityInheresIn> rdfs:range ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-agents#Agent>) }",
+          "expected": true
+        },
+        {
+          "id": "capacity-bearer",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#capacityInheresIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> ; rdfs:range <https://ontograph.dev/cartridges/core-qualities-measurement#Capability> . <https://ontograph.dev/cartridges/core-qualities-measurement#capacityInheresIn> a owl:FunctionalProperty ; rdfs:subPropertyOf gufo:inheresIn . <https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-qualities-measurement#capacityInheresIn> ; owl:onClass <https://ontograph.dev/cartridges/core-qualities-measurement#Capability> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#capacityInheresIn> rdfs:domain ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-qualities-measurement#Capacity>) } FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#capacityInheresIn> rdfs:range ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-qualities-measurement#Capability>) }",
+          "expected": true
+        },
+        {
+          "id": "salary-bearer",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#salaryInheresIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-qualities-measurement#Salary> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#Employment> . <https://ontograph.dev/cartridges/core-qualities-measurement#salaryInheresIn> a owl:FunctionalProperty ; rdfs:subPropertyOf gufo:inheresIn . <https://ontograph.dev/cartridges/core-qualities-measurement#Salary> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-qualities-measurement#salaryInheresIn> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employment> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#salaryInheresIn> rdfs:domain ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-qualities-measurement#Salary>) } FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#salaryInheresIn> rdfs:range ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-roles-relators#Employment>) }",
+          "expected": true
+        },
+        {
+          "id": "quality-value-attributes-absent",
+          "pattern": "VALUES ?kind { gufo:hasQualityValue gufo:hasReifiedQualityValue gufo:hasValueComponent } ?p rdfs:subPropertyOf ?kind .",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        },
+        {
+          "id": "capacity-salary-disjoint",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-qualities-measurement#Salary> .",
+          "expected": true
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-qualities-measurement/models/core-qualities-measurement.json": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+        "cartridges/core-qualities-measurement/cartridge.json": "sha256:7c9ca868745567dffc6d3534858bdf872278efc1e1850d7e5d9349a8c2560e38",
+        "cartridges/core-qualities-measurement/README.md": "sha256:5610393be4a4d683905104028aa32fa5c7d85745e0cf3ecb12902542601ce3b6",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408",
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "cartridges/core-agents/models/core-agents.json": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+        "cartridges/core-location/models/core-location.json": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+        "cartridges/core-resources-objects/models/core-resources-objects.json": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "cartridges/core-time-events/models/core-time-events.json": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628"
+      }
+    },
+    {
+      "id": "core-location",
+      "modelPath": "cartridges/core-location/models/core-location.json",
+      "graphPath": "cartridges/core-location/gufo/core-location.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-location:class:spatial-location",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "quality"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-location:class:object-location",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-location:generalization:object-location--spatial-location",
+          "type": "Generalization",
+          "specific": "core-location:class:object-location",
+          "general": "core-location:class:spatial-location"
+        },
+        {
+          "id": "core-location:class:person-location",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "properties": []
+        },
+        {
+          "id": "core-location:generalization:person-location--spatial-location",
+          "type": "Generalization",
+          "specific": "core-location:class:person-location",
+          "general": "core-location:class:spatial-location"
+        },
+        {
+          "id": "core-location:relation:object-location-bearer",
+          "type": "BinaryRelation",
+          "stereotype": "characterization",
+          "properties": [
+            "core-location:property:object-location-bearer:source",
+            "core-location:property:object-location-bearer:target"
+          ]
+        },
+        {
+          "id": "core-location:property:object-location-bearer:source",
+          "type": "Property",
+          "propertyType": "core-location:class:object-location",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:object-location-bearer:target",
+          "type": "Property",
+          "propertyType": "core-resources-objects:class:physical-object",
+          "cardinality": "1",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-location:relation:person-location-bearer",
+          "type": "BinaryRelation",
+          "stereotype": "characterization",
+          "properties": [
+            "core-location:property:person-location-bearer:source",
+            "core-location:property:person-location-bearer:target"
+          ]
+        },
+        {
+          "id": "core-location:property:person-location-bearer:source",
+          "type": "Property",
+          "propertyType": "core-location:class:person-location",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:person-location-bearer:target",
+          "type": "Property",
+          "propertyType": "core-agents:class:person",
+          "cardinality": "1",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-location:relation:object-located-in",
+          "type": "BinaryRelation",
+          "stereotype": "comparative",
+          "properties": [
+            "core-location:property:object-located-in:source",
+            "core-location:property:object-located-in:target"
+          ]
+        },
+        {
+          "id": "core-location:property:object-located-in:source",
+          "type": "Property",
+          "propertyType": "core-resources-objects:class:physical-object",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:object-located-in:target",
+          "type": "Property",
+          "propertyType": "core-location:class:place",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:object-located-in-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "core-location:property:object-located-in-derivation:source",
+            "core-location:property:object-located-in-derivation:target"
+          ]
+        },
+        {
+          "id": "core-location:property:object-located-in-derivation:source",
+          "type": "Property",
+          "propertyType": "core-location:relation:object-located-in",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:object-located-in-derivation:target",
+          "type": "Property",
+          "propertyType": "core-location:class:spatial-location",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:person-located-in",
+          "type": "BinaryRelation",
+          "stereotype": "comparative",
+          "properties": [
+            "core-location:property:person-located-in:source",
+            "core-location:property:person-located-in:target"
+          ]
+        },
+        {
+          "id": "core-location:property:person-located-in:source",
+          "type": "Property",
+          "propertyType": "core-agents:class:person",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:person-located-in:target",
+          "type": "Property",
+          "propertyType": "core-location:class:place",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:person-located-in-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "core-location:property:person-located-in-derivation:source",
+            "core-location:property:person-located-in-derivation:target"
+          ]
+        },
+        {
+          "id": "core-location:property:person-located-in-derivation:source",
+          "type": "Property",
+          "propertyType": "core-location:relation:person-located-in",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:person-located-in-derivation:target",
+          "type": "Property",
+          "propertyType": "core-location:class:spatial-location",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:place-overlap",
+          "type": "BinaryRelation",
+          "stereotype": "comparative",
+          "properties": [
+            "core-location:property:place-overlap:source",
+            "core-location:property:place-overlap:target"
+          ]
+        },
+        {
+          "id": "core-location:property:place-overlap:source",
+          "type": "Property",
+          "propertyType": "core-location:class:place",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:place-overlap:target",
+          "type": "Property",
+          "propertyType": "core-location:class:place",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:place-overlap-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "core-location:property:place-overlap-derivation:source",
+            "core-location:property:place-overlap-derivation:target"
+          ]
+        },
+        {
+          "id": "core-location:property:place-overlap-derivation:source",
+          "type": "Property",
+          "propertyType": "core-location:relation:place-overlap",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:place-overlap-derivation:target",
+          "type": "Property",
+          "propertyType": "core-location:class:spatial-location",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:place-adjacency",
+          "type": "BinaryRelation",
+          "stereotype": "comparative",
+          "properties": [
+            "core-location:property:place-adjacency:source",
+            "core-location:property:place-adjacency:target"
+          ]
+        },
+        {
+          "id": "core-location:property:place-adjacency:source",
+          "type": "Property",
+          "propertyType": "core-location:class:place",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:place-adjacency:target",
+          "type": "Property",
+          "propertyType": "core-location:class:place",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:relation:place-adjacency-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "core-location:property:place-adjacency-derivation:source",
+            "core-location:property:place-adjacency-derivation:target"
+          ]
+        },
+        {
+          "id": "core-location:property:place-adjacency-derivation:source",
+          "type": "Property",
+          "propertyType": "core-location:relation:place-adjacency",
+          "cardinality": null,
+          "isReadOnly": false
+        },
+        {
+          "id": "core-location:property:place-adjacency-derivation:target",
+          "type": "Property",
+          "propertyType": "core-location:class:spatial-location",
+          "cardinality": null,
+          "isReadOnly": false
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "spatial-location",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#SpatialLocation> a owl:Class, gufo:Category ; rdfs:subClassOf gufo:Quality . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#SpatialLocation> a gufo:Kind . }",
+          "expected": true
+        },
+        {
+          "id": "object-location",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#ObjectLocation> a owl:Class, gufo:Kind ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "person-location",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#PersonLocation> a owl:Class, gufo:Kind ; rdfs:subClassOf <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "object-location-bearer",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#objectLocationInheresIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-location#ObjectLocation> ; rdfs:range <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> . <https://ontograph.dev/cartridges/core-location#objectLocationInheresIn> a owl:FunctionalProperty ; rdfs:subPropertyOf gufo:inheresIn . <https://ontograph.dev/cartridges/core-location#ObjectLocation> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-location#objectLocationInheresIn> ; owl:onClass <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#objectLocationInheresIn> rdfs:domain ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-location#ObjectLocation>) } FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#objectLocationInheresIn> rdfs:range ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject>) }",
+          "expected": true
+        },
+        {
+          "id": "person-location-bearer",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#personLocationInheresIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-location#PersonLocation> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#Person> . <https://ontograph.dev/cartridges/core-location#personLocationInheresIn> a owl:FunctionalProperty ; rdfs:subPropertyOf gufo:inheresIn . <https://ontograph.dev/cartridges/core-location#PersonLocation> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-location#personLocationInheresIn> ; owl:onClass <https://ontograph.dev/cartridges/core-agents#Person> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#personLocationInheresIn> rdfs:domain ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-location#PersonLocation>) } FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#personLocationInheresIn> rdfs:range ?other . FILTER (?other != <https://ontograph.dev/cartridges/core-agents#Person>) }",
+          "expected": true
+        },
+        {
+          "id": "object-located-in",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#isLocatedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> ; rdfs:range <https://ontograph.dev/cartridges/core-location#Place> . <https://ontograph.dev/cartridges/core-location#isLocatedIn> a gufo:ComparativeRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#isLocatedIn> a gufo:MaterialRelationshipType . }",
+          "expected": true
+        },
+        {
+          "id": "object-located-in-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#isLocatedIn> gufo:isDerivedFrom <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "person-located-in",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#personIsLocatedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#Person> ; rdfs:range <https://ontograph.dev/cartridges/core-location#Place> . <https://ontograph.dev/cartridges/core-location#personIsLocatedIn> a gufo:ComparativeRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#personIsLocatedIn> a gufo:MaterialRelationshipType . }",
+          "expected": true
+        },
+        {
+          "id": "person-located-in-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#personIsLocatedIn> gufo:isDerivedFrom <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "place-overlap",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#overlaps> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-location#Place> ; rdfs:range <https://ontograph.dev/cartridges/core-location#Place> . <https://ontograph.dev/cartridges/core-location#overlaps> a gufo:ComparativeRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#overlaps> a gufo:MaterialRelationshipType . }",
+          "expected": true
+        },
+        {
+          "id": "place-overlap-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#overlaps> gufo:isDerivedFrom <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "place-adjacency",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#isAdjacentTo> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-location#Place> ; rdfs:range <https://ontograph.dev/cartridges/core-location#Place> . <https://ontograph.dev/cartridges/core-location#isAdjacentTo> a gufo:ComparativeRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#isAdjacentTo> a gufo:MaterialRelationshipType . }",
+          "expected": true
+        },
+        {
+          "id": "place-adjacency-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#isAdjacentTo> gufo:isDerivedFrom <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "quality-value-attributes-absent",
+          "pattern": "VALUES ?kind { gufo:hasQualityValue gufo:hasReifiedQualityValue gufo:hasValueComponent } ?p rdfs:subPropertyOf ?kind .",
+          "expected": false
+        },
+        {
+          "id": "named-population-absent",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        },
+        {
+          "id": "four-quality-kinds-disjoint",
+          "pattern": "?set a owl:AllDisjointClasses ; owl:members ?members . ?members rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> . ?members rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-qualities-measurement#Salary> . ?members rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-location#ObjectLocation> . ?members rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-location#PersonLocation> .",
+          "expected": true
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-location/models/core-location.json": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+        "cartridges/core-location/cartridge.json": "sha256:31079c528075e0a6959cc405ec00962c578a106fee5ac38bb736c1778542bd53",
+        "cartridges/core-location/README.md": "sha256:5a23de5a3b1daec4009e1c6c00da52669b4e6ac50ed209d53034b16afdaa0188",
+        "cartridges/core-location/gufo/core-location.ttl": "sha256:120741c9c66528156c8a4334267460c29bcf7212fe797916842b35a4612d42ef",
+        "cartridges/core-location/gufo/core-location.links.ttl": "sha256:dc034f9de3fc201818d6195b8c44ba8105dd1075bd27ca512da6caae9aa3b02a",
+        "cartridges/core-location/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    }
+  ],
+  "controls": [],
+  "catalogModelCensus": [
+    {
+      "cartridge": "business-organisation",
+      "exactModelDigests": {
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec"
+      },
+      "qualityClassIds": [],
+      "modeDependencyGeneralizations": [
+        "business-organisation:generalization:human-capability--capability"
+      ]
+    },
+    {
+      "cartridge": "core-agents",
+      "exactModelDigests": {
+        "cartridges/core-agents/models/core-agents.json": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9"
+      },
+      "qualityClassIds": [],
+      "modeDependencyGeneralizations": []
+    },
+    {
+      "cartridge": "core-location",
+      "exactModelDigests": {
+        "cartridges/core-location/models/core-location.json": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a"
+      },
+      "qualityClassIds": [
+        "core-location:class:spatial-location",
+        "core-location:class:object-location",
+        "core-location:class:person-location"
+      ],
+      "modeDependencyGeneralizations": []
+    },
+    {
+      "cartridge": "core-qualities-measurement",
+      "exactModelDigests": {
+        "cartridges/core-qualities-measurement/models/core-qualities-measurement.json": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d"
+      },
+      "qualityClassIds": [
+        "core-qualities-measurement:class:capacity",
+        "core-qualities-measurement:class:salary"
+      ],
+      "modeDependencyGeneralizations": []
+    },
+    {
+      "cartridge": "core-resources-objects",
+      "exactModelDigests": {
+        "cartridges/core-resources-objects/models/core-resources-objects.json": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790"
+      },
+      "qualityClassIds": [],
+      "modeDependencyGeneralizations": [
+        "core-resources-objects:generalization:function--disposition"
+      ]
+    },
+    {
+      "cartridge": "core-roles-relators",
+      "exactModelDigests": {
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537"
+      },
+      "qualityClassIds": [],
+      "modeDependencyGeneralizations": []
+    },
+    {
+      "cartridge": "core-time-events",
+      "exactModelDigests": {
+        "cartridges/core-time-events/models/core-time-events.json": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628"
+      },
+      "qualityClassIds": [],
+      "modeDependencyGeneralizations": []
+    }
+  ],
+  "declaredLimits": [
+    {
+      "id": "F2-BEARER-IMMUTABILITY",
+      "kind": "representation-loss",
+      "cases": [
+        "core-qualities-measurement",
+        "core-location"
+      ],
+      "detail": "The source bearer isReadOnly field is retained in the pinned source, not encoded as temporal immutability by a functional property plus qualified lower bound."
+    },
+    {
+      "id": "F2-QUALITY-STRUCTURE",
+      "kind": "unmodelled-source-scope",
+      "cases": [
+        "core-qualities-measurement",
+        "core-location"
+      ],
+      "detail": "Capacity, Salary and Location have no value attributes. Units, currency, scales, spatial reference systems, value components and corresponding quality spaces remain domain scope."
+    },
+    {
+      "id": "F2-POPULATION-DYNAMICS",
+      "kind": "unavailable-population",
+      "cases": [
+        "core-qualities-measurement",
+        "core-location"
+      ],
+      "detail": "No instance files are declared. Value change, dated attributions, bearer identity continuity and spatial behavior remain outside the structural result."
+    },
+    {
+      "id": "F2-COMPARATIVE-LAWS",
+      "kind": "unmodelled-constraints",
+      "cases": [
+        "core-location"
+      ],
+      "detail": "Comparative type, direction and truthmaker are asserted. Containment transitivity, overlap and adjacency symmetry, and their exclusion constraints lack source declarations here."
+    },
+    {
+      "id": "F2-SOURCE-RECORD-IDENTITY",
+      "kind": "source-document-representation",
+      "cases": [
+        "core-qualities-measurement",
+        "core-location"
+      ],
+      "detail": "Separate OntoUML end and derivation record identities, labels and source array order remain in the model. The RDF direction, role, qualified target and explicit bounds are checked."
+    },
+    {
+      "id": "F2-ADMISSION-BOUNDARY",
+      "kind": "distinct-profile-failure",
+      "cases": [
+        "core-qualities-measurement",
+        "core-location"
+      ],
+      "detail": "NINE-2 #3904 reported an unsupported qualified minimum on Mass to Gemstone at re-admission. FAMILY-2 checks sealed forward RDF only and preserves the NINE-2 failed result."
+    }
+  ]
+}

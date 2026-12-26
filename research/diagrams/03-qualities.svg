@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 691 565" width="691" height="565" role="img" aria-labelledby="t-03-qualities d-03-qualities">
+<title id="t-03-qualities">3. Qualities and quality values</title>
+<desc id="d-03-qualities">Class diagram of 3. Qualities and quality values, drawn from the authored OntoUML JSON. Classes: Gemstone (kind); TShirt (kind); Painting (kind); double (datatype); nonNegativeInteger (datatype); Mass (quality); ShirtSize (enumeration); Size (quality); ColorValueInRGB (datatype); Color (quality). Relations: characterization between Mass and Gemstone; characterization between Size and TShirt; characterization between Color and Painting. Attributes (class: name : type): Mass: massInGrams : double | Size: hasSizeValue : ShirtSize | ColorValueInRGB: hasRedValueComponent : nonNegativeInteger; hasGreenValueComponent : nonNegativeInteger; hasBlueValueComponent : nonNegativeInteger | Color: hasColorValueInRGB : ColorValueInRGB. Enumeration literals: ShirtSize: S, M, L, XL.</desc>
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<defs><marker id="gen-03-qualities" markerWidth="12" markerHeight="10" refX="12" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,5 L0,10 Z" fill="#fbfaf6" stroke="#18362f" stroke-width="1.2"/></marker></defs>
+<g transform="translate(0,0)">
+<polyline class="edge attribute" points="96.0,350.0 96.0,302.0" fill="none" stroke="#18362f" stroke-width="1.1" stroke-dasharray="5 4"/>
+<polyline class="edge attribute" points="277.0,330.0 277.0,282.0" fill="none" stroke="#18362f" stroke-width="1.1" stroke-dasharray="5 4"/>
+<polyline class="edge attribute" points="527.0,485.0 527.0,437.0" fill="none" stroke="#18362f" stroke-width="1.1" stroke-dasharray="5 4"/>
+<polyline class="edge attribute" points="527.0,330.0 527.0,282.0" fill="none" stroke="#18362f" stroke-width="1.1" stroke-dasharray="5 4"/>
+<polyline class="edge relation" points="96.0,225.0 96.0,80.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="277.0,205.0 277.0,80.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<polyline class="edge relation" points="527.0,205.0 527.0,80.0" fill="none" stroke="#18362f" stroke-width="1.1"/>
+<g class="label"><rect x="48.0" y="148.0" width="95.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="95.5" y="159.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text><text x="95.5" y="172.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">massOf</text></g>
+<g class="card"><rect x="101.0" y="84.0" width="11.0" height="16.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="106.5" y="95.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">1</text></g>
+<g class="label"><rect x="229.0" y="128.0" width="95.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="276.5" y="139.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text><text x="276.5" y="152.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">sizeOf</text></g>
+<g class="label"><rect x="479.0" y="128.0" width="95.0" height="29.0" rx="2" fill="#fbfaf6" fill-opacity="0.92"/><text x="526.5" y="139.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">«characterization»</text><text x="526.5" y="152.5" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#53675f">colorOf</text></g>
+<rect class="class" x="36.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="96.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="96.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Gemstone</text>
+<rect class="class" x="217.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="277.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="277.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">TShirt</text>
+<rect class="class" x="467.0" y="28.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="527.0" y="48.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«kind»</text>
+<text x="527.0" y="66.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Painting</text>
+<rect class="class" x="36.0" y="350.0" width="120.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="96.0" y="370.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«datatype»</text>
+<text x="96.0" y="388.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">double</text>
+<rect class="class" x="449.0" y="485.0" width="156.0" height="52.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="527.0" y="505.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«datatype»</text>
+<text x="527.0" y="523.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">nonNegativeInteger</text>
+<rect class="class" x="28.0" y="225.0" width="136.0" height="77.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="96.0" y="245.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quality»</text>
+<text x="96.0" y="263.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Mass</text>
+<line class="compartment" x1="28.0" y1="277.0" x2="164.0" y2="277.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="38.0" y="295.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">massInGrams : double</text>
+<rect class="class" x="217.0" y="330.0" width="120.0" height="122.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="277.0" y="350.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«enumeration»</text>
+<text x="277.0" y="368.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">ShirtSize</text>
+<line class="compartment" x1="217.0" y1="382.0" x2="337.0" y2="382.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="227.0" y="400.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">S</text>
+<text class="member" x="227.0" y="415.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">M</text>
+<text class="member" x="227.0" y="430.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">L</text>
+<text class="member" x="227.0" y="445.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">XL</text>
+<rect class="class" x="204.0" y="205.0" width="146.0" height="77.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="277.0" y="225.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quality»</text>
+<text x="277.0" y="243.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Size</text>
+<line class="compartment" x1="204.0" y1="257.0" x2="350.0" y2="257.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="214.0" y="275.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">hasSizeValue : ShirtSize</text>
+<rect class="class" x="390.0" y="330.0" width="273.0" height="107.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="526.5" y="350.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«datatype»</text>
+<text x="526.5" y="368.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">ColorValueInRGB</text>
+<line class="compartment" x1="390.0" y1="382.0" x2="663.0" y2="382.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="400.0" y="400.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">hasRedValueComponent : nonNegativeInteger</text>
+<text class="member" x="400.0" y="415.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">hasGreenValueComponent : nonNegativeInteger</text>
+<text class="member" x="400.0" y="430.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">hasBlueValueComponent : nonNegativeInteger</text>
+<rect class="class" x="413.0" y="205.0" width="227.0" height="77.0" rx="5" fill="#edf1e9" stroke="#18362f" stroke-width="1.2"/>
+<text x="526.5" y="225.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#53675f">«quality»</text>
+<text x="526.5" y="243.0" text-anchor="middle" font-family="Gelasio, Georgia, serif" font-size="14" fill="#18362f">Color</text>
+<line class="compartment" x1="413.0" y1="257.0" x2="640.0" y2="257.0" stroke="#18362f" stroke-width="1"/>
+<text class="member" x="423.0" y="275.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#18362f">hasColorValueInRGB : ColorValueInRGB</text>
+</g>
+</svg>

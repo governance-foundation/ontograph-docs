@@ -1,0 +1,142 @@
+{
+  "sourceCommit": "ed50f9d97a87d8d83d69980a988bfabc1be029cb",
+  "reviewStatus": "default taken, pending owner confirmation",
+  "cases": [
+    {
+      "cartridge": "business-organisation",
+      "firstFeed": "pilot:business-organisation-snapshot-a",
+      "secondFeed": "pilot:business-organisation-snapshot-b",
+      "displayLabel": "Blue Service Team",
+      "classRef": "business-organisation:class:missionary-unit",
+      "expectedClassifications": [
+        "pilot:business-organisation-snapshot-a",
+        "pilot:business-organisation-snapshot-b"
+      ],
+      "expectedMissing": "pilot:business-organisation-unrecorded",
+      "questions": [
+        "Which missionary units were supplied in the service register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "core-agents",
+      "firstFeed": "pilot:core-agents-snapshot-a",
+      "secondFeed": "pilot:core-agents-snapshot-b",
+      "displayLabel": "Dana Vale",
+      "classRef": "core-agents:class:person",
+      "expectedClassifications": [
+        "pilot:core-agents-snapshot-a",
+        "pilot:core-agents-snapshot-b"
+      ],
+      "expectedMissing": "pilot:core-agents-unrecorded",
+      "questions": [
+        "Which people are recorded in the contact register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "core-location",
+      "firstFeed": "pilot:core-location-snapshot-a",
+      "secondFeed": "pilot:core-location-snapshot-b",
+      "displayLabel": "North Depot",
+      "classRef": "core-location:class:spatial-location",
+      "expectedClassifications": [
+        "pilot:core-location-snapshot-a",
+        "pilot:core-location-snapshot-b"
+      ],
+      "expectedMissing": "pilot:core-location-unrecorded",
+      "questions": [
+        "Which spatial locations are recorded in the depot register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "core-qualities-measurement",
+      "firstFeed": "pilot:core-qualities-measurement-snapshot-a",
+      "secondFeed": "pilot:core-qualities-measurement-snapshot-b",
+      "displayLabel": "Salary Band Recorder",
+      "classRef": "core-qualities-measurement:class:salary",
+      "expectedClassifications": [
+        "pilot:core-qualities-measurement-snapshot-a",
+        "pilot:core-qualities-measurement-snapshot-b"
+      ],
+      "expectedMissing": "pilot:core-qualities-measurement-unrecorded",
+      "questions": [
+        "Which salary occurrences were supplied in the payroll register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "core-resources-objects",
+      "firstFeed": "pilot:core-resources-objects-snapshot-a",
+      "secondFeed": "pilot:core-resources-objects-snapshot-b",
+      "displayLabel": "Workshop Drill",
+      "classRef": "core-resources-objects:class:resource",
+      "expectedClassifications": [
+        "pilot:core-resources-objects-snapshot-a",
+        "pilot:core-resources-objects-snapshot-b"
+      ],
+      "expectedMissing": "pilot:core-resources-objects-unrecorded",
+      "questions": [
+        "Which records were supplied as workshop resources?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "core-roles-relators",
+      "firstFeed": "pilot:core-roles-relators-snapshot-a",
+      "secondFeed": "pilot:core-roles-relators-snapshot-b",
+      "displayLabel": "Workshop Employment",
+      "classRef": "core-roles-relators:class:employment",
+      "expectedClassifications": [
+        "pilot:core-roles-relators-snapshot-a",
+        "pilot:core-roles-relators-snapshot-b"
+      ],
+      "expectedMissing": "pilot:core-roles-relators-unrecorded",
+      "questions": [
+        "Which employment occurrences were supplied in the contract register?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "core-time-events",
+      "firstFeed": "pilot:core-time-events-snapshot-a",
+      "secondFeed": "pilot:core-time-events-snapshot-b",
+      "displayLabel": "Workshop Opening",
+      "classRef": "core-time-events:class:atomic-event",
+      "expectedClassifications": [
+        "pilot:core-time-events-snapshot-a",
+        "pilot:core-time-events-snapshot-b"
+      ],
+      "expectedMissing": "pilot:core-time-events-unrecorded",
+      "questions": [
+        "Which atomic opening occurrences were recorded?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    },
+    {
+      "cartridge": "ontouml-canon",
+      "firstFeed": "pilot:ontouml-canon-snapshot-a",
+      "secondFeed": "pilot:ontouml-canon-snapshot-b",
+      "displayLabel": "Jamie Case",
+      "classRef": "class:person",
+      "expectedClassifications": [
+        "pilot:ontouml-canon-snapshot-a",
+        "pilot:ontouml-canon-snapshot-b"
+      ],
+      "expectedMissing": "pilot:ontouml-canon-unrecorded",
+      "questions": [
+        "Which supplied records instantiate Person in the calibration model?",
+        "Do repeated labels conceal two distinct supplied identifiers?",
+        "What exact feed and source row support each classification and what is known about an unrecorded identifier?"
+      ]
+    }
+  ]
+}
