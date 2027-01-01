@@ -1,0 +1,1331 @@
+{
+  "cases": {
+    "business-organisation": [
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:structural-unit--organisational-unit",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:structural-unit--organisational-unit",
+              "from": "business-organisation:class:structural-unit",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:organisational-unit",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:structural-unit",
+            "to": "core-agents:class:organisational-unit"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:structural-unit",
+          "to": "core-agents:class:organisational-unit"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:missionary-unit--organisational-unit",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:missionary-unit--organisational-unit",
+              "from": "business-organisation:class:missionary-unit",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:organisational-unit",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:missionary-unit",
+            "to": "core-agents:class:organisational-unit"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:missionary-unit",
+          "to": "core-agents:class:organisational-unit"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:structural-unit-member--formal-organisation-member",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:structural-unit-member--formal-organisation-member",
+              "from": "business-organisation:class:structural-unit-member",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:formal-organisation-member",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:structural-unit-member",
+            "to": "core-roles-relators:class:formal-organisation-member"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:structural-unit-member",
+          "to": "core-roles-relators:class:formal-organisation-member"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:missionary-unit-member--formal-organisation-member",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:missionary-unit-member--formal-organisation-member",
+              "from": "business-organisation:class:missionary-unit-member",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:formal-organisation-member",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:missionary-unit-member",
+            "to": "core-roles-relators:class:formal-organisation-member"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:missionary-unit-member",
+          "to": "core-roles-relators:class:formal-organisation-member"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:structural-assignment--social-relator",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:structural-assignment--social-relator",
+              "from": "business-organisation:class:structural-assignment",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:social-relator",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:structural-assignment",
+            "to": "core-roles-relators:class:social-relator"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:structural-assignment",
+          "to": "core-roles-relators:class:social-relator"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:missionary-assignment--social-relator",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:missionary-assignment--social-relator",
+              "from": "business-organisation:class:missionary-assignment",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:social-relator",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:missionary-assignment",
+            "to": "core-roles-relators:class:social-relator"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:missionary-assignment",
+          "to": "core-roles-relators:class:social-relator"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:contract--social-relator",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:contract--social-relator",
+              "from": "business-organisation:class:contract",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:social-relator",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:contract",
+            "to": "core-roles-relators:class:social-relator"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:contract",
+          "to": "core-roles-relators:class:social-relator"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:contracting-party--agent",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:contracting-party--agent",
+              "from": "business-organisation:class:contracting-party",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:agent",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:contracting-party",
+            "to": "core-agents:class:agent"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:contracting-party",
+          "to": "core-agents:class:agent"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:personal-contracting-party--living-person",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:personal-contracting-party--living-person",
+              "from": "business-organisation:class:personal-contracting-party",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:living-person",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:personal-contracting-party",
+            "to": "core-agents:class:living-person"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:personal-contracting-party",
+          "to": "core-agents:class:living-person"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:organisational-contracting-party--active-formal-organisation",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:organisational-contracting-party--active-formal-organisation",
+              "from": "business-organisation:class:organisational-contracting-party",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:active-formal-organisation",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:organisational-contracting-party",
+            "to": "core-agents:class:active-formal-organisation"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:organisational-contracting-party",
+          "to": "core-agents:class:active-formal-organisation"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:human-capability--capability",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:human-capability--capability",
+              "from": "business-organisation:class:human-capability",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-qualities-measurement:class:capability",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:human-capability",
+            "to": "core-qualities-measurement:class:capability"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:human-capability",
+          "to": "core-qualities-measurement:class:capability"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:training--event",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:training--event",
+              "from": "business-organisation:class:training",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-time-events:class:event",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:training",
+            "to": "core-time-events:class:event"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:training",
+          "to": "core-time-events:class:event"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:site--place",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:site--place",
+              "from": "business-organisation:class:site",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-location:class:place",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:site",
+            "to": "core-location:class:place"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:site",
+          "to": "core-location:class:place"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:registered-office--place",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:registered-office--place",
+              "from": "business-organisation:class:registered-office",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-location:class:place",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:registered-office",
+            "to": "core-location:class:place"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:registered-office",
+          "to": "core-location:class:place"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:site-occupancy--social-relator",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:site-occupancy--social-relator",
+              "from": "business-organisation:class:site-occupancy",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:social-relator",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:site-occupancy",
+            "to": "core-roles-relators:class:social-relator"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:site-occupancy",
+          "to": "core-roles-relators:class:social-relator"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "declarationId": "business-organisation:generalization:office-registration--social-relator",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+              "declarationId": "business-organisation:generalization:office-registration--social-relator",
+              "from": "business-organisation:class:office-registration",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+              "sourcePath": "models/business-organisation.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+                "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+                "url:https://governance.foundation/knowledgeontology/model/business/",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1016/j.is.2015.01.012",
+                "doi:10.1016/j.is.2015.04.008",
+                "doi:10.1109/EDOC.2019.00014",
+                "doi:10.1145/2554850.2554983",
+                "doi:10.1007/978-3-642-04947-7_22",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:social-relator",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "business-organisation:class:office-registration",
+            "to": "core-roles-relators:class:social-relator"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "business-organisation:class:office-registration",
+          "to": "core-roles-relators:class:social-relator"
+        },
+        "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "sourcePath": "models/business-organisation.json"
+      }
+    ],
+    "core-agents": [],
+    "core-location": [
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "declarationId": "core-location:generalization:place--physical-object",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+              "declarationId": "core-location:generalization:place--physical-object",
+              "from": "core-location:class:place",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+              "sourcePath": "models/core-location.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#46-core-location",
+                "doi:10.3233/AO-210256",
+                "url:http://doc.utwente.nl/50826",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+              ],
+              "state": "usable",
+              "to": "core-resources-objects:class:physical-object",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-location:class:place",
+            "to": "core-resources-objects:class:physical-object"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-location:class:place",
+          "to": "core-resources-objects:class:physical-object"
+        },
+        "sourceDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+        "sourcePath": "models/core-location.json"
+      }
+    ],
+    "core-qualities-measurement": [],
+    "core-resources-objects": [
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "declarationId": "core-resources-objects:generalization:function--disposition",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "declarationId": "core-resources-objects:generalization:function--disposition",
+              "from": "core-resources-objects:class:function",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+              "sourcePath": "models/core-resources-objects.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#45-core-resources-objects",
+                "doi:10.3233/AO-210256",
+                "arxiv:2603.20948v1",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1016/j.is.2015.04.008",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/weigand2021artifact",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-qualities-measurement:class:disposition",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-resources-objects:class:function",
+            "to": "core-qualities-measurement:class:disposition"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-resources-objects:class:function",
+          "to": "core-qualities-measurement:class:disposition"
+        },
+        "sourceDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "sourcePath": "models/core-resources-objects.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "declarationId": "core-resources-objects:generalization:ownership--social-relator",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "declarationId": "core-resources-objects:generalization:ownership--social-relator",
+              "from": "core-resources-objects:class:ownership",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+              "sourcePath": "models/core-resources-objects.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#45-core-resources-objects",
+                "doi:10.3233/AO-210256",
+                "arxiv:2603.20948v1",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1016/j.is.2015.04.008",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/weigand2021artifact",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-roles-relators:class:social-relator",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-resources-objects:class:ownership",
+            "to": "core-roles-relators:class:social-relator"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-resources-objects:class:ownership",
+          "to": "core-roles-relators:class:social-relator"
+        },
+        "sourceDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "sourcePath": "models/core-resources-objects.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "declarationId": "core-resources-objects:generalization:owner--agent",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+              "declarationId": "core-resources-objects:generalization:owner--agent",
+              "from": "core-resources-objects:class:owner",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+              "sourcePath": "models/core-resources-objects.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#45-core-resources-objects",
+                "doi:10.3233/AO-210256",
+                "arxiv:2603.20948v1",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1016/j.is.2015.04.008",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/weigand2021artifact",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:agent",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-resources-objects:class:owner",
+            "to": "core-agents:class:agent"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-resources-objects:class:owner",
+          "to": "core-agents:class:agent"
+        },
+        "sourceDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "sourcePath": "models/core-resources-objects.json"
+      }
+    ],
+    "core-roles-relators": [
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "declarationId": "core-roles-relators:generalization:employee--living-person",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "declarationId": "core-roles-relators:generalization:employee--living-person",
+              "from": "core-roles-relators:class:employee",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+              "sourcePath": "models/core-roles-relators.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "doi:10.1016/j.is.2015.01.012",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-642-41924-9_27",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:living-person",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-roles-relators:class:employee",
+            "to": "core-agents:class:living-person"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-roles-relators:class:employee",
+          "to": "core-agents:class:living-person"
+        },
+        "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "sourcePath": "models/core-roles-relators.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "declarationId": "core-roles-relators:generalization:personal-employer--living-person",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "declarationId": "core-roles-relators:generalization:personal-employer--living-person",
+              "from": "core-roles-relators:class:personal-employer",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+              "sourcePath": "models/core-roles-relators.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "doi:10.1016/j.is.2015.01.012",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-642-41924-9_27",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:living-person",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-roles-relators:class:personal-employer",
+            "to": "core-agents:class:living-person"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-roles-relators:class:personal-employer",
+          "to": "core-agents:class:living-person"
+        },
+        "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "sourcePath": "models/core-roles-relators.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "declarationId": "core-roles-relators:generalization:organisational-employer--active-formal-organisation",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "declarationId": "core-roles-relators:generalization:organisational-employer--active-formal-organisation",
+              "from": "core-roles-relators:class:organisational-employer",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+              "sourcePath": "models/core-roles-relators.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "doi:10.1016/j.is.2015.01.012",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-642-41924-9_27",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:active-formal-organisation",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-roles-relators:class:organisational-employer",
+            "to": "core-agents:class:active-formal-organisation"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-roles-relators:class:organisational-employer",
+          "to": "core-agents:class:active-formal-organisation"
+        },
+        "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "sourcePath": "models/core-roles-relators.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "declarationId": "core-roles-relators:generalization:employer--agent",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "declarationId": "core-roles-relators:generalization:employer--agent",
+              "from": "core-roles-relators:class:employer",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+              "sourcePath": "models/core-roles-relators.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "doi:10.1016/j.is.2015.01.012",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-642-41924-9_27",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:agent",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-roles-relators:class:employer",
+            "to": "core-agents:class:agent"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-roles-relators:class:employer",
+          "to": "core-agents:class:agent"
+        },
+        "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "sourcePath": "models/core-roles-relators.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "declarationId": "core-roles-relators:generalization:formal-organisation-member--living-person",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "declarationId": "core-roles-relators:generalization:formal-organisation-member--living-person",
+              "from": "core-roles-relators:class:formal-organisation-member",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+              "sourcePath": "models/core-roles-relators.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "doi:10.1016/j.is.2015.01.012",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-642-41924-9_27",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+              ],
+              "state": "usable",
+              "to": "core-agents:class:living-person",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-roles-relators:class:formal-organisation-member",
+            "to": "core-agents:class:living-person"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-roles-relators:class:formal-organisation-member",
+          "to": "core-agents:class:living-person"
+        },
+        "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "sourcePath": "models/core-roles-relators.json"
+      },
+      {
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "declarationId": "core-roles-relators:generalization:agent-participation--participation",
+        "observedAnswer": {
+          "lineage": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+              "declarationId": "core-roles-relators:generalization:agent-participation--participation",
+              "from": "core-roles-relators:class:agent-participation",
+              "kind": "specialization",
+              "layer": "source",
+              "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+              "sourcePath": "models/core-roles-relators.json",
+              "sourceRefs": [
+                "readme:README.md",
+                "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+                "url:http://doc.utwente.nl/50826",
+                "doi:10.1007/978-3-540-87877-3_8",
+                "doi:10.1007/978-3-030-33223-5_4",
+                "doi:10.1016/j.is.2015.01.012",
+                "arxiv:2603.20948v1",
+                "doi:10.1007/978-3-642-41924-9_27",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+                "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+              ],
+              "state": "usable",
+              "to": "core-time-events:class:participation",
+              "validationBasis": "validated-installed-model",
+              "version": "0.1.0"
+            }
+          ],
+          "question": {
+            "from": "core-roles-relators:class:agent-participation",
+            "to": "core-time-events:class:participation"
+          },
+          "status": "answered"
+        },
+        "outcome": "pass",
+        "question": {
+          "from": "core-roles-relators:class:agent-participation",
+          "to": "core-time-events:class:participation"
+        },
+        "sourceDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "sourcePath": "models/core-roles-relators.json"
+      }
+    ],
+    "core-time-events": []
+  },
+  "contract": "ontograph.ga7.lens-inventory.v1",
+  "lockCommit": "e799b8d0429a8fdb24c7d8a152832fa944961366",
+  "native": {
+    "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "targetTriple": "x86_64-linux"
+  },
+  "operations": {
+    "activate-business-organisation.json": "sha256:04e7ecee18494efe9d922f9937fcd7d7c455cc9f3a2dd613e51f11ca4fd529b6",
+    "activate-core-agents.json": "sha256:40eaf9d0eed5cbd4be345b3c4dbca32e491183b94c26fe0de955ac6f32601f7b",
+    "activate-core-location.json": "sha256:104e4a1b2e004900ada66d4debc13b7cfb7451500c7c94197925f38219dea84f",
+    "activate-core-qualities-measurement.json": "sha256:0f87ca5f6ba57e5a587071234072fc48121be58d98b7225e0d9fea96ea1fd301",
+    "activate-core-resources-objects.json": "sha256:801eb71a030f0495e2c5b2576550dd6fc3ba29a1225fc0a99d7fca30037acdaf",
+    "activate-core-roles-relators.json": "sha256:c7129d64e410166c587c690b0431c8bd6d30c863106d7051e3f323c81da2629b",
+    "activate-core-time-events.json": "sha256:9f5c654dc29c64aed3296be999b67b9739faf34f2244f67f424c1adca489b8d0",
+    "business-organisation.api.json": "sha256:8a3bcc1e5454a83df2106a9ecd2eeb6fdbef4a11070e99243cec3534c6a0ef68",
+    "business-organisation.cli.json": "sha256:fd1393666d975f3abf481debce9e8f0d653fe8ba6f2a221de1ebc1ce80e78f45",
+    "business-organisation.request.json": "sha256:474c3893ea6cadc61b899b081f595b2d7eca402aac9e5f7c78787cd9168c19fa",
+    "core-location.api.json": "sha256:e45236f93e99a4abbbebd5a79929c8cff64296b0627026820fe10bded3e19fe2",
+    "core-location.cli.json": "sha256:335d0dde7a11e6336d2d68db9b4c03dff54cd32f834bd4c1bef7a8967881c620",
+    "core-location.request.json": "sha256:b4b8bbb5db26869b8737da8c3568011e754280b0e5f8278d759b11fb8ee45834",
+    "core-resources-objects.api.json": "sha256:bc4824aaaf29017a1ed417583d3b2b309aa8284a04f46b7123be1cb7d9e41bd4",
+    "core-resources-objects.cli.json": "sha256:583072c5713875ff7d6f2800e0cc1f53c83be0fc31de5ddab78a7b68d0ade09e",
+    "core-resources-objects.request.json": "sha256:c7032ee37ac01d66d9e8ab4293407602681e2be044c68dbf5ab376ff26664b79",
+    "core-roles-relators.api.json": "sha256:2a16fd62a079504505dc51ac2b5e164ca59be30d64e9fa7591956385f9883717",
+    "core-roles-relators.cli.json": "sha256:f968cb4f14e5f6c2f784aaab23e2c4c396b5f5a3d5b7cc89f5e4eecd7c19e246",
+    "core-roles-relators.request.json": "sha256:042e7f324834e17b8c1196000f47aa401d821b24faadb48080521d18e9ec63d6",
+    "init.json": "sha256:f27bb18711d9f9b0f3646ee9bc061b1b94076a91bdf44ad6dc66edef44ff5f3b",
+    "install-business-organisation.json": "sha256:59e2db95f65ace1579f33f7fde21a02877061054c698b4dcc3c468613e4b9ee2",
+    "install-core-agents.json": "sha256:6eb9c70ae469b34a07ca07c4958f5516885a2bbdaf81f9d7d67e84e3de6affbc",
+    "install-core-location.json": "sha256:9ac9404d84d1100caa6fe972b0f94880bf653c4a5fb8bea2d181486b74805c69",
+    "install-core-qualities-measurement.json": "sha256:b450656b67e857609030017b90f2487a17cd093dd51c8bb067dd9541694f228c",
+    "install-core-resources-objects.json": "sha256:ad222b0b56a9fd6cfef76ede416f557195401c8627968e2409b3597100ba8ee6",
+    "install-core-roles-relators.json": "sha256:675037460342cfd88dba561600acd38e13b0392108afad2b5e180564349868de",
+    "install-core-time-events.json": "sha256:c686f595863251da6b8969118ce38b758498213013ec01df4a613446adc1ae69"
+  },
+  "recordedAt": "2026-12-15T18:49:08+11:00",
+  "scriptSha256": "sha256:4bc4328b54ec8eafc2464896ebb4a69e5db07fa8e496bb71ab3e7e20890d7a1a",
+  "workspaceUnchanged": true
+}

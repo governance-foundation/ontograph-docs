@@ -1,0 +1,492 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/internship#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:formal-organisation",
+        "core-agents:class:organisational-unit",
+        "core-agents:class:person"
+      ],
+      "matchedModelElementIds": [
+        "BrHue36D.AAAAUCS",
+        "KasWe36D.AAAAT1U",
+        "i_Che36D.AAAAULJ"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:employee",
+        "core-roles-relators:class:employer",
+        "core-roles-relators:class:employment",
+        "core-roles-relators:class:formal-organisation-member",
+        "core-roles-relators:class:membership",
+        "core-roles-relators:class:organisational-employer",
+        "core-roles-relators:class:personal-employer"
+      ],
+      "matchedModelElementIds": [
+        "2cuue36D.AAAAUAg",
+        "4drCe36D.AAAATuW",
+        "9VBOe36D.AAAAT9R",
+        "Axc2e36D.AAAAT4W",
+        "LnIWe36D.AAAAT0v",
+        "M3Ime36D.AAAATxJ",
+        "M_lme36D.AAAATzH",
+        "Mh6Be36D.AAAAUIy",
+        "QQf2e36D.AAAAT7u",
+        "TB1.e36D.AAAAUIZ",
+        "Td7ee36D.AAAAUFt",
+        "Xc42e36D.AAAAT4D",
+        "fvoOe36D.AAAAT8B",
+        "h.fWe36D.AAAAT3v",
+        "jL..e36D.AAAAUH6",
+        "jUJGe36D.AAAATvd",
+        "k6mue36D.AAAAUAW",
+        "kLSGe36D.AAAATux",
+        "ohLee36D.AAAAUFj",
+        "xiWGe36D.AAAATu.",
+        "zQSOe36D.AAAAT8s"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:human-capability",
+        "business-organisation:class:line-unit",
+        "business-organisation:class:missionary-assignment",
+        "business-organisation:class:missionary-unit",
+        "business-organisation:class:missionary-unit-member",
+        "business-organisation:class:office-registration",
+        "business-organisation:class:organisational-contracting-party",
+        "business-organisation:class:personal-competence",
+        "business-organisation:class:personal-contracting-party",
+        "business-organisation:class:site-occupancy",
+        "business-organisation:class:skill",
+        "business-organisation:class:staff-unit",
+        "business-organisation:class:structural-assignment",
+        "business-organisation:class:structural-unit",
+        "business-organisation:class:structural-unit-member"
+      ],
+      "matchedModelElementIds": [
+        "2cuue36D.AAAAUAg",
+        "4drCe36D.AAAATuW",
+        "9VBOe36D.AAAAT9R",
+        "Axc2e36D.AAAAT4W",
+        "LnIWe36D.AAAAT0v",
+        "M3Ime36D.AAAATxJ",
+        "M_lme36D.AAAATzH",
+        "Mh6Be36D.AAAAUIy",
+        "O6eWe36D.AAAAT19",
+        "QQf2e36D.AAAAT7u",
+        "SOyWe36D.AAAAT1l",
+        "TB1.e36D.AAAAUIZ",
+        "Td7ee36D.AAAAUFt",
+        "Xc42e36D.AAAAT4D",
+        "fvoOe36D.AAAAT8B",
+        "h.fWe36D.AAAAT3v",
+        "jL..e36D.AAAAUH6",
+        "jUJGe36D.AAAATvd",
+        "k6mue36D.AAAAUAW",
+        "kLSGe36D.AAAATux",
+        "ohLee36D.AAAAUFj",
+        "xiWGe36D.AAAATu.",
+        "zQSOe36D.AAAAT8s"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» ohLee36D.AAAAUFj specializes sortal «relator» 9VBOe36D.AAAAT9R",
+      "relatedRefs": [
+        "ohLee36D.AAAAUFj",
+        "9VBOe36D.AAAAT9R"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/42",
+      "sourceRef": "Dio.e36D.AAAAUGW"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» k6mue36D.AAAAUAW specializes sortal «relator» 9VBOe36D.AAAAT9R",
+      "relatedRefs": [
+        "k6mue36D.AAAAUAW",
+        "9VBOe36D.AAAAT9R"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/41",
+      "sourceRef": "Mz9ue36D.AAAAUBu"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 2cuue36D.AAAAUAg specializes sortal «relator» 9VBOe36D.AAAAT9R",
+      "relatedRefs": [
+        "2cuue36D.AAAAUAg",
+        "9VBOe36D.AAAAT9R"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/40",
+      "sourceRef": "_jtue36D.AAAAUBo"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» Td7ee36D.AAAAUFt specializes sortal «relator» 9VBOe36D.AAAAT9R",
+      "relatedRefs": [
+        "Td7ee36D.AAAAUFt",
+        "9VBOe36D.AAAAT9R"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/43",
+      "sourceRef": "aB4.e36D.AAAAUGe"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«role» TB1.e36D.AAAAUIZ reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/25",
+      "sourceRef": "TB1.e36D.AAAAUIZ"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "attribute type stereotype (unspecified) is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/17/propertyType",
+      "sourceRef": "4uZOe36D.AAAAT9k"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "attribute type stereotype (unspecified) is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/18/propertyType",
+      "sourceRef": "PclOe36D.AAAAT9n"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation flag isDerived=true is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/99/isDerived",
+      "sourceRef": "yigWe36D.AAAAT0i"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/17",
+      "sourceRef": "4uZOe36D.AAAAT9k"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/18",
+      "sourceRef": "PclOe36D.AAAAT9n"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/47/isComplete",
+      "sourceRef": "QrXGe36D.AAAATwW"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "restrictedTo [] has no gUFO nature mapping in ontograph.gufo.ontouml-examples.v1",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/25/restrictedTo",
+      "sourceRef": "TB1.e36D.AAAAUIZ"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/50/isComplete",
+      "sourceRef": "bBs.e36D.AAAAUGv"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/48/isComplete",
+      "sourceRef": "eVdWe36D.AAAAT2o"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "completeness without a categorizer (covering axiom) is not projected",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/49/isComplete",
+      "sourceRef": "qVTue36D.AAAAUB9"
+    }
+  ],
+  "graphDigest": null,
+  "instanceDigest": "sha256:37d5d3373a772ec2f4024b5b77172c0783b592de5c541a75b9593dc3e327ee2c",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#HighSchoolStudent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "4drCe36D.AAAATuW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#CollegeStudent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "kLSGe36D.AAAATux"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#PostGraduateStudent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "xiWGe36D.AAAATu."
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Student",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "jUJGe36D.AAAATvd"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#EducationalInstitution",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "M3Ime36D.AAAATxJ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Enrolment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "M_lme36D.AAAATzH"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Intern",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "LnIWe36D.AAAAT0v"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#LegalPerson",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "KasWe36D.AAAAT1U"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#NaturalPerson",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "SOyWe36D.AAAAT1l"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#JuridicalPerson",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "O6eWe36D.AAAAT19"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Employment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "h.fWe36D.AAAAT3v"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Employee",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Xc42e36D.AAAAT4D"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Employer",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Axc2e36D.AAAAT4W"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#EducationalSupervisor",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "QQf2e36D.AAAAT7u"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Supervisor",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "fvoOe36D.AAAAT8B"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#InternshipProviderOrganization",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "zQSOe36D.AAAAT8s"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Internship",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "9VBOe36D.AAAAT9R"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#ObligatoryInternship",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "k6mue36D.AAAAUAW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#VoluntaryInternship",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2cuue36D.AAAAUAg"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#Termofcommitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "BrHue36D.AAAAUCS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#FullTimeInternship",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "ohLee36D.AAAAUFj"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#PartTimeInternship",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Td7ee36D.AAAAUFt"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#InsuranceCarrier",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "jL..e36D.AAAAUH6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#OrganizationInsured",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "TB1.e36D.AAAAUIZ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#PersonalInjuryInsurance",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Mh6Be36D.AAAAUIy"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#InsurancePolicy",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "i_Che36D.AAAAULJ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#studiesat",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "NQume36D.AAAATyX"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#worksat",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "lfK2e36D.AAAAT4m"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#providesinsuranceto",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "FNLBe36D.AAAAUKd"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#hoursperday",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "4uZOe36D.AAAAT9k"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/internship#income",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "PclOe36D.AAAAT9n"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:93b53dbdcb07ae9b240615760768d7bf91f0d898b2d7e11ce5c904e8f107d1b1",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0,
+  "turtle": null
+}

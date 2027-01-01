@@ -1,0 +1,460 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v2",
+ "slug": "05-events",
+ "model": "../ontouml-to-gufo-check/models/05-events/model.json",
+ "model_sha256": "f1715e1e149573b81f6b18e329c9e310b1ff3253391eb5ba7b54567876cfefdd",
+ "width": 724,
+ "height": 796,
+ "nodes": {
+  "class:tournament": {
+   "x": 82,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:match": {
+   "x": 349,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:semi-final": {
+   "x": 576,
+   "y": 396,
+   "w": 120,
+   "h": 52
+  },
+  "class:final": {
+   "x": 556,
+   "y": 616,
+   "w": 120,
+   "h": 52
+  },
+  "class:opening-ceremony": {
+   "x": 47,
+   "y": 128,
+   "w": 149,
+   "h": 52
+  },
+  "class:player": {
+   "x": 317,
+   "y": 516,
+   "w": 120,
+   "h": 52
+  },
+  "class:club": {
+   "x": 28,
+   "y": 296,
+   "w": 120,
+   "h": 52
+  },
+  "class:match-participation": {
+   "x": 321,
+   "y": 296,
+   "w": 152,
+   "h": 52
+  },
+  "class:knee-injury": {
+   "x": 386,
+   "y": 716,
+   "w": 120,
+   "h": 52
+  }
+ },
+ "junctions": {
+  "generalization-set:match-kinds": {
+   "x": 564,
+   "y": 325.3,
+   "w": 8,
+   "h": 8
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:semi-final--match",
+   "kind": "generalization",
+   "source": "class:semi-final",
+   "target": "generalization-set:match-kinds",
+   "points": [
+    [
+     636,
+     396
+    ],
+    [
+     636,
+     376
+    ],
+    [
+     569,
+     376
+    ],
+    [
+     569,
+     333.3
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:final--match",
+   "kind": "generalization",
+   "source": "class:final",
+   "target": "generalization-set:match-kinds",
+   "points": [
+    [
+     596,
+     616
+    ],
+    [
+     596,
+     596
+    ],
+    [
+     554,
+     596
+    ],
+    [
+     554,
+     376
+    ],
+    [
+     567,
+     376
+    ],
+    [
+     567,
+     333.3
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "gset:generalization-set:match-kinds",
+   "kind": "generalization-set",
+   "source": "generalization-set:match-kinds",
+   "target": "class:match",
+   "points": [
+    [
+     568,
+     325.3
+    ],
+    [
+     568,
+     200
+    ],
+    [
+     445,
+     200
+    ],
+    [
+     445,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 514,
+     "y": 232,
+     "w": 107,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:match-part-of",
+   "kind": "relation",
+   "source": "class:match",
+   "target": "class:tournament",
+   "points": [
+    [
+     409,
+     128
+    ],
+    [
+     409,
+     108
+    ],
+    [
+     162,
+     108
+    ],
+    [
+     162,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:ceremony-part-of",
+   "kind": "relation",
+   "source": "class:opening-ceremony",
+   "target": "class:tournament",
+   "points": [
+    [
+     122,
+     128
+    ],
+    [
+     122,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:final-depends-on",
+   "kind": "relation",
+   "source": "class:final",
+   "target": "class:semi-final",
+   "points": [
+    [
+     636,
+     616
+    ],
+    [
+     636,
+     448
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 575,
+     "y": 524,
+     "w": 121,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:participated-in-match",
+   "kind": "relation",
+   "source": "class:player",
+   "target": "class:match",
+   "points": [
+    [
+     357,
+     516
+    ],
+    [
+     357,
+     476
+    ],
+    [
+     235,
+     476
+    ],
+    [
+     235,
+     212
+    ],
+    [
+     373,
+     212
+    ],
+    [
+     373,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 184,
+     "y": 307.5,
+     "w": 101,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:participation-part-of",
+   "kind": "relation",
+   "source": "class:match-participation",
+   "target": "class:match",
+   "points": [
+    [
+     397,
+     296
+    ],
+    [
+     397,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 354,
+     "y": 232,
+     "w": 85,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:participant-of",
+   "kind": "relation",
+   "source": "class:player",
+   "target": "class:match-participation",
+   "points": [
+    [
+     397,
+     516
+    ],
+    [
+     397,
+     348
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 358,
+     "y": 414,
+     "w": 77,
+     "h": 16
+    },
+    "property:participant-of:source": {
+     "x": 402,
+     "y": 496,
+     "w": 11,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:had-knee-injury",
+   "kind": "relation",
+   "source": "class:knee-injury",
+   "target": "class:player",
+   "points": [
+    [
+     426,
+     716
+    ],
+    [
+     426,
+     696
+    ],
+    [
+     377,
+     696
+    ],
+    [
+     377,
+     568
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 329,
+     "y": 627.5,
+     "w": 95,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:manifested-in",
+   "kind": "relation",
+   "source": "class:knee-injury",
+   "target": "class:match",
+   "points": [
+    [
+     466,
+     716
+    ],
+    [
+     466,
+     696
+    ],
+    [
+     493,
+     696
+    ],
+    [
+     493,
+     212
+    ],
+    [
+     421,
+     212
+    ],
+    [
+     421,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 452,
+     "y": 414,
+     "w": 82,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:created-in",
+   "kind": "relation",
+   "source": "class:club",
+   "target": "class:opening-ceremony",
+   "points": [
+    [
+     68,
+     296
+    ],
+    [
+     68,
+     212
+    ],
+    [
+     97,
+     212
+    ],
+    [
+     97,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 39,
+     "y": 232,
+     "w": 57,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:terminated-in",
+   "kind": "relation",
+   "source": "class:club",
+   "target": "class:opening-ceremony",
+   "points": [
+    [
+     108,
+     296
+    ],
+    [
+     108,
+     276
+    ],
+    [
+     146,
+     276
+    ],
+    [
+     146,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 110,
+     "y": 232,
+     "w": 71,
+     "h": 16
+    }
+   }
+  }
+ ]
+}

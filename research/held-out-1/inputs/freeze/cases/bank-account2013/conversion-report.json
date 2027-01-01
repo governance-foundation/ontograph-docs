@@ -1,0 +1,203 @@
+{
+  "schemaVersion": "ontograph.held-out-1.catalog-conversion-report.v1",
+  "sourceBasename": "ontology.json",
+  "sourceSha256": "sha256:cc99e4f09439433c1e4bf1245a97f0d8b50cc23791f4375ef3841ed80d11ce3a",
+  "outputSha256": "sha256:ea67d796b6abc0661da96749d4069273422b7b37b366daec3127fe9d144b58a9",
+  "inputElementCounts": {
+    "Class": 18,
+    "Generalization": 14,
+    "Package": 2,
+    "Property": 26,
+    "Relation": 12
+  },
+  "outputElementCounts": {
+    "BinaryRelation": 12,
+    "Class": 18,
+    "Generalization": 14,
+    "Property": 26
+  },
+  "emptyName": [],
+  "customProperties": [],
+  "orderNullReadAsFirstOrder": [
+    {
+      "id": "MH9APOGFS_j2pNyN"
+    },
+    {
+      "id": "MH9APOGFS_j2pNyP"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyR"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyT"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyU"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyV"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyW"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyY"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyZ"
+    },
+    {
+      "id": "1H9APOGFS_j2pNya"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyc"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyd"
+    },
+    {
+      "id": "1H9APOGFS_j2pNye"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyg"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyh"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyi"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyj"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyk"
+    }
+  ],
+  "isPowertypeNullReadAsFalse": [
+    {
+      "id": "MH9APOGFS_j2pNyN"
+    },
+    {
+      "id": "MH9APOGFS_j2pNyP"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyR"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyT"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyU"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyV"
+    },
+    {
+      "id": "2H9APOGFS_j2pNyW"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyY"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyZ"
+    },
+    {
+      "id": "1H9APOGFS_j2pNya"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyc"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyd"
+    },
+    {
+      "id": "1H9APOGFS_j2pNye"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyg"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyh"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyi"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyj"
+    },
+    {
+      "id": "1H9APOGFS_j2pNyk"
+    }
+  ],
+  "packages": [
+    {
+      "id": "_h9APOGFS_j2pNiv_root",
+      "name": "LucasBassetti_CaixaBanco",
+      "parentPackageId": null,
+      "memberElementIds": [
+        "vb9APOGFS_j2pNyK"
+      ]
+    },
+    {
+      "id": "vb9APOGFS_j2pNyK",
+      "name": "Caixa Banco",
+      "parentPackageId": "_h9APOGFS_j2pNiv_root",
+      "memberElementIds": [
+        "MH9APOGFS_j2pNyN",
+        "MH9APOGFS_j2pNyP",
+        "2H9APOGFS_j2pNyR",
+        "2H9APOGFS_j2pNyT",
+        "2H9APOGFS_j2pNyU",
+        "2H9APOGFS_j2pNyV",
+        "2H9APOGFS_j2pNyW",
+        "1H9APOGFS_j2pNyY",
+        "1H9APOGFS_j2pNyZ",
+        "1H9APOGFS_j2pNya",
+        "1H9APOGFS_j2pNyc",
+        "1H9APOGFS_j2pNyd",
+        "1H9APOGFS_j2pNye",
+        "1H9APOGFS_j2pNyg",
+        "1H9APOGFS_j2pNyh",
+        "1H9APOGFS_j2pNyi",
+        "1H9APOGFS_j2pNyj",
+        "1H9APOGFS_j2pNyk",
+        "XH9APOGFS_j2pNyr",
+        "XH9APOGFS_j2pNyy",
+        "XH9APOGFS_j2pNyz",
+        "XH9APOGFS_j2pNy0",
+        "XH9APOGFS_j2pNy1",
+        "XH9APOGFS_j2pNy7",
+        "Un9APOGFS_j2pNzL",
+        "Un9APOGFS_j2pNzM",
+        "Un9APOGFS_j2pNzN",
+        "Un9APOGFS_j2pNzY",
+        "Un9APOGFS_j2pNzj",
+        "Un9APOGFS_j2pNzk",
+        "Un9APOGFS_j2pNzl",
+        "Wn9APOGFS_j2pNz2",
+        "XH9APOGFS_j2pNys",
+        "XH9APOGFS_j2pNy2",
+        "XH9APOGFS_j2pNy8",
+        "XH9APOGFS_j2pNzB",
+        "Un9APOGFS_j2pNzG",
+        "Un9APOGFS_j2pNzO",
+        "Un9APOGFS_j2pNzT",
+        "Un9APOGFS_j2pNzZ",
+        "Un9APOGFS_j2pNze",
+        "Un9APOGFS_j2pNzm",
+        "Wn9APOGFS_j2pNzs",
+        "Wn9APOGFS_j2pNzx"
+      ]
+    }
+  ],
+  "diagramsNotCarried": {
+    "count": 1,
+    "ids": [
+      "Wn9APOGFS_j2pNz3"
+    ]
+  },
+  "unrepresentedField": [],
+  "createdValue": "2013",
+  "createdSource": "catalog-metadata-issued:metadata.yaml"
+}

@@ -1,0 +1,2792 @@
+{
+  "architecture": "x86_64",
+  "cases": {
+    "business-organisation": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "business-organisation/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/business-organisation/jena-store/9404397e73af391814d3413ad9739f56d04e73bb790a59aa5a6e822af0ffcd1d/raw-evidence.json",
+              "receiptDigest": "sha256:cf8a322c1bd64b8983b81ff1d58491fa809bb20ebe290f5bc1467ed63871107d",
+              "receiptPath": ".tmp/business-organisation/jena-store/9404397e73af391814d3413ad9739f56d04e73bb790a59aa5a6e822af0ffcd1d/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:8f4a55fdf5998cd0774499b89f1a6c1a05f09a20f6801b5172abb87f8339d397",
+              "resultPath": ".tmp/business-organisation/jena-store/9404397e73af391814d3413ad9739f56d04e73bb790a59aa5a6e822af0ffcd1d/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:810f5a4615a28e7e6163450e2f4a09e9760f7203332ec5c4a50424d8e15b2015"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:business-organisation:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:business-organisation:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:business-organisation:premise.nt",
+                  "digest": "sha256:e89c855738dbd4443e9a5e9c2d4fd0b7fe84df477d59a47e9374b1172c16a249"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:3aa379eadd033ae3a12fdd1b61455a4662e90fa02be3ec2fda750301f26408c6",
+                "digest": "sha256:8f4a55fdf5998cd0774499b89f1a6c1a05f09a20f6801b5172abb87f8339d397"
+              },
+              "receiptRef": "standards-tool-receipt:1b74ba1f4ad2ad925ddcebba51f6e502641b6cafec58428c6d470058d821ffff",
+              "redactionApplied": false,
+              "requestRef": "request:m2:business-organisation:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:business-organisation:premise.nt",
+                "digest": "sha256:e89c855738dbd4443e9a5e9c2d4fd0b7fe84df477d59a47e9374b1172c16a249"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:business-organisation:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:3aa379eadd033ae3a12fdd1b61455a4662e90fa02be3ec2fda750301f26408c6",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/business-organisation",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:business-organisation@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "location": "core-agents",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "location": "core-time-events",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "location": "core-roles-relators",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+                "location": "core-qualities-measurement",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+                "location": "core-resources-objects",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+                "location": "core-location",
+                "version": "0.1.0"
+              }
+            ],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "business-organisation/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/business-organisation/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:business-organisation:premise.nt",
+                "digest": "sha256:e89c855738dbd4443e9a5e9c2d4fd0b7fe84df477d59a47e9374b1172c16a249",
+                "path": "business-organisation/premise.nt"
+              },
+              "requestRef": "request:m2:business-organisation:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:business-organisation:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/business-organisation/gufo/business-organisation.links.ttl": "sha256:c22c1057da1e33d986b127174efd7abbe2f1b5e35e3bd06eae700b413e7a8616",
+        "cartridges/business-organisation/gufo/business-organisation.ttl": "sha256:0996495e45b7919f841132668541858323e135640634779c29f62aea7de7be85",
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140",
+        "cartridges/core-location/gufo/core-location.links.ttl": "sha256:dc034f9de3fc201818d6195b8c44ba8105dd1075bd27ca512da6caae9aa3b02a",
+        "cartridges/core-location/gufo/core-location.ttl": "sha256:120741c9c66528156c8a4334267460c29bcf7212fe797916842b35a4612d42ef",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.links.ttl": "sha256:6d79377c29907bd3c54aacff5b83d0bd449354e6205184bc4062ddcc238af860",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.ttl": "sha256:8c4cdab80c42ee54b4576fd4e8bddb8d3dfc93a53532baaf28ead3409db8c807",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:business-organisation": {
+          "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-agents": {
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-location": {
+          "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-qualities-measurement": {
+          "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-resources-objects": {
+          "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-roles-relators": {
+          "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-time-events": {
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:e89c855738dbd4443e9a5e9c2d4fd0b7fe84df477d59a47e9374b1172c16a249",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/business-organisation/0.1.0",
+        "https://ontograph.dev/cartridges/core-agents/0.1.0",
+        "https://ontograph.dev/cartridges/core-location/0.1.0",
+        "https://ontograph.dev/cartridges/core-qualities-measurement/0.1.0",
+        "https://ontograph.dev/cartridges/core-resources-objects/0.1.0",
+        "https://ontograph.dev/cartridges/core-roles-relators/0.1.0",
+        "https://ontograph.dev/cartridges/core-time-events/0.1.0"
+      ],
+      "triples": 1714,
+      "unexecutedCount": 0
+    },
+    "core-agents": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "core-agents/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/core-agents/jena-store/24c9353879c2a2401615f3fca3af77ed5c729e7b3b329376576a619881640460/raw-evidence.json",
+              "receiptDigest": "sha256:574f40a3eced5df613fab1cd355a8323a6544ceb36d73d40b623a6a3d7e50c9f",
+              "receiptPath": ".tmp/core-agents/jena-store/24c9353879c2a2401615f3fca3af77ed5c729e7b3b329376576a619881640460/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:63221b58b27b1a89c51a0be1f43b66cef1ab33f080366fcda67c45f3efe23c66",
+              "resultPath": ".tmp/core-agents/jena-store/24c9353879c2a2401615f3fca3af77ed5c729e7b3b329376576a619881640460/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:6f5889f86d490bba8436b87f87fca7ff3703627d9e825488c380d25ff0d537f5"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-agents:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:core-agents:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:core-agents:premise.nt",
+                  "digest": "sha256:661d72138d3d805cd53c4ba47255940eeb16780afeab36ca25d2fd81067d342f"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:0dcb9b229b1e80168591f22aadddb5ba1953e9afa01950279132874b954d96f9",
+                "digest": "sha256:63221b58b27b1a89c51a0be1f43b66cef1ab33f080366fcda67c45f3efe23c66"
+              },
+              "receiptRef": "standards-tool-receipt:83accb87cbcc6ceb6703407df11b2b3f615b7ebc24e3d5372e51624a51ac36b6",
+              "redactionApplied": false,
+              "requestRef": "request:m2:core-agents:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:core-agents:premise.nt",
+                "digest": "sha256:661d72138d3d805cd53c4ba47255940eeb16780afeab36ca25d2fd81067d342f"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-agents:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:0dcb9b229b1e80168591f22aadddb5ba1953e9afa01950279132874b954d96f9",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/core-agents",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:core-agents@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "core-agents/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/core-agents/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:core-agents:premise.nt",
+                "digest": "sha256:661d72138d3d805cd53c4ba47255940eeb16780afeab36ca25d2fd81067d342f",
+                "path": "core-agents/premise.nt"
+              },
+              "requestRef": "request:m2:core-agents:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:core-agents:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:core-agents": {
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:661d72138d3d805cd53c4ba47255940eeb16780afeab36ca25d2fd81067d342f",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/core-agents/0.1.0"
+      ],
+      "triples": 853,
+      "unexecutedCount": 0
+    },
+    "core-location": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "core-location/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/core-location/jena-store/a502bbab95837c4233285cf9d67a6a14c12c23582e25e511a7cc1eda51df9673/raw-evidence.json",
+              "receiptDigest": "sha256:5542c65f2106c0784e7e3c4e326758309adc2f88099ba5d33e2c75c98557050d",
+              "receiptPath": ".tmp/core-location/jena-store/a502bbab95837c4233285cf9d67a6a14c12c23582e25e511a7cc1eda51df9673/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:500343836dbb3275839574865c9d1cfb4e42fbaa96fa8fbcc48884656f8c527f",
+              "resultPath": ".tmp/core-location/jena-store/a502bbab95837c4233285cf9d67a6a14c12c23582e25e511a7cc1eda51df9673/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:e2fe253994c926230009f51c5318e21ee5712f4c5f835c6d8fa0f10e8d066304"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-location:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:core-location:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:core-location:premise.nt",
+                  "digest": "sha256:913bd9cd7cdac60734de9995e19d727f563cb96ebad421decea949a3bf7241ef"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:e7a29b6923d17455f45387d31239a6d7d98cff86f268b6676ccee9b137172882",
+                "digest": "sha256:500343836dbb3275839574865c9d1cfb4e42fbaa96fa8fbcc48884656f8c527f"
+              },
+              "receiptRef": "standards-tool-receipt:b1817a3ba2465d5df770e41cf5caa9c5ee715bb2dfb8aa599cf98469bf12dc83",
+              "redactionApplied": false,
+              "requestRef": "request:m2:core-location:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:core-location:premise.nt",
+                "digest": "sha256:913bd9cd7cdac60734de9995e19d727f563cb96ebad421decea949a3bf7241ef"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-location:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:e7a29b6923d17455f45387d31239a6d7d98cff86f268b6676ccee9b137172882",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/core-location",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:core-location@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "location": "core-agents",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "location": "core-time-events",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "location": "core-roles-relators",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+                "location": "core-qualities-measurement",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+                "location": "core-resources-objects",
+                "version": "0.1.0"
+              }
+            ],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "core-location/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/core-location/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:core-location:premise.nt",
+                "digest": "sha256:913bd9cd7cdac60734de9995e19d727f563cb96ebad421decea949a3bf7241ef",
+                "path": "core-location/premise.nt"
+              },
+              "requestRef": "request:m2:core-location:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:core-location:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140",
+        "cartridges/core-location/gufo/core-location.links.ttl": "sha256:dc034f9de3fc201818d6195b8c44ba8105dd1075bd27ca512da6caae9aa3b02a",
+        "cartridges/core-location/gufo/core-location.ttl": "sha256:120741c9c66528156c8a4334267460c29bcf7212fe797916842b35a4612d42ef",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.links.ttl": "sha256:6d79377c29907bd3c54aacff5b83d0bd449354e6205184bc4062ddcc238af860",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.ttl": "sha256:8c4cdab80c42ee54b4576fd4e8bddb8d3dfc93a53532baaf28ead3409db8c807",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:core-agents": {
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-location": {
+          "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-qualities-measurement": {
+          "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-resources-objects": {
+          "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-roles-relators": {
+          "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-time-events": {
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:913bd9cd7cdac60734de9995e19d727f563cb96ebad421decea949a3bf7241ef",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/core-agents/0.1.0",
+        "https://ontograph.dev/cartridges/core-location/0.1.0",
+        "https://ontograph.dev/cartridges/core-qualities-measurement/0.1.0",
+        "https://ontograph.dev/cartridges/core-resources-objects/0.1.0",
+        "https://ontograph.dev/cartridges/core-roles-relators/0.1.0",
+        "https://ontograph.dev/cartridges/core-time-events/0.1.0"
+      ],
+      "triples": 1414,
+      "unexecutedCount": 0
+    },
+    "core-qualities-measurement": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "core-qualities-measurement/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/core-qualities-measurement/jena-store/3e8b4af76d03a284ab0237779e796274a4bf53529e6766a62354f434c1fcfd96/raw-evidence.json",
+              "receiptDigest": "sha256:f62a552bfbd0c146b5ca92f5a92a6f2a414b5184cb57aff436ba6a19f3c4c319",
+              "receiptPath": ".tmp/core-qualities-measurement/jena-store/3e8b4af76d03a284ab0237779e796274a4bf53529e6766a62354f434c1fcfd96/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:d0d554fb28f74b3ebc2f2f41ffe4955d6531a1c92548832e79789eacc38ae4cb",
+              "resultPath": ".tmp/core-qualities-measurement/jena-store/3e8b4af76d03a284ab0237779e796274a4bf53529e6766a62354f434c1fcfd96/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:6ec91dcd8164b9e9d71a11b1b4488eb240747cce4bbb1c588d55327599ee363d"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-qualities-measurement:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:core-qualities-measurement:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:core-qualities-measurement:premise.nt",
+                  "digest": "sha256:61545ab9de54812dab64d0fcea98235cc3f32d3f22bc36debe79b2d90b7258d9"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:d6782d764bfae2d658d154218c1afa8e208ba425f7d691dc9a0cb6accc5fb383",
+                "digest": "sha256:d0d554fb28f74b3ebc2f2f41ffe4955d6531a1c92548832e79789eacc38ae4cb"
+              },
+              "receiptRef": "standards-tool-receipt:59b533257a7c74e93f4988e8ba213616cf0136e015fae520210fe1937c94ea5b",
+              "redactionApplied": false,
+              "requestRef": "request:m2:core-qualities-measurement:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:core-qualities-measurement:premise.nt",
+                "digest": "sha256:61545ab9de54812dab64d0fcea98235cc3f32d3f22bc36debe79b2d90b7258d9"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-qualities-measurement:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:d6782d764bfae2d658d154218c1afa8e208ba425f7d691dc9a0cb6accc5fb383",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/core-qualities-measurement",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:core-qualities-measurement@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "location": "core-agents",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "location": "core-time-events",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "location": "core-roles-relators",
+                "version": "0.1.0"
+              }
+            ],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "core-qualities-measurement/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/core-qualities-measurement/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:core-qualities-measurement:premise.nt",
+                "digest": "sha256:61545ab9de54812dab64d0fcea98235cc3f32d3f22bc36debe79b2d90b7258d9",
+                "path": "core-qualities-measurement/premise.nt"
+              },
+              "requestRef": "request:m2:core-qualities-measurement:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:core-qualities-measurement:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:core-agents": {
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-qualities-measurement": {
+          "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-roles-relators": {
+          "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-time-events": {
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:61545ab9de54812dab64d0fcea98235cc3f32d3f22bc36debe79b2d90b7258d9",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/core-agents/0.1.0",
+        "https://ontograph.dev/cartridges/core-qualities-measurement/0.1.0",
+        "https://ontograph.dev/cartridges/core-roles-relators/0.1.0",
+        "https://ontograph.dev/cartridges/core-time-events/0.1.0"
+      ],
+      "triples": 1217,
+      "unexecutedCount": 0
+    },
+    "core-resources-objects": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "core-resources-objects/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/core-resources-objects/jena-store/876189febe0a3b272c88e1bc919fdac76193b21fc819ffddd3a8c2fa174ab0f8/raw-evidence.json",
+              "receiptDigest": "sha256:d1b449b97876524770373c226a99a28e1a97141c87e199aa3283120910b89882",
+              "receiptPath": ".tmp/core-resources-objects/jena-store/876189febe0a3b272c88e1bc919fdac76193b21fc819ffddd3a8c2fa174ab0f8/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:61840e17d039edf21810231aa0e8f9796e49a3711345849633d5baed1463d3f8",
+              "resultPath": ".tmp/core-resources-objects/jena-store/876189febe0a3b272c88e1bc919fdac76193b21fc819ffddd3a8c2fa174ab0f8/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:b53c0d8b41aeff29df7dd07c7f2a9ade1aa525b37361e5c518e2cdc1e0b7f2d1"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-resources-objects:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:core-resources-objects:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:core-resources-objects:premise.nt",
+                  "digest": "sha256:017eec4f996d7caec0648fe62abb466d6e17fa2e88bd4b55b6a8986eac75efd1"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:abf2a57750b57ff64f2b040c07b2bfa154fefc1abeae35b6d40ccffecc2130aa",
+                "digest": "sha256:61840e17d039edf21810231aa0e8f9796e49a3711345849633d5baed1463d3f8"
+              },
+              "receiptRef": "standards-tool-receipt:d96416686094154752a15a1d3cfa036aa02d5e9ed0e59b78aadebecc9656e508",
+              "redactionApplied": false,
+              "requestRef": "request:m2:core-resources-objects:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:core-resources-objects:premise.nt",
+                "digest": "sha256:017eec4f996d7caec0648fe62abb466d6e17fa2e88bd4b55b6a8986eac75efd1"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-resources-objects:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:abf2a57750b57ff64f2b040c07b2bfa154fefc1abeae35b6d40ccffecc2130aa",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/core-resources-objects",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:core-resources-objects@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "location": "core-agents",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "location": "core-time-events",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+                "location": "core-roles-relators",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+                "location": "core-qualities-measurement",
+                "version": "0.1.0"
+              }
+            ],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "core-resources-objects/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/core-resources-objects/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:core-resources-objects:premise.nt",
+                "digest": "sha256:017eec4f996d7caec0648fe62abb466d6e17fa2e88bd4b55b6a8986eac75efd1",
+                "path": "core-resources-objects/premise.nt"
+              },
+              "requestRef": "request:m2:core-resources-objects:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:core-resources-objects:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.links.ttl": "sha256:6d79377c29907bd3c54aacff5b83d0bd449354e6205184bc4062ddcc238af860",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.ttl": "sha256:8c4cdab80c42ee54b4576fd4e8bddb8d3dfc93a53532baaf28ead3409db8c807",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:core-agents": {
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-qualities-measurement": {
+          "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-resources-objects": {
+          "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-roles-relators": {
+          "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-time-events": {
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:017eec4f996d7caec0648fe62abb466d6e17fa2e88bd4b55b6a8986eac75efd1",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/core-agents/0.1.0",
+        "https://ontograph.dev/cartridges/core-qualities-measurement/0.1.0",
+        "https://ontograph.dev/cartridges/core-resources-objects/0.1.0",
+        "https://ontograph.dev/cartridges/core-roles-relators/0.1.0",
+        "https://ontograph.dev/cartridges/core-time-events/0.1.0"
+      ],
+      "triples": 1338,
+      "unexecutedCount": 0
+    },
+    "core-roles-relators": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "core-roles-relators/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/core-roles-relators/jena-store/c371867129f81eac0d0b727cd4a62d23d134c61ed8a3d07c938bfbad1c865513/raw-evidence.json",
+              "receiptDigest": "sha256:9d47ca64253766fcac4e6f1717e587a76ffbe2866d27ffea684dc54aafc71bb6",
+              "receiptPath": ".tmp/core-roles-relators/jena-store/c371867129f81eac0d0b727cd4a62d23d134c61ed8a3d07c938bfbad1c865513/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:c025c6de0b623254af0d6a6c30949b78787d76d0d8b6c6898a9c1d7c42cdae0a",
+              "resultPath": ".tmp/core-roles-relators/jena-store/c371867129f81eac0d0b727cd4a62d23d134c61ed8a3d07c938bfbad1c865513/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:5588beec5f465afacac39cf14b59c18bb6165d746d4ce658b4a8078380ba9bed"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-roles-relators:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:core-roles-relators:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:core-roles-relators:premise.nt",
+                  "digest": "sha256:eb8125a7a8236d56eb0280163dc7ee71c2ca664f001b50e7b5a52cc2f961b350"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:4ca62a91ffe853da05f0836078f6a00d68954e57ddce0ec64306ca4c0585af5e",
+                "digest": "sha256:c025c6de0b623254af0d6a6c30949b78787d76d0d8b6c6898a9c1d7c42cdae0a"
+              },
+              "receiptRef": "standards-tool-receipt:d32ed6205da28ef88955933cd009f1917d6cd6215334158738b371ebee297148",
+              "redactionApplied": false,
+              "requestRef": "request:m2:core-roles-relators:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:core-roles-relators:premise.nt",
+                "digest": "sha256:eb8125a7a8236d56eb0280163dc7ee71c2ca664f001b50e7b5a52cc2f961b350"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-roles-relators:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:4ca62a91ffe853da05f0836078f6a00d68954e57ddce0ec64306ca4c0585af5e",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/core-roles-relators",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:core-roles-relators@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+                "location": "core-agents",
+                "version": "0.1.0"
+              },
+              {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+                "location": "core-time-events",
+                "version": "0.1.0"
+              }
+            ],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "core-roles-relators/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/core-roles-relators/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:core-roles-relators:premise.nt",
+                "digest": "sha256:eb8125a7a8236d56eb0280163dc7ee71c2ca664f001b50e7b5a52cc2f961b350",
+                "path": "core-roles-relators/premise.nt"
+              },
+              "requestRef": "request:m2:core-roles-relators:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:core-roles-relators:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:core-agents": {
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-roles-relators": {
+          "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+          "version": "0.1.0"
+        },
+        "cartridge:governance-foundation:core-time-events": {
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:eb8125a7a8236d56eb0280163dc7ee71c2ca664f001b50e7b5a52cc2f961b350",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/core-agents/0.1.0",
+        "https://ontograph.dev/cartridges/core-roles-relators/0.1.0",
+        "https://ontograph.dev/cartridges/core-time-events/0.1.0"
+      ],
+      "triples": 1153,
+      "unexecutedCount": 0
+    },
+    "core-time-events": {
+      "checks": {
+        "jena": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-shacl-sparql",
+            "core-time-events/jena-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "overallStatus": "success",
+            "persistence": {
+              "rawEvidenceDigest": "sha256:1ee0fc2465a908220e908771ad0af6e1ec03eb67acc474c1e55d304d442898cc",
+              "rawEvidencePath": ".tmp/core-time-events/jena-store/3e3744c9d129e023782f56e3f85f40a0fc35c9918c5f346815c7ca925b324fb3/raw-evidence.json",
+              "receiptDigest": "sha256:3edbf630ea2c6f71ab99e47a08004896ac625396be19dc8b149241baf79d7b38",
+              "receiptPath": ".tmp/core-time-events/jena-store/3e3744c9d129e023782f56e3f85f40a0fc35c9918c5f346815c7ca925b324fb3/receipt.json",
+              "reloadVerified": true,
+              "resultDigest": "sha256:b5d86c0a1e3e6897bdb27985efd4be3b27580a95280584ba4e3c5cc3dba0884b",
+              "resultPath": ".tmp/core-time-events/jena-store/3e3744c9d129e023782f56e3f85f40a0fc35c9918c5f346815c7ca925b324fb3/result.json",
+              "roundTripEqual": true,
+              "status": "persisted-reloaded",
+              "storeRef": "receipt-store:4fc9a13301910cfe719c74994e13eb33a0d233e25d3841f06d2db6ade91b3677"
+            },
+            "rawEvidence": {
+              "normalizationStderr": "",
+              "normalizationStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "normalizationStdout": "{ \"head\": {\n    \"vars\": [ \"conforms\" , \"focusNode\" , \"sourceShapeKind\" , \"sourceShape\" , \"constraintComponent\" , \"resultPath\" , \"severity\" , \"valueKind\" , \"value\" , \"message\" ]\n  } ,\n  \"results\": {\n    \"bindings\": [\n      { \n        \"conforms\": { \"type\": \"literal\" , \"datatype\": \"http://www.w3.org/2001/XMLSchema#boolean\" , \"value\": \"true\" }\n      }\n    ]\n  }\n}\n",
+              "normalizationStdoutDigest": "sha256:20c224ac49a8eef5fda0153cebac3b94a2e7d12a5e41422ae5eb209a2815e05e",
+              "primaryStderr": "",
+              "primaryStderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "primaryStdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "primaryStdoutDigest": "sha256:0ee6381c4000944bea7501fd4c89d7e0465f2f40ded3dbbfbb2b2f3bae8e4f64"
+            },
+            "receipt": {
+              "actualStandardsExecution": true,
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsConformance": false,
+                "claimsTruth": false,
+                "createsDecision": false,
+                "createsPromotion": false,
+                "createsReview": false,
+                "fixtureEvidenceCannotClaimActual": false,
+                "memoryLimitEnforced": true,
+                "networkAccessAllowed": false,
+                "sourceMutated": false
+              },
+              "capability": "shacl-sparql-validation",
+              "claimLevel": "bounded-actual-shacl-sparql-execution",
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-time-events:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "diagnosticArtifact": {
+                "artifactRef": "diagnostics:request:m2:core-time-events:jena",
+                "digest": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+              },
+              "diagnostics": [],
+              "evidenceKind": "actual-execution",
+              "exitCode": 0,
+              "inputArtifacts": [
+                {
+                  "artifactRef": "artifact:m2:core-time-events:premise.nt",
+                  "digest": "sha256:2e399d6df71fe1772f50a9c9c9a644c7fedc2d9a5a64b68a592dbd538df6a359"
+                }
+              ],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-required",
+                "timeoutMs": 30000
+              },
+              "outputArtifact": {
+                "artifactRef": "shacl-sparql-result:e59204d974ea70f7b6b205489614e6f4d4a578ab823884c5a4ae0a7cf7d023b6",
+                "digest": "sha256:b5d86c0a1e3e6897bdb27985efd4be3b27580a95280584ba4e3c5cc3dba0884b"
+              },
+              "receiptRef": "standards-tool-receipt:e0fa82d737ec18a2514876a357adf987761b3a12b189e4d537867658245267f5",
+              "redactionApplied": false,
+              "requestRef": "request:m2:core-time-events:jena",
+              "schemaVersion": "ontograph.standards-tool.execution-receipt.v1",
+              "status": "success",
+              "stderr": "",
+              "stdout": "PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX sh:   <http://www.w3.org/ns/shacl#>\nPREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>\n\n[ rdf:type     sh:ValidationReport;\n  sh:conforms  true\n] .\n",
+              "tool": {
+                "adapterKind": "actual-java-process",
+                "executableDigest": "sha256:7fdeeec2f996c31220c9c15e3cedd2ebe9b034aaebce8b360d2492414fb926d9",
+                "executableRef": "apache-jena:shacl.shacl+arq.arq",
+                "executableVersion": "6.2.0",
+                "packageDigest": "sha256:d2a6dadc586282f5be7d15010793a336eb8fac4db68eb49209ca5a5656e620b0",
+                "packageRef": "apache-jena:apache-jena-6.2.0.zip",
+                "packageVersion": "6.2.0",
+                "runtimeDigest": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeRef": "java-runtime:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+                "runtimeVersion": "java version \"21.0.7\" 2025-04-15 LTS",
+                "toolRef": "shacl-sparql:apache-jena-6.2.0"
+              }
+            },
+            "result": {
+              "boundary": {
+                "actualStandardsExecution": true,
+                "canonicalStateMutated": false,
+                "claimsComprehensiveConformance": false,
+                "createsDecisionOrPromotion": false,
+                "sourceMutated": false
+              },
+              "conforms": true,
+              "dataArtifact": {
+                "artifactRef": "artifact:m2:core-time-events:premise.nt",
+                "digest": "sha256:2e399d6df71fe1772f50a9c9c9a644c7fedc2d9a5a64b68a592dbd538df6a359"
+              },
+              "definitionArtifact": {
+                "artifactRef": "artifact:m2:core-time-events:gufoshapes.ttl",
+                "digest": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+              },
+              "operation": "shacl-validation",
+              "pinRef": "shacl-sparql:apache-jena-6.2.0",
+              "resultRef": "shacl-sparql-result:e59204d974ea70f7b6b205489614e6f4d4a578ab823884c5a4ae0a7cf7d023b6",
+              "rows": [],
+              "schemaVersion": "ontograph.shacl-sparql.result.v1",
+              "semanticStatus": "conformant",
+              "shaclResults": [],
+              "variables": [
+                "conforms",
+                "focusNode",
+                "sourceShapeKind",
+                "sourceShape",
+                "constraintComponent",
+                "resultPath",
+                "severity",
+                "valueKind",
+                "value",
+                "message"
+              ]
+            },
+            "schemaVersion": "ontograph.shacl-sparql.execution.v1"
+          },
+          "stderr": ""
+        },
+        "native": {
+          "command": [
+            "ontograph",
+            "--json",
+            "cartridge",
+            "check",
+            "cartridges/core-time-events",
+            "--catalog",
+            "cartridges/catalog.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "cartridgeRef": "cartridge:governance-foundation:core-time-events@0.1.0",
+            "checks": [
+              {
+                "check": "CT-MANIFEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LAYOUT",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DIGEST",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-MODELS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEPENDENCIES",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-DEFINE-ONCE",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-LINKS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-CONNECTION-STATUS",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-UFO",
+                "diagnostics": [],
+                "status": "pass"
+              },
+              {
+                "check": "CT-GUFO",
+                "diagnostics": [],
+                "status": "pass"
+              }
+            ],
+            "closure": [],
+            "connections": [],
+            "schemaVersion": "ontograph.cartridge.check-report.v1",
+            "status": "pass"
+          },
+          "stderr": ""
+        },
+        "pellet": {
+          "command": [
+            "ontograph",
+            "--json",
+            "gufo-full-owl-reason",
+            "core-time-events/pellet-request.json"
+          ],
+          "exitCode": 0,
+          "passed": true,
+          "report": {
+            "canonicalStateMutated": false,
+            "claimsConformance": false,
+            "command": {
+              "arguments": [
+                "-Xmx512m",
+                "-cp",
+                "<standards-tools>/full-owl/ontograph-owl-bridge-v1.jar:<standards-tools>/full-owl/pellet/antlr-3.2.jar:<standards-tools>/full-owl/pellet/antlr-runtime-3.2.jar:<standards-tools>/full-owl/pellet/aterm-java-1.6.jar:<standards-tools>/full-owl/pellet/commons-codec-1.6.jar:<standards-tools>/full-owl/pellet/httpclient-4.2.3.jar:<standards-tools>/full-owl/pellet/httpcore-4.2.2.jar:<standards-tools>/full-owl/pellet/jcl-over-slf4j-1.6.4.jar:<standards-tools>/full-owl/pellet/jena-arq-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-core-2.10.0.jar:<standards-tools>/full-owl/pellet/jena-iri-0.9.5.jar:<standards-tools>/full-owl/pellet/jena-tdb-0.10.0.jar:<standards-tools>/full-owl/pellet/jgrapht-jdk1.5.jar:<standards-tools>/full-owl/pellet/log4j-1.2-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-api-2.19.0.jar:<standards-tools>/full-owl/pellet/log4j-core-2.19.0.jar:<standards-tools>/full-owl/pellet/owlapi-distribution-3.4.3-bin.jar:<standards-tools>/full-owl/pellet/pellet-2.3.1.jar:<standards-tools>/full-owl/pellet/slf4j-api-1.6.4.jar:<standards-tools>/full-owl/pellet/slf4j-log4j12-1.6.4.jar:<standards-tools>/full-owl/pellet/xercesImpl-2.10.0.jar:<standards-tools>/full-owl/pellet/xml-apis-1.4.01.jar",
+                "ConformanceBridge",
+                "consistency",
+                "<installed-acceptance>/standards/core-time-events/premise.nt",
+                "-"
+              ],
+              "executable": "<standards-tools>/java17/bin/java"
+            },
+            "executionHealth": "completed",
+            "exitCode": 0,
+            "inputs": {
+              "classIri": null,
+              "conclusion": null,
+              "imports": [],
+              "limits": {
+                "maxStderrBytes": 262144,
+                "maxStdoutBytes": 1048576,
+                "memoryLimitMib": 512,
+                "networkPolicy": "offline-mapped-imports",
+                "timeoutMs": 30000
+              },
+              "operation": "consistency",
+              "premise": {
+                "artifactRef": "artifact:m2:core-time-events:premise.nt",
+                "digest": "sha256:2e399d6df71fe1772f50a9c9c9a644c7fedc2d9a5a64b68a592dbd538df6a359",
+                "path": "core-time-events/premise.nt"
+              },
+              "requestRef": "request:m2:core-time-events:pellet",
+              "schemaVersion": "ontograph.full-owl-request.v1"
+            },
+            "operation": "consistency",
+            "processStarted": true,
+            "raw": {
+              "stderr": "",
+              "stderrHex": "",
+              "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "stderrUtf8Valid": true,
+              "stdout": "{\"status\":\"executed\",\"consistent\":true,\"entailed\":null,\"satisfiable\":null,\"closureOntologies\":1,\"owl2DlProfile\":true,\"profileViolationCount\":0,\"originalProfileReport\":\"OWL 2 DL Profile Report: [Ontology and imports closure in profile]\\n\",\"originalProfileViolationCount\":0,\"originalProfileError\":null,\"qualifiedProfileName\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1\",\"qualifiedProfileReport\":\"OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\\n\",\"dateDatatypeExtension\":true,\"partialCalendarDatatypeExtension\":false,\"partialCalendarFundamentalFacetsQualified\":false,\"timeDatatypeExtension\":false,\"standardDatatypeMapQualified\":false,\"conclusionDateDatatypeExtension\":false,\"conclusionPartialCalendarDatatypeExtension\":false,\"conclusionTimeDatatypeExtension\":false,\"conclusionOwl2DlProfile\":null,\"conclusionOriginalProfileViolationCount\":null,\"conclusionOriginalProfileReport\":null,\"conclusionOriginalProfileError\":null,\"profileLexicalCorrections\":0,\"conclusionProfileLexicalCorrections\":0,\"qualifiedProfile\":true,\"uncorrectedProfileViolations\":0,\"assertedEntailmentObligations\":0,\"queriedEntailmentObligations\":0,\"fullDatatypeReasoning\":true,\"undefinedDatatypeHandling\":\"exception\",\"ignoreUnsupportedAxioms\":false,\"uniqueNameAssumption\":false}\n",
+              "stdoutHex": "7b22737461747573223a226578656375746564222c22636f6e73697374656e74223a747275652c22656e7461696c6564223a6e756c6c2c227361746973666961626c65223a6e756c6c2c22636c6f737572654f6e746f6c6f67696573223a312c226f776c32446c50726f66696c65223a747275652c2270726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c655265706f7274223a224f574c203220444c2050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c226f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a302c226f726967696e616c50726f66696c654572726f72223a6e756c6c2c227175616c696669656450726f66696c654e616d65223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e64696461746531222c227175616c696669656450726f66696c655265706f7274223a224f6e746f477261706820585344312e31204441544520616e642054494d4520657874656e73696f6e732063616e646964617465312050726f66696c65205265706f72743a205b4f6e746f6c6f677920616e6420696d706f72747320636c6f7375726520696e2070726f66696c655d5c6e222c22646174654461746174797065457874656e73696f6e223a747275652c227061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c227061727469616c43616c656e64617246756e64616d656e74616c4661636574735175616c6966696564223a66616c73652c2274696d654461746174797065457874656e73696f6e223a66616c73652c227374616e6461726444617461747970654d61705175616c6966696564223a66616c73652c22636f6e636c7573696f6e446174654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e5061727469616c43616c656e6461724461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e54696d654461746174797065457874656e73696f6e223a66616c73652c22636f6e636c7573696f6e4f776c32446c50726f66696c65223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c6556696f6c6174696f6e436f756e74223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c655265706f7274223a6e756c6c2c22636f6e636c7573696f6e4f726967696e616c50726f66696c654572726f72223a6e756c6c2c2270726f66696c654c65786963616c436f7272656374696f6e73223a302c22636f6e636c7573696f6e50726f66696c654c65786963616c436f7272656374696f6e73223a302c227175616c696669656450726f66696c65223a747275652c22756e636f7272656374656450726f66696c6556696f6c6174696f6e73223a302c226173736572746564456e7461696c6d656e744f626c69676174696f6e73223a302c2271756572696564456e7461696c6d656e744f626c69676174696f6e73223a302c2266756c6c4461746174797065526561736f6e696e67223a747275652c22756e646566696e6564446174617479706548616e646c696e67223a22657863657074696f6e222c2269676e6f7265556e737570706f727465644178696f6d73223a66616c73652c22756e697175654e616d65417373756d7074696f6e223a66616c73657d0a",
+              "stdoutSha256": "0d4bcd689fd16e8f96fa16caf97647baa6e542360e73cb0190d8461063950557",
+              "stdoutUtf8Valid": true
+            },
+            "requestRef": "request:m2:core-time-events:pellet",
+            "result": {
+              "assertedEntailmentObligations": 0,
+              "closureOntologies": 1,
+              "conclusionDateDatatypeExtension": false,
+              "conclusionOriginalProfileError": null,
+              "conclusionOriginalProfileReport": null,
+              "conclusionOriginalProfileViolationCount": null,
+              "conclusionOwl2DlProfile": null,
+              "conclusionPartialCalendarDatatypeExtension": false,
+              "conclusionProfileLexicalCorrections": 0,
+              "conclusionTimeDatatypeExtension": false,
+              "consistent": true,
+              "dateDatatypeExtension": true,
+              "entailed": null,
+              "fullDatatypeReasoning": true,
+              "ignoreUnsupportedAxioms": false,
+              "originalProfileError": null,
+              "originalProfileReport": "OWL 2 DL Profile Report: [Ontology and imports closure in profile]\n",
+              "originalProfileViolationCount": 0,
+              "owl2DlProfile": true,
+              "partialCalendarDatatypeExtension": false,
+              "partialCalendarFundamentalFacetsQualified": false,
+              "profileLexicalCorrections": 0,
+              "profileViolationCount": 0,
+              "qualifiedProfile": true,
+              "qualifiedProfileName": "OntoGraph XSD1.1 DATE and TIME extensions candidate1",
+              "qualifiedProfileReport": "OntoGraph XSD1.1 DATE and TIME extensions candidate1 Profile Report: [Ontology and imports closure in profile]\n",
+              "queriedEntailmentObligations": 0,
+              "satisfiable": null,
+              "standardDatatypeMapQualified": false,
+              "status": "executed",
+              "timeDatatypeExtension": false,
+              "uncorrectedProfileViolations": 0,
+              "undefinedDatatypeHandling": "exception",
+              "uniqueNameAssumption": false
+            },
+            "runtime": {
+              "raw": {
+                "stderr": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n",
+                "stderrHex": "6a6176612076657273696f6e202231372e302e362220323032332d30312d3137204c54530a4a61766128544d292053452052756e74696d6520456e7669726f6e6d656e7420286275696c642031372e302e362b392d4c54532d313930290a4a61766120486f7453706f7428544d292036342d4269742053657276657220564d20286275696c642031372e302e362b392d4c54532d3139302c206d69786564206d6f64652c2073686172696e67290a",
+                "stderrSha256": "e39211c5749c6c49e8c5c443c6e8267e374be07580b45696a2d9c67ad41abc30",
+                "stderrUtf8Valid": true,
+                "stdout": "",
+                "stdoutHex": "",
+                "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "stdoutUtf8Valid": true
+              },
+              "sha256": "136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+              "versionOutput": "java version \"17.0.6\" 2023-01-17 LTS\nJava(TM) SE Runtime Environment (build 17.0.6+9-LTS-190)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.6+9-LTS-190, mixed mode, sharing)\n"
+            },
+            "schemaVersion": "ontograph.full-owl-report.v1",
+            "sourceUnchanged": true,
+            "toolPinSha256": "63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf"
+          },
+          "stderr": ""
+        },
+        "pyshacl": {
+          "passed": true,
+          "reportDigest": "sha256:86bfd457468be247fc763f8f70ca0705a60aed2a13101abcff5df0e8594712d0",
+          "reportText": "Validation Report\nConforms: True\n"
+        }
+      },
+      "failCount": 0,
+      "inputs": {
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0"
+      },
+      "passCount": 4,
+      "pins": {
+        "cartridge:governance-foundation:core-time-events": {
+          "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+          "version": "0.1.0"
+        }
+      },
+      "premiseDigest": "sha256:2e399d6df71fe1772f50a9c9c9a644c7fedc2d9a5a64b68a592dbd538df6a359",
+      "resolvedImports": [
+        "http://purl.org/nemo/gufo#",
+        "https://ontograph.dev/cartridges/core-time-events/0.1.0"
+      ],
+      "triples": 808,
+      "unexecutedCount": 0
+    }
+  },
+  "catalog": "sha256:5d867e98fff8358401e32cd21f47195c05bbf3ded96e6c63bc8a7bcbcd77bf86",
+  "checker": "sha256:ce23c13b5a88529204830c763c2bacf7b14c9d2e5fa4a8eec467c7b91956a6ec",
+  "gufo": {
+    "assets": {
+      "examples/common/gufoshapes.ttl": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+      "gufo.ttl": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66"
+    },
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a"
+  },
+  "inputsUnchanged": true,
+  "observedAt": "2026-12-15T10:03:56.185051+11:00",
+  "publicationIssue": 38,
+  "runtime": {
+    "archive": "sha256:0d27abf8b023c6e4fad94dc2debea47e6e6ed8d72441bbae49c9ad782e104376",
+    "executable": "sha256:530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+    "manifest": "sha256:ee9cd538dc040d37d6febe2f29276e4345a0cc7238074b2384ef84dc81ce55db",
+    "sourceCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c"
+  },
+  "schemaVersion": "ontograph.m3.catalogue-standards-evidence.v1",
+  "sourceCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+  "tools": {
+    "jenaJava": "sha256:153c3266ef79ecf7e23c38a48821e97b2fd03d167ab5c3f68220990ad1a86a60",
+    "jenaPin": "sha256:e7a754c73e35dddeab5afbc48b6535e766b0e46fe3082d48b3e50ef992ab73ac",
+    "owlJava": "sha256:136acac67057a8b39662070699edd5dbd6d4b1fd596803c91654ebb5ec7a0b14",
+    "pelletPin": "sha256:63576ea9bb4d66149637b4db39b87634643fa32f672365882a4f83d5f7997bbf",
+    "pyshacl": "0.40.2",
+    "pyshaclRecord": "sha256:0646e044094479c967ac5fde23ba3afaa7aaaad7104f747313c63daa337fb038",
+    "python": "3.12.16",
+    "rdflib": "7.6.0"
+  }
+}

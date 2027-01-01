@@ -1,0 +1,85 @@
+{
+  "perspectives": {
+    "conceptual": {
+      "at": "2024-02-29T10:30:00Z",
+      "dossier": {
+        "receiptRef": "source-import-receipt:ga-10-custody-dossier",
+        "sha256": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34"
+      },
+      "instances": {
+        "receiptRef": "source-import-receipt:ga-10-custody-instances",
+        "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+      },
+      "model": {
+        "receiptRef": "source-import-receipt:ga-10-custody-model",
+        "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+      },
+      "recordRefs": [
+        "class:researcher",
+        "membership:one",
+        "membership:two"
+      ],
+      "schemaVersion": "ontograph.workspace-perspective-query.v1",
+      "viewpoint": {
+        "receiptRef": "source-import-receipt:ga-10-custody-viewpoint-conceptual",
+        "sha256": "sha256:6b2801a7df4e6cd24041c93d21de157b5a61516124d8517bf1971d9a3d5ee453"
+      },
+      "viewpointRef": "viewpoint:conceptual",
+      "workspace": "perspectives"
+    },
+    "organisational": {
+      "at": "2024-02-29T10:30:00Z",
+      "dossier": {
+        "receiptRef": "source-import-receipt:ga-10-custody-dossier",
+        "sha256": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34"
+      },
+      "instances": {
+        "receiptRef": "source-import-receipt:ga-10-custody-instances",
+        "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+      },
+      "model": {
+        "receiptRef": "source-import-receipt:ga-10-custody-model",
+        "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+      },
+      "recordRefs": [
+        "class:researcher",
+        "membership:one",
+        "membership:two"
+      ],
+      "schemaVersion": "ontograph.workspace-perspective-query.v1",
+      "viewpoint": {
+        "receiptRef": "source-import-receipt:ga-10-custody-viewpoint-organisational",
+        "sha256": "sha256:6a89359a79a523e1b8915fb419dab019e6084afdd2d971ea0d7a145041ba1af3"
+      },
+      "viewpointRef": "viewpoint:organisational",
+      "workspace": "perspectives"
+    },
+    "owl-gufo": {
+      "at": "2024-02-29T10:30:00Z",
+      "dossier": {
+        "receiptRef": "source-import-receipt:ga-10-custody-dossier",
+        "sha256": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34"
+      },
+      "instances": {
+        "receiptRef": "source-import-receipt:ga-10-custody-instances",
+        "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+      },
+      "model": {
+        "receiptRef": "source-import-receipt:ga-10-custody-model",
+        "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+      },
+      "recordRefs": [
+        "class:researcher",
+        "membership:one",
+        "membership:two"
+      ],
+      "schemaVersion": "ontograph.workspace-perspective-query.v1",
+      "viewpoint": {
+        "receiptRef": "source-import-receipt:ga-10-custody-viewpoint-owl-gufo",
+        "sha256": "sha256:379db60bfc731e7ab7703b04d79dbe41d5d4f3425e6063f5c4949aa294eb8394"
+      },
+      "viewpointRef": "viewpoint:owl-gufo",
+      "workspace": "perspectives"
+    }
+  }
+}

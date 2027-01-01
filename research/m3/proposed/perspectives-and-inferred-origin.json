@@ -1,0 +1,264 @@
+{
+  "recordedAt": "2026-12-15T00:26:26+11:00",
+  "platform": "Linux x86-64",
+  "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121",
+  "pinLockDigest": "sha256:942d2934bea58563c169c0c0d80491c19a8a16862f418c4f9f238d53ac2b569c",
+  "custodyBefore": {
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4"
+  },
+  "inputs": {
+    "docs/research-demonstration/case/viewpoint-conceptual.json": {
+      "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+      "sha256": "sha256:6b2801a7df4e6cd24041c93d21de157b5a61516124d8517bf1971d9a3d5ee453"
+    },
+    "docs/research-demonstration/case/viewpoint-organisational.json": {
+      "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+      "sha256": "sha256:6a89359a79a523e1b8915fb419dab019e6084afdd2d971ea0d7a145041ba1af3"
+    },
+    "docs/research-demonstration/case/viewpoint-owl-gufo.json": {
+      "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+      "sha256": "sha256:379db60bfc731e7ab7703b04d79dbe41d5d4f3425e6063f5c4949aa294eb8394"
+    },
+    "fixtures/research-demonstration/organisation/model.json": {
+      "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+      "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+    },
+    "fixtures/research-demonstration/organisation/instances.json": {
+      "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+      "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+    },
+    "fixtures/research-demonstration/organisation/expectations.json": {
+      "sourceCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+      "sha256": "sha256:23accd8d2df4eaf9b7ecc62624763df644a87f3b2e6fce13ef59e9cea73348e7"
+    }
+  },
+  "GA-10": {
+    "membershipProbes": {
+      "membership:one": {
+        "requestDigest": "sha256:7f98c1204cd22212462430c5275275402de2c9e111454c92710a1c372495b54f",
+        "cli": {
+          "exit": 0,
+          "stdoutDigest": "sha256:8c8164f218534203f0ae14b454c3d2a809187e4dbbf4a6719b22f1e31597801d",
+          "stderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "api": {
+          "status": 200,
+          "bodyDigest": "sha256:13a62e338c8fc2ecfebc008cc4749b81d902adaf3819929038e0298ad9bac38b"
+        },
+        "parsedReportsEqual": true,
+        "sourceId": "membership:one",
+        "individualRef": "person:a",
+        "roleRef": "class:researcher",
+        "relatorRef": "appointment:one",
+        "interval": {
+          "begin": "2024-02-29T10:00:00Z",
+          "end": "2024-02-29T12:00:00Z"
+        },
+        "sourceDigest": "sha256:7f98c1204cd22212462430c5275275402de2c9e111454c92710a1c372495b54f",
+        "membership": "inside",
+        "canonicalStateMutated": false
+      },
+      "membership:two": {
+        "requestDigest": "sha256:635728e5cf80f5780ec1f07487a00d1ce4bd5e10b66af851b50cc085d7a86a4f",
+        "cli": {
+          "exit": 0,
+          "stdoutDigest": "sha256:59a4b64eaea863e03a93122b9572ad164a68c8818195981e2eb4d754c6d0fc34",
+          "stderrDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "api": {
+          "status": 200,
+          "bodyDigest": "sha256:78a8f30ac4c2c23608f30a3cbbfbe6540e9c37ec90cbb4b9da6dea8bcdac2002"
+        },
+        "parsedReportsEqual": true,
+        "sourceId": "membership:two",
+        "individualRef": "person:a",
+        "roleRef": "class:researcher",
+        "relatorRef": "appointment:two",
+        "interval": {
+          "begin": "2024-03-01T00:00:00+14:00",
+          "end": "2024-03-01T03:00:00+14:00"
+        },
+        "sourceDigest": "sha256:635728e5cf80f5780ec1f07487a00d1ce4bd5e10b66af851b50cc085d7a86a4f",
+        "membership": "inside",
+        "canonicalStateMutated": false
+      }
+    },
+    "perspectiveProbes": {
+      "viewpoint:conceptual": {
+        "requestDigest": "sha256:599d8f5369163c8f041ed2e874e21f2b5489b4cd9eb690b96cd9ec6c084134c7",
+        "cli": {
+          "exit": 65,
+          "stdoutDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderrDigest": "sha256:42b2a407ad6c9fd629dca195a1df6ebbbe31c911e7e31dec34b62cbc4bac589e",
+          "diagnostic": {
+            "code": "ONTOGRAPH_MALFORMED_FIXTURE",
+            "category": "malformed-fixture",
+            "message": "unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16"
+          }
+        },
+        "api": {
+          "status": 500,
+          "bodyDigest": "sha256:47b1f254bbec928f94e581a2264c10de3c2034001b63f7c5befd29e3fa88bf34",
+          "diagnostic": {
+            "code": "ONTOGRAPH_API_ERROR",
+            "message": "unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16"
+          }
+        }
+      },
+      "viewpoint:organisational": {
+        "requestDigest": "sha256:157365d24dc07bb97ae94a629da93ea1485f5cfd8cbcd1eb06258839d45e56bc",
+        "cli": {
+          "exit": 65,
+          "stdoutDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderrDigest": "sha256:42b2a407ad6c9fd629dca195a1df6ebbbe31c911e7e31dec34b62cbc4bac589e",
+          "diagnostic": {
+            "code": "ONTOGRAPH_MALFORMED_FIXTURE",
+            "category": "malformed-fixture",
+            "message": "unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16"
+          }
+        },
+        "api": {
+          "status": 500,
+          "bodyDigest": "sha256:47b1f254bbec928f94e581a2264c10de3c2034001b63f7c5befd29e3fa88bf34",
+          "diagnostic": {
+            "code": "ONTOGRAPH_API_ERROR",
+            "message": "unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16"
+          }
+        }
+      },
+      "viewpoint:owl-gufo": {
+        "requestDigest": "sha256:5940dda6ca7437ec748904aeb435447dbe98a01312f459fb5001278e855a495d",
+        "cli": {
+          "exit": 65,
+          "stdoutDigest": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderrDigest": "sha256:42b2a407ad6c9fd629dca195a1df6ebbbe31c911e7e31dec34b62cbc4bac589e",
+          "diagnostic": {
+            "code": "ONTOGRAPH_MALFORMED_FIXTURE",
+            "category": "malformed-fixture",
+            "message": "unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16"
+          }
+        },
+        "api": {
+          "status": 500,
+          "bodyDigest": "sha256:47b1f254bbec928f94e581a2264c10de3c2034001b63f7c5befd29e3fa88bf34",
+          "diagnostic": {
+            "code": "ONTOGRAPH_API_ERROR",
+            "message": "unknown field `viewpointRef`, expected one of `begin`, `end`, `at` at line 5 column 16"
+          }
+        }
+      }
+    },
+    "boundedAnswer": {
+      "at": "2024-02-29T10:30:00Z",
+      "activeMembershipIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "expectedMembershipIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "matches": true
+    },
+    "frameworkLensCatalogue": {
+      "cliExit": 0,
+      "apiStatus": 200,
+      "cliOutputDigest": "sha256:db1596dac6d7ab394b3c078014c4152f316e91c0ffe32ed7dc7241ef40461a19",
+      "apiBodyDigest": "sha256:bfcb27dc3150c5e453bb3edb4c26f683b02c19f43f04a8c56f2d118500fde043",
+      "parsedReportsEqual": true,
+      "registeredIds": [
+        "framework-lens:aris-baim",
+        "framework-lens:bpmn",
+        "framework-lens:fea",
+        "framework-lens:modaf",
+        "framework-lens:ontouml-ufo",
+        "framework-lens:uaf-updm",
+        "framework-lens:zachman"
+      ],
+      "caseIdsRegistered": []
+    }
+  },
+  "GA-11": {
+    "activeReplayReceiptDigest": "sha256:c0e1b4246a43feed58373f89a7ebcda362fe7b35a038139714d4a6834c911e42",
+    "operationDigests": {
+      "cli": "sha256:c8d3abf299f46d6930caf7ae83a2ac329cbe3daf10578734d9bb118cc963795d",
+      "api": "sha256:6530f42fcf0af26cc1c49292482513e35b2c85cd95d588da81bd6e9931c70fa6",
+      "request": "sha256:cad809135fe3d33e2677f9bf8cdff02169ecdbfdd4f1059eec56a2edd251427b"
+    },
+    "parsedReportsEqual": true,
+    "proposedTraversal": {
+      "question": {
+        "from": "example-staffing:class:contractor",
+        "to": "example-agents:class:worker"
+      },
+      "status": "unconfirmed",
+      "lineage": [
+        {
+          "from": "example-staffing:class:contractor",
+          "to": "example-agents:class:worker",
+          "declarationId": "example-staffing:connection:contractor-worker",
+          "kind": "specialization",
+          "state": "proposed",
+          "layer": "source",
+          "validationBasis": "connection-checks-require-review",
+          "cartridgeId": "cartridge:governance-foundation:example-staffing",
+          "version": "0.1.0",
+          "contentDigest": "sha256:e2964cd9894ab21412d3f0f9481211a153afb5aaf923f37ddea3df531ad76286",
+          "sourcePath": "connections/connections.json",
+          "sourceDigest": "sha256:ed835bcd9f816d06edc460e91574e91d97e7a5848f33601b221cff1a6309bb87",
+          "sourceRefs": [
+            "readme:README.md"
+          ],
+          "findings": [
+            {
+              "ruleId": "OG-UFO-RIGID-UNDER-ANTIRIGID",
+              "severity": "error",
+              "sourceRef": "example-staffing:connection:contractor-worker",
+              "sourcePointer": "/elements/11",
+              "relatedRefs": [
+                "example-staffing:class:contractor",
+                "example-agents:class:worker"
+              ],
+              "message": "rigid/semi-rigid «subkind» example-staffing:class:contractor specializes anti-rigid «role» example-agents:class:worker",
+              "justification": "A rigid or semi-rigid type cannot specialize an anti-rigid type: if every instance of the specific type is necessarily so, it would necessarily instantiate the contingent general type (Guizzardi 2005; gufoshapes:RigidOrSemiRigidShape)."
+            }
+          ]
+        }
+      ]
+    },
+    "missingAnswerFields": [
+      "gap",
+      "origin",
+      "reason"
+    ],
+    "missingLineageFields": [
+      "gap",
+      "origin",
+      "reason"
+    ],
+    "nativeUnmarkedLinkValidator": {
+      "status": "typed-gap",
+      "code": "INFERRED_LINK_VALIDATOR_UNAVAILABLE",
+      "reason": "The active query inspects an authored proposed declaration and does not submit engine-added links for validation."
+    },
+    "mereology": {
+      "status": "typed-gap",
+      "code": "MEREOLOGY_PROFILE_VOCABULARY_PIN_MISMATCH",
+      "productEmbeddedVocabulary": {
+        "path": "fixtures/gufo-interoperability/full-reasoner/sources/gufo-v1.0.0.ttl",
+        "sha256": "sha256:b234c7a22d738b66dc8fcf735146fdbe828122e2a04bec43c8c9b08f34fd9027"
+      },
+      "requiredVocabulary": {
+        "upstreamCommit": "f4122544133544eb4c6c467ba316302ab20b754a",
+        "sha256": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66"
+      }
+    }
+  },
+  "custodyAfter": {
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "ontograph.ga-1.input-freeze.v1",
+  "status": "frozen-unexecuted",
+  "recordedAt": "2026-12-15T00:22:57+11:00",
+  "inputs": [
+    {
+      "path": "journey.json",
+      "sha256": "sha256:8d831b68c1cf35db928178a0306be92edea6019185a8d74c15ae78e075ef94f5"
+    },
+    {
+      "path": "expected-answers.json",
+      "sha256": "sha256:e939de6eee17fffb13aab25eefe7330a6cffe189687e38ab36ca16687e4a96e5"
+    },
+    {
+      "path": "sources/register-note.md",
+      "sha256": "sha256:de9f8770beacb0a9359b6d9c09be538389ab980a95937f7bc3e570364f74df83"
+    },
+    {
+      "path": "sources/challenge.md",
+      "sha256": "sha256:599b9c35460780600d6e16c999974a59954d6153736966ac300ea2101fd80d11"
+    },
+    {
+      "path": "sources/confirmed-answer.md",
+      "sha256": "sha256:99b2efa21a622909755de1ac88017bd6d49925b769a8136563c2a257acccf209"
+    },
+    {
+      "path": "fixtures/giancarlo-demonstration/model.json",
+      "commit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+      "sha256": "sha256:4c1de4b4412a36d0ff303d44fa9ac7f20a09f2f91c467e73eaac840dcef2e8b8"
+    },
+    {
+      "path": "fixtures/giancarlo-demonstration/instances.json",
+      "commit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+      "sha256": "sha256:3228676de03c90731871c64f9232a57e495431a732858958c2ec0681216bdebe"
+    },
+    {
+      "path": "schemas/external/ontouml/ontouml-schema-v1.0.2.yaml",
+      "commit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+      "sha256": "sha256:f24705c3a39e5bd4576b8fd0f0b9447ce9f54320444d7b59973add2b8caaec0e"
+    }
+  ],
+  "linuxArchive": {
+    "filename": "ontograph-2026.12.14-67717d8-x86_64-linux.tar.gz",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4",
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "canonBuildInputSha256": "sha256:2ac6d9086c7a45864287af77653ab464ba8ff17306fc38abac71e947d3b8816b",
+    "targetTriple": "x86_64-linux",
+    "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121"
+  },
+  "canon": {
+    "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+    "version": "0.36.0",
+    "expectedContentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9"
+  },
+  "prePackagingExecutablePinCommit": "0fb47cc3ce60e0fd44b938a28aed98dfff6d0365"
+}

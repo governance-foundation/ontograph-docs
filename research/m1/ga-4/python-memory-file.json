@@ -1,0 +1,200 @@
+{
+  "failed": [],
+  "passed": [
+    {
+      "case_id": "mf-001-load-canonical-thin-slice",
+      "message": "loaded 20 canonical objects through memory and file",
+      "passed": true
+    },
+    {
+      "case_id": "mf-002-write-read-preserves-canonical-meaning",
+      "message": "memory and file round-trips preserve ids, provenanceRefs, evidenceRefs, lifecycle, and governance refs",
+      "passed": true
+    },
+    {
+      "case_id": "mf-003-file-reopen-round-trip",
+      "message": "reopened deterministic file graph with digest 224e15f25712afdc81bb82383904533d431974e79ecf448eeb45c26c56fae809",
+      "passed": true
+    },
+    {
+      "case_id": "mf-004-lineage-query-baseline",
+      "message": "lineage includes evidence, artifact, source, validation, change set, proposal, review, decision, promotion, and version refs",
+      "passed": true
+    },
+    {
+      "case_id": "mf-005-semantic-diff-created-assertion",
+      "message": "semantic diff reports created assertion/evidence and provenance carriers are present",
+      "passed": true
+    },
+    {
+      "case_id": "mf-006-contradiction-supersession-lineage",
+      "message": "supersession lineage preserves prior assertion, successor assertion, and challenge evidence",
+      "passed": true
+    },
+    {
+      "case_id": "mf-016-version-and-promotion-query-round-trip",
+      "message": "memory and file query package version lineage and promotion state with matching canonical results",
+      "passed": true
+    },
+    {
+      "case_id": "mf-017-decision-lineage-query",
+      "message": "decision lineage exposes proposal, review, validation, change set, promotion, and version refs",
+      "passed": true
+    },
+    {
+      "case_id": "mf-022-package-version-semantic-diff-query",
+      "message": "package version semantic diff exposes assertion, evidence, governance, and conflict categories",
+      "passed": true
+    },
+    {
+      "case_id": "mf-031-conflict-resolution-lineage-query",
+      "message": "conflict-resolution lineage covers promoted supersession and deferred non-promoted authority conflict",
+      "passed": true
+    },
+    {
+      "case_id": "mf-032-cross-package-historical-identity-query",
+      "message": "cross-package historical identity keeps object identity stable while package/version/governance history remains explicit",
+      "passed": true
+    },
+    {
+      "case_id": "mf-033-alignment-artifact-governed-states",
+      "message": "alignment artifacts preserve governed states, loss/gap refs, and non-canonical current-state boundary",
+      "passed": true
+    },
+    {
+      "case_id": "mf-034-networked-import-manifest-preservation",
+      "message": "networked import manifest preserves source-side modules, links, gaps, and non-canonical state boundary",
+      "passed": true
+    },
+    {
+      "case_id": "mf-035-seon-source-bundle-artifact-preservation",
+      "message": "SEON-style source bundle preserves artifact classes, specific evidence refs, and non-canonical state boundary",
+      "passed": true
+    },
+    {
+      "case_id": "mf-036-mapping-compliance-fixture-suite",
+      "message": "mapping compliance preserves pattern artifacts, source evidence, gaps, validation, and non-canonical state",
+      "passed": true
+    },
+    {
+      "case_id": "mf-018-challenge-evidence-query",
+      "message": "challenge evidence query exposes challenge refs while preserving distinct support evidence",
+      "passed": true
+    },
+    {
+      "case_id": "mf-019-ontouml-manifestation-proof-suite",
+      "message": "OntoUML manifestation suite validates invalid ontology cases and preserves valid load/write/reload/query semantics",
+      "passed": true
+    },
+    {
+      "case_id": "mf-020-current-promoted-state-query",
+      "message": "current promoted state exposes package, current version, decision, proposal, promotion, and semantic diff refs",
+      "passed": true
+    },
+    {
+      "case_id": "mf-021-stage-aware-governance-readiness-query",
+      "message": "stage-aware readiness exposes review-ready, decision-ready, promotion-ready, authority-gap, and provenance-gap outcomes",
+      "passed": true
+    },
+    {
+      "case_id": "mf-023-pending-review-proposals-query",
+      "message": "pending review query exposes review-ready proposals without flattening review, decision, or promotion state",
+      "passed": true
+    },
+    {
+      "case_id": "mf-024-accepted-vs-proposed-state-query",
+      "message": "accepted-vs-proposed query keeps accepted promoted state separate from proposed governance states",
+      "passed": true
+    },
+    {
+      "case_id": "mf-025-rule-governance-by-scope-query",
+      "message": "rule-governance query exposes scoped rules, policy bindings, assertion grounding, and evidence grounding",
+      "passed": true
+    },
+    {
+      "case_id": "mf-026-imported-ingestion-descriptive-extraction",
+      "message": "imported raw Source/Artifact, descriptive Assertion, Evidence span, and non-accepted state remain distinct",
+      "passed": true
+    },
+    {
+      "case_id": "mf-027-imported-interpreted-semantic-gap-blocking",
+      "message": "imported interpreted assertion keeps semanticGapRefs and blocking gap prevents accepted promotion",
+      "passed": true
+    },
+    {
+      "case_id": "mf-028-imported-governed-promotion-state",
+      "message": "complete interpreted import is accepted only through ChangeSet/Proposal/Review/Decision/Promotion/Version lineage",
+      "passed": true
+    },
+    {
+      "case_id": "mf-029-imported-rejected-deferred-noncanonical",
+      "message": "rejected, request-changes, and deferred imports remain traceable but absent from current canonical truth",
+      "passed": true
+    },
+    {
+      "case_id": "mf-030-backend-neutral-projection-hydration-execution",
+      "message": "memory/file executes backend-neutral projection and hydration contracts with no extra semantic loss",
+      "passed": true
+    },
+    {
+      "case_id": "mf-037-backend-capability-loss-report-fixture",
+      "message": "backend-neutral capability/loss reports are explicit, queryable, and excluded from current canonical truth",
+      "passed": true
+    },
+    {
+      "case_id": "mf-038-mapping-pattern-metadata-loss-regression",
+      "message": "mapping-pattern metadata projection loss is explicit, queryable, and not silently accepted",
+      "passed": true
+    },
+    {
+      "case_id": "mf-007-reject-missing-provenance",
+      "message": "memory and file reject invalid fixture as missing-provenance",
+      "passed": true
+    },
+    {
+      "case_id": "mf-008-reject-missing-evidence",
+      "message": "memory and file reject invalid fixture as missing-evidence",
+      "passed": true
+    },
+    {
+      "case_id": "mf-009-reject-promotion-without-decision",
+      "message": "memory and file reject invalid fixture as promotion-without-decision",
+      "passed": true
+    },
+    {
+      "case_id": "mf-010-block-lossy-hydration-without-gap-decision",
+      "message": "memory and file reject invalid fixture as blocking-loss-without-accepted-gap-decision",
+      "passed": true
+    },
+    {
+      "case_id": "mf-011-declare-memory-and-file-capabilities",
+      "message": "memory and file expose matching semantic capability profiles with no silent divergence",
+      "passed": true
+    },
+    {
+      "case_id": "mf-012-governed-write-extension",
+      "message": "applied 4 governed write commands from derivation-loss-extension.json",
+      "passed": true
+    },
+    {
+      "case_id": "mf-013-derivation-event-round-trip",
+      "message": "derivation event survives governed write and file round-trip",
+      "passed": true
+    },
+    {
+      "case_id": "mf-014-positive-loss-report-behavior",
+      "message": "positive non-blocking loss report carries accepted gap decision and capability gap",
+      "passed": true
+    },
+    {
+      "case_id": "mf-015-end-to-end-read-write-query",
+      "message": "loaded, governed-wrote, persisted, reloaded, and queried validation, derivation, and loss report semantics",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "failed": 0,
+    "passed": 38,
+    "total": 38
+  }
+}

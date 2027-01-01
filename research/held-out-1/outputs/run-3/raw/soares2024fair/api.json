@@ -1,0 +1,653 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/soares2024fair#",
+  "findings": [
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "8I_subGEifh24Q6a and OnRcuxGEEWXUvRGn both map to https://w3id.org/ontouml-models/model/soares2024fair#Authority",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/33",
+      "sourceRef": "8I_subGEifh24Q6a"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "CvRcubGEifh24Q6s and coHE1fGD.AAAARMD both map to https://w3id.org/ontouml-models/model/soares2024fair#Version",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/35",
+      "sourceRef": "CvRcubGEifh24Q6s"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "Wis6kkmGAqAeBBKo and 90OjubGEifh24Ri1 both map to https://w3id.org/ontouml-models/model/soares2024fair#URI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/15",
+      "sourceRef": "Wis6kkmGAqAeBBKo"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "XS_WRbGEifh24SWs and 1QLLubGEifh24Rpk both map to https://w3id.org/ontouml-models/model/soares2024fair#Textualguidelines",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/26",
+      "sourceRef": "XS_WRbGEifh24SWs"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "filPuvGGAqAChQ6Q and p_3qr7GEifh24Qw9 both map to https://w3id.org/ontouml-models/model/soares2024fair#hasrange",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/86",
+      "sourceRef": "filPuvGGAqAChQ6Q"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model 4CDDubGEifh24Rgo has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/71",
+      "sourceRef": "4CDDubGEifh24Rgo"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model 4_uiubGEifh24RBp has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/65",
+      "sourceRef": "4_uiubGEifh24RBp"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model 7zDiubGEifh24RCo has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/68",
+      "sourceRef": "7zDiubGEifh24RCo"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model RweU1fGD.AAAARQ8 has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/119",
+      "sourceRef": "RweU1fGD.AAAARQ8"
+    },
+    {
+      "justification": "Name-based IRIs require every projected element to carry a name.",
+      "message": "model gvH9QfGGAqAChAu5 has no usable name for a name-based IRI",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-MISSING-NAME",
+      "severity": "error",
+      "sourcePointer": "/elements/95",
+      "sourceRef": "gvH9QfGGAqAChAu5"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/99/cardinality",
+      "sourceRef": "EEh_VfGD.AAAAQ19"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/78/cardinality",
+      "sourceRef": "PYmHubGEifh24R02"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/93/cardinality",
+      "sourceRef": "UnPQevGGAqAChRIO"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/75/cardinality",
+      "sourceRef": "b56HubGEifh24R0p"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/87/cardinality",
+      "sourceRef": "filPuvGGAqAChQ6R"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/84/cardinality",
+      "sourceRef": "p_3qr7GEifh24Qw."
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/105/cardinality",
+      "sourceRef": "refg1fGD.AAAAQ8b"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 0..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/90/cardinality",
+      "sourceRef": "umxQevGGAqAChRF4"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/22",
+      "sourceRef": ".V9mubGEifh24RST"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/5",
+      "sourceRef": "1QLLubGEifh24Rpk"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/25",
+      "sourceRef": "2iw7ubGEifh24RyB"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/28",
+      "sourceRef": "71ysubGEifh24Q5E"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/14",
+      "sourceRef": "73Y6kkmGAqAeBBKP"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/3",
+      "sourceRef": "90OjubGEifh24Ri1"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/17",
+      "sourceRef": "Atq6kkmGAqAeBBLi"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/29",
+      "sourceRef": "EUGsubGEifh24Q5N"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/34",
+      "sourceRef": "IMocubGEifh24Q6j"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/30",
+      "sourceRef": "N8hsubGEifh24Q54"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/32",
+      "sourceRef": "NB3subGEifh24Q6R"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/36",
+      "sourceRef": "OA7lRbGEifh24SXU"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/24",
+      "sourceRef": "OCfcubGEifh24Q76"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/4",
+      "sourceRef": "RUqjubGEifh24Rin"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/18",
+      "sourceRef": "S4u6kkmGAqAeBBL7"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/31",
+      "sourceRef": "XprsubGEifh24Q6I"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/21",
+      "sourceRef": "_5tmubGEifh24RSK"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/37",
+      "sourceRef": "_cYHQfGGAqAChA1y"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/2",
+      "sourceRef": "gGSjubGEifh24RiW"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/16",
+      "sourceRef": "yji6kkmGAqAeBBLH"
+    }
+  ],
+  "graphDigest": null,
+  "instanceDigest": "sha256:3d35875c49dbf2dab5ddb141424bb7ac711b9555a4c0929d4c70d1ea744c5379",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#PrimitiveData",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "NilPuvGGAqAChQ6M"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#MetadataSchema",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".NH0uxGEEWXUvQ.d"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Organization",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "TcFMuxGEEWXUvRA3"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Person",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Xi1MuxGEEWXUvRBF"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#AuthorityOrganization",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "T7tsuxGEEWXUvRCS"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#AuthorityPerson",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "VhzsuxGEEWXUvRCc"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Authority",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "OnRcuxGEEWXUvRGn"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Modification",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "5RyyuxGEEWXUvQn6"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Machine-actionableserialization",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "9hN6uxGEEWXUvQ2t"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Metadataelement",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "4ttellGEEWXe8Qsw"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Class",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "GI5xVlGEEWXe8RM8"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Property",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "ndlxVlGEEWXe8RNM"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Landingpage",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Dmi3XDGEifh6biH0"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#MetadataRecord",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "DmC_erGEEWQerw1g"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Website",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "TKAEubGEifh24Qvt"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#SchemaConceptualModel",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "8VZDubGEifh24RgB"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Vocabularycatalog",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "CJ87ubGEifh24Ryh"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Indexing",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "vnsHubGEifh24Rzh"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#SemanticArtifact",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "dnFvubGEifh24R31"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#DataRepository",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "MzU_ubGEifh24R47"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Backup",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "p4S_ubGEifh24R5f"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#ObjectProperty",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "FzAQTbGEEWQe1Q3i"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#DataProperty",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "mbMQTbGEEWQe1Q4A"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Register",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "01O_VfGD.AAAAQ1c"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Version",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "coHE1fGD.AAAARMD"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#hasdomain",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "q5poTbGEEWQe1RE_"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#hasrange",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "p_3qr7GEifh24Qw9"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#describes",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "uJSY1fGD.AAAARJd"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Range",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": ".V9mubGEifh24RST"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Textualguidelines",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1QLLubGEifh24Rpk"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Namespace",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2iw7ubGEifh24RyB"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#ResourceIdentifier",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "71ysubGEifh24Q5E"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Termname",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "73Y6kkmGAqAeBBKP"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#URI",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "90OjubGEifh24Ri1"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Definition",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Atq6kkmGAqAeBBLi"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Title",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "EUGsubGEifh24Q5N"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#ModifiedDate",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "IMocubGEifh24Q6j"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#License",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "N8hsubGEifh24Q54"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Description",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "NB3subGEifh24Q6R"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Keywords",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "OA7lRbGEifh24SXU"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#URL",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "OCfcubGEifh24Q76"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Versioninformation",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "RUqjubGEifh24Rin"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Typeofterm",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "S4u6kkmGAqAeBBL7"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Resourcetype",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "XprsubGEifh24Q6I"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Domain",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "_5tmubGEifh24RSK"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Distribution",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "_cYHQfGGAqAChA1y"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Status",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "gGSjubGEifh24RiW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/soares2024fair#Label",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "yji6kkmGAqAeBBLH"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:dcbd506235896b01512f898339912dea10a21864a717291a7fed606e00e21081",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0,
+  "turtle": null
+}

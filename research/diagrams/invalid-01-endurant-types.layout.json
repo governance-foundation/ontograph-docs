@@ -1,0 +1,435 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v2",
+ "slug": "invalid-01-endurant-types",
+ "model": "../ontouml-to-gufo-check/models/invalid-01-endurant-types/model.json",
+ "model_sha256": "7ce30153dd136dc96b6bbfa92d42f8e54651cacd344c7ccc53efebd2962dbb16",
+ "width": 915,
+ "height": 672,
+ "nodes": {
+  "class:agent": {
+   "x": 535,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:person": {
+   "x": 299,
+   "y": 288,
+   "w": 120,
+   "h": 52
+  },
+  "class:organization": {
+   "x": 455,
+   "y": 288,
+   "w": 120,
+   "h": 52
+  },
+  "class:university": {
+   "x": 473,
+   "y": 392,
+   "w": 120,
+   "h": 52
+  },
+  "class:child": {
+   "x": 328,
+   "y": 592,
+   "w": 120,
+   "h": 52
+  },
+  "class:adult": {
+   "x": 484,
+   "y": 592,
+   "w": 120,
+   "h": 52
+  },
+  "class:student": {
+   "x": 28,
+   "y": 392,
+   "w": 120,
+   "h": 52
+  },
+  "class:employee": {
+   "x": 184,
+   "y": 392,
+   "w": 120,
+   "h": 52
+  },
+  "class:customer": {
+   "x": 666,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:active-agent": {
+   "x": 611,
+   "y": 288,
+   "w": 120,
+   "h": 52
+  },
+  "class:inactive-agent": {
+   "x": 767,
+   "y": 288,
+   "w": 120,
+   "h": 52
+  },
+  "class:manager": {
+   "x": 184,
+   "y": 492,
+   "w": 120,
+   "h": 52
+  }
+ },
+ "junctions": {
+  "generalization-set:agent-kinds": {
+   "x": 510,
+   "y": 228,
+   "w": 8,
+   "h": 8
+  },
+  "generalization-set:person-age-phases": {
+   "x": 385,
+   "y": 521.3,
+   "w": 8,
+   "h": 8
+  },
+  "generalization-set:agent-activity": {
+   "x": 591,
+   "y": 228,
+   "w": 8,
+   "h": 8
+  }
+ },
+ "edges": [
+  {
+   "id": "generalization:person--agent",
+   "kind": "generalization",
+   "source": "class:person",
+   "target": "generalization-set:agent-kinds",
+   "points": [
+    [
+     359,
+     288
+    ],
+    [
+     359,
+     268
+    ],
+    [
+     513,
+     268
+    ],
+    [
+     513,
+     236
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:organization--agent",
+   "kind": "generalization",
+   "source": "class:organization",
+   "target": "generalization-set:agent-kinds",
+   "points": [
+    [
+     515,
+     288
+    ],
+    [
+     515,
+     236
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:university--organization",
+   "kind": "generalization",
+   "source": "class:university",
+   "target": "class:organization",
+   "points": [
+    [
+     533,
+     392
+    ],
+    [
+     533,
+     372
+    ],
+    [
+     515,
+     372
+    ],
+    [
+     515,
+     340
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:child--person",
+   "kind": "generalization",
+   "source": "class:child",
+   "target": "generalization-set:person-age-phases",
+   "points": [
+    [
+     388,
+     592
+    ],
+    [
+     388,
+     529.3
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:adult--person",
+   "kind": "generalization",
+   "source": "class:adult",
+   "target": "generalization-set:person-age-phases",
+   "points": [
+    [
+     544,
+     592
+    ],
+    [
+     544,
+     572
+    ],
+    [
+     390,
+     572
+    ],
+    [
+     390,
+     529.3
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:student--person",
+   "kind": "generalization",
+   "source": "class:student",
+   "target": "class:person",
+   "points": [
+    [
+     88,
+     392
+    ],
+    [
+     88,
+     360
+    ],
+    [
+     329,
+     360
+    ],
+    [
+     329,
+     340
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:employee--person",
+   "kind": "generalization",
+   "source": "class:employee",
+   "target": "class:person",
+   "points": [
+    [
+     244,
+     392
+    ],
+    [
+     244,
+     372
+    ],
+    [
+     359,
+     372
+    ],
+    [
+     359,
+     340
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:customer--agent",
+   "kind": "generalization",
+   "source": "class:customer",
+   "target": "class:agent",
+   "points": [
+    [
+     726,
+     128
+    ],
+    [
+     726,
+     108
+    ],
+    [
+     625,
+     108
+    ],
+    [
+     625,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:active-agent--agent",
+   "kind": "generalization",
+   "source": "class:active-agent",
+   "target": "generalization-set:agent-activity",
+   "points": [
+    [
+     671,
+     288
+    ],
+    [
+     671,
+     268
+    ],
+    [
+     594,
+     268
+    ],
+    [
+     594,
+     236
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:inactive-agent--agent",
+   "kind": "generalization",
+   "source": "class:inactive-agent",
+   "target": "generalization-set:agent-activity",
+   "points": [
+    [
+     827,
+     288
+    ],
+    [
+     827,
+     256
+    ],
+    [
+     596,
+     256
+    ],
+    [
+     596,
+     236
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:manager--employee",
+   "kind": "generalization",
+   "source": "class:manager",
+   "target": "class:employee",
+   "points": [
+    [
+     244,
+     492
+    ],
+    [
+     244,
+     444
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "gset:generalization-set:agent-kinds",
+   "kind": "generalization-set",
+   "source": "generalization-set:agent-kinds",
+   "target": "class:agent",
+   "points": [
+    [
+     514,
+     228
+    ],
+    [
+     514,
+     108
+    ],
+    [
+     565,
+     108
+    ],
+    [
+     565,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 482,
+     "y": 139.5,
+     "w": 63,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "gset:generalization-set:person-age-phases",
+   "kind": "generalization-set",
+   "source": "generalization-set:person-age-phases",
+   "target": "class:person",
+   "points": [
+    [
+     389,
+     521.3
+    ],
+    [
+     389,
+     340
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 340,
+     "y": 403.5,
+     "w": 97,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "gset:generalization-set:agent-activity",
+   "kind": "generalization-set",
+   "source": "generalization-set:agent-activity",
+   "target": "class:agent",
+   "points": [
+    [
+     595,
+     228
+    ],
+    [
+     595,
+     80
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 559,
+     "y": 139.5,
+     "w": 71,
+     "h": 29
+    }
+   }
+  }
+ ]
+}

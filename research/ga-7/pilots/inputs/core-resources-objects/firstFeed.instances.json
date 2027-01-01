@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "core-resources-objects:class:resource"
+      ],
+      "id": "pilot:core-resources-objects-snapshot-a",
+      "name": "Workshop Drill"
+    }
+  ],
+  "modelRef": "core-resources-objects:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}

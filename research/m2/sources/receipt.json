@@ -1,0 +1,3271 @@
+{
+  "status": "observed-not-reviewed-or-qualified",
+  "frozenInventory": {
+    "path": "docs/plans/cartridge-creation-inventory.v1.json",
+    "sha256": "4c600421e1b73e8fa40f38892d119c0a32c05b039362f181dae74553012ba0d9",
+    "modelCount": 197,
+    "familyCount": 11
+  },
+  "sourcePins": {
+    "catalog": "5a11a84e2fcd2b45c87e7b77bd68ec6cd256b8da",
+    "research": "092f7a0e25b9776824272cf4e715a3e78f0d04c2",
+    "productBaseline": "cefaeb9f95352be9430aa9153cb6c872b5206d34",
+    "frozenCatalog": "4e8e8b7478347b8340c438d925bd2cddb7413f92"
+  },
+  "catalogChanges": {
+    "added": [
+      "barcelos2026person-birth",
+      "barcelos2026sex-and-gender",
+      "cheng2026rojm",
+      "duarte2023dblp",
+      "jochumsson2026hazard",
+      "leblanc2026rocap",
+      "nascimento2026activeon",
+      "nascimento2026conto",
+      "oliveira2023phato",
+      "oliveira2026mortgage",
+      "severin2026covo",
+      "silva2026affective-learning"
+    ],
+    "removed": []
+  },
+  "currentModelCount": 209,
+  "artifactCount": 5308,
+  "reviewedDispositions": 0,
+  "reconcilerSha256": "8162b997898902d3a6b5c772fe2fb0fffdd209be820acd697112379968c20f83",
+  "fullObservationSha256": "7682cbc3891d60911838a2c9f33e5358f5c917ae86f24b6f53a01f924b654a03",
+  "gaTemplateManifests": [
+    {
+      "manifestPath": "cartridges/business-organisation/cartridge.json",
+      "manifestSha256": "cb081a8f3af36cba1d07b70ab8ac761290f1d438a7ce80a5701870f375c7b9b6",
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "version": "0.1.0",
+      "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+        "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+        "url:https://governance.foundation/knowledgeontology/model/business/",
+        "doi:10.3233/AO-210256",
+        "url:http://doc.utwente.nl/50826",
+        "arxiv:2603.20948v1",
+        "doi:10.1007/978-3-540-87877-3_8",
+        "doi:10.1016/j.is.2015.01.012",
+        "doi:10.1016/j.is.2015.04.008",
+        "doi:10.1109/EDOC.2019.00014",
+        "doi:10.1145/2554850.2554983",
+        "doi:10.1007/978-3-642-04947-7_22",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+      ]
+    },
+    {
+      "manifestPath": "cartridges/core-agents/cartridge.json",
+      "manifestSha256": "479f5a748315457e66699064a36bcdd4b92925fcaffd4aca254faeeb5e783f19",
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "version": "0.1.0",
+      "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#41-core-agents",
+        "doi:10.1016/j.is.2012.09.004",
+        "doi:10.3233/AO-210256",
+        "isbn:9075176813",
+        "url:http://doc.utwente.nl/50826",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+      ]
+    },
+    {
+      "manifestPath": "cartridges/core-location/cartridge.json",
+      "manifestSha256": "31079c528075e0a6959cc405ec00962c578a106fee5ac38bb736c1778542bd53",
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "version": "0.1.0",
+      "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#46-core-location",
+        "doi:10.3233/AO-210256",
+        "url:http://doc.utwente.nl/50826",
+        "arxiv:2603.20948v1",
+        "doi:10.1007/978-3-030-33223-5_4",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+      ]
+    },
+    {
+      "manifestPath": "cartridges/core-qualities-measurement/cartridge.json",
+      "manifestSha256": "7c9ca868745567dffc6d3534858bdf872278efc1e1850d7e5d9349a8c2560e38",
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "version": "0.1.0",
+      "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#44-core-qualities-measurement",
+        "doi:10.3233/AO-210256",
+        "arxiv:2603.20948v1",
+        "url:http://doc.utwente.nl/50826",
+        "doi:10.1007/11901181_10",
+        "doi:10.1109/EDOC.2019.00014",
+        "doi:10.3233/978-1-60750-535-8-213",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo"
+      ]
+    },
+    {
+      "manifestPath": "cartridges/core-resources-objects/cartridge.json",
+      "manifestSha256": "af51b4171d4c72a44ee099535c5bcb7416d0fd9f3869a7247192d2b4dbae158c",
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "version": "0.1.0",
+      "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#45-core-resources-objects",
+        "doi:10.3233/AO-210256",
+        "arxiv:2603.20948v1",
+        "url:http://doc.utwente.nl/50826",
+        "doi:10.1016/j.is.2015.04.008",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/weigand2021artifact",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+      ]
+    },
+    {
+      "manifestPath": "cartridges/core-roles-relators/cartridge.json",
+      "manifestSha256": "8877e4f5c3a120e7a4e5f0619f2a5f229f81b07e80244f9b8ceea0e49a0cff4c",
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "version": "0.1.0",
+      "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#43-core-roles-relators",
+        "url:http://doc.utwente.nl/50826",
+        "doi:10.1007/978-3-540-87877-3_8",
+        "doi:10.1007/978-3-030-33223-5_4",
+        "doi:10.1016/j.is.2015.01.012",
+        "arxiv:2603.20948v1",
+        "doi:10.1007/978-3-642-41924-9_27",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+      ]
+    },
+    {
+      "manifestPath": "cartridges/core-time-events/cartridge.json",
+      "manifestSha256": "02dc5a4dbb206025dee2bc43ef434fb90aaa50df8d663d6305d49930e6bd1be0",
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "version": "0.1.0",
+      "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+      "license": "CC-BY-4.0",
+      "sourceRefs": [
+        "readme:README.md",
+        "research:ontograph-research/docs/core-cartridges-study.md#42-core-time-events",
+        "doi:10.1007/978-3-642-41924-9_27",
+        "lncs:9850:20-36",
+        "arxiv:2603.20948v1",
+        "doi:10.3233/AO-190217",
+        "doi:10.3233/AO-210256"
+      ]
+    }
+  ],
+  "catalogSourceObservations": [
+    {
+      "id": "ontouml-model:core-o2023",
+      "sourcePath": "models/core-o2023",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/core-o2023/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-png-o-capability_ontology.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-png-o-competence_ontology.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/core-o2023/metadata-json.ttl",
+          "gitBlob": "f60ee2965eb40ab56a2a7be42784c70f85dfa25d",
+          "sha256": "d9c3426d4fb7c157be9bced9b4a1d1b321f243c54f87ed86c4d9b2317853ce67",
+          "bytes": 1282,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-png-o-capability_ontology.ttl",
+          "gitBlob": "e93eff21d655511b4d5a56e5ea5d7cf4ec745556",
+          "sha256": "30d7fe0e7ca0060b840866f1a99b3a8a2aaa4a0f41712d6ff6d86547fe742418",
+          "bytes": 1233,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-png-o-competence_ontology.ttl",
+          "gitBlob": "c24bd7c45a0d9750e1fc68bc96b94492894431e0",
+          "sha256": "c1f34c587565e9a5fe226e276e1cbcaabb20820b49788b0f5062adbd53873416",
+          "bytes": 1233,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-turtle.ttl",
+          "gitBlob": "f2e47cc43034c08b56f5738d61e0dedfc94cf8bf",
+          "sha256": "69507892956e99f6d372311325a8c378bf4769013bb42b0c7bf3247df83e6652",
+          "bytes": 991,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata-vpp.ttl",
+          "gitBlob": "1beeae67c09d264688f90f17b7ad14c57d6b27a2",
+          "sha256": "684413fff8afb920dc82da5cf924d8451a11bcc90088f423c9a6a8b9f5385460",
+          "bytes": 1075,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata.ttl",
+          "gitBlob": "a73b3993ed757ec6c84c67c13f714e895ba49e7a",
+          "sha256": "889c461dc70f3a48777a72a05fdfcd1d41d2fd23bc7239979b8a5194dda4e91f",
+          "bytes": 2648,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/metadata.yaml",
+          "gitBlob": "7a2bc892a3c1802a20289961ef068ad80710dac7",
+          "sha256": "56a3adb618bb0e53846090975c9ebb3db5666bf6c9209aa967343baaf8b8cc9d",
+          "bytes": 704,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/core-o2023/ontology.json",
+          "gitBlob": "6063e53b689468271532e5936cebd00a0c844683",
+          "sha256": "6811eacfaa2149f862a27c0175b46cd16248980b1f87f67175a04eb59d9023bc",
+          "bytes": 142802,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/core-o2023/ontology.ttl",
+          "gitBlob": "6f7fcc5cd8945fff5829a4f3e3f967404925eaf0",
+          "sha256": "524ce8220d7ffca0b2d5ded11a275b6ef4bf68d98850a73c74e2669aa2fd30db",
+          "bytes": 156413,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/core-o2023/ontology.vpp",
+          "gitBlob": "818b4d7f8b85116ab17422f63cddc4dc8d7345da",
+          "sha256": "9025d54a3664f395ec34ad463afa19b98740cffbf4d2c959d08f1a8810b5a8ec",
+          "bytes": 1191936,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/core-o2023/original-diagrams/capability_ontology.png",
+          "gitBlob": "e290c275407c956848b830ca58302004a4e14b5b",
+          "sha256": "662b2bf2eb3c7296c62fee88efec988171b05e17178a06e1dbedbfd510358146",
+          "bytes": 93081,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/core-o2023/original-diagrams/competence_ontology.png",
+          "gitBlob": "cc6422b6f5c55934b13e5156699887da9cb764d3",
+          "sha256": "e07e5c668d4af69d13878fa9802d07ccf6013c100661677ed953d7f10a36b8e1",
+          "bytes": 124578,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        }
+      ],
+      "rightsReview": "pending"
+    },
+    {
+      "id": "ontouml-model:guizzardi2005ontological",
+      "sourcePath": "models/guizzardi2005ontological",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/guizzardi2005ontological/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-png-n-integrated-ontology.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-png-o-diagram1.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/guizzardi2005ontological/metadata-json.ttl",
+          "gitBlob": "1dd916ea89e37e0eb16947df0457bfacdde427eb",
+          "sha256": "3fcb2b85aa29bd77cbecbb7386c4cb218b220bfe5e9ed158212a76ecdd86ce6d",
+          "bytes": 1297,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-png-n-integrated-ontology.ttl",
+          "gitBlob": "b2a23d3f358877b63319b9fa1f91a1e4d72824e0",
+          "sha256": "9590de798e1b6cebf6c4c540807ecaea8c964065aad1b2a3991320d2e939b2b1",
+          "bytes": 1270,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-png-o-diagram1.ttl",
+          "gitBlob": "9fe4050e6866b7762376c2ed5b28e87a11ab6ce8",
+          "sha256": "864cde91c6cc08e28bd301b620d1527bfba9f578a29f52a75838349181a70d56",
+          "bytes": 1226,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-turtle.ttl",
+          "gitBlob": "38afc3b17cd72a39b1560cb8c6db6ed999e50988",
+          "sha256": "19cded7fb120972a75f3870cbe66cb8561b77b1645f9eeb0ccc725466b6eacf5",
+          "bytes": 1006,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata-vpp.ttl",
+          "gitBlob": "8411a3f094f01b7649b492cbf387b7b0232a8a07",
+          "sha256": "d6ecfaeae0bc0cfaeecd6e739c6f2a8247d53619f7ef678b373d9ea454509752",
+          "bytes": 1090,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata.ttl",
+          "gitBlob": "291bc832cfad6e56a9f66b597fc6107b60835d64",
+          "sha256": "22232299e68ecc79ef0125da04ed407dc6c2b01a317f55af4d898532576e8319",
+          "bytes": 2198,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/metadata.yaml",
+          "gitBlob": "893a831a328171778280273b37528a11a6b68bc2",
+          "sha256": "2cb4b07e05043bfe81ac6be21d2cb9f9cc0d515cd20aed9080a8f05b1a8528bc",
+          "bytes": 440,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2005ontological/new-diagrams/integrated-ontology.png",
+          "gitBlob": "17de4ba06c139070325b4ee1cb775e99a806a042",
+          "sha256": "55d5a8f36ae579747365e066cd51dafc884a0e2b7667c9b3c749d8d330645000",
+          "bytes": 601152,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2005ontological/ontology.json",
+          "gitBlob": "8d48eac24e8bb451893ec136be1bb2f366edb28e",
+          "sha256": "daeaea00a39f0c1e2daced8abd236b93d92cb65ef98c80d49294bb68f1f5fc5f",
+          "bytes": 123933,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/guizzardi2005ontological/ontology.ttl",
+          "gitBlob": "1137a93a0004d2555a8642b9c9e6972a9d5d406a",
+          "sha256": "6f954d4e9ec133842e96d2b8fbfcc9fbfb84e17ef1078b51424a9c2ec7aee681",
+          "bytes": 136000,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/guizzardi2005ontological/ontology.vpp",
+          "gitBlob": "b530412e41e0b66ee55c8ebfa18d4c38c65ffda5",
+          "sha256": "1f1316fe1f49c5b0623bf975a446f36066215f4b220017000cd9e3fc84b1444f",
+          "bytes": 1324032,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2005ontological/original-diagrams/diagram1.png",
+          "gitBlob": "ccf7f13a2d31e634b9ea46493b185163febbf0fe",
+          "sha256": "d2548c613ba8dc5829965772bb91feeaa0d953508581bb8d11b9da436919c5fd",
+          "bytes": 135597,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2005ontological/references.bib",
+          "gitBlob": "ab20a7fd6d5ef50bb9b2cabad374c64c1694fc96",
+          "sha256": "94479bb2b9a6dcf772d37b4551b08d0ed6bc4aac17b778fab2e8f9f53e2f3aa4",
+          "bytes": 533,
+          "kind": "other",
+          "encoding": "utf-8"
+        }
+      ],
+      "rightsReview": "pending"
+    },
+    {
+      "id": "ontouml-model:guizzardi2022ufo",
+      "sourcePath": "models/guizzardi2022ufo",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/guizzardi2022ufo/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-composition_constitution-class-diagram.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-concept-evolution-class-diagram.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-event-change-class-diagram.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-man-walking-class-diagram.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-property-change-class-diagram.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-roles-class-diagram.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/guizzardi2022ufo/metadata-json.ttl",
+          "gitBlob": "fec627b212d5e52d434b0d8fdcc0bbebf8434cf8",
+          "sha256": "2137fba84254ba73195c6fd90de0d0d789f679369f5c928acdfabc3eaf5c6ad0",
+          "bytes": 1275,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-composition_constitution-class-diagram.ttl",
+          "gitBlob": "a43b98592c95b057ef9700048063ba8d7e3f7cf9",
+          "sha256": "3e363a8964211d7290d21add345fb909e57679749ea11664119392ed73f05a0c",
+          "bytes": 1263,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-concept-evolution-class-diagram.ttl",
+          "gitBlob": "59b3380aac56e4ca2617ef76cbf71767443b439b",
+          "sha256": "30388a88af6ae5d9174b3bd51749fcbf248a543bd4969a3ee2128710ed707cec",
+          "bytes": 1250,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-event-change-class-diagram.ttl",
+          "gitBlob": "001ebaf7b2eb7931bec4350da4c5706bfaf3f6fa",
+          "sha256": "d408577f0247700adc088c1be7f0caa25ab140cdbc4160e7431ead9d12823845",
+          "bytes": 1240,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-man-walking-class-diagram.ttl",
+          "gitBlob": "70fc327c771cb0e4e4e2d00a2f038c6d3c460515",
+          "sha256": "766df479b073331d8a055e7c97f1d1b93345922f15f07a10894a8ba7bf652956",
+          "bytes": 1238,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-property-change-class-diagram.ttl",
+          "gitBlob": "2c311b31de60853ef828dd3ea9b3b6b3c3d32bc1",
+          "sha256": "c74a00bf72fc3188f50cd8a994c1f35d068ba936dd08533ca02be4bb292654da",
+          "bytes": 1246,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-png-o-roles-class-diagram.ttl",
+          "gitBlob": "b4b444914e7e8dc462bb833cd0bf2636905f30b9",
+          "sha256": "035c6443e1179024be45f509113a2c76949a08bb3825083caba3157147cb31be",
+          "bytes": 1226,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-turtle.ttl",
+          "gitBlob": "d7adf99742f55b4000a2bdd1e3655aad8d588578",
+          "sha256": "b42eb1e29ded920a06bf30469e199fb20668b86b275e8d0c78d4362acdfd9606",
+          "bytes": 984,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata-vpp.ttl",
+          "gitBlob": "11639b4021c04d634620ca725d9a01dcc0a71acc",
+          "sha256": "16125fe9a69b587e06c59b20bc4b30186cd74921d0e0ee6e85674a5b33f50fee",
+          "bytes": 1068,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata.ttl",
+          "gitBlob": "3e9f1928216cb046622ee369db88d686cfc75310",
+          "sha256": "c174018fb2cd28bce68607fda108acd182ab1007bc3ddd8038206d28b0c906fe",
+          "bytes": 3012,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/metadata.yaml",
+          "gitBlob": "578af9217921672b1840c2dfeeaaf72113cd8593",
+          "sha256": "5ea01e3b40080fead464f700b9a013a50762d40b2f205063c2614c01640820e2",
+          "bytes": 681,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/guizzardi2022ufo/ontology.json",
+          "gitBlob": "900c8d34f4bc9252832c257cfc0733a222dc268b",
+          "sha256": "6c40d4885f330e9c25deb9fd13614af0eb9dad3c758acf8ac0f9d915a06c17ef",
+          "bytes": 187875,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/guizzardi2022ufo/ontology.ttl",
+          "gitBlob": "d81042fade5b4b2657aa44612c292c829b0b259b",
+          "sha256": "204a2368d18c6239114965ba016f4be326b469352abf6c773de12d7d5b9b1fb5",
+          "bytes": 197583,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/guizzardi2022ufo/ontology.vpp",
+          "gitBlob": "213669e1ab8ef83e71b143108021f1464a26672f",
+          "sha256": "4b20b503583bb843b22bc33b5e924b68d71c288441266af3462b6110e4aa654a",
+          "bytes": 2709504,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/original-diagrams/composition_constitution-class-diagram.png",
+          "gitBlob": "3d3897d021a894a29b9b4d987b627ea6afcc9a9c",
+          "sha256": "ee16a239864318899ba912ed636af31e0068e48d4afaf4e0f0d40ae5f3ce4393",
+          "bytes": 111345,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/original-diagrams/concept-evolution-class-diagram.png",
+          "gitBlob": "85428bd80355050742b9c9ffc53de85039147288",
+          "sha256": "1d72f52b370b562dc9370b0e2954a332c53755bfb08b6763be21137f0c172c04",
+          "bytes": 125124,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/original-diagrams/event-change-class-diagram.png",
+          "gitBlob": "930c7760fb40eaf4774e7e1c4ad28d43fd7fddba",
+          "sha256": "dc02b260cc7c475bde46cb37451dae63893ac3178ed399485d1848f02d0961ad",
+          "bytes": 151765,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/original-diagrams/man-walking-class-diagram.png",
+          "gitBlob": "b33068bda548638b78105ed37d2d47562ce3ae4d",
+          "sha256": "3722a4d6e99c6864455e8f6332f035d16ee101f2372b31b5922d4c119060f1b1",
+          "bytes": 159928,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/original-diagrams/property-change-class-diagram.png",
+          "gitBlob": "630076cc4f082d9c5e325ae3c46c5b37ff890fd3",
+          "sha256": "0ed9b973386501fc5348e07594bf76bfd9a896c336bcb833a35828e203489dab",
+          "bytes": 53571,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/original-diagrams/roles-class-diagram.png",
+          "gitBlob": "3fff755a5cc39e37af2593ba320453d0296d4924",
+          "sha256": "e3417b7653689f151b9a1f3116372afb8db2574472157ca58df55098b2a5e373",
+          "bytes": 136938,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/guizzardi2022ufo/references.bib",
+          "gitBlob": "240f246a944cadfb719e9ccd741d5e2ca64da0b7",
+          "sha256": "d8cf714f70980e44a19b81cad8bce1a0609dc437a672bd8afa09f90261f6f55f",
+          "bytes": 661,
+          "kind": "other",
+          "encoding": "utf-8"
+        }
+      ],
+      "rightsReview": "pending"
+    },
+    {
+      "id": "ontouml-model:nardi2015ufo-s",
+      "sourcePath": "models/nardi2015ufo-s",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/nardi2015ufo-s/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-n-diagram1.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-n-diagram2.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-n-diagram3.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram1-nardi2014formalization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram10-nardi2015commitment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram11-nardi2016corrigendum.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram12-nardi2016corrigendum.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram13-nardi2016corrigendum.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram2-nardi2014formalization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram3-nardi2014formalization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram4-nardi2014formalization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram5-nardi2013towards.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram6-nardi2013towards.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram7-nardi2013towards.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram8-nardi2015commitment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram9-nardi2015commitment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/nardi2015ufo-s/metadata-json.ttl",
+          "gitBlob": "59bf0f23582b9b44e5dc4d610d63366ee7a06162",
+          "sha256": "4a386bacae147ad460d68d40d9e08cc52a49f7df31b6b96c30cce50ead33b3b0",
+          "bytes": 1303,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-n-diagram1.ttl",
+          "gitBlob": "0f8752f7e49f43a07255dcad010504a919dd9ae6",
+          "sha256": "e71e62d4071273f4b49a6812355c75d206e349282da6548d7ad8bbea11fc4596",
+          "bytes": 1256,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-n-diagram2.ttl",
+          "gitBlob": "62f21f383c297cd522c4373090fa7955ccecd61a",
+          "sha256": "e04c637cff8b7a4aab7c8f1ace27f1e5186708c8168a0d906006d552262a9fb4",
+          "bytes": 1256,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-n-diagram3.ttl",
+          "gitBlob": "39c699db1a55e5d885aeb68bde093a9df02abe38",
+          "sha256": "78e783e0439fbbc9c80d70512dec4f97b735cec035be61e9b4473db7744a1c18",
+          "bytes": 1255,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram1-nardi2014formalization.ttl",
+          "gitBlob": "3655a70ad9e392fe337d405987c5eb369ba0ba0b",
+          "sha256": "a2205980b01a2ceda7e70879edece7c90068d64e9893ddd8686204a5e1ab56d6",
+          "bytes": 1280,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram10-nardi2015commitment.ttl",
+          "gitBlob": "ac6eaab5d489a780e240f8e8d1653445b31c3098",
+          "sha256": "6446804b9bf3bb70307370b7424ad723da366e863c7605274d1af2ff72854ab6",
+          "bytes": 1276,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram11-nardi2016corrigendum.ttl",
+          "gitBlob": "2f23606bbd2dd77ca4292c328b0107901a9b3201",
+          "sha256": "bec3f1224b8711e041ecfc1a31db7666a8bde7b2e68c9e61eae152908549bd38",
+          "bytes": 1278,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram12-nardi2016corrigendum.ttl",
+          "gitBlob": "e5964efb486753417ffa166cc16d9e777ce50887",
+          "sha256": "a94f76079147f076a479e6f1e9d9f8173e935146a0cc9db2ae93353009a39654",
+          "bytes": 1278,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram13-nardi2016corrigendum.ttl",
+          "gitBlob": "edac2d93d7235ef2ce60455e61e4769e79ec6045",
+          "sha256": "2eb91cbaca1af66058c1ad5a1243f2c67cb14c4dbb5da2a4eba07cc03bdf6d7d",
+          "bytes": 1278,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram2-nardi2014formalization.ttl",
+          "gitBlob": "9b83be24ae476578930ea07c3025f26d3b33280b",
+          "sha256": "bc074f940927153eda7eab7ddde123d14e1cd06010961a46034e4fa790a20007",
+          "bytes": 1280,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram3-nardi2014formalization.ttl",
+          "gitBlob": "07842107b7f6b726b03578bcaaadd1f6eff3f81b",
+          "sha256": "7191f5390bcd2eb34333c9850671718d134fb2495aa29105878c2d822be58c5e",
+          "bytes": 1280,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram4-nardi2014formalization.ttl",
+          "gitBlob": "61d6cff10285b790c4e96b7b53d0bff40f91c095",
+          "sha256": "ae91fd31c98c4a3da7b17f98298f8096e061b9acac43029687cb1ffd7fef2f6d",
+          "bytes": 1280,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram5-nardi2013towards.ttl",
+          "gitBlob": "f27e80db6a9232ed0ea54b8a4480f01f74e70f03",
+          "sha256": "3ed1bf547c7f6ac988b0871d31d66cecdb4bd42272457425dce1775bd869a4af",
+          "bytes": 1268,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram6-nardi2013towards.ttl",
+          "gitBlob": "a623d161460612975bac045a0fe00597f06f5026",
+          "sha256": "e293c02df9ce6a2fd393f49ef3982ed538577073de91c59bc65052e054c78a1e",
+          "bytes": 1268,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram7-nardi2013towards.ttl",
+          "gitBlob": "d22fe211880c5d639f1443229946217822fdf74b",
+          "sha256": "789b0e7c8d15ec4a10105e9544f6d0abcbea132046993e198336b79fe6bd9151",
+          "bytes": 1268,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram8-nardi2015commitment.ttl",
+          "gitBlob": "43d41f3074335b38800261d08f78a09550c0ddef",
+          "sha256": "c3f6767771d97d22a5e46393da1f18281425130f61a4f54e9c604931d760529a",
+          "bytes": 1274,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-png-o-diagram9-nardi2015commitment.ttl",
+          "gitBlob": "2b50e9ebffa671a5f1dccf4daa28202045f8ba98",
+          "sha256": "b674f95d4a802a60b698542ee31f752cdf6d39ad53c4412460c96f3e330822be",
+          "bytes": 1274,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-turtle.ttl",
+          "gitBlob": "d0a27c38d4b734b5b87d7a22e48de0cd8be4c658",
+          "sha256": "80a47ca63f80463234756b6ffd3e4f84d5c062ce8db8a47e28aa1b0acb91dd99",
+          "bytes": 1014,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata-vpp.ttl",
+          "gitBlob": "1cefb4a257879d191c3ca0d3108b9b0d98c2d974",
+          "sha256": "8c3506fb9ab84f14cf81cd0609d0f77d89431614010d101d819535db832a1730",
+          "bytes": 1097,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata.ttl",
+          "gitBlob": "e648f3cb46b9c943ceee4f7fa56826c1c4c5d508",
+          "sha256": "2ab6ab2a3d6eed0578df465c3d3c388d470f1ff02144b8e9badd42534702f0b7",
+          "bytes": 4579,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/metadata.yaml",
+          "gitBlob": "95c5adbbe12ca282f71863fe4798fb462fe7a318",
+          "sha256": "072d7a6ad0fac02b6df1a85ab9aa350ccdb2dcb92340e87e110a54da077be485",
+          "bytes": 1119,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/nardi2015ufo-s/new-diagrams/diagram1.png",
+          "gitBlob": "00cd2654b4b19837367cabbf8c3f785a82749c3e",
+          "sha256": "ffb3d2433879e9c68632436f7e3d9e249a2ce6e8d98320ddbb22d14a61358e83",
+          "bytes": 428298,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/new-diagrams/diagram2.png",
+          "gitBlob": "d0cbf620f1d65905262a4be218e002045740877b",
+          "sha256": "6c7bda3110f016eaea20b9bd23bd6d9324d3125c3afaece8ba08f8dcad18dfbd",
+          "bytes": 809675,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/new-diagrams/diagram3.png",
+          "gitBlob": "f929153bf1347078052a575c2b0471391cdd5fe4",
+          "sha256": "26ed9bf2f3f0041b64a436a0c944d8fd59fb610e3964d8d372d41436e655501e",
+          "bytes": 783118,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/ontology.json",
+          "gitBlob": "445ec31bd52ff7551af80dac9fef3eab89bb6e0b",
+          "sha256": "4549eb37669c0088d1bcfda47daea004298cf2f06dd689d80695600948937b65",
+          "bytes": 139827,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/nardi2015ufo-s/ontology.ttl",
+          "gitBlob": "08a593eb06db6671b286a43d75a75568048a045a",
+          "sha256": "c83e6abfe6f2216e0d17ce63b30a23b7f9612541cad99e888199dda4a61b4b61",
+          "bytes": 157036,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/nardi2015ufo-s/ontology.vpp",
+          "gitBlob": "ca2708936cceff031f53b885a7f3ac0362c5d0af",
+          "sha256": "ace6b22c14db13042f57485bda161b9e37b9977cdc88f3df36abcf261daf72ec",
+          "bytes": 1404928,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram1-nardi2014formalization.png",
+          "gitBlob": "614439b91fd58529dd023ca75e08646463baddd6",
+          "sha256": "e8ce9816c97286ca3fa009d7e91069ae015f56839690113449f1d383a7eec692",
+          "bytes": 136729,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram10-nardi2015commitment.png",
+          "gitBlob": "e2dc6b32b5d0090e9bef754987018940ba94f915",
+          "sha256": "735bfa4a77340bc2c84a146d18b035e4f9e4f014e6e979316a5b6500fa333657",
+          "bytes": 204661,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram11-nardi2016corrigendum.png",
+          "gitBlob": "d45ff4f408a778d6a69a55e12e56ca1e7fb54946",
+          "sha256": "0e84f6417e0d37fdac1b297de77fbf278150f45e23211b83c060abd11960156a",
+          "bytes": 129272,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram12-nardi2016corrigendum.png",
+          "gitBlob": "fafe581cf21d46fd3fc3fee561e168e1a98f22b4",
+          "sha256": "46f8775c2785127207104dc8165237b839deb4027d07b8cf2a695555928fec79",
+          "bytes": 169724,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram13-nardi2016corrigendum.png",
+          "gitBlob": "22a62b300c19a711915e3f12aa1a7afebcda02c8",
+          "sha256": "ef98bb8d1d782ad6544030ad2fe57201f8a9b2edbd48010941612c6fa7379d97",
+          "bytes": 137324,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram2-nardi2014formalization.png",
+          "gitBlob": "f84cd36f9a70f6645d8af3ddeab367f247b846fa",
+          "sha256": "cccadbe9e7cfdf2926cd80bbe95dc13a49cd279e37a28efa184c7f8fb90f918d",
+          "bytes": 226626,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram3-nardi2014formalization.png",
+          "gitBlob": "7093fa96c1c01ad42f20b6b4e19667ed9de1834d",
+          "sha256": "85565f4f82220c8d3c792ec75f1a6eaa3e3a659f2e9ab81ea59a1fb2063ce7a5",
+          "bytes": 126691,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram4-nardi2014formalization.png",
+          "gitBlob": "b3a16f7590c6f20a5cbcb874144b2a4c3fbf728c",
+          "sha256": "53bd43db8943017a3ad9b1b66f80afb68540352710fdb01160fee65d87d169c9",
+          "bytes": 76864,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram5-nardi2013towards.png",
+          "gitBlob": "f2200633ad2db4ad012665e3831614e6fffc8fcf",
+          "sha256": "9b1c96881c053fdd17e09c075ad032c1d56c6ae85ce3c31c7395c64d221c2114",
+          "bytes": 142801,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram6-nardi2013towards.png",
+          "gitBlob": "5cb5a2ff0929353402a3b354f76f6439d1ab723d",
+          "sha256": "954eba238768f6876964d61f4512eed2316c251a68fbc09ecfd85793ff83f0b0",
+          "bytes": 188019,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram7-nardi2013towards.png",
+          "gitBlob": "aa27baecee48db7141856a90a8ffa56b6279f947",
+          "sha256": "24a70a5e2f4dc14ee9914550b04e98319ba8c9bb5cc2576976ffe178a8184258",
+          "bytes": 144294,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram8-nardi2015commitment.png",
+          "gitBlob": "63730d72a81cf4eb92a7ab4b26413845c151b518",
+          "sha256": "90afe69be3b66d9f698bded06fbd4a805929ff8c52f3fea650d5f82084e39ee2",
+          "bytes": 187575,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/original-diagrams/diagram9-nardi2015commitment.png",
+          "gitBlob": "40b7d3b71c844c73e19885f80435c1dbd670a0a7",
+          "sha256": "cd944fcd1d4b78c16aaab082e2f529b8f443cbe3693dcedcb02c7a758ccbf4f8",
+          "bytes": 284554,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/nardi2015ufo-s/references.bib",
+          "gitBlob": "26ad646dbc26895e631e42102fc549fa9d9f6428",
+          "sha256": "18b75c2074a014e28748dc8563af05f20d77cb306c49bbe99e202d5ab86bc3e6",
+          "bytes": 3219,
+          "kind": "other",
+          "encoding": "utf-8"
+        }
+      ],
+      "rightsReview": "pending"
+    },
+    {
+      "id": "ontouml-model:o3ontology2015",
+      "sourcePath": "models/o3ontology2015",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/o3ontology2015/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Admission Exemplo - Extension of Ontology.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Admission_Assignment Example.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Agent and Object.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Artigo EMMSAD.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Atomic and Complex Commitment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Collective and Individual Social Agents.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Commitment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Delegation.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Disposition.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Employee Relators - 1.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Employee Relators - 2.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Employee.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Event and Action.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Formal Organization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Geral.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Higher Order Universal.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Intentional Moment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Non Formal Organization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Normative Description.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Admission.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Admission_Assignment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Assignment.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Missionary Assignment (Appointment-Election-Allocation).ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Structural Assignment (Appointment-Election-Allocation).ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-BI-Business Interaction.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-OS-Formal Organization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-OS-Non Formal Organization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-OS-Organization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RE-Ownership.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RE-Resource.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RS-Recognition Contract.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RS-Recognition.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RS-Roles.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-SK-Capabilities.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-SR-Social Relations.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Organization.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Participation.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Position.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Recognition.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Resource.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Social Relator.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-UFO-A.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-UFO-B.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-UFO_PW.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/o3ontology2015/metadata-json.ttl",
+          "gitBlob": "c0e7c845ed82cb2ef87e0ea67e34e3ec9a17bfbc",
+          "sha256": "7f29a525b40751503c440ad9e29490f135b4cc77db9c427ac6e9df9792f7ea98",
+          "bytes": 1226,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Admission Exemplo - Extension of Ontology.ttl",
+          "gitBlob": "2d10d0a6960ea07d92e3a15cfcc1bd1e9e218dcb",
+          "sha256": "2461b5da9021adaf4b0cb46b7936a6bae5d9462ad743cd53107cd7f216fafcef",
+          "bytes": 1240,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Admission_Assignment Example.ttl",
+          "gitBlob": "68eab2813675f227b949d5c21445d4b1a78f43cf",
+          "sha256": "d0dd085684bb13f89753241294b7f10018fcb328381220ed527e6502cefeabda",
+          "bytes": 1208,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Agent and Object.ttl",
+          "gitBlob": "e313cb76062ca42db7b9160538ca258978ac63db",
+          "sha256": "1b3675f2c1a65ac2c2b318d1b1d4554498fa59a106c05fcd457009aeaafc45f3",
+          "bytes": 1186,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Artigo EMMSAD.ttl",
+          "gitBlob": "53a55b5249fd4dbecd308e25dbe922df7cce9bf4",
+          "sha256": "cbb94533d738c36e3c54da343fd348e77a5174fc467564c0bab3b293659b6cbf",
+          "bytes": 1178,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Atomic and Complex Commitment.ttl",
+          "gitBlob": "bf2713ae09e3bb133e897797b2bf9178854dce40",
+          "sha256": "bf39225a096b4f9f5def1acdbcb2a58cb1cbd1b7bd4ecfaa29c47427aab250a9",
+          "bytes": 1214,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Collective and Individual Social Agents.ttl",
+          "gitBlob": "3e6e342d9d5e2d1c962b82da3288820a0d6e6a40",
+          "sha256": "19c4a01275b33447c543b45e1358c75266c07a18740f9b80b2004ce381f1b53e",
+          "bytes": 1236,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Commitment.ttl",
+          "gitBlob": "9c207c8f03ee6521642efb184ed0d3ebcc5ad70c",
+          "sha256": "ac34e5566ccfcd493226ca0e6c701215598dd9d5ad8cfe16c22a0fa8fb86bc37",
+          "bytes": 1170,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Delegation.ttl",
+          "gitBlob": "bed7243605ba4b615abdc9f2a37ece95deed9eee",
+          "sha256": "f78cdab0f5562b2f8ac90b84685514f47bbc570a60002ea9dcd8ec7ee37b4477",
+          "bytes": 1170,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Disposition.ttl",
+          "gitBlob": "b606bc6d2bf27133e11dbb736b76731d86b4f0f1",
+          "sha256": "66a88fb21900ad50413cabaf6a1c166e18ed0daca07826150a89432d64e74d51",
+          "bytes": 1172,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Employee Relators - 1.ttl",
+          "gitBlob": "fa63fafd304d7e3fe413f81baedc5b09bc32bbfd",
+          "sha256": "1414308588e05cd5d0071a23ab4eb855dc291ad63068a5cde89a2281f894fe47",
+          "bytes": 1196,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Employee Relators - 2.ttl",
+          "gitBlob": "fe0fe51c1b839e8f7609220ab2a3401d96c1e4c5",
+          "sha256": "d143863dbf8aedd553caad2d1ec10d5c12a2ea385c4fb8227ca23167028d9051",
+          "bytes": 1196,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Employee.ttl",
+          "gitBlob": "61350f33c88bb83f0ee687675c6ec1770b83dc70",
+          "sha256": "6fb6fc6dca6d1713251991727c87f9c138d37ca556243bae179f3dcad913cb19",
+          "bytes": 1166,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Event and Action.ttl",
+          "gitBlob": "074289224fe95edaa638754bd82e40ed4aea7ff2",
+          "sha256": "062d8bf75bab1eb84025f2c30f180a518062cc691ef1af12f2c9ce9ca3505498",
+          "bytes": 1186,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Formal Organization.ttl",
+          "gitBlob": "327cd0bbd204bedc3958f3e7a2e97562f7f16c27",
+          "sha256": "eeedb87195efb93db68eede3911c0c7424ddab2c4f556aee4557f8d9b1f852d4",
+          "bytes": 1190,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Geral.ttl",
+          "gitBlob": "74884c42d439ad153d04703376a7597c120916d6",
+          "sha256": "9ac69230c9860d92ffe9f262b249acdd3e255fac12e831986cbcf87eeb8ba114",
+          "bytes": 1160,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Higher Order Universal.ttl",
+          "gitBlob": "2b6fdd08d3d7179875a3a4f6523b52dcecdc12eb",
+          "sha256": "2d401522ddb7601679936c0b3e330ed5ee7ef9f18a4d760592666edfa4115d1a",
+          "bytes": 1198,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Intentional Moment.ttl",
+          "gitBlob": "42acdae4bf6b091c2d529829d1da0a039c4523fb",
+          "sha256": "b6eeea9ba1b12251e2f32056ba19281a6a0f651e130a4b1e2b5eaad8bc60a3c8",
+          "bytes": 1188,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Non Formal Organization.ttl",
+          "gitBlob": "fb1b04e3739dd49decad3445b89aa51abe1ac0e4",
+          "sha256": "386efffd11ead9640049e07e1516468f165e8141da87a40f75f99d69ded59963",
+          "bytes": 1200,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Normative Description.ttl",
+          "gitBlob": "e251d7bbaca806ea398cc033a38814e7af91c76f",
+          "sha256": "415dd741dd5dd9739d022b775d3fa20f36938fe5e9243bfeacef04b66289081d",
+          "bytes": 1194,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Admission.ttl",
+          "gitBlob": "73dffaa160ec1798508690c1b984e5a45a77792d",
+          "sha256": "c266c930af0b74e627de7296ed962a973185ac3d15ef09ea6e50dc930e0a9aac",
+          "bytes": 1180,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Admission_Assignment.ttl",
+          "gitBlob": "f56f05336ed81e25c1ba66225fa782dbcf55ca4c",
+          "sha256": "80d0060d938db10a50ca6e4da6f32d21fc21df4d1fdf7d298fa1f1c0b13d2c4f",
+          "bytes": 1202,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Assignment.ttl",
+          "gitBlob": "9fe9544d030adb1480cacbe75e89c5c0a1b5a4e1",
+          "sha256": "fbe94c747c300c61754f486b07e598608bbcb33bc688c61f07545b19b977c4c3",
+          "bytes": 1182,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Missionary Assignment (Appointment-Election-Allocation).ttl",
+          "gitBlob": "2a4c5dc3cd323c7cc40ba8ee419ff301fc9b537e",
+          "sha256": "b68b22b55b8234c8c030e564add2f26d595e4c3470e98c5fcd882b1bd109fbe8",
+          "bytes": 1276,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-AA-Structural Assignment (Appointment-Election-Allocation).ttl",
+          "gitBlob": "8edd5a541212eccfd657900b96d686e0910ceec0",
+          "sha256": "db9a579b2e02e19ea60466232f4b0c21db0a50ba75fd08f28d31dcb33a4d1ee3",
+          "bytes": 1276,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-BI-Business Interaction.ttl",
+          "gitBlob": "d5c8f5fd2598a2a94edbf889fcf844beb5efc2e7",
+          "sha256": "cbdaa8a9f73144e0e767bf95b1a51abd6d62c4f79349284dc13675b68d0712ba",
+          "bytes": 1204,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-OS-Formal Organization.ttl",
+          "gitBlob": "c228c8d2ca2d97a4596bf862cca5e1e658a06f21",
+          "sha256": "9122d81bdb7e35227302f9273712fa8dee2c7c3a6a38c6ce51f2826c2b88a03d",
+          "bytes": 1202,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-OS-Non Formal Organization.ttl",
+          "gitBlob": "bcb0440f58baf6f2e585f0abcc582bea2a610dab",
+          "sha256": "2a07a6d312d38d2e3e889dee45d21722e5319221a35c80e59eaf3d7b62268477",
+          "bytes": 1212,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-OS-Organization.ttl",
+          "gitBlob": "838c314d2f025e50c19b1188dc22ebb258504896",
+          "sha256": "bf5e5629fb7964205e1b475fe678571933189937eba922b776392f73ea5a39c7",
+          "bytes": 1186,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RE-Ownership.ttl",
+          "gitBlob": "dd3b9189cfd8b6d6e9fe0e79319f34ef412b4c14",
+          "sha256": "d69e22ab557c95c4aab3e6cbea8e51d48ac3a39ad8471bcd66869505dc70327f",
+          "bytes": 1180,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RE-Resource.ttl",
+          "gitBlob": "78fd5c3b05e3814a9c50e4c504d2b858487e01c3",
+          "sha256": "9dcb219ac5285f75f0a3a26d259f3d40f6e7ebfaa479227c4a19c2563343d963",
+          "bytes": 1178,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RS-Recognition Contract.ttl",
+          "gitBlob": "1fe40595585e1a41863371aa7d8e74cc8e40d49a",
+          "sha256": "cbf1e26aa053c576d007a8226c54ac9d1a1f65d5b903f16c045d2eab41cef1a3",
+          "bytes": 1204,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RS-Recognition.ttl",
+          "gitBlob": "730bf5f47bb01fa50ffa04582ef984a99ab13ca4",
+          "sha256": "9d1d5944dd6c21f3d848ff246d365eb93c3fe25a2a550ad3aa4757d0652dab4a",
+          "bytes": 1184,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-RS-Roles.ttl",
+          "gitBlob": "3c474d4294cb98a5411c56f5e239308e7230831f",
+          "sha256": "e859a26367269a7bdbdf92b4e449f2fa18d68c40c3fdc1a241cdb7aa09df4ada",
+          "bytes": 1172,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-SK-Capabilities.ttl",
+          "gitBlob": "31cc61a4a10ed1cc07d99a592fca205ea625b64b",
+          "sha256": "e5f2556d9adcdbd5176fd5effc25adcfd4560c7f33864df1092c59c4beea290b",
+          "bytes": 1186,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-O3-SR-Social Relations.ttl",
+          "gitBlob": "e74d8b1162e5ddac8ce71c5320e7fb9ccec2eb19",
+          "sha256": "8e101312528cdda0ef89565aa8c666b8a54964c28f9ba84df2093b243dad52ba",
+          "bytes": 1196,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Organization.ttl",
+          "gitBlob": "fae2bbfba0f31cb518d293a18a8778652e357793",
+          "sha256": "1faf86235dd1793245cea398946921b5394454900f0341f789c981ca1f0d3777",
+          "bytes": 1174,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Participation.ttl",
+          "gitBlob": "c7ec5d2189fb25c84ee4c23c378e42a4dfbf4313",
+          "sha256": "0babb7ef4b83fc9ffaf595abf6669d0f1eb207d32e255e41154a1e6480c65c4d",
+          "bytes": 1176,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Position.ttl",
+          "gitBlob": "2c92343114fbad9cb6949c84003db83c7ae61b8d",
+          "sha256": "c7d870d19c7b18583e865279f61359ffcaca26002aa040e96372c6011cb0a487",
+          "bytes": 1166,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Recognition.ttl",
+          "gitBlob": "5e9f037c5ad20a673ad641f848ca8532c83013c7",
+          "sha256": "4a0906e5d71e0990c8fb2ed4d030e63b2232db5a5512e9751ff8f30d9d193177",
+          "bytes": 1172,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Resource.ttl",
+          "gitBlob": "a2c3af987a954edaee208c399b1eadbdf680d3b8",
+          "sha256": "d9a25e5869c7f8119ee1d443576496d4a46766a4f3cfaf6b6599bb4b1d621bbe",
+          "bytes": 1166,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-Social Relator.ttl",
+          "gitBlob": "8aa442f784420bca4cdabb16c2039c8d9d12b688",
+          "sha256": "0d03e9286cad744e743278cf126cc730a859428b678d4963b5b8376418566416",
+          "bytes": 1180,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-UFO-A.ttl",
+          "gitBlob": "024d21f9ee0f7e2254ba6db9113e3518fa99216f",
+          "sha256": "03d07ecf0d7c600de74af6b8afced230e51554fdce91a46d7f97daebaa37751b",
+          "bytes": 1160,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-UFO-B.ttl",
+          "gitBlob": "12a861054d53f4520929434b857abcd32df03348",
+          "sha256": "ae0ff70076f2b691bdaf395ed9297971081614e95a815ea98532977c04c4af01",
+          "bytes": 1160,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-png-o-UFO_PW.ttl",
+          "gitBlob": "2227d22155622aa6db23da1e7dc824738273cab6",
+          "sha256": "5be0f1c7f03e2c426d55860e7f500ac315499358963aa2eb2fe2cd5fb7efe425",
+          "bytes": 1162,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-turtle.ttl",
+          "gitBlob": "9e72858f441004acf66bd6a87d7bdc7540aba483",
+          "sha256": "faf32467e8d31fe3c6f10ac1f9152111d2b59333568faeb7476875e2c67539db",
+          "bytes": 945,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata-vpp.ttl",
+          "gitBlob": "4ed504c0d60f4add42b99a4b089c93c341ded879",
+          "sha256": "8ec6a30985867f641f647c8f6211d89620df46906f423de9f51549495f0f843f",
+          "bytes": 1029,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata.ttl",
+          "gitBlob": "2427ad9c7641ca88f983c6f13abbfbfc3fd2684d",
+          "sha256": "fbd3f9f119801b48bae7c4f960b0d4cb9bcb85d500bb10ddd8550ba499b478ac",
+          "bytes": 7608,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/metadata.yaml",
+          "gitBlob": "0b0ab6f3fe75fb21b58ff62d45a9fffe9a816cb5",
+          "sha256": "fe37d52b75b4e63a644512432d2bf455ba9b147f73f4519bf07e80aa49d2c88c",
+          "bytes": 588,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/o3ontology2015/ontology.json",
+          "gitBlob": "d93762dc123f40e2a604e05d4e43d0d5728e5954",
+          "sha256": "9aca3a63309fd722402faa96f339e4a33e0cffc493a81f4232e5eb249341b117",
+          "bytes": 1414267,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/o3ontology2015/ontology.ttl",
+          "gitBlob": "4f0feed1ea207f0d58fd64a12c096076eb48b848",
+          "sha256": "5b4bb75ccfe43f700a97227fe08093cb0138f61b9d31e6fed02a05be10031706",
+          "bytes": 1614518,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/o3ontology2015/ontology.vpp",
+          "gitBlob": "2336f39958515ffe7d3a58fca1ccceab49151289",
+          "sha256": "7dd11af202794674af6a6906b359537591d20080e1b00376d2138664a562c282",
+          "bytes": 6586368,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Admission Exemplo - Extension of Ontology.png",
+          "gitBlob": "2f8c16dbef18f94db371397c1cb39aa2f63fc802",
+          "sha256": "ce5c3879eee08100ccd2080d1312fe15e2a44fdf72bfc12250bfcd2191c5867d",
+          "bytes": 382189,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Admission_Assignment Example.png",
+          "gitBlob": "0e06bf32ae26e0423de252f34c9303ecf1bfe36b",
+          "sha256": "200e8249c2436bdc24cb71e093ddbadb1ae9600a732806db7600fb66a2476757",
+          "bytes": 266555,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Agent and Object.png",
+          "gitBlob": "4ad8bdcc4ab02c2fda141265d373468db2663cc5",
+          "sha256": "b670dbdfc85d2e75eae25de099a5f9b5e6a48f2a89978b86480f9fe80867d72f",
+          "bytes": 189333,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Artigo EMMSAD.png",
+          "gitBlob": "e9fcc49093a083ac48d54a6d049db0776bce91c5",
+          "sha256": "196dd73b1f5a8e5112190de7b3b831917ea1f01bb7e2653b2999ef4eeb0b0c05",
+          "bytes": 330507,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Atomic and Complex Commitment.png",
+          "gitBlob": "b71318d1549deaac103668b0d6ab081adcfbab6a",
+          "sha256": "e31391046666f3a6fb8436bd8c3de9eb243aa5553f2163b5ca9758d971ba4909",
+          "bytes": 107615,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Collective and Individual Social Agents.png",
+          "gitBlob": "ef1f3ce56bdced37c48eba51a10f151bc0f14157",
+          "sha256": "55a22ad06232edf0fd080e885c9e41dbae951c943b2b722de83703de68eabcdf",
+          "bytes": 253063,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Commitment.png",
+          "gitBlob": "2dc0951b23af0e9d9cb6e0b708bd429150a7615d",
+          "sha256": "e252b407bf55cf9873bb4cd80fceb9f17efff31a2c9a4d8c83047fc564c34612",
+          "bytes": 186709,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Delegation.png",
+          "gitBlob": "82d6417e0126cec978198a44134961fc4657c47f",
+          "sha256": "c080a8b4cf594fdaa47641ecdddf23ca3325dc18bc1f02d952d570b01783d2d4",
+          "bytes": 161241,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Disposition.png",
+          "gitBlob": "3445dcc2eef2c6641c2e48790b0ce0e44554c22a",
+          "sha256": "992d80aeb1f46100c122c199a56c7fd25dd2bddbd62050f8d9056448506359ee",
+          "bytes": 111029,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Employee Relators - 1.png",
+          "gitBlob": "c9a6509f236b40bdf38628abe465b4e83f5a4730",
+          "sha256": "af5e852f76001d30a66f734d79ae42385901ef5895aeef214e714ff26a5df26b",
+          "bytes": 180509,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Employee Relators - 2.png",
+          "gitBlob": "f319d4ff46c371debf8da77c902b4e740a33a4fd",
+          "sha256": "5857761253a64a5e3db0000694fee998ba8314314f8509d0a1b69298fb73ad5e",
+          "bytes": 96958,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Employee.png",
+          "gitBlob": "03a64f7498c570e7945a2318ec3b65b6c02a447a",
+          "sha256": "53d0ba210ee4c52f3fc3f71b74447549e5db39444453c5382ce84751ac587092",
+          "bytes": 256101,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Event and Action.png",
+          "gitBlob": "50c42f73f3fe59d9efddea4c5c0155d90c26c99d",
+          "sha256": "f960dbcbc67e3fdb1866f061a51d088c7fc6856482049a594a8a13a3a24d85f2",
+          "bytes": 453972,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Formal Organization.png",
+          "gitBlob": "9f21deced0e3fccf9e879eed6c63c1a436c12bf2",
+          "sha256": "07a0f94588f722d8a6de264b25f40ddda5a92d6f3326d934194f6c59d42a6081",
+          "bytes": 175257,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Geral.png",
+          "gitBlob": "a4c5a8b361c0e23cc191253f8670e4e82379037d",
+          "sha256": "8e4f0aebc7c29a51cfce00e09da6d8832cd1618f935baa59028d7b76c3f8af90",
+          "bytes": 699040,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Higher Order Universal.png",
+          "gitBlob": "56f107b69950a4c087fbda6df6fa07647411718b",
+          "sha256": "d93390a617d2afa4d70c71ce44e11acf6108ed509a6a24e4eb4df2001bb9d571",
+          "bytes": 222425,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Intentional Moment.png",
+          "gitBlob": "1ade4178cd8f4302e9102ffa1b627e0be88ce283",
+          "sha256": "639676688429a2c2455eef9966203c740041745feefbebd09f16ec1596b7019a",
+          "bytes": 293430,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Non Formal Organization.png",
+          "gitBlob": "99850a1b625571e5f85b47a129fc82b41c6c38ea",
+          "sha256": "b549694aced7d336a14f14f49a9fc5b01b45a3de87c9f92ccf026bcb4b9b15ce",
+          "bytes": 181420,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Normative Description.png",
+          "gitBlob": "f83c92b2cc54814f8e03b63813f996486cf169f7",
+          "sha256": "72ae8abeb32f68237feb3c3c696a9f10ce5cde5805ff8ed55be4577ab4503b50",
+          "bytes": 215977,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-AA-Admission.png",
+          "gitBlob": "4998112b23cdc8e981da260cadf3588e785144d3",
+          "sha256": "41ff1808454faf40123411387864115ace09073de50288a85551d23218f711fb",
+          "bytes": 263256,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-AA-Admission_Assignment.png",
+          "gitBlob": "711178fa3490d5912e09d53a68aca2ac958d354a",
+          "sha256": "d418c05623068b34fc7ee85526b25b1d946abfab1734f431da3e3051ba5a3a73",
+          "bytes": 271508,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-AA-Assignment.png",
+          "gitBlob": "212ac5d8c7773bdba307a1f2ab7c9842f2059b52",
+          "sha256": "0b0f7dfdd81da00c79b7566a84a8bff1bcadb4843b89c4a319f4d297031a0fbc",
+          "bytes": 260330,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-AA-Missionary Assignment (Appointment-Election-Allocation).png",
+          "gitBlob": "0ebb7c043b5fc5f350d1087602e08505b7f2899a",
+          "sha256": "84c33a2ee5e125887bc706b21c47c19089266e97def77d108604e0da223cce16",
+          "bytes": 193136,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-AA-Structural Assignment (Appointment-Election-Allocation).png",
+          "gitBlob": "4250bec64d916a20b5360d05057bfeeffd61c703",
+          "sha256": "c006279f9baddaaafe77fd3f18324ab3e4f5eff61482e533152c747d166f66e6",
+          "bytes": 180607,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-BI-Business Interaction.png",
+          "gitBlob": "0611a6664569cf855ae5332fbc5bdd9e6bc879f8",
+          "sha256": "24d69a419dbd9a692c96267d9b93f525fc9d6b3b8f131e15632ce6e436be58fb",
+          "bytes": 209882,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-OS-Formal Organization.png",
+          "gitBlob": "0aa0552d1b0d41da2b2d1652aff8bca40609cfbf",
+          "sha256": "fa54686b4d4c4100a1a323ea55a4fa94ee8e203e7ea7b28a2c1fafad25eed4b5",
+          "bytes": 196619,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-OS-Non Formal Organization.png",
+          "gitBlob": "12ea91c4787778d991ebf883caa21e750b6316d6",
+          "sha256": "4ae9a639eb172ee197e58270070649bf5cef4278b54d0a18a01859cf6f321eac",
+          "bytes": 112841,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-OS-Organization.png",
+          "gitBlob": "4f7d88518644a682885afe8d68ac663972ccd672",
+          "sha256": "6c1045a98f7fbcfbe550fd03d35003f9a45ac71ca4236f0904de99a3311832e8",
+          "bytes": 70128,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-RE-Ownership.png",
+          "gitBlob": "9b2685a2a3c2681d5a1934b5365180c30725355c",
+          "sha256": "3c26b81277857f572e4b17d4b357ba4321d8437f79b1e5e567a87a447ef1aa38",
+          "bytes": 64626,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-RE-Resource.png",
+          "gitBlob": "628a50d06f7f5f5c84b6f08e6c007ddaf8da9a72",
+          "sha256": "d53b2d54fe7f55e21d194064a6611f8db1925d057a1c2ce7b0537bc8695ede15",
+          "bytes": 147374,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-RS-Recognition Contract.png",
+          "gitBlob": "5cb72498bb643c6a7116670f5b94983f9a7738d0",
+          "sha256": "6c70657c96ae4ca0b72c312deb8658a61f5a1268e43096fc8f538a03fd6dd837",
+          "bytes": 154635,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-RS-Recognition.png",
+          "gitBlob": "ddd91c956b210d0cd4d992ba5c281f8789b8da2d",
+          "sha256": "e642063dd1c108a56c5eeae63faf0a89384ee9828e6ce00c320ab1ce01f3d09a",
+          "bytes": 165893,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-RS-Roles.png",
+          "gitBlob": "9db42d18de25851ec3967e7bf325b27a2ddb9858",
+          "sha256": "6861bfdeb93571cb58d3ac18968bf97d9c07f4c13e483278199746f89dcd991b",
+          "bytes": 217501,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-SK-Capabilities.png",
+          "gitBlob": "2836158e468872173b417ba169c897f783f92916",
+          "sha256": "f74f022930f29a79f5e4c6dbe543ffaa73de138a567d86cf1c43f65ecf28afa4",
+          "bytes": 78184,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/O3-SR-Social Relations.png",
+          "gitBlob": "152bd11e638cee52033d39387c706ebc274ba7b6",
+          "sha256": "7814d3b1462c4bfa52b0dccbd50fdaf9f74ab30f0345d2ac59b3290764d680bd",
+          "bytes": 184018,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Organization.png",
+          "gitBlob": "f1aa50d8b8867c14c15838534e6e1c376106f88a",
+          "sha256": "7549088df92e78cb3a170b0a4cc0975ae69a8ec021ec5bb522ae771b392adca3",
+          "bytes": 203756,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Participation.png",
+          "gitBlob": "de6bd39caf825a731b248e209c8ce6dcf638f144",
+          "sha256": "277c5f9f2f78cb5ff3d7007c6109ca97647dba2cd2ab023353fd482fe77daec3",
+          "bytes": 269635,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Position.png",
+          "gitBlob": "1bcea7af0fc555f1632b43ce8d0e42f668f0d061",
+          "sha256": "151d283acbdc2a4679ca28e8fab39dde56217cb9df56c62474005f38ed75f5be",
+          "bytes": 263427,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Recognition.png",
+          "gitBlob": "89d2ac452a7dfaf7981f4eea3088d59b98526e53",
+          "sha256": "e0af5476538b198dda6ad4bb27b8364188fa1cee34cdee5b1737ae0a7106f1ad",
+          "bytes": 231462,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Resource.png",
+          "gitBlob": "5772af35144b84edf8a4c39e6f8d8f751dcf5ef3",
+          "sha256": "237a32ebaf52b6547d0cb641cb9d60e9a1c03d12b5c076c9a486422d1ca41459",
+          "bytes": 30278,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/Social Relator.png",
+          "gitBlob": "f2a4eaa6b1e7ee09746beaade6724f09832adb1c",
+          "sha256": "7be3d5bc6841f6d55537a94079f4fb69667dc17bea8c51ca7eabce89d7a97ada",
+          "bytes": 142412,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/UFO-A.png",
+          "gitBlob": "329c3bbf6eac30049d7c5cc8fca37eab91fe594a",
+          "sha256": "2f54fee5bb30c4858d88aa7ba95c09d8ec7ccf32192b0a042f43e2b08329f3cc",
+          "bytes": 801248,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/UFO-B.png",
+          "gitBlob": "4fe516141a1bec8eb8c7063437d4f3711361fa66",
+          "sha256": "980eb50ec1ea42265a1271bb3a2e68366725f3f1d1f1a3f9b792e3f7278d3f75",
+          "bytes": 338641,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/o3ontology2015/original-diagrams/UFO_PW.png",
+          "gitBlob": "55231e395c279d26f771d6e5c7f3a15c4c474cb9",
+          "sha256": "5d8a4c972338692567f0b13989df3999a73e645d92f42bc81c1d14e2bccdea7c",
+          "bytes": 328496,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        }
+      ],
+      "rightsReview": "pending"
+    },
+    {
+      "id": "ontouml-model:short-examples2013",
+      "sourcePath": "models/short-examples2013",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/short-examples2013/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-ac.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-example.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-ia.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-rbos.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-relator with overlapping roles.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-rs.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-rwor.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-str.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/short-examples2013/metadata-json.ttl",
+          "gitBlob": "13a285460250b2b2eacca2c6c5c57b6bd36ad31e",
+          "sha256": "e8d7aaaff0f2c5ffda83d89f743edc1479f1a17fd86cfbbe8fda073fdeb89388",
+          "bytes": 1259,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-ac.ttl",
+          "gitBlob": "38a853133ac96780f4e552740d2642d223284010",
+          "sha256": "9009692864ade183ae501ecc1fef4c532b0e0f90b8695c0aa941365f3ea5b9a7",
+          "bytes": 1187,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-example.ttl",
+          "gitBlob": "43993dccea62c01b68e2f04dfbf2280176ca7ef3",
+          "sha256": "06db6eef295c6b1232e8ec4bfac5c5ed3757d59c499980031b2c14582a0d75c7",
+          "bytes": 1197,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-ia.ttl",
+          "gitBlob": "7a7a9d772609ed94bc6e51ccaba999858f26fd9f",
+          "sha256": "6994b19052cbf7e951a98ef6b6da7d1f5f1b42fc121a83c12e7a417af7d2deac",
+          "bytes": 1187,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-rbos.ttl",
+          "gitBlob": "23014b70f4ca69a0c86f1cfdb3f2ec090a2dc472",
+          "sha256": "e650b312a61adcd12caeb470d3a74afbe6582c50d53eef7c71a6f4ec0f7183ab",
+          "bytes": 1191,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-relator with overlapping roles.ttl",
+          "gitBlob": "66a2e0997b7b0ec903ea5b2d4d3c4520cb05fa32",
+          "sha256": "c1629250083098dee13b60a8c177dc5eae5621ded14c7cb72c4eda7a9b8691dc",
+          "bytes": 1249,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-rs.ttl",
+          "gitBlob": "b295f3016f721389223009dffe232eeba0c54fda",
+          "sha256": "0722d5686d729cf3dbc1935a9061fb8590c0ff74eee35b769a0805a2a1235768",
+          "bytes": 1187,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-rwor.ttl",
+          "gitBlob": "06cdc9eb9d31065ba2ef76ce9de7c9caf2d29d98",
+          "sha256": "cb37bf4efff2c38a2bcac7e7017b29a1e7605cc55772d3f01f6367fd7f050f77",
+          "bytes": 1191,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-png-o-str.ttl",
+          "gitBlob": "d03da0451eff9ca85223511520837e08b973ceb8",
+          "sha256": "fb92d32441a52b8ef1ec3b2b6900be9fb1d1aaa30c5e2ba5d6269f427da878c1",
+          "bytes": 1189,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-turtle.ttl",
+          "gitBlob": "855d690dff85fe0562110ed7321d28a6c86d74ec",
+          "sha256": "ce28b199672419f3c4eef03a1990ec73cdf008bad68cafd425bc6bd9cab6df45",
+          "bytes": 978,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata-vpp.ttl",
+          "gitBlob": "291b0be28dc9ab85d8b026950e93e7766c026333",
+          "sha256": "ea976351c8ac6784c074b42405f2340c21c3891141b3312834d47d30dcf10d82",
+          "bytes": 1062,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata.ttl",
+          "gitBlob": "7d16a8948eea36bbcfe9656cd3a3d3e3ea3f8baf",
+          "sha256": "955268d8f1bd6abe73c04bccf64f55d2679c7c8904eefb9a73b1d91da29e8093",
+          "bytes": 3709,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/metadata.yaml",
+          "gitBlob": "4f11570b3d5280c57cae6d8843c3ba69735fecca",
+          "sha256": "d21be9ee6c56ca12da2188527f70a9c62601ad3ba8e69037df27610e7f70654f",
+          "bytes": 676,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/short-examples2013/ontology.json",
+          "gitBlob": "7d882d761d7186a3c17df860a36eae811bbe8235",
+          "sha256": "aee2d0bbae4b3602504839685fcb5d45a3e92b5243a79bf76c9ad211bee58f8e",
+          "bytes": 93796,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/short-examples2013/ontology.ttl",
+          "gitBlob": "90800a324129e155b57a464190ec391c52e6fb29",
+          "sha256": "ef86bbe0953c70710c2017710cc0c6ec76448004b0efdd47a38cbbb11c7e7b1b",
+          "bytes": 106535,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/short-examples2013/ontology.vpp",
+          "gitBlob": "dd808180c7e79ec1a15199e681eeebd4503e57f0",
+          "sha256": "7d3978b762c0e39212f7eb301abf3b043a6b9b8763f7495f1389c1163c0637f0",
+          "bytes": 1167360,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/ac.png",
+          "gitBlob": "32eb3939d0ec9e34967c796ebe7e53d51723bbef",
+          "sha256": "34473a990cfd9eea5eedcaf060f903de3101ba761ed5d29c2d5da476000e9eb0",
+          "bytes": 30951,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/example.png",
+          "gitBlob": "e775c90be9c79332d400e0dcfe4f04e204c55029",
+          "sha256": "a1074137912ca87f39705676750af597140608bd5210bb7758e4594178c8297e",
+          "bytes": 154169,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/ia.png",
+          "gitBlob": "1a2a88ca9ad977776078d22831165222db20009d",
+          "sha256": "e05a85aa34789ad0403137f7a6e55f1287f43d4fac5ca31e930363fa70fbaee2",
+          "bytes": 19893,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/rbos.png",
+          "gitBlob": "6f5dd844282aa7af957b55bbfbd954bc0b0b3f4d",
+          "sha256": "2bad4c7a374068d3287e7f1f6e78f6b11292f31ca6b596d668ace09dbaaaa4bf",
+          "bytes": 15619,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/relator with overlapping roles.png",
+          "gitBlob": "aaf4e67686073aaca9bdf74173f5d4fa854d41a8",
+          "sha256": "a06e2997e4fe8e54f49b97f7fc0e7b4b0b5db0aee52046c7e02d02bc3aefe084",
+          "bytes": 79351,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/rs.png",
+          "gitBlob": "814066dfa95d0cc1f15e2fca1a1b3d54313deada",
+          "sha256": "45a18bf1108b29c8de2305f490376e709c59efec19825898cd80472266d62b6e",
+          "bytes": 17939,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/rwor.png",
+          "gitBlob": "b112632b567af9cd6ee1b9dc364454810f023d3c",
+          "sha256": "02f8f7c23792bad7e4bddc010fa7ef6a30466e82ed80f1dd902519aa3407e1fc",
+          "bytes": 43836,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/short-examples2013/original-diagrams/str.png",
+          "gitBlob": "b65ac05d64c788916a03e234a09a2899d93f64b9",
+          "sha256": "81204903daa7f9e485dfb6dc25bb10a253962403e70d3fc2619cb2a60d7ddc19",
+          "bytes": 8900,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        }
+      ],
+      "rightsReview": "pending"
+    },
+    {
+      "id": "ontouml-model:weigand2021artifact",
+      "sourcePath": "models/weigand2021artifact",
+      "sourceState": "present",
+      "licenseObservations": [
+        {
+          "path": "models/weigand2021artifact/metadata-json.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-artifact-use.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-design-conversation.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-design.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-technical-object-lifecycle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-technical-object.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-artifact-use.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-design-conversation.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-design.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-technical-object-lifecycle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-technical-object.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-turtle.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-vpp.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata.ttl",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata.yaml",
+          "declarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "models/weigand2021artifact/metadata-json.ttl",
+          "gitBlob": "137ddbc167d82851de3750662c27fbdccecbd2dd",
+          "sha256": "e6a111eb75007b801192029ed9c85e08efc67d61271bd0c97dacbaf2a8bfc9e8",
+          "bytes": 1294,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-artifact-use.ttl",
+          "gitBlob": "0f1e2c3d71f8ab08e653c14f7930ec5a75dd1155",
+          "sha256": "b14eca50366240ee9745bde3f69645aaa369a4a90f736917c5d2317decd0d805",
+          "bytes": 1253,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-design-conversation.ttl",
+          "gitBlob": "0ba21a8bfbeb71e89260fa668f1d198b8fb4fcf9",
+          "sha256": "2fe358399f504a29bd79c6037d55231d78a63a92872278aa6c1b53c59bcb8afe",
+          "bytes": 1267,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-design.ttl",
+          "gitBlob": "d80073bd6f397b1f5f05ffa66adff2a3208fcf5a",
+          "sha256": "2e8bf389678b93245aa78f13542b6aad1df8f680d60f5c68d51618bfb81dd085",
+          "bytes": 1241,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-technical-object-lifecycle.ttl",
+          "gitBlob": "e61b46a64cadff4885169bde714f8772d130711b",
+          "sha256": "a2d2e7e219134d0313df78d6aac081e68ea79fa4d61c28e5ee3465f5f96a9d77",
+          "bytes": 1281,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-n-technical-object.ttl",
+          "gitBlob": "c7382772bbf9e58a251043ad38a7924e237e475c",
+          "sha256": "7f51d4374cc11be4bc0ffe722c67be2e99224d1baa31ddb538eb48fc633b75f2",
+          "bytes": 1261,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-artifact-use.ttl",
+          "gitBlob": "09ba12c4ba1b0f2151d062a1c0728fc630dcd6de",
+          "sha256": "b71ea28cbfb416d504607a5533a8520a9724455a950999b9ad04c07e3ea9d821",
+          "bytes": 1231,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-design-conversation.ttl",
+          "gitBlob": "c88e62fa92290c3c0f8cbecd3019e07fe9f40b51",
+          "sha256": "1285fee04f9efadb63c379a167425f45ca33ca4bdccb34fc1af49c2b757d5ef4",
+          "bytes": 1245,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-design.ttl",
+          "gitBlob": "f928be8422d58c08d3170c6da259e2d12d1f3fa7",
+          "sha256": "cee9d85abaf4c5520841acdc9ada193f9c39cd29110b7768ea10e6c93c138560",
+          "bytes": 1219,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-technical-object-lifecycle.ttl",
+          "gitBlob": "dddcbb0aeca8b345efeea5fd12402afd78e9721f",
+          "sha256": "6ba5a9de987fa5ff6c04b7eaa0d35758870e398e5e65ba93db1375fc2b794ab1",
+          "bytes": 1259,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-png-o-technical-object.ttl",
+          "gitBlob": "e4759f56b2a12bd58e8d8a5cf39e23d6bddff975",
+          "sha256": "ffe776e1347672c83eb926f9553d7f1f890cde4ba95b011616fe997ec4e7c1f0",
+          "bytes": 1239,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-turtle.ttl",
+          "gitBlob": "5543863c424858dd8e6df146f581787fdd8f4842",
+          "sha256": "bf95eba5ee58e56755de257d0eb139ffbc771f33d10cdcf3c137223dfeaa566c",
+          "bytes": 1003,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata-vpp.ttl",
+          "gitBlob": "376f6b34c2a4db2b6c091c35ecc049d4b59b010d",
+          "sha256": "ed10300e00933250c96271db131771020e9b951b157c7bb537ccebeb2c1c7c29",
+          "bytes": 1087,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata.ttl",
+          "gitBlob": "886d30f8cf9b0ee53e7479ddb911bfa4d767bc0b",
+          "sha256": "2007742c75da26896fb5ae0e8f2fe348c1210e50ca691029aaf90bfbea74c5b6",
+          "bytes": 4045,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/metadata.yaml",
+          "gitBlob": "c9d66bb22c20f106fe558603197feb5e6e5a0714",
+          "sha256": "c270dc48c9b0aa46cfaf398c3dec3867031801771a4989e3a5b1e1d73d78999a",
+          "bytes": 1349,
+          "kind": "metadata",
+          "encoding": "utf-8",
+          "licenseDeclarations": [
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        },
+        {
+          "path": "models/weigand2021artifact/new-diagrams/artifact-use.png",
+          "gitBlob": "3c405e12150f69e98c83ba071e4493350080c54e",
+          "sha256": "3fbb0d895638812294806e22b98bdcef86b3c5b131ece9dcb2634df27b8e11df",
+          "bytes": 238557,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/new-diagrams/design-conversation.png",
+          "gitBlob": "38ee5c51574bf3ca79eb6128b59aabe954245377",
+          "sha256": "25ccf2486a9655944ca4fbde69c070caf0f7e1773da5b8c95d4e0eb0919e276e",
+          "bytes": 154211,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/new-diagrams/design.png",
+          "gitBlob": "c845a78056162b746da76a2329eb3391ad2f0666",
+          "sha256": "781b863a11e5324b5aef1b39e9e99e6c5296f5fddedf21c8ec8e04129baf9dd8",
+          "bytes": 296378,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/new-diagrams/technical-object-lifecycle.png",
+          "gitBlob": "bd0e814e69360d7c8d358c92365af96c0d0da559",
+          "sha256": "3a0dbb448de6b381ad7b585d0d0c5f826ab1c7bda964362ce78986678dc0fd46",
+          "bytes": 82297,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/new-diagrams/technical-object.png",
+          "gitBlob": "aa740a8e8faea4e5588fe18d4d21f83669526382",
+          "sha256": "0d936c22771003bfa8ef609037d672267206d7a2695436a67844ea09075b5708",
+          "bytes": 191931,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/ontology.json",
+          "gitBlob": "0322ed703bbf3061dd9cc06d3329d8eedbd7adad",
+          "sha256": "b595faf871e6bba4a2459661650631225b297dbe7b88a82ad1c9cb2ce0a89c19",
+          "bytes": 176181,
+          "kind": "model-json",
+          "encoding": "utf-8",
+          "jsonStatus": "parsed-not-semantically-qualified",
+          "schemaDeclaration": {
+            "type": "Project"
+          }
+        },
+        {
+          "path": "models/weigand2021artifact/ontology.ttl",
+          "gitBlob": "9d0d5eb4108d4ddfb639a6ad199e6fe35f49a180",
+          "sha256": "e38d0fc94e97e16cb082e9373c4278d36b0077c687eef6ec384579d318b74641",
+          "bytes": 193157,
+          "kind": "turtle",
+          "encoding": "utf-8"
+        },
+        {
+          "path": "models/weigand2021artifact/ontology.vpp",
+          "gitBlob": "34138826719a5b48232e6a5c53a15f5f36cae869",
+          "sha256": "1f3455dc4c629ab1a44b7b74bb9a976161a77158bda8c881f1681475e1568f08",
+          "bytes": 1343488,
+          "kind": "opaque-vpp",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/original-diagrams/artifact-use.png",
+          "gitBlob": "3b93c0f6356e6d059c9f2077a81ff98534fc84dd",
+          "sha256": "123a7656c1ce7f02e804e65df452271823fb010d04a2fc3fd3c86d5e98e3f013",
+          "bytes": 1491998,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/original-diagrams/design-conversation.png",
+          "gitBlob": "e884dc064c07425aefd8c0a3ba2bed235186221b",
+          "sha256": "28d9cea236b9e7e57afee67a1f26ecd1f1e36544dd75d5cf22ccd516f98f0a85",
+          "bytes": 798470,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/original-diagrams/design.png",
+          "gitBlob": "b0a552c774489b24ff82a44fb875b82270f52dd6",
+          "sha256": "207e7d9f8771d25c899630422598acbb495f46bce50b7bb0a7f719fa087d1aa4",
+          "bytes": 1594165,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/original-diagrams/technical-object-lifecycle.png",
+          "gitBlob": "55f5f174fc210c068af8e470752a20a3444cbfaa",
+          "sha256": "0e0efafcb6fa3e75a420f0d3a18a25ba6a32c1eaa6366d1f9d08432860c6a5c2",
+          "bytes": 404017,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/original-diagrams/technical-object.png",
+          "gitBlob": "e685b4f5e21c8a3a906c11b8e630f3045074ff50",
+          "sha256": "11421c223919bb7e50211b5b5e111ac0d704241adcdd3d4d73b59093be06f876",
+          "bytes": 2608884,
+          "kind": "diagram",
+          "encoding": "binary-or-uninterpreted"
+        },
+        {
+          "path": "models/weigand2021artifact/references.bib",
+          "gitBlob": "d7ba81acbbe4cfba6550b8985e2372669855bd9f",
+          "sha256": "15dded278fc8785c67bdfd3a652d9d51f7507b05dc35c87715f890866dcb61a4",
+          "bytes": 2722,
+          "kind": "other",
+          "encoding": "utf-8"
+        }
+      ],
+      "rightsReview": "pending"
+    }
+  ]
+}

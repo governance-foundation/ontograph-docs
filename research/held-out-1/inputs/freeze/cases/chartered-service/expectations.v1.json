@@ -1,0 +1,402 @@
+{
+  "caseRef": "chartered-service",
+  "expectedStatus": "projected-with-findings",
+  "linkage": {
+    "cartridges": [
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-agents:class:agent",
+          "core-agents:class:collective-social-agent",
+          "core-agents:class:organisation",
+          "core-agents:class:social-agent"
+        ],
+        "matchedModelElementIds": [
+          "6ea52X6GAqACAxkv",
+          "MXmV2X6GAqACAxrw",
+          "VofZ2X6GAqACAxkJ"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-roles-relators:class:claim",
+          "core-roles-relators:class:commitment",
+          "core-roles-relators:class:employee",
+          "core-roles-relators:class:employment",
+          "core-roles-relators:class:formal-organisation-member",
+          "core-roles-relators:class:membership",
+          "core-roles-relators:class:organisational-employer",
+          "core-roles-relators:class:personal-employer",
+          "core-roles-relators:class:social-relator"
+        ],
+        "matchedModelElementIds": [
+          "3gR52X6GAqACAxlm",
+          "6ea52X6GAqACAxkv",
+          "IGJV2X6GAqACAxsJ",
+          "Oi352X6GAqACAxnA",
+          "VofZ2X6GAqACAxkJ",
+          "_qgl2X6GAqACAxok",
+          "aV1Z2X6GAqACAxjC",
+          "i4FZ2X6GAqACAxi2",
+          "j7S52X6GAqACAxkg",
+          "nYOl2X6GAqACAxpc"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-qualities-measurement:class:capability",
+          "core-qualities-measurement:class:disposition"
+        ],
+        "matchedModelElementIds": [
+          "6ea52X6GAqACAxkv",
+          "VofZ2X6GAqACAxkJ",
+          "_qgl2X6GAqACAxok",
+          "nYOl2X6GAqACAxpc"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-resources-objects:class:amount-of-matter",
+          "core-resources-objects:class:artefact",
+          "core-resources-objects:class:function",
+          "core-resources-objects:class:object-collection",
+          "core-resources-objects:class:ownership",
+          "core-resources-objects:class:physical-object"
+        ],
+        "matchedModelElementIds": [
+          "6ea52X6GAqACAxkv",
+          "VofZ2X6GAqACAxkJ"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-location:class:place",
+          "core-location:class:spatial-location"
+        ],
+        "matchedModelElementIds": [
+          "6ea52X6GAqACAxkv",
+          "VofZ2X6GAqACAxkJ"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "business-organisation:class:contract",
+          "business-organisation:class:missionary-assignment",
+          "business-organisation:class:missionary-unit-member",
+          "business-organisation:class:office-registration",
+          "business-organisation:class:organisational-contracting-party",
+          "business-organisation:class:personal-contracting-party",
+          "business-organisation:class:site-occupancy",
+          "business-organisation:class:structural-assignment",
+          "business-organisation:class:structural-unit-member"
+        ],
+        "matchedModelElementIds": [
+          "3gR52X6GAqACAxlm",
+          "6ea52X6GAqACAxkv",
+          "IGJV2X6GAqACAxsJ",
+          "Oi352X6GAqACAxnA",
+          "VofZ2X6GAqACAxkJ",
+          "aV1Z2X6GAqACAxjC",
+          "i4FZ2X6GAqACAxi2",
+          "j7S52X6GAqACAxkg"
+        ]
+      }
+    ],
+    "expectedEngineSurface": "the observed engine output must be compared against this; a missing surface is reported as a gap"
+  },
+  "oracleGraph": {
+    "disjointPairs": [
+      [
+        "https://w3id.org/ontouml-models/model/chartered-service#EventualPassengerRailCharteredService",
+        "https://w3id.org/ontouml-models/model/chartered-service#RailwayUsageAgreement"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingClaim",
+        "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingCommitment"
+      ]
+    ],
+    "dropped": {
+      "5H5l2X6GAqACAxpt": "relation stereotype 'part-of' outside profile",
+      "AA252X6GAqACAxlD": "relation stereotype 'formal' outside profile",
+      "SEl52X6GAqACAxl_": "relation stereotype 'formal' outside profile",
+      "anw12X6GAqACAxt.": "relation stereotype 'formal' outside profile",
+      "doMV2X6GAqACAxrH": "relation stereotype 'formal' outside profile"
+    },
+    "elementIris": {
+      "2PD52X6GAqACAxmd": "https://w3id.org/ontouml-models/model/chartered-service#regulates",
+      "3gR52X6GAqACAxlm": "https://w3id.org/ontouml-models/model/chartered-service#EventualPassengerRailCharteredService",
+      "6ea52X6GAqACAxkv": "https://w3id.org/ontouml-models/model/chartered-service#RegulatoryLegislation",
+      "89NV2X6GAqACAxsm": "https://w3id.org/ontouml-models/model/chartered-service#offeredto",
+      "IGJV2X6GAqACAxsJ": "https://w3id.org/ontouml-models/model/chartered-service#UserofPRCS",
+      "MXmV2X6GAqACAxrw": "https://w3id.org/ontouml-models/model/chartered-service#UserCommunityofPRCS",
+      "Oi352X6GAqACAxnA": "https://w3id.org/ontouml-models/model/chartered-service#InterestedAgent",
+      "R.0l2X6GAqACAxo7": "https://w3id.org/ontouml-models/model/chartered-service#inheresin",
+      "VofZ2X6GAqACAxkJ": "https://w3id.org/ontouml-models/model/chartered-service#PRCSDescription",
+      "_qgl2X6GAqACAxok": "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingCommitment",
+      "aV1Z2X6GAqACAxjC": "https://w3id.org/ontouml-models/model/chartered-service#RailwayConcessionaire",
+      "i4FZ2X6GAqACAxi2": "https://w3id.org/ontouml-models/model/chartered-service#RailwayUsageAgreement",
+      "j7S52X6GAqACAxkg": "https://w3id.org/ontouml-models/model/chartered-service#RegulatoryAgency",
+      "nYOl2X6GAqACAxpc": "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingClaim",
+      "o4q12X6GAqACAxum": "https://w3id.org/ontouml-models/model/chartered-service#inheresin",
+      "pxXF2X6GAqACAxoB": "https://w3id.org/ontouml-models/model/chartered-service#provides"
+    },
+    "namespace": "https://w3id.org/ontouml-models/model/chartered-service#",
+    "status": "oracle-computed"
+  },
+  "outsideProfile": {
+    "findings": [
+      {
+        "construct": "relationStereotypes",
+        "elementId": "AA252X6GAqACAxlD",
+        "pointer": "/elements/14/stereotype",
+        "value": "formal"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "SEl52X6GAqACAxl_",
+        "pointer": "/elements/17/stereotype",
+        "value": "formal"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "5H5l2X6GAqACAxpt",
+        "pointer": "/elements/32/stereotype",
+        "value": "part-of"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "doMV2X6GAqACAxrH",
+        "pointer": "/elements/38/stereotype",
+        "value": "formal"
+      },
+      {
+        "construct": "relationEndMultiplicities",
+        "elementId": "XZHV2X6GAqACAxtK",
+        "pointer": "/elements/45/cardinality",
+        "value": "2..*"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "anw12X6GAqACAxt.",
+        "pointer": "/elements/47/stereotype",
+        "value": "formal"
+      }
+    ],
+    "perKind": {
+      "relationEndMultiplicities=2..*": 1,
+      "relationStereotypes=formal": 4,
+      "relationStereotypes=part-of": 1
+    }
+  },
+  "queries": [
+    {
+      "name": "gufo-metaclass-types",
+      "rows": [
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#EventualPassengerRailCharteredService>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#InterestedAgent>",
+          "<http://purl.org/nemo/gufo#Role>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#PRCSDescription>",
+          "<http://purl.org/nemo/gufo#Category>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingClaim>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingCommitment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#RailwayConcessionaire>",
+          "<http://purl.org/nemo/gufo#Role>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#RailwayUsageAgreement>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#RegulatoryAgency>",
+          "<http://purl.org/nemo/gufo#Role>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#RegulatoryLegislation>",
+          "<http://purl.org/nemo/gufo#Category>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#UserCommunityofPRCS>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/chartered-service#UserofPRCS>",
+          "<http://purl.org/nemo/gufo#Role>"
+        ]
+      ],
+      "text": "SELECT ?c ?gufoType WHERE { VALUES ?gufoType { <http://purl.org/nemo/gufo#Kind> <http://purl.org/nemo/gufo#SubKind> <http://purl.org/nemo/gufo#Role> <http://purl.org/nemo/gufo#Phase> <http://purl.org/nemo/gufo#Category> <http://purl.org/nemo/gufo#Mixin> <http://purl.org/nemo/gufo#RoleMixin> <http://purl.org/nemo/gufo#PhaseMixin> <http://purl.org/nemo/gufo#Type> } ?c a ?gufoType . }",
+      "variables": [
+        "c",
+        "gufoType"
+      ]
+    },
+    {
+      "name": "model-subclass-edges",
+      "rows": [],
+      "text": "SELECT ?sub ?super WHERE { ?sub rdfs:subClassOf ?super . ?sub a owl:Class . ?super a owl:Class . FILTER(!STRSTARTS(STR(?sub), \"http://purl.org/nemo/gufo#\")) FILTER(!STRSTARTS(STR(?super), \"http://purl.org/nemo/gufo#\")) FILTER(!STRSTARTS(STR(?super), \"http://www.w3.org/\")) }",
+      "variables": [
+        "sub",
+        "super"
+      ]
+    }
+  ],
+  "schemaVersion": "ontograph.held-out-1.expectations.v1",
+  "ufoRuleErrors": {
+    "perElement": [],
+    "predictedErrorRules": [],
+    "predictions": [
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "GEX-RULE-001: a stereotype that fixes a nature admits only it in restrictedTo",
+        "rule": "OG-UFO-STEREOTYPE-NATURE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "a generalization path from a class back to itself",
+        "rule": "OG-UFO-GENERALIZATION-CYCLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "kinds cannot specialize sortal types (identity principle)",
+        "rule": "OG-UFO-KIND-SUPERTYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "rigid and semi-rigid types cannot specialize anti-rigid types",
+        "rule": "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "CAiSE 2016 Table 3: «instantiation» target bound against generalization-set constraints",
+        "rule": "OG-UFO-INSTANTIATION-GENSET"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the identity-principle trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-SORTAL-IDENTITY"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the non-sortal/sortal trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NONSORTAL-UNDER-SORTAL"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the nature-compatibility matrix precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NATURE-COMPATIBLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the categorizer type constraints precisely enough to predict element-level findings",
+        "rule": "OG-UFO-CATEGORIZER-TYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published pitfall (a partition member missing disjointness) is described but the exact trigger condition is not specified precisely enough to predict element-level findings",
+        "rule": "OG-UFO-PARTITION-DISJOINT"
+      }
+    ]
+  },
+  "validators": {
+    "computed": true,
+    "gufoshapes": {
+      "conforms": false,
+      "results": [
+        {
+          "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+          "focusNode": "https://w3id.org/ontouml-models/model/chartered-service#InterestedAgent",
+          "message": "Sortal types must specialize a kind or some other sortal.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "_:blank",
+          "value": "None"
+        },
+        {
+          "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+          "focusNode": "https://w3id.org/ontouml-models/model/chartered-service#RailwayConcessionaire",
+          "message": "Sortal types must specialize a kind or some other sortal.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "_:blank",
+          "value": "None"
+        },
+        {
+          "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+          "focusNode": "https://w3id.org/ontouml-models/model/chartered-service#RegulatoryAgency",
+          "message": "Sortal types must specialize a kind or some other sortal.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "_:blank",
+          "value": "None"
+        },
+        {
+          "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+          "focusNode": "https://w3id.org/ontouml-models/model/chartered-service#UserofPRCS",
+          "message": "Sortal types must specialize a kind or some other sortal.",
+          "resultPath": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "sourceShape": "_:blank",
+          "value": "None"
+        }
+      ],
+      "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+    },
+    "pellet": {
+      "consistent": true,
+      "tool": "Pellet via owlready2 0.51",
+      "unsatisfiable": [
+        "https://w3id.org/ontouml-models/model/chartered-service#EventualPassengerRailCharteredService",
+        "https://w3id.org/ontouml-models/model/chartered-service#InterestedAgent",
+        "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingClaim",
+        "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingCommitment",
+        "https://w3id.org/ontouml-models/model/chartered-service#RailwayConcessionaire",
+        "https://w3id.org/ontouml-models/model/chartered-service#RailwayUsageAgreement",
+        "https://w3id.org/ontouml-models/model/chartered-service#RegulatoryAgency",
+        "https://w3id.org/ontouml-models/model/chartered-service#UserCommunityofPRCS"
+      ]
+    }
+  }
+}

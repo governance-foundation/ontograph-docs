@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "class:person"
+      ],
+      "id": "pilot:ontouml-canon-snapshot-a",
+      "name": "Jamie Case"
+    }
+  ],
+  "modelRef": "project:gufo-example-endurant-types",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}

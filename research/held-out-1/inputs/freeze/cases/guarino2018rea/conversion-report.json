@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "ontograph.held-out-1.catalog-conversion-report.v1",
+  "sourceBasename": "ontology.json",
+  "sourceSha256": "sha256:43c1ac7f3e52c57406128101af9ffaa69208f81de19b2ed21dc655a2e45f1390",
+  "outputSha256": "sha256:821874b926df4f6a2cdd103faafb9c8b4a4d7cd32454b877e72fa98820827efe",
+  "inputElementCounts": {
+    "Class": 11,
+    "Generalization": 5,
+    "GeneralizationSet": 1,
+    "Package": 2,
+    "Property": 24,
+    "Relation": 12
+  },
+  "outputElementCounts": {
+    "BinaryRelation": 12,
+    "Class": 11,
+    "Generalization": 5,
+    "GeneralizationSet": 1,
+    "Property": 24
+  },
+  "emptyName": [
+    {
+      "id": "QNd9G06GAqACHRa3",
+      "field": "name"
+    },
+    {
+      "id": "KZ8jG06GAqACHRd4",
+      "field": "name"
+    }
+  ],
+  "customProperties": [],
+  "orderNullReadAsFirstOrder": [
+    {
+      "id": "NEhdG06GAqACHRW2"
+    },
+    {
+      "id": "YGZdG06GAqACHRXG"
+    },
+    {
+      "id": "FhFdG06GAqACHRXS"
+    },
+    {
+      "id": "y5VdG06GAqACHRXi"
+    },
+    {
+      "id": "lT9dG06GAqACHRX4"
+    },
+    {
+      "id": "tVLdG06GAqACHRYE"
+    },
+    {
+      "id": "P1HdG06GAqACHRYQ"
+    },
+    {
+      "id": "T6M9G06GAqACHRZM"
+    },
+    {
+      "id": "YBK9G06GAqACHRZY"
+    },
+    {
+      "id": "g9e9G06GAqACHRZu"
+    },
+    {
+      "id": "IfB9G06GAqACHRZ6"
+    }
+  ],
+  "isPowertypeNullReadAsFalse": [
+    {
+      "id": "NEhdG06GAqACHRW2"
+    },
+    {
+      "id": "YGZdG06GAqACHRXG"
+    },
+    {
+      "id": "FhFdG06GAqACHRXS"
+    },
+    {
+      "id": "y5VdG06GAqACHRXi"
+    },
+    {
+      "id": "lT9dG06GAqACHRX4"
+    },
+    {
+      "id": "tVLdG06GAqACHRYE"
+    },
+    {
+      "id": "P1HdG06GAqACHRYQ"
+    },
+    {
+      "id": "T6M9G06GAqACHRZM"
+    },
+    {
+      "id": "YBK9G06GAqACHRZY"
+    },
+    {
+      "id": "g9e9G06GAqACHRZu"
+    },
+    {
+      "id": "IfB9G06GAqACHRZ6"
+    }
+  ],
+  "packages": [
+    {
+      "id": "U5etG06GAqACHRHh_root",
+      "name": "guarino2018ontological",
+      "parentPackageId": null,
+      "memberElementIds": [
+        "yWSWQ_6AUB0C9Ddg"
+      ]
+    },
+    {
+      "id": "yWSWQ_6AUB0C9Ddg",
+      "name": "Package",
+      "parentPackageId": "U5etG06GAqACHRHh_root",
+      "memberElementIds": [
+        "NEhdG06GAqACHRW2",
+        "YGZdG06GAqACHRXG",
+        "FhFdG06GAqACHRXS",
+        "y5VdG06GAqACHRXi",
+        "lT9dG06GAqACHRX4",
+        "tVLdG06GAqACHRYE",
+        "P1HdG06GAqACHRYQ",
+        "T6M9G06GAqACHRZM",
+        "YBK9G06GAqACHRZY",
+        "g9e9G06GAqACHRZu",
+        "IfB9G06GAqACHRZ6",
+        "LA19G06GAqACHRal",
+        "7ON9G06GAqACHRaw",
+        "oWJjG06GAqACHRfJ",
+        "9E9jG06GAqACHRfk",
+        "v7DjG06GAqACHRfz",
+        "QNd9G06GAqACHRa3",
+        "Mzz9G06GAqACHRbI",
+        "x279G06GAqACHRbb",
+        ".w7DG06GAqACHRc2",
+        "LU4jG06GAqACHRdN",
+        "pl0jG06GAqACHRdm",
+        "KZ8jG06GAqACHRd1",
+        "5QOjG06GAqACHReM",
+        "lLejG06GAqACHReb",
+        "LVhjG06GAqACHRe0",
+        "RWZTG06GAqACHRht",
+        "VEFTG06GAqACHRiC",
+        "Z6UI._6AUB1CSgo2"
+      ]
+    }
+  ],
+  "diagramsNotCarried": {
+    "count": 1,
+    "ids": [
+      "kmudG06GAqACHRWo"
+    ]
+  },
+  "unrepresentedField": [],
+  "createdValue": "2018",
+  "createdSource": "catalog-metadata-issued:metadata.yaml"
+}

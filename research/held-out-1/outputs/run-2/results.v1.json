@@ -1,0 +1,452 @@
+{
+  "cases": [
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_USAGE\",\"message\":\"base IRI must be an absolute http(s) IRI ending in # or /\"},\"ok\":false}",
+            "httpStatus": 400
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/bank-account2013/api.json",
+        "surface": "api"
+      },
+      "caseRef": "bank-account2013",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 64,
+            "stderr": "error[ONTOGRAPH_USAGE] category=usage exit_code=64\nbase IRI must be an absolute http(s) IRI ending in # or /\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/bank-account2013/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_USAGE\",\"message\":\"base IRI must be an absolute http(s) IRI ending in # or /\"},\"ok\":false}",
+            "httpStatus": 400
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/oliveira2026mortgage/api.json",
+        "surface": "api"
+      },
+      "caseRef": "oliveira2026mortgage",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 64,
+            "stderr": "error[ONTOGRAPH_USAGE] category=usage exit_code=64\nbase IRI must be an absolute http(s) IRI ending in # or /\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/oliveira2026mortgage/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_USAGE\",\"message\":\"base IRI must be an absolute http(s) IRI ending in # or /\"},\"ok\":false}",
+            "httpStatus": 400
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/guarino2018rea/api.json",
+        "surface": "api"
+      },
+      "caseRef": "guarino2018rea",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 64,
+            "stderr": "error[ONTOGRAPH_USAGE] category=usage exit_code=64\nbase IRI must be an absolute http(s) IRI ending in # or /\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/guarino2018rea/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_USAGE\",\"message\":\"base IRI must be an absolute http(s) IRI ending in # or /\"},\"ok\":false}",
+            "httpStatus": 400
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/internship/api.json",
+        "surface": "api"
+      },
+      "caseRef": "internship",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 64,
+            "stderr": "error[ONTOGRAPH_USAGE] category=usage exit_code=64\nbase IRI must be an absolute http(s) IRI ending in # or /\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/internship/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_USAGE\",\"message\":\"base IRI must be an absolute http(s) IRI ending in # or /\"},\"ok\":false}",
+            "httpStatus": 400
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/soares2024fair/api.json",
+        "surface": "api"
+      },
+      "caseRef": "soares2024fair",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 64,
+            "stderr": "error[ONTOGRAPH_USAGE] category=usage exit_code=64\nbase IRI must be an absolute http(s) IRI ending in # or /\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/soares2024fair/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_ERROR\",\"message\":\"OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\"},\"ok\":false}",
+            "httpStatus": 500
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/it-infrastructure/api.json",
+        "surface": "api"
+      },
+      "caseRef": "it-infrastructure",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 66,
+            "stderr": "error[ONTOGRAPH_VALIDATION] category=validation exit_code=66\nOntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/it-infrastructure/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_ERROR\",\"message\":\"OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\"},\"ok\":false}",
+            "httpStatus": 500
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/chartered-service/api.json",
+        "surface": "api"
+      },
+      "caseRef": "chartered-service",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 66,
+            "stderr": "error[ONTOGRAPH_VALIDATION] category=validation exit_code=66\nOntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/chartered-service/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_ERROR\",\"message\":\"OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\"},\"ok\":false}",
+            "httpStatus": 500
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/social-contract/api.json",
+        "surface": "api"
+      },
+      "caseRef": "social-contract",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 66,
+            "stderr": "error[ONTOGRAPH_VALIDATION] category=validation exit_code=66\nOntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/social-contract/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    }
+  ],
+  "failCount": 8,
+  "gapCount": 0,
+  "heldOut1Met": false,
+  "inProfilePassCount": 0,
+  "ownerFreezeLine": "owner freeze line: pending",
+  "passCount": 0,
+  "passed": false,
+  "schemaVersion": "ontograph.held-out-1.run.v2"
+}

@@ -1,0 +1,126 @@
+{
+  "contract": "ontograph.ga7.linux-close-out.v1",
+  "m2": {
+    "activeComparisons": [
+      "active",
+      "bad-pin",
+      "wrong-scope",
+      "missing-dependency",
+      "bounded-hops",
+      "declared",
+      "declared-opt-in",
+      "bridge",
+      "bridge-opt-in",
+      "d16-source",
+      "d16-bridge",
+      "challenged-baseline",
+      "challenged",
+      "challenged-opt-in",
+      "challenged-substituted-pin"
+    ],
+    "lifecycle": {
+      "business-organisation": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "core-agents": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "core-location": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "core-qualities-measurement": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "core-resources-objects": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "core-roles-relators": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "core-time-events": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      },
+      "ontouml-canon": {
+        "blocked": 0,
+        "fail": 0,
+        "pass": 7
+      }
+    },
+    "sharedControlsPass": true,
+    "standardsPass": 32,
+    "workspaceUnchanged": true
+  },
+  "m3": {
+    "exitStatuses": {
+      "controls": 0,
+      "inferred": 0,
+      "journey": 0,
+      "linked": 0,
+      "perspectives": 0,
+      "s05": 0,
+      "standards": 0
+    },
+    "ga5": 12,
+    "matches": {
+      "api": 6,
+      "cli": 6
+    },
+    "transportComparisons": 38
+  },
+  "m4": {
+    "acceptance": "verified",
+    "browserChecks": 13,
+    "consoleSourceCommit": "157084c990032912f6963085ca999f41d287d329",
+    "liveJourney": {
+      "binarySha256": "339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+      "receipt": "receipt.json",
+      "receiptSha256": "08284e17e51f30155b899c7d68c70877231ec4e281b79601541162a73c52da98",
+      "recording": "browser/page@5e5ebb4485fdb5754858d837413b7211.webm",
+      "recordingSha256": "5d605a9d263598e4e04ce4838b7db1159d2e78cacdffe8ad57c8835ad05701cf",
+      "runtimeSourceSha": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+      "status": "verified",
+      "videoVerification": {
+        "decodedFrames": 2,
+        "height": 1100,
+        "width": 1440
+      }
+    },
+    "packageChecks": 42,
+    "ui7Checks": 15,
+    "zipSha256": "sha256:6f94d460577b035b0e59c81bdb5d685fc369285f7d0f622a955bbcaf8c6174a0"
+  },
+  "native": {
+    "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "targetTriple": "x86_64-linux"
+  },
+  "nativeLockCommit": "e799b8d0429a8fdb24c7d8a152832fa944961366",
+  "qualification": {
+    "candidateCount": 8,
+    "fullPilotGate": {
+      "reasons": [
+        "Owner confirmation of the frozen representative population and mapping is outstanding.",
+        "Five source projects have unresolved external references in stand-alone projection.",
+        "The native export preview preserves the loader provenance gap and cannot apply."
+      ],
+      "status": "blocked"
+    },
+    "publishedPackageCount": 0
+  }
+}

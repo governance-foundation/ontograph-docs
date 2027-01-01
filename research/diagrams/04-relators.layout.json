@@ -1,0 +1,669 @@
+{
+ "format": "ontograph.research.class-diagram-layout.v2",
+ "slug": "04-relators",
+ "model": "../ontouml-to-gufo-check/models/04-relators/model.json",
+ "model_sha256": "577d24c9769b091efefd218e49332599d5636b8f4a22bdb466a5a7b4c0ec80d7",
+ "width": 1087,
+ "height": 804,
+ "nodes": {
+  "class:person": {
+   "x": 641,
+   "y": 244,
+   "w": 120,
+   "h": 52
+  },
+  "class:organization": {
+   "x": 522,
+   "y": 28,
+   "w": 120,
+   "h": 52
+  },
+  "class:employee": {
+   "x": 505,
+   "y": 364,
+   "w": 120,
+   "h": 52
+  },
+  "class:employer": {
+   "x": 522,
+   "y": 128,
+   "w": 120,
+   "h": 52
+  },
+  "class:employment": {
+   "x": 599,
+   "y": 584,
+   "w": 120,
+   "h": 52
+  },
+  "class:right-to-salary": {
+   "x": 169,
+   "y": 724,
+   "w": 121,
+   "h": 52
+  },
+  "class:duty-to-pay-salary": {
+   "x": 326,
+   "y": 724,
+   "w": 140,
+   "h": 52
+  },
+  "class:duty-to-work": {
+   "x": 598,
+   "y": 724,
+   "w": 120,
+   "h": 52
+  },
+  "class:right-to-labor": {
+   "x": 754,
+   "y": 724,
+   "w": 120,
+   "h": 52
+  },
+  "class:marriage": {
+   "x": 672,
+   "y": 480,
+   "w": 120,
+   "h": 52
+  }
+ },
+ "junctions": {},
+ "edges": [
+  {
+   "id": "generalization:employee--person",
+   "kind": "generalization",
+   "source": "class:employee",
+   "target": "class:person",
+   "points": [
+    [
+     585,
+     364
+    ],
+    [
+     585,
+     344
+    ],
+    [
+     681,
+     344
+    ],
+    [
+     681,
+     296
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "generalization:employer--organization",
+   "kind": "generalization",
+   "source": "class:employer",
+   "target": "class:organization",
+   "points": [
+    [
+     582,
+     128
+    ],
+    [
+     582,
+     80
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:involves-employee",
+   "kind": "relation",
+   "source": "class:employment",
+   "target": "class:employee",
+   "points": [
+    [
+     639,
+     584
+    ],
+    [
+     639,
+     564
+    ],
+    [
+     585,
+     564
+    ],
+    [
+     585,
+     416
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 539,
+     "y": 491.5,
+     "w": 92,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:involves-employer",
+   "kind": "relation",
+   "source": "class:employment",
+   "target": "class:employer",
+   "points": [
+    [
+     679,
+     584
+    ],
+    [
+     679,
+     552
+    ],
+    [
+     812,
+     552
+    ],
+    [
+     812,
+     224
+    ],
+    [
+     591,
+     224
+    ],
+    [
+     591,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 767,
+     "y": 375.5,
+     "w": 90,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:right-to-salary-inheres-in",
+   "kind": "relation",
+   "source": "class:right-to-salary",
+   "target": "class:employee",
+   "points": [
+    [
+     230,
+     724
+    ],
+    [
+     230,
+     656
+    ],
+    [
+     276,
+     656
+    ],
+    [
+     276,
+     436
+    ],
+    [
+     525,
+     436
+    ],
+    [
+     525,
+     416
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 228,
+     "y": 602,
+     "w": 95,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:right-to-salary-depends-on",
+   "kind": "relation",
+   "source": "class:right-to-salary",
+   "target": "class:employer",
+   "points": [
+    [
+     199,
+     724
+    ],
+    [
+     199,
+     704
+    ],
+    [
+     87,
+     704
+    ],
+    [
+     87,
+     200
+    ],
+    [
+     539,
+     200
+    ],
+    [
+     539,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 28,
+     "y": 498,
+     "w": 117,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:right-to-salary-part-of",
+   "kind": "relation",
+   "source": "class:right-to-salary",
+   "target": "class:employment",
+   "points": [
+    [
+     260,
+     724
+    ],
+    [
+     260,
+     680
+    ],
+    [
+     623,
+     680
+    ],
+    [
+     623,
+     636
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:duty-to-pay-salary-inheres-in",
+   "kind": "relation",
+   "source": "class:duty-to-pay-salary",
+   "target": "class:employer",
+   "points": [
+    [
+     361,
+     724
+    ],
+    [
+     361,
+     668
+    ],
+    [
+     207,
+     668
+    ],
+    [
+     207,
+     212
+    ],
+    [
+     556,
+     212
+    ],
+    [
+     556,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 159,
+     "y": 498,
+     "w": 95,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:duty-to-pay-salary-depends-on",
+   "kind": "relation",
+   "source": "class:duty-to-pay-salary",
+   "target": "class:employee",
+   "points": [
+    [
+     396,
+     724
+    ],
+    [
+     396,
+     448
+    ],
+    [
+     545,
+     448
+    ],
+    [
+     545,
+     416
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 337,
+     "y": 602,
+     "w": 117,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:duty-to-pay-salary-part-of",
+   "kind": "relation",
+   "source": "class:duty-to-pay-salary",
+   "target": "class:employment",
+   "points": [
+    [
+     431,
+     724
+    ],
+    [
+     431,
+     704
+    ],
+    [
+     647,
+     704
+    ],
+    [
+     647,
+     636
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:duty-to-work-inheres-in",
+   "kind": "relation",
+   "source": "class:duty-to-work",
+   "target": "class:employee",
+   "points": [
+    [
+     628,
+     724
+    ],
+    [
+     628,
+     692
+    ],
+    [
+     516,
+     692
+    ],
+    [
+     516,
+     460
+    ],
+    [
+     565,
+     460
+    ],
+    [
+     565,
+     416
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 468,
+     "y": 602,
+     "w": 95,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:duty-to-work-depends-on",
+   "kind": "relation",
+   "source": "class:duty-to-work",
+   "target": "class:employer",
+   "points": [
+    [
+     688,
+     724
+    ],
+    [
+     688,
+     692
+    ],
+    [
+     892,
+     692
+    ],
+    [
+     892,
+     212
+    ],
+    [
+     608,
+     212
+    ],
+    [
+     608,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 833,
+     "y": 498,
+     "w": 117,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:duty-to-work-part-of",
+   "kind": "relation",
+   "source": "class:duty-to-work",
+   "target": "class:employment",
+   "points": [
+    [
+     658,
+     724
+    ],
+    [
+     658,
+     704
+    ],
+    [
+     671,
+     704
+    ],
+    [
+     671,
+     636
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:right-to-labor-inheres-in",
+   "kind": "relation",
+   "source": "class:right-to-labor",
+   "target": "class:employer",
+   "points": [
+    [
+     844,
+     724
+    ],
+    [
+     844,
+     704
+    ],
+    [
+     1012,
+     704
+    ],
+    [
+     1012,
+     200
+    ],
+    [
+     625,
+     200
+    ],
+    [
+     625,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 964,
+     "y": 498,
+     "w": 95,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:right-to-labor-depends-on",
+   "kind": "relation",
+   "source": "class:right-to-labor",
+   "target": "class:employee",
+   "points": [
+    [
+     814,
+     724
+    ],
+    [
+     814,
+     564
+    ],
+    [
+     651,
+     564
+    ],
+    [
+     651,
+     460
+    ],
+    [
+     605,
+     460
+    ],
+    [
+     605,
+     416
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 755,
+     "y": 602,
+     "w": 117,
+     "h": 16
+    }
+   }
+  },
+  {
+   "id": "relation:right-to-labor-part-of",
+   "kind": "relation",
+   "source": "class:right-to-labor",
+   "target": "class:employment",
+   "points": [
+    [
+     784,
+     724
+    ],
+    [
+     784,
+     704
+    ],
+    [
+     695,
+     704
+    ],
+    [
+     695,
+     636
+    ]
+   ],
+   "labels": {}
+  },
+  {
+   "id": "relation:employed-by",
+   "kind": "relation",
+   "source": "class:employee",
+   "target": "class:employer",
+   "points": [
+    [
+     545,
+     364
+    ],
+    [
+     545,
+     224
+    ],
+    [
+     573,
+     224
+    ],
+    [
+     573,
+     180
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 512,
+     "y": 265.5,
+     "w": 65,
+     "h": 29
+    }
+   }
+  },
+  {
+   "id": "relation:marriage-mediates",
+   "kind": "relation",
+   "source": "class:marriage",
+   "target": "class:person",
+   "points": [
+    [
+     732,
+     480
+    ],
+    [
+     732,
+     460
+    ],
+    [
+     721,
+     460
+    ],
+    [
+     721,
+     296
+    ]
+   ],
+   "labels": {
+    "name": {
+     "x": 688,
+     "y": 382,
+     "w": 65,
+     "h": 16
+    },
+    "property:marriage-mediates:target": {
+     "x": 726,
+     "y": 300,
+     "w": 21,
+     "h": 16
+    }
+   }
+  }
+ ]
+}

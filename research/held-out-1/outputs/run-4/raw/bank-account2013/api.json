@@ -1,0 +1,464 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/bank-account2013#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:formal-organisation",
+        "core-agents:class:organisational-unit",
+        "core-agents:class:person"
+      ],
+      "matchedModelElementIds": [
+        "1H9APOGFS_j2pNyc",
+        "MH9APOGFS_j2pNyP"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:employee",
+        "core-roles-relators:class:employment",
+        "core-roles-relators:class:formal-organisation-member",
+        "core-roles-relators:class:membership",
+        "core-roles-relators:class:organisational-employer",
+        "core-roles-relators:class:personal-employer"
+      ],
+      "matchedModelElementIds": [
+        "1H9APOGFS_j2pNyY",
+        "1H9APOGFS_j2pNyZ",
+        "1H9APOGFS_j2pNya",
+        "1H9APOGFS_j2pNyd",
+        "1H9APOGFS_j2pNye",
+        "1H9APOGFS_j2pNyg",
+        "1H9APOGFS_j2pNyh",
+        "1H9APOGFS_j2pNyi",
+        "1H9APOGFS_j2pNyj",
+        "1H9APOGFS_j2pNyk",
+        "2H9APOGFS_j2pNyU",
+        "2H9APOGFS_j2pNyV",
+        "2H9APOGFS_j2pNyW",
+        "MH9APOGFS_j2pNyN"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:human-capability",
+        "business-organisation:class:line-unit",
+        "business-organisation:class:missionary-assignment",
+        "business-organisation:class:missionary-unit",
+        "business-organisation:class:missionary-unit-member",
+        "business-organisation:class:office-registration",
+        "business-organisation:class:organisational-contracting-party",
+        "business-organisation:class:personal-competence",
+        "business-organisation:class:personal-contracting-party",
+        "business-organisation:class:site-occupancy",
+        "business-organisation:class:skill",
+        "business-organisation:class:staff-unit",
+        "business-organisation:class:structural-assignment",
+        "business-organisation:class:structural-unit",
+        "business-organisation:class:structural-unit-member"
+      ],
+      "matchedModelElementIds": [
+        "1H9APOGFS_j2pNyY",
+        "1H9APOGFS_j2pNyZ",
+        "1H9APOGFS_j2pNya",
+        "1H9APOGFS_j2pNyd",
+        "1H9APOGFS_j2pNye",
+        "1H9APOGFS_j2pNyg",
+        "1H9APOGFS_j2pNyh",
+        "1H9APOGFS_j2pNyi",
+        "1H9APOGFS_j2pNyj",
+        "1H9APOGFS_j2pNyk",
+        "2H9APOGFS_j2pNyR",
+        "2H9APOGFS_j2pNyT",
+        "2H9APOGFS_j2pNyU",
+        "2H9APOGFS_j2pNyV",
+        "2H9APOGFS_j2pNyW",
+        "MH9APOGFS_j2pNyN"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "gUFO inheresIn, mediates and externallyDependsOn run from the dependent moment to the entity it depends on.",
+      "message": "a «mediation» relation needs exactly one end typed by a moment (quality, mode or relator)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-DEPENDENT-END",
+      "severity": "error",
+      "sourcePointer": "/elements/40/properties",
+      "sourceRef": "XH9APOGFS_j2pNy8"
+    },
+    {
+      "justification": "gUFO inheresIn, mediates and externallyDependsOn run from the dependent moment to the entity it depends on.",
+      "message": "a «mediation» relation needs exactly one end typed by a moment (quality, mode or relator)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-DEPENDENT-END",
+      "severity": "error",
+      "sourcePointer": "/elements/34/properties",
+      "sourceRef": "XH9APOGFS_j2pNys"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "1H9APOGFS_j2pNyf and 1H9APOGFS_j2pNyb both map to https://w3id.org/ontouml-models/model/bank-account2013#valor",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/14",
+      "sourceRef": "1H9APOGFS_j2pNyf"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "Un9APOGFS_j2pNzG and XH9APOGFS_j2pNy8 both map to https://w3id.org/ontouml-models/model/bank-account2013#emite",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/46",
+      "sourceRef": "Un9APOGFS_j2pNzG"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "XH9APOGFS_j2pNy2 and XH9APOGFS_j2pNys both map to https://w3id.org/ontouml-models/model/bank-account2013#realiza",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/37",
+      "sourceRef": "XH9APOGFS_j2pNy2"
+    },
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "XH9APOGFS_j2pNzB and XH9APOGFS_j2pNys both map to https://w3id.org/ontouml-models/model/bank-account2013#realiza",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/43",
+      "sourceRef": "XH9APOGFS_j2pNzB"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 2H9APOGFS_j2pNyW specializes sortal «relator» 1H9APOGFS_j2pNya",
+      "relatedRefs": [
+        "2H9APOGFS_j2pNyW",
+        "1H9APOGFS_j2pNya"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/28",
+      "sourceRef": "Un9APOGFS_j2pNzN"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 1H9APOGFS_j2pNyh specializes sortal «relator» 1H9APOGFS_j2pNyg",
+      "relatedRefs": [
+        "1H9APOGFS_j2pNyh",
+        "1H9APOGFS_j2pNyg"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/23",
+      "sourceRef": "XH9APOGFS_j2pNy0"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 1H9APOGFS_j2pNyg specializes sortal «relator» 1H9APOGFS_j2pNya",
+      "relatedRefs": [
+        "1H9APOGFS_j2pNyg",
+        "1H9APOGFS_j2pNya"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/24",
+      "sourceRef": "XH9APOGFS_j2pNy1"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 1H9APOGFS_j2pNyk specializes sortal «relator» 1H9APOGFS_j2pNya",
+      "relatedRefs": [
+        "1H9APOGFS_j2pNyk",
+        "1H9APOGFS_j2pNya"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/20",
+      "sourceRef": "XH9APOGFS_j2pNyr"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 1H9APOGFS_j2pNyj specializes sortal «relator» 1H9APOGFS_j2pNyg",
+      "relatedRefs": [
+        "1H9APOGFS_j2pNyj",
+        "1H9APOGFS_j2pNyg"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/21",
+      "sourceRef": "XH9APOGFS_j2pNyy"
+    },
+    {
+      "justification": "An ultimate sortal (kind) supplies the principle of identity of its instances; it cannot specialize another sortal, which would give its instances a second identity principle (Guizzardi 2005; gufoshapes:KindShape).",
+      "message": "«relator» 1H9APOGFS_j2pNyi specializes sortal «relator» 1H9APOGFS_j2pNyg",
+      "relatedRefs": [
+        "1H9APOGFS_j2pNyi",
+        "1H9APOGFS_j2pNyg"
+      ],
+      "ruleId": "OG-UFO-KIND-SUPERTYPE",
+      "severity": "error",
+      "sourcePointer": "/elements/22",
+      "sourceRef": "XH9APOGFS_j2pNyz"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "attribute type stereotype (unspecified) is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/10/propertyType",
+      "sourceRef": "1H9APOGFS_j2pNyb"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "attribute type stereotype (unspecified) is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/14/propertyType",
+      "sourceRef": "1H9APOGFS_j2pNyf"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "attribute type has no mapping in this profile (enumerations, XSD-named datatypes and quality value types are mapped)",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/10",
+      "sourceRef": "1H9APOGFS_j2pNyb"
+    }
+  ],
+  "graphDigest": null,
+  "instanceDigest": "sha256:e676cc915bfe5aab9444a58d6e1499631104277bf9e01f0ec1a4e83dd786701f",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Cliente",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "MH9APOGFS_j2pNyN"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Conta",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "MH9APOGFS_j2pNyP"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#ContaCorrente",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2H9APOGFS_j2pNyR"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#ContaPoupana",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2H9APOGFS_j2pNyT"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#ContaemDepsito",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2H9APOGFS_j2pNyU"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#ContaemSaque",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2H9APOGFS_j2pNyV"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Depsito",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2H9APOGFS_j2pNyW"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#FuncionrioCaixa",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyY"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#FuncionrioCaixaemOperao",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyZ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Operao",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNya"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Pessoa",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyc"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#PessoacomConta",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyd"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Recibo",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNye"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Saque",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyg"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#SaqueemCheque",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyh"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#SaqueemDinheiro",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyi"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#SaqueemTransferncia",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyj"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#Transferncia",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyk"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#realiza",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "XH9APOGFS_j2pNys"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#emite",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "XH9APOGFS_j2pNy8"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#transferede",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Un9APOGFS_j2pNzO"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#sacade",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Un9APOGFS_j2pNzT"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#depositaem",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Un9APOGFS_j2pNzZ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#transferepara",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Un9APOGFS_j2pNze"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#possui",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Un9APOGFS_j2pNzm"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#solicita",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Wn9APOGFS_j2pNzs"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#recebe",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Wn9APOGFS_j2pNzx"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/bank-account2013#valor",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "1H9APOGFS_j2pNyb"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:ea67d796b6abc0661da96749d4069273422b7b37b366daec3127fe9d144b58a9",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0,
+  "turtle": null
+}

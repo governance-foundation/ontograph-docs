@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "business-organisation": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    },
+    "core-agents": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    },
+    "core-location": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    },
+    "core-qualities-measurement": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    },
+    "core-resources-objects": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    },
+    "core-roles-relators": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    },
+    "core-time-events": {
+      "failCount": 0,
+      "passCount": 4,
+      "unexecutedCount": 0
+    }
+  },
+  "publishedPathLabels": [
+    "[STANDARDS_OUTPUT]",
+    "[TOOLS]"
+  ],
+  "rawReceiptSha256": "sha256:907b2d5a54a95bdad64c7ff94a56855fda298abf4de14829a130b456c5f16db8"
+}

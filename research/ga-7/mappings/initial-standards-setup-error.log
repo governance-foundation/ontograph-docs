@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<m4-custody>/regression-source/scripts/check_m2_cartridge_standards.py", line 269, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<m4-custody>/regression-source/scripts/check_m2_cartridge_standards.py", line 170, in main
+    runtime = validate_install(args.binary, args.archive)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<m4-custody>/regression-source/scripts/check_m2_cartridge_standards.py", line 43, in validate_install
+    package = read(manifest)
+              ^^^^^^^^^^^^^^
+  File "<m4-custody>/regression-source/scripts/check_m2_cartridge_standards.py", line 34, in read
+    return json.loads(path.read_bytes())
+                      ^^^^^^^^^^^^^^^^^
+  File "<pinned-python>/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<pinned-python>/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<m4-custody>/console-proof-r5/.tmp/final-build/installed/bin/release-manifest.json'

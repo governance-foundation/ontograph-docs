@@ -1,0 +1,1804 @@
+{
+  "id": "eAFZiZmD.AAAAQBO",
+  "created": "2026",
+  "modified": null,
+  "name": {
+    "en": "Mortgage"
+  },
+  "alternativeNames": [],
+  "description": null,
+  "editorialNotes": [],
+  "creators": [],
+  "contributors": [],
+  "type": "Project",
+  "elements": [
+    {
+      "id": "fNXZiZmD.AAAAQWt",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Hypotheek"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Volgens het Nederlandse recht (Artikel 3:227 van het Burgerlijk Wetboek) is een hypotheek een beperkt zakelijk zekerheidsrecht dat wordt gevestigd op een registergoed—zoals een huis of grond—ter waarborging van de terugbetaling van een schuld. Het dient als het wettelijke onderpand voor de lener, waarbij de bank het \"recht van parate executie\" verkrijgt; dit geeft hen de bevoegdheid om bij wanbetaling het pand zonder tussenkomst van de rechter executoriaal te verkopen om de schuld te innen. Omdat het een \"zakelijk recht\" is dat aan het object zelf verbonden is en niet aan de persoon, blijft dit recht op de eigendomstitel rusten totdat de schuld is voldaan en de notaris de inschrijving officieel uit de openbare registers heeft doorgehaald."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "relator",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "i7_3izmGAqACkA.e",
+        "E1cPizmGAqACkA.g"
+      ],
+      "literals": [],
+      "restrictedTo": [
+        "relator"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "i7_3izmGAqACkA.e",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "referentienummer"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBV"
+    },
+    {
+      "id": "E1cPizmGAqACkA.g",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "referentiedatum"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": null
+    },
+    {
+      "id": "8W3ZiZmD.AAAAQW0",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Onderpand"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "In de context van Nederlandse hypotheken verwijst onderpand naar het specifieke registergoed, zoals een huis of appartement, dat dient als fysieke zekerheid voor een lening. Volgens het Nederlandse recht biedt de waarde van het onderpand de geldverstrekker de garantie dat de schuld kan worden verhaald; als de lener niet aan de betalingsverplichtingen voldoet, oefent de bank haar hypotheekrecht uit om dit eigendom te verkopen — vaak via een executieverkoop of veiling — om het openstaande saldo te vereffenen. Omdat de lening wordt gedekt door dit tastbare bezit, is het risico voor de bank lager, wat doorgaans resulteert in gunstigere rentetarieven voor de lener in vergelijking met leningen zonder onderpand."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "roleMixin",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "oSaliZmD.AAAAQXl",
+        "nSWliZmD.AAAAQXn"
+      ],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "oSaliZmD.AAAAQXl",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "soort"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "nSWliZmD.AAAAQXn",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "onderpandAdres"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "Tan1iZmD.AAAAQcm",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Partij"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "De partijen die bij een hypotheek betrokken zijn als hypotheekgevers of hypotheeknemers."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "roleMixin",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "tZA9iZmD.AAAAQfm",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Hypotheekgever"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "De lener die het recht op hypotheek geeft aan de bank. Als woningeigenaar verleen je de bank de zekerheid dat zij het huis mogen verkopen als je de lening niet terugbetaalt."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "roleMixin",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "X829iZmD.AAAAQf7",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Hypotheeknemer"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "De geldverstrekker (de bank) die het recht op hypotheek neemt (aanvaardt). Zij krijgen hiermee het wettelijke onderpand als waarborg voor de verstrekte lening."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "roleMixin",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "cChjiZmD.AAAAQhS",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Persoon Partij"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een handelingsbekwame natuurlijke persoon die betrokken is bij een hypotheek, meestal als hypotheekgever."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "role",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "no8t0LmGAqACkBFp",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Rechtspersoon Partij"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "roleMixin",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "EqIsWLmGAqACkBaS",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Bedrag"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "quality",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "pnc5iZmD.AAAAQXS",
+        "gQlFiZmD.AAAAQXU",
+        "BpPFiZmD.AAAAQXW"
+      ],
+      "literals": [],
+      "restrictedTo": [
+        "quality"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "pnc5iZmD.AAAAQXS",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "inschrijvingsbedrag"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBU"
+    },
+    {
+      "id": "gQlFiZmD.AAAAQXU",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "inschrijvingsbedragOpslag"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBU"
+    },
+    {
+      "id": "BpPFiZmD.AAAAQXW",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "inschrijvingsbedragInclusiefOpslag"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBU"
+    },
+    {
+      "id": "hCJ9iZmD.AAAAQgd",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Tan1iZmD.AAAAQcm",
+      "specific": "tZA9iZmD.AAAAQfm"
+    },
+    {
+      "id": ".fJ9iZmD.AAAAQgs",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Tan1iZmD.AAAAQcm",
+      "specific": "X829iZmD.AAAAQf7"
+    },
+    {
+      "id": "2zrjiZmD.AAAAQjQ",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Tan1iZmD.AAAAQcm",
+      "specific": "cChjiZmD.AAAAQhS"
+    },
+    {
+      "id": "k2Bd0LmGAqACkBHV",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Tan1iZmD.AAAAQcm",
+      "specific": "no8t0LmGAqACkBFp"
+    },
+    {
+      "id": "xV1ziZmD.AAAAQkq",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Partij Rol"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "GeneralizationSet",
+      "isDisjoint": true,
+      "isComplete": true,
+      "generalizations": [
+        ".fJ9iZmD.AAAAQgs",
+        "hCJ9iZmD.AAAAQgd"
+      ],
+      "categorizer": null
+    },
+    {
+      "id": "NEHd0LmGAqACkBHg",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "partijtype"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "GeneralizationSet",
+      "isDisjoint": true,
+      "isComplete": true,
+      "generalizations": [
+        "k2Bd0LmGAqACkBHV",
+        "2zrjiZmD.AAAAQjQ"
+      ],
+      "categorizer": null
+    },
+    {
+      "id": "3FbMSZmD.AAAAQsi",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "gegarandeerd door"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "BinaryRelation",
+      "stereotype": "mediation",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "3FbMSZmD.AAAAQsj",
+        "3FbMSZmD.AAAAQsl"
+      ]
+    },
+    {
+      "id": "3FbMSZmD.AAAAQsj",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": "1..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "fNXZiZmD.AAAAQWt"
+    },
+    {
+      "id": "3FbMSZmD.AAAAQsl",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": "1..*",
+      "isOrdered": false,
+      "isReadOnly": true,
+      "propertyType": "8W3ZiZmD.AAAAQW0"
+    },
+    {
+      "id": "Ve4sSZmD.AAAAQtg",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "omvat"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "BinaryRelation",
+      "stereotype": "mediation",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "Ve4sSZmD.AAAAQth",
+        "Ve4sSZmD.AAAAQtj"
+      ]
+    },
+    {
+      "id": "Ve4sSZmD.AAAAQth",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": "1..*",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "fNXZiZmD.AAAAQWt"
+    },
+    {
+      "id": "Ve4sSZmD.AAAAQtj",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": "2..*",
+      "isOrdered": false,
+      "isReadOnly": true,
+      "propertyType": "Tan1iZmD.AAAAQcm"
+    },
+    {
+      "id": "QgtsWLmGAqACkBbV",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "is toegewezen aan"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "BinaryRelation",
+      "stereotype": "characterization",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "QgtsWLmGAqACkBbW",
+        "QgtsWLmGAqACkBbY"
+      ]
+    },
+    {
+      "id": "QgtsWLmGAqACkBbW",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": "1",
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "EqIsWLmGAqACkBaS"
+    },
+    {
+      "id": "QgtsWLmGAqACkBbY",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": "1",
+      "isOrdered": false,
+      "isReadOnly": true,
+      "propertyType": "fNXZiZmD.AAAAQWt"
+    },
+    {
+      "id": "TFodiZmD.AAAAQeR",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Natuurlijk Persoon"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een natuurlijk persoon is een menselijk individu dat, behoudens gebleken handelingsonbekwaamheid, in juridische zin drager van rechten en verplichtingen is.\n\nEen natuurlijk persoon kan zelfstandig in het rechtsverkeer optreden, en vormt daarmee, net als zijn juridische tegenhanger, de rechtspersoon (een abstracte juridische entiteit, bijvoorbeeld een vereniging), een rechtssubject.\n\nVolgens artikel 6 van de Universele Verklaring van de Rechten van de Mens heeft ieder mens het fundamentele mensenrecht om als (natuurlijk) persoon erkend te worden; een staat mag dus geen onderscheid maken tussen menselijke individuen in het al of niet toekennen van de juridische status van natuurlijk persoon. (Bron: https://nl.wikipedia.org/wiki/Natuurlijk_persoon)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "1v0TiZmD.AAAAQj0",
+        ".4yTiZmD.AAAAQj4",
+        "eENTiZmD.AAAAQj6",
+        "VofTiZmD.AAAAQj."
+      ],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "1v0TiZmD.AAAAQj0",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "volledigeNaam"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": ".4yTiZmD.AAAAQj4",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "geboren"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "eENTiZmD.AAAAQj6",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "geslacht"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "VofTiZmD.AAAAQj.",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "persoonAdres"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "fBJgSzmGAqACkBAP",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Handelingsbekwaam Persoon"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Handelingsbekwaamheid is de wettelijk gedefinieerde geschiktheid van een natuurlijk persoon om zelfstandig rechtshandelingen te kunnen en mogen verrichten. Het is een van de fundamentele beginselen van het Belgische en Nederlandse recht.\nEen persoon die niet in staat is zelf te beschikken wordt handelingsonbekwaam genoemd.\n\nUitgangspunt van de Nederlandse wet is handelingsbekwaamheid, met uitzondering van bij de wet genoemde situaties, artikel 32 Boek 3 (vermogensrecht) van het Burgerlijk Wetboek:\n\n1. \"Iedere natuurlijke persoon is bekwaam tot het verrichten van rechtshandelingen, voor zover de wet niet anders bepaalt\".\n\n2. \"Een rechtshandeling van een onbekwame natuurlijke persoon is vernietigbaar\".\nHet is belangrijk dat juridisch niet volledig handelingsbekwamen toch in staat zijn bepaalde rechtshandelingen te verrichten, bijvoorbeeld een betaling voor een gekocht product of geleverde dienst. Anders zou een minderjarige bijvoorbeeld niet zelfstandig een broodje kunnen kopen, of kunnen reizen met het openbaar vervoer.\n\nVerricht een minderjarige of een onder curatele gestelde toch een rechtshandeling, is deze vernietigbaar. Dat betekent dat de rechtshandeling nooit heeft plaatsgevonden en geen rechtsgevolg heeft gehad.\n\nVolgens artikel 1:234 BW (in Nederland) zijn minderjarigen handelingsbekwaam, als zij met toestemming van hun wettelijke vertegenwoordiger handelen en mits de wet niet anders bepaalt. Het gaat dan om rechtshandelingen die normaliter door minderjarigen van zijn leeftijd zelfstandig kunnen worden verricht. Via de kantonrechter kan een zestien- of zeventienjarige verzoeken om de bevoegdheid tot het verrichten van rechtshandelingen van meerderjarigen. Dit heet handlichting (zie artikel 1:235 BW).\n\nEen meerderjarige die door bijvoorbeeld een psychische aandoening of het stelselmatig consumeren van alcohol of drugs niet in staat is de eigen financiële en zakelijke belangen naar behoren te behartigen, kan door een rechtbank onder curatele gesteld worden als de omstandigheden objectief aantoonbaar zijn (art. 1:378 BW). Het gevolg van de maatregel is, dat degene die onder curatele is gesteld handelingsonbekwaam wordt en een ander de bevoegdheid krijgt het financieel en zakelijk beheer te voeren. De rechter stelt bij het verzoek steeds een psychiater aan om de persoon te onderzoeken, plus een curator met dezelfde bevoegdheden als een voogd bij minderjarigen. De curatele kan worden beëindigd middels een rechterlijk vonnis tot opheffing, als de eerdere redenen zijn komen te vervallen. (Bron: https://nl.wikipedia.org/wiki/Handelingsbekwaamheid)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "role",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "PbZwSzmGAqACkBC5",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Rechtspersoon"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een rechtspersoon is een juridische constructie waardoor een abstracte entiteit of organisatie, als een volwaardig en handelingsbekwaam 'persoon', in het rechtsverkeer kan optreden en rechtshandelingen kan verrichten. Een rechtspersoon is een rechtssubject, met dezelfde rechten en plichten als een natuurlijk persoon. Dat houdt in dat een rechtspersoon bezittingen en schulden kan hebben, overeenkomsten kan aangaan, rechtszaken kan aanspannen of aangeklaagd kan worden. Een rechtspersoon heeft, evenals een natuurlijk persoon, rechtspersoonlijkheid.\n\nPubliekrechtelijke rechtspersonen, kerkgenootschappen en privaatrechtelijke rechtspersonen bezitten rechtspersoonlijkheid. Publiekrechtelijke rechtspersonen zijn: de Staat, de provincies, de gemeenten, de waterschappen en de lichamen waaraan krachtens de Grondwet verordenende bevoegdheid is verleend. Privaatrechtelijke rechtspersonen zijn: verenigingen, stichtingen, coöperaties, onderlinge waarborgmaatschappijen, naamloze vennootschappen, besloten vennootschappen met beperkte aansprakelijkheid.\n\nRechtspersonen worden geregeld in Boek 2 van het Burgerlijk Wetboek. (Bron: https://nl.wikipedia.org/wiki/Rechtspersoon)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "category",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [
+        "0y0ISzmGAqACkBDc",
+        "Y_eISzmGAqACkBDg",
+        "QqXISzmGAqACkBDi"
+      ],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "0y0ISzmGAqACkBDc",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "statutaireNaam"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "Y_eISzmGAqACkBDg",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "statutaireZetel"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een statutaire zetel is de specifieke gemeente waar een rechtspersoon volgens de officiële statuten statutair gevestigd is."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "QqXISzmGAqACkBDi",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "bezoekadres"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "De feitelijke locatie (straat, huisnummer, woonplaats) waar de entiteit haar bedrijfsactiviteiten uitvoert en officiële post kan ontvangen."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Property",
+      "stereotype": null,
+      "isDerived": false,
+      "subsettedProperties": [],
+      "redefinedProperties": [],
+      "aggregationKind": "NONE",
+      "cardinality": null,
+      "isOrdered": false,
+      "isReadOnly": false,
+      "propertyType": "tAFZiZmD.AAAAQBZ"
+    },
+    {
+      "id": "Uf0m0LmGAqACkAtB",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Rechtssubject"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een rechtssubject of persoon (in juridische zin) is een drager van subjectieve rechten en plichten. Deze bezit met andere woorden rechtspersoonlijkheid of juridische persoonlijkheid.\n\nIn de meeste hedendaagse rechtsstelsels worden twee soorten rechtssubjecten erkend: natuurlijke personen (mensen) en rechtspersonen. De woorden 'rechtspersoonlijkheid' en 'rechtspersoon' moeten niet door elkaar worden gehaald: het eerste woord heeft betrekking op alle rechtssubjecten (natuurlijke personen en rechtspersonen), het tweede woord alleen op de rechtssubjecten die geen natuurlijke persoon zijn.\n\nHoewel het woord iemand in het Nederlands normaal gesproken alleen op mensen slaat, wordt het in de Nederlandse wetgeving af en toe ook in deze ruime betekenis gebruikt, dus voor alle personen met inbegrip van rechtspersonen. Voorbeelden zijn de bepaling over de woonplaats van onder bewind gestelde personen (artikel 12 lid 2 van Boek 1 BW, het deel dat verder vooral over personen- en familierecht gaat) en de bepaling over goede trouw in het vermogensrecht (artikel 11 van Boek 3 BW).\n\nRechtspersonen worden nader verdeeld in privaatrechtelijke rechtspersonen (bijvoorbeeld een naamloze vennootschap, besloten vennootschap of vereniging) en publiekrechtelijke rechtspersonen (bijvoorbeeld de Staat, provincies, gemeenten en waterschappen) naargelang hun doel, dat ofwel privaat of publiek is. Private rechtspersonen dienen ter behartiging van private belangen (zoals bv. winstbejag), terwijl publiekrechtelijke rechtspersonen het algemeen belang dienen. (Bron: https://nl.wikipedia.org/wiki/Rechtssubject)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "category",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "Eh.F0LmGAqACkA4r",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Publiekrechtelijke Rechtsperson"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een publiekrechtelijke rechtspersoon is een rechtspersoon die vaak een publiek doel heeft en is betrokken bij taken van algemeen belang die verband houden met de overheid. Bijvoorbeeld de Staat, een provincie, een gemeente, een waterschap of een lichaam waaraan krachtens de Grondwet verordenende bevoegdheid is verleend. Ook andere lichamen waaraan een deel van de overheidstaak is opgedragen kunnen rechtspersoonlijkheid bezitten en zijn dan een publiekrechtelijk rechtspersoon.\n\nEen publiekrechtelijke rechtspersoon is een organisatie of entiteit die is opgericht en functioneert volgens het publiekrecht, dat wil zeggen het recht dat betrekking heeft op de overheid en haar relatie met individuen en andere rechtspersonen. In tegenstelling tot een privaatrechtelijke rechtspersoon, zoals een bedrijf of een stichting, wordt een publiekrechtelijke rechtspersoon gecreëerd door een wet of een andere juridische regeling. Voor meer: Artikel 1 BW Boek 2. (Bron: https://catalogus.kadaster.nl/brk/nl/page/?uri=PubliekrechtelijkeRechtspersoon)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "category",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "AlVF0LmGAqACkA5F",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Privaatrechtelijke Rechtsperson"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een privaatrechtelijk rechtspersoon is rechtspersoon die onderworpen is aan de regels van het privaatrecht. Privaatrecht is het recht dat betrekking heeft op de onderlinge relaties tussen individuen en andere rechtspersonen. In tegenstelling tot een publiekrechtelijke rechtspersoon, die is opgericht door de overheid en taken van algemeen belang vervult, wordt een privaatrechtelijke rechtspersoon opgericht door private personen of organisaties voor particuliere doeleinden. (Bron: https://catalogus.kadaster.nl/brk/nl/page/PrivaatrechtelijkeRechtspersoon)\n\nRechtspersonen kunnen net als natuurlijke personen zelfstandig optreden in het rechtsverkeer en hebben dezelfde rechten en plichten als natuurlijke personen (artikel 2:5 BW).\n\nIn artikel 2:3 BW wordt rechtspersoonlijkheid toegekend aan stichtingen, verenigingen, coöperaties, onderlinge waarborgmaatschappijen, naamloze en besloten vennootschappen; dat zijn de privaatrechtelijke rechtspersonen. De regels voor oprichting, liquidatie en werkwijzen van deze privaatrechtelijke rechtspersonen zijn opgenomen in boek 2 van het Burgerlijk Wetboek. Daar is ook te vinden welke organen de wet voor de diverse rechtspersonen benoemt en wat hun taken en bevoegdheden zijn. In de statuten van de verschillende rechtspersonen wordt het doel van de rechtspersoon en de interne organisatie verder uitgewerkt en vastgelegd. (Bron: https://vng.nl/artikelen/privaatrechtelijke-rechtspersonen)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "category",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "lROl0LmGAqACkA6w",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Kerkgenootschap"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een kerkgenootschap is een zelfstandige organisatie die een kerk of godsdienstige gemeenschap vertegenwoordigt. In plaats van kerkgenootschap spreekt men ook wel over kerkelijke denominatie.\n\nIn Nederland wordt in artikel 2 van Boek 2 van het Burgerlijk Wetboek bepaald dat \"kerkgenootschappen alsmede hun zelfstandige onderdelen en lichamen waarin zij zijn verenigd\", rechtspersoonlijkheid bezitten. Bij de totstandkoming van dit Boek is nadrukkelijk vastgesteld dat het begrip 'kerkgenootschappen' meer omvat dan alleen christelijke en joodse geloofsgemeenschappen. Ook de in Nederland georganiseerde islamitische en boeddhistische genootschappen vallen er onder. In de praktijk zijn echter islamitische organisaties (onder meer moskeeorganisaties en de overkoepelende verbanden) en boeddhistische gemeenschappen in Nederland vrijwel allemaal als stichting of vereniging georganiseerd.\n\nIn de Handelsregisterwet 2007 is bepaald dat per 1 juli 2008 dergelijke kerken zich dienen in te schrijven in het handelsregister van ondernemingen en rechtspersonen; dit register wordt bijgehouden door de Kamer van Koophandel. (Bron: https://nl.wikipedia.org/wiki/Kerkgenootschap)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "category",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "siCV0LmGAqACkA9i",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Vereniging"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Een vereniging is een rechtspersoon met leden die is gericht op een bepaald doel, anders dan omschreven voor een coöperatie of onderlinge waarborgmaatschappij. Artikel 26 BW Boek 2. (Bron: https://catalogus.kadaster.nl/brk/nl/page/Vereniging)"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "dLyV0LmGAqACkA9x",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Coöperatie"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Volgens het Burgerlijk Wetboek Boek 2 (art. 2:53 BW) luidt de definitie: De coöperatie is een bij notariële akte als coöperatie opgerichte vereniging die zich blijkens haar statuten ten doel stelt in bepaalde stoffelijke behoeften van haar leden te voorzien krachtens overeenkomsten, anders dan van verzekering, met hen gesloten in het bedrijf dat zij te dien einde ten behoeve van haar leden uitoefent."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "w4WV0LmGAqACkA.D",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Onderlinge Waarborgmaatschappij"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Volgens het Burgerlijk Wetboek Boek 2 (art. 2:53 lid 2 BW) luidt de definitie:\n\nDe onderlinge waarborgmaatschappij is een als zodanig bij notariële akte opgerichte vereniging die zich blijkens haar statuten ten doel stelt met haar leden verzekeringsovereenkomsten te sluiten in het verzekeringsbedrijf dat zij te dien einde ten behoeve van haar leden uitoefent."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "yCeV0LmGAqACkA.S",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Naamloze Vennootschap"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Volgens het Burgerlijk Wetboek Boek 2 (art. 2:64 BW) luidt de definitie:\nDe naamloze vennootschap is een rechtspersoon met een in een of meer overdraagbare aandelen verdeeld kapitaal."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "nUJV0LmGAqACkA.r",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Besloten Vennootschap"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Volgens het Burgerlijk Wetboek Boek 2 (art. 2:175 BW) luidt de definitie:\nDe besloten vennootschap met beperkte aansprakelijkheid is een rechtspersoon met een in een of meer overdraagbare aandelen verdeeld kapitaal, waarvan de overdracht van aandelen is beperkt en die niet vrij overdraagbaar zijn."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": ".55V0LmGAqACkA.6",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Stichting"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Volgens het Burgerlijk Wetboek Boek 2 (art. 2:285 BW) luidt de definitie:\nEen stichting is een door een rechtshandeling in het leven geroepen rechtspersoon die geen leden kent en die met behulp van een daartoe bestemd vermogen een in de statuten vermeld doel tracht te verwezenlijken."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "0Ue10LmGAqACkA_l",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Waterschap"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Functionele overheden belast met de waterhuishouding; zij zijn de oudste democratische instituties van Nederland. Bron: BW, Art. 2:1 lid 1\nEen waterschap is een op basis van de Waterschapswet ingesteld openbaar lichaam dat in een bepaalde regio in Nederland tot taak heeft de waterhuishouding te regelen. Ook wordt de term waterschap gebruikt om de regio aan te duiden waarover die instantie zeggenschap heeft. Het gebied wordt deels bepaald door gemeente- of provinciegrenzen, maar vooral door stroomgebieden of afwateringsgebieden in een bepaalde regio."
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "I_e10LmGAqACkA_u",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Gemeente"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "De lokale bestuurslaag en de meest nabije overheid voor de burger, bezit volledige rechtspersoonlijkheid. Bron: BW, Art. 2:1 lid 1"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "Gw.10LmGAqACkA_3",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "Provincie"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "Regionale bestuurslagen die een eigen rechtspersoonlijkheid bezitten om hun wettelijke taken uit te voeren. Bron: BW, Art. 2:1 lid 1"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "Sz.10LmGAqACkBAA",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "De Staat"
+      },
+      "alternativeNames": [],
+      "description": {
+        "en": "De hoogste juridische entiteit van de overheid die optreedt in het privaatrechtelijke verkeer (bijv. bij contracten). Bron: BW, Art. 2:1 lid 1"
+      },
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "kind",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "functional-complex"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "BaLgSzmGAqACkBBO",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "TFodiZmD.AAAAQeR",
+      "specific": "fBJgSzmGAqACkBAP"
+    },
+    {
+      "id": "HYngSzmGAqACkBBh",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "fBJgSzmGAqACkBAP",
+      "specific": "cChjiZmD.AAAAQhS"
+    },
+    {
+      "id": "yZ6m0LmGAqACkAty",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Uf0m0LmGAqACkAtB",
+      "specific": "TFodiZmD.AAAAQeR"
+    },
+    {
+      "id": "w2Gm0LmGAqACkAuB",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Uf0m0LmGAqACkAtB",
+      "specific": "PbZwSzmGAqACkBC5"
+    },
+    {
+      "id": "oVNl0LmGAqACkA7u",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "PbZwSzmGAqACkBC5",
+      "specific": "Eh.F0LmGAqACkA4r"
+    },
+    {
+      "id": "y6tl0LmGAqACkA79",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "PbZwSzmGAqACkBC5",
+      "specific": "AlVF0LmGAqACkA5F"
+    },
+    {
+      "id": "u4dl0LmGAqACkA8M",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "PbZwSzmGAqACkBC5",
+      "specific": "lROl0LmGAqACkA6w"
+    },
+    {
+      "id": "SSN10LmGAqACkBAo",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Eh.F0LmGAqACkA4r",
+      "specific": "0Ue10LmGAqACkA_l"
+    },
+    {
+      "id": "X4t10LmGAqACkBA3",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Eh.F0LmGAqACkA4r",
+      "specific": "Sz.10LmGAqACkBAA"
+    },
+    {
+      "id": "iSd10LmGAqACkBBG",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Eh.F0LmGAqACkA4r",
+      "specific": "Gw.10LmGAqACkA_3"
+    },
+    {
+      "id": "Fa910LmGAqACkBBV",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "Eh.F0LmGAqACkA4r",
+      "specific": "I_e10LmGAqACkA_u"
+    },
+    {
+      "id": "UmmN0LmGAqACkBB3",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "AlVF0LmGAqACkA5F",
+      "specific": "siCV0LmGAqACkA9i"
+    },
+    {
+      "id": "LxWN0LmGAqACkBCG",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "AlVF0LmGAqACkA5F",
+      "specific": "dLyV0LmGAqACkA9x"
+    },
+    {
+      "id": "5l2N0LmGAqACkBCV",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "AlVF0LmGAqACkA5F",
+      "specific": ".55V0LmGAqACkA.6"
+    },
+    {
+      "id": "yNON0LmGAqACkBCk",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "AlVF0LmGAqACkA5F",
+      "specific": "yCeV0LmGAqACkA.S"
+    },
+    {
+      "id": "jxuN0LmGAqACkBCz",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "AlVF0LmGAqACkA5F",
+      "specific": "w4WV0LmGAqACkA.D"
+    },
+    {
+      "id": "Z2eN0LmGAqACkBDC",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "AlVF0LmGAqACkA5F",
+      "specific": "nUJV0LmGAqACkA.r"
+    },
+    {
+      "id": "rKVt0LmGAqACkBGB",
+      "created": "2026",
+      "modified": null,
+      "name": null,
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Generalization",
+      "general": "PbZwSzmGAqACkBC5",
+      "specific": "no8t0LmGAqACkBFp"
+    },
+    {
+      "id": "64MO0LmGAqACkAuJ",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "rechtssubjectype"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "GeneralizationSet",
+      "isDisjoint": true,
+      "isComplete": false,
+      "generalizations": [
+        "w2Gm0LmGAqACkAuB",
+        "yZ6m0LmGAqACkAty"
+      ],
+      "categorizer": null
+    },
+    {
+      "id": "wFLl0LmGAqACkA8U",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "rechtspersoontype"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "GeneralizationSet",
+      "isDisjoint": true,
+      "isComplete": false,
+      "generalizations": [
+        "oVNl0LmGAqACkA7u",
+        "u4dl0LmGAqACkA8M",
+        "y6tl0LmGAqACkA79"
+      ],
+      "categorizer": null
+    },
+    {
+      "id": "0cqN0LmGAqACkBBe",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "type publiekrechtelijke rechtspersoon"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "GeneralizationSet",
+      "isDisjoint": true,
+      "isComplete": false,
+      "generalizations": [
+        "Fa910LmGAqACkBBV",
+        "SSN10LmGAqACkBAo",
+        "iSd10LmGAqACkBBG",
+        "X4t10LmGAqACkBA3"
+      ],
+      "categorizer": null
+    },
+    {
+      "id": ".uFN0LmGAqACkBDK",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "type privaatrechtelijke rechtspersoon"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "GeneralizationSet",
+      "isDisjoint": true,
+      "isComplete": false,
+      "generalizations": [
+        "yNON0LmGAqACkBCk",
+        "jxuN0LmGAqACkBCz",
+        "LxWN0LmGAqACkBCG",
+        "5l2N0LmGAqACkBCV",
+        "UmmN0LmGAqACkBB3",
+        "Z2eN0LmGAqACkBDC"
+      ],
+      "categorizer": null
+    },
+    {
+      "id": "tAFZiZmD.AAAAQBU",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "float"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "datatype",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "abstract"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "tAFZiZmD.AAAAQBZ",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "string"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "datatype",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "abstract"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    },
+    {
+      "id": "tAFZiZmD.AAAAQBV",
+      "created": "2026",
+      "modified": null,
+      "name": {
+        "en": "int"
+      },
+      "alternativeNames": [],
+      "description": null,
+      "editorialNotes": [],
+      "creators": [],
+      "contributors": [],
+      "customProperties": {},
+      "type": "Class",
+      "stereotype": "datatype",
+      "isDerived": false,
+      "isAbstract": false,
+      "properties": [],
+      "literals": [],
+      "restrictedTo": [
+        "abstract"
+      ],
+      "isPowertype": false,
+      "order": "1"
+    }
+  ],
+  "root": null,
+  "publisher": null,
+  "designedForTasks": [],
+  "license": null,
+  "accessRights": [],
+  "themes": [],
+  "contexts": [],
+  "ontologyTypes": [],
+  "representationStyle": null,
+  "namespace": null,
+  "landingPages": [],
+  "sources": [],
+  "bibliographicCitations": [],
+  "keywords": [],
+  "acronyms": [],
+  "languages": []
+}

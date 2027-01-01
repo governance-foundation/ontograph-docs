@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": "ontograph.family-profile.v1",
+  "profile": "FAMILY-1",
+  "issue": 3913,
+  "default": "default taken, pending owner confirmation",
+  "sourceCommit": "fcd64c70c64ac04eea4c2c2744d002aed0129d80",
+  "gufo": {
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "files": {
+      "gufo.ttl": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+      "examples/common/gufoshapes.ttl": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+    }
+  },
+  "catalog": {
+    "path": "cartridges/catalog.json",
+    "sha256": "sha256:5d867e98fff8358401e32cd21f47195c05bbf3ded96e6c63bc8a7bcbcd77bf86"
+  },
+  "cases": [
+    {
+      "id": "core-roles-relators",
+      "modelPath": "cartridges/core-roles-relators/models/core-roles-relators.json",
+      "graphPath": "cartridges/core-roles-relators/gufo/core-roles-relators.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-roles-relators:class:social-relator",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "core-roles-relators:class:employment",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "core-roles-relators:generalization:employment--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "core-roles-relators:class:employment"
+        },
+        {
+          "id": "core-roles-relators:class:membership",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "core-roles-relators:generalization:membership--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "core-roles-relators:class:membership"
+        },
+        {
+          "id": "core-roles-relators:generalization-set:employer-kinds",
+          "type": "GeneralizationSet",
+          "generalizations": [
+            "core-roles-relators:generalization:personal-employer--employer",
+            "core-roles-relators:generalization:organisational-employer--employer"
+          ],
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null
+        },
+        {
+          "id": "core-roles-relators:relation:employment-employee",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "core-roles-relators:property:employment-employee:source",
+            "core-roles-relators:property:employment-employee:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:employment-employee:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employment",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "core-roles-relators:property:employment-employee:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employee",
+          "cardinality": "1"
+        },
+        {
+          "id": "core-roles-relators:relation:employment-employer",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "core-roles-relators:property:employment-employer:source",
+            "core-roles-relators:property:employment-employer:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:employment-employer:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employment",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "core-roles-relators:property:employment-employer:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employer",
+          "cardinality": "1"
+        },
+        {
+          "id": "core-roles-relators:relation:employee-employer",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "core-roles-relators:property:employee-employer:source",
+            "core-roles-relators:property:employee-employer:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:employee-employer:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employee",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "core-roles-relators:property:employee-employer:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employer",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "core-roles-relators:relation:employee-employer-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "core-roles-relators:property:employee-employer-derivation:source",
+            "core-roles-relators:property:employee-employer-derivation:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:employee-employer-derivation:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:relation:employee-employer",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:property:employee-employer-derivation:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:employment",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:relation:membership-member",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "core-roles-relators:property:membership-member:source",
+            "core-roles-relators:property:membership-member:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:membership-member:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:membership",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "core-roles-relators:property:membership-member:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:formal-organisation-member",
+          "cardinality": "1"
+        },
+        {
+          "id": "core-roles-relators:relation:membership-organisation",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "core-roles-relators:property:membership-organisation:source",
+            "core-roles-relators:property:membership-organisation:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:membership-organisation:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:membership",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:property:membership-organisation:target",
+          "type": "Property",
+          "propertyType": "core-agents:class:formal-organisation",
+          "cardinality": "1"
+        },
+        {
+          "id": "core-roles-relators:relation:member-organisation",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "core-roles-relators:property:member-organisation:source",
+            "core-roles-relators:property:member-organisation:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:member-organisation:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:formal-organisation-member",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:property:member-organisation:target",
+          "type": "Property",
+          "propertyType": "core-agents:class:formal-organisation",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "core-roles-relators:relation:member-organisation-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "core-roles-relators:property:member-organisation-derivation:source",
+            "core-roles-relators:property:member-organisation-derivation:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:member-organisation-derivation:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:relation:member-organisation",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:property:member-organisation-derivation:target",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:membership",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:relation:social-relator-founding",
+          "type": "BinaryRelation",
+          "stereotype": "creation",
+          "properties": [
+            "core-roles-relators:property:social-relator-founding:source",
+            "core-roles-relators:property:social-relator-founding:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-founding:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-founding:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "1"
+        },
+        {
+          "id": "core-roles-relators:relation:social-relator-ending",
+          "type": "BinaryRelation",
+          "stereotype": "termination",
+          "properties": [
+            "core-roles-relators:property:social-relator-ending:source",
+            "core-roles-relators:property:social-relator-ending:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-ending:source",
+          "type": "Property",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "cardinality": null
+        },
+        {
+          "id": "core-roles-relators:property:social-relator-ending:target",
+          "type": "Property",
+          "propertyType": "core-time-events:class:event",
+          "cardinality": "0..1"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "social-relator",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> a owl:Class, gufo:Category . <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf gufo:Relator . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> a gufo:Kind . }",
+          "expected": true
+        },
+        {
+          "id": "employment",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employment> a owl:Class, gufo:Kind . <https://ontograph.dev/cartridges/core-roles-relators#Employment> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "membership",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Membership> a owl:Class, gufo:Kind . <https://ontograph.dev/cartridges/core-roles-relators#Membership> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "employer-kinds",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#PersonalEmployer> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-roles-relators#OrganisationalEmployer> .",
+          "expected": true
+        },
+        {
+          "id": "employment-employee",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#involvesEmployee> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Employment> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#Employee> . <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployee> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployee> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#Employment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployee> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employee> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/core-roles-relators#Employee> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployee> ] ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employment> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "employment-employer",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#involvesEmployer> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Employment> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#Employer> . <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployer> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployer> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#Employment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployer> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employer> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/core-roles-relators#Employer> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#involvesEmployer> ] ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employment> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "employee-employer",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#isEmployedBy> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Employee> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#Employer> . <https://ontograph.dev/cartridges/core-roles-relators#isEmployedBy> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#isEmployedBy> rdfs:subPropertyOf gufo:mediates . } <https://ontograph.dev/cartridges/core-roles-relators#Employee> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#isEmployedBy> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employer> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/core-roles-relators#Employer> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#isEmployedBy> ] ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Employee> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "employee-employer-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#isEmployedBy> gufo:isDerivedFrom <https://ontograph.dev/cartridges/core-roles-relators#Employment> .",
+          "expected": true
+        },
+        {
+          "id": "membership-member",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#involvesMember> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Membership> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> . <https://ontograph.dev/cartridges/core-roles-relators#involvesMember> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/core-roles-relators#involvesMember> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#Membership> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#involvesMember> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#involvesMember> ] ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Membership> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "membership-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#involvesOrganisation> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Membership> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> . <https://ontograph.dev/cartridges/core-roles-relators#involvesOrganisation> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/core-roles-relators#involvesOrganisation> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#Membership> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#involvesOrganisation> ; owl:onClass <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "member-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> . <https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> rdfs:subPropertyOf gufo:mediates . } <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> ; owl:onClass <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "member-organisation-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> gufo:isDerivedFrom <https://ontograph.dev/cartridges/core-roles-relators#Membership> .",
+          "expected": true
+        },
+        {
+          "id": "social-relator-founding",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> . <https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> rdfs:subPropertyOf gufo:wasCreatedIn . <https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#wasFoundedIn> ; owl:onClass <https://ontograph.dev/cartridges/core-time-events#Event> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "social-relator-ending",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> . <https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> rdfs:subPropertyOf gufo:wasTerminatedIn . <https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> a owl:FunctionalProperty . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf [ owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#wasEndedIn> ; owl:minQualifiedCardinality ?n ] . }",
+          "expected": true
+        },
+        {
+          "id": "projection-has-no-named-individuals",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408",
+        "cartridges/core-roles-relators/cartridge.json": "sha256:8877e4f5c3a120e7a4e5f0619f2a5f229f81b07e80244f9b8ceea0e49a0cff4c",
+        "cartridges/core-roles-relators/README.md": "sha256:51cbc9c84ab8ac3c2df8ce2f07c666081678992b67cec8f0f61a8fbee1844706"
+      }
+    },
+    {
+      "id": "business-organisation",
+      "modelPath": "cartridges/business-organisation/models/business-organisation.json",
+      "graphPath": "cartridges/business-organisation/gufo/business-organisation.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "business-organisation:generalization-set:organisational-unit-kinds",
+          "type": "GeneralizationSet",
+          "generalizations": [
+            "business-organisation:generalization:structural-unit--organisational-unit",
+            "business-organisation:generalization:missionary-unit--organisational-unit"
+          ],
+          "isDisjoint": true,
+          "isComplete": false,
+          "categorizer": null
+        },
+        {
+          "id": "business-organisation:generalization-set:structural-unit-kinds",
+          "type": "GeneralizationSet",
+          "generalizations": [
+            "business-organisation:generalization:line-unit--structural-unit",
+            "business-organisation:generalization:staff-unit--structural-unit"
+          ],
+          "isDisjoint": true,
+          "isComplete": false,
+          "categorizer": null
+        },
+        {
+          "id": "business-organisation:class:structural-assignment",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization:structural-assignment--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:structural-assignment"
+        },
+        {
+          "id": "business-organisation:class:missionary-assignment",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization:missionary-assignment--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:missionary-assignment"
+        },
+        {
+          "id": "business-organisation:relation:structural-assignment-member",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:structural-assignment-member:source",
+            "business-organisation:property:structural-assignment-member:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:structural-assignment-member:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-assignment",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:property:structural-assignment-member:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-unit-member",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:structural-assignment-unit",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:structural-assignment-unit:source",
+            "business-organisation:property:structural-assignment-unit:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:structural-assignment-unit:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-assignment",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:structural-assignment-unit:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-unit",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:assigned-to-unit",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "business-organisation:property:assigned-to-unit:source",
+            "business-organisation:property:assigned-to-unit:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:assigned-to-unit:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-unit-member",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:assigned-to-unit:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-unit",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:relation:assigned-to-unit-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "business-organisation:property:assigned-to-unit-derivation:source",
+            "business-organisation:property:assigned-to-unit-derivation:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:assigned-to-unit-derivation:source",
+          "type": "Property",
+          "propertyType": "business-organisation:relation:assigned-to-unit",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:assigned-to-unit-derivation:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:structural-assignment",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:relation:missionary-assignment-member",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:missionary-assignment-member:source",
+            "business-organisation:property:missionary-assignment-member:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:missionary-assignment-member:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-assignment",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:property:missionary-assignment-member:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-unit-member",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:missionary-assignment-unit",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:missionary-assignment-unit:source",
+            "business-organisation:property:missionary-assignment-unit:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:missionary-assignment-unit:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-assignment",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:missionary-assignment-unit:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-unit",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:assigned-to-team",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "business-organisation:property:assigned-to-team:source",
+            "business-organisation:property:assigned-to-team:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:assigned-to-team:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-unit-member",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:assigned-to-team:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-unit",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:relation:assigned-to-team-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "business-organisation:property:assigned-to-team-derivation:source",
+            "business-organisation:property:assigned-to-team-derivation:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:assigned-to-team-derivation:source",
+          "type": "Property",
+          "propertyType": "business-organisation:relation:assigned-to-team",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:assigned-to-team-derivation:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:missionary-assignment",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:class:contract",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization:contract--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:contract"
+        },
+        {
+          "id": "business-organisation:relation:contract-party",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:contract-party:source",
+            "business-organisation:property:contract-party:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:contract-party:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:contract",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:property:contract-party:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:contracting-party",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:generalization-set:human-capability-kinds",
+          "type": "GeneralizationSet",
+          "generalizations": [
+            "business-organisation:generalization:skill--human-capability",
+            "business-organisation:generalization:personal-competence--human-capability"
+          ],
+          "isDisjoint": true,
+          "isComplete": false,
+          "categorizer": null
+        },
+        {
+          "id": "business-organisation:class:site-occupancy",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization:site-occupancy--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:site-occupancy"
+        },
+        {
+          "id": "business-organisation:class:office-registration",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization:office-registration--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:office-registration"
+        },
+        {
+          "id": "business-organisation:relation:occupancy-site",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:occupancy-site:source",
+            "business-organisation:property:occupancy-site:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:occupancy-site:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:site-occupancy",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:property:occupancy-site:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:site",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:occupancy-occupant",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:occupancy-occupant:source",
+            "business-organisation:property:occupancy-occupant:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:occupancy-occupant:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:site-occupancy",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:occupancy-occupant:target",
+          "type": "Property",
+          "propertyType": "core-agents:class:organisation",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:has-site",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "business-organisation:property:has-site:source",
+            "business-organisation:property:has-site:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:has-site:source",
+          "type": "Property",
+          "propertyType": "core-agents:class:organisation",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:has-site:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:site",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:relation:has-site-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "business-organisation:property:has-site-derivation:source",
+            "business-organisation:property:has-site-derivation:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:has-site-derivation:source",
+          "type": "Property",
+          "propertyType": "business-organisation:relation:has-site",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:has-site-derivation:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:site-occupancy",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:relation:registration-office",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:registration-office:source",
+            "business-organisation:property:registration-office:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:registration-office:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:office-registration",
+          "cardinality": "1..*"
+        },
+        {
+          "id": "business-organisation:property:registration-office:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:registered-office",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:registration-organisation",
+          "type": "BinaryRelation",
+          "stereotype": "mediation",
+          "properties": [
+            "business-organisation:property:registration-organisation:source",
+            "business-organisation:property:registration-organisation:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:registration-organisation:source",
+          "type": "Property",
+          "propertyType": "business-organisation:class:office-registration",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:registration-organisation:target",
+          "type": "Property",
+          "propertyType": "core-agents:class:formal-organisation",
+          "cardinality": "1"
+        },
+        {
+          "id": "business-organisation:relation:has-registered-office",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "business-organisation:property:has-registered-office:source",
+            "business-organisation:property:has-registered-office:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:has-registered-office:source",
+          "type": "Property",
+          "propertyType": "core-agents:class:formal-organisation",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:has-registered-office:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:registered-office",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:relation:has-registered-office-derivation",
+          "type": "BinaryRelation",
+          "stereotype": "derivation",
+          "properties": [
+            "business-organisation:property:has-registered-office-derivation:source",
+            "business-organisation:property:has-registered-office-derivation:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:has-registered-office-derivation:source",
+          "type": "Property",
+          "propertyType": "business-organisation:relation:has-registered-office",
+          "cardinality": null
+        },
+        {
+          "id": "business-organisation:property:has-registered-office-derivation:target",
+          "type": "Property",
+          "propertyType": "business-organisation:class:office-registration",
+          "cardinality": null
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "organisational-unit-kinds",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralUnit> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> .",
+          "expected": true
+        },
+        {
+          "id": "structural-unit-kinds",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#LineUnit> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/business-organisation#StaffUnit> .",
+          "expected": true
+        },
+        {
+          "id": "structural-assignment",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> a owl:Class, gufo:Kind . <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "missionary-assignment",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> a owl:Class, gufo:Kind . <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "structural-assignment-member",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesUnitMember> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> . <https://ontograph.dev/cartridges/business-organisation#involvesUnitMember> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesUnitMember> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesUnitMember> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/business-organisation#involvesUnitMember> ] ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "structural-assignment-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesStructuralUnit> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> . <https://ontograph.dev/cartridges/business-organisation#involvesStructuralUnit> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesStructuralUnit> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesStructuralUnit> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "assigned-to-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#isAssignedToUnit> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> . <https://ontograph.dev/cartridges/business-organisation#isAssignedToUnit> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#isAssignedToUnit> rdfs:subPropertyOf gufo:mediates . } <https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#isAssignedToUnit> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "assigned-to-unit-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#isAssignedToUnit> gufo:isDerivedFrom <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> .",
+          "expected": true
+        },
+        {
+          "id": "missionary-assignment-member",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesTeamMember> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> . <https://ontograph.dev/cartridges/business-organisation#involvesTeamMember> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesTeamMember> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesTeamMember> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/business-organisation#involvesTeamMember> ] ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "missionary-assignment-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesMissionaryUnit> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> . <https://ontograph.dev/cartridges/business-organisation#involvesMissionaryUnit> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesMissionaryUnit> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesMissionaryUnit> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "assigned-to-team",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#isAssignedToTeam> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> . <https://ontograph.dev/cartridges/business-organisation#isAssignedToTeam> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#isAssignedToTeam> rdfs:subPropertyOf gufo:mediates . } <https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#isAssignedToTeam> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "assigned-to-team-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#isAssignedToTeam> gufo:isDerivedFrom <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> .",
+          "expected": true
+        },
+        {
+          "id": "contract",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Contract> a owl:Class, gufo:Category . <https://ontograph.dev/cartridges/business-organisation#Contract> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#Contract> a gufo:Kind . }",
+          "expected": true
+        },
+        {
+          "id": "contract-party",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesContractingParty> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#Contract> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#ContractingParty> . <https://ontograph.dev/cartridges/business-organisation#involvesContractingParty> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#Contract> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesContractingParty> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#ContractingParty> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/business-organisation#ContractingParty> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/business-organisation#involvesContractingParty> ] ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#Contract> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "human-capability-kinds",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Skill> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/business-organisation#PersonalCompetence> .",
+          "expected": true
+        },
+        {
+          "id": "site-occupancy",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> a owl:Class, gufo:Kind . <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "office-registration",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> a owl:Class, gufo:Kind . <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "occupancy-site",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesSite> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#Site> . <https://ontograph.dev/cartridges/business-organisation#involvesSite> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesSite> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesSite> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#Site> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/business-organisation#Site> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/business-organisation#involvesSite> ] ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "occupancy-occupant",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesOccupant> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#Organisation> . <https://ontograph.dev/cartridges/business-organisation#involvesOccupant> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesOccupant> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesOccupant> ; owl:onClass <https://ontograph.dev/cartridges/core-agents#Organisation> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "has-site",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#hasSite> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#Organisation> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#Site> . <https://ontograph.dev/cartridges/business-organisation#hasSite> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#hasSite> rdfs:subPropertyOf gufo:mediates . }",
+          "expected": true
+        },
+        {
+          "id": "has-site-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#hasSite> gufo:isDerivedFrom <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> .",
+          "expected": true
+        },
+        {
+          "id": "registration-office",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOffice> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> . <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOffice> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOffice> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOffice> ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOffice> ] ; owl:onClass <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "registration-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOrganisation> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> . <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOrganisation> rdfs:subPropertyOf gufo:mediates . <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOrganisation> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/business-organisation#involvesRegisteredOrganisation> ; owl:onClass <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "has-registered-office",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#hasRegisteredOffice> a owl:ObjectProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> ; rdfs:range <https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> . <https://ontograph.dev/cartridges/business-organisation#hasRegisteredOffice> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#hasRegisteredOffice> rdfs:subPropertyOf gufo:mediates . }",
+          "expected": true
+        },
+        {
+          "id": "has-registered-office-derivation",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#hasRegisteredOffice> gufo:isDerivedFrom <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> .",
+          "expected": true
+        },
+        {
+          "id": "no-contract-specific-founding-relation",
+          "pattern": "?p rdfs:domain <https://ontograph.dev/cartridges/business-organisation#Contract> ; rdfs:subPropertyOf gufo:wasCreatedIn .",
+          "expected": false
+        },
+        {
+          "id": "projection-has-no-named-individuals",
+          "pattern": "?individual a owl:NamedIndividual .",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "cartridges/business-organisation/gufo/business-organisation.ttl": "sha256:0996495e45b7919f841132668541858323e135640634779c29f62aea7de7be85",
+        "cartridges/business-organisation/gufo/business-organisation.links.ttl": "sha256:c22c1057da1e33d986b127174efd7abbe2f1b5e35e3bd06eae700b413e7a8616",
+        "cartridges/business-organisation/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408",
+        "cartridges/business-organisation/cartridge.json": "sha256:cb081a8f3af36cba1d07b70ab8ac761290f1d438a7ce80a5701870f375c7b9b6",
+        "cartridges/business-organisation/README.md": "sha256:97de25db167cedc2b8a84a64149f201238f177cd12566638cc8bc840900731dc"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "id": "positive",
+      "path": "fixtures/ontouml-canon-validation/generalization-set-positive.json",
+      "sha256": "sha256:bd663ca3598120d697d04a9f5dea119d7fd4b4833f70b4d258f24d820fcd05b2",
+      "expectedStatus": "pass",
+      "expectedTextExit": 0
+    },
+    {
+      "id": "negative",
+      "path": "fixtures/ontouml-canon-validation/generalization-set-negative.json",
+      "sha256": "sha256:5743ab039e42bfde4abe75cf0e08624223ae6477f609972204b8b59c197f3835",
+      "expectedStatus": "fail",
+      "expectedTextExit": 66
+    },
+    {
+      "id": "ambiguous",
+      "path": "fixtures/ontouml-canon-validation/generalization-set-ambiguous.json",
+      "sha256": "sha256:eb21996b4c0c148e7141b2be48433e8ef90baaaeb4f778bd6709b6bd90c26c30",
+      "expectedStatus": "review-needed",
+      "expectedTextExit": 0
+    }
+  ],
+  "formalControl": {
+    "issue": "https://github.com/governance-foundation/ontograph-research/issues/880",
+    "sourceCommit": "38ba6ba7274cade7975ed8ae7a454a0afc617843",
+    "pendingRows": [
+      "MATRIX-ITEM-038",
+      "MATRIX-ITEM-051",
+      "MATRIX-ITEM-052",
+      "MATRIX-ITEM-053",
+      "MATRIX-ITEM-101"
+    ],
+    "status": "blocked: no governed formal expressions or no-expression findings recorded under research #880"
+  },
+  "declaredLimits": [
+    {
+      "id": "F1-SOURCE-RECORD-IDENTITY",
+      "kind": "source-document-representation",
+      "cases": [
+        "core-roles-relators",
+        "business-organisation"
+      ],
+      "detail": "Relationship-end, derivation and set record IDs and their presentation order remain source-local; the checked directional RDF and lower bounds must survive."
+    },
+    {
+      "id": "F1-INCOMPLETE-VS-UNSPECIFIED",
+      "kind": "representation-loss",
+      "cases": [
+        "core-roles-relators",
+        "business-organisation"
+      ],
+      "detail": "An unset completeness flag and explicit false completeness both produce no covering axiom; retain the distinct source flags, member records and asserted disjointness."
+    },
+    {
+      "id": "F1-FOUNDING-PROSE",
+      "kind": "unmodelled-source-prose",
+      "cases": [
+        "business-organisation"
+      ],
+      "detail": "No Contract-specific creation relation or dated population witness is declared. Any inherited SocialRelator founding type stays distinct from business model assertions."
+    },
+    {
+      "id": "F1-POPULATION-WITNESS",
+      "kind": "unavailable-population",
+      "cases": [
+        "core-roles-relators",
+        "business-organisation"
+      ],
+      "detail": "No instance files are declared. No modal dependence, temporal fact, exhaustiveness, or distinct-party population verdict is made."
+    },
+    {
+      "id": "F1-SIDE-CAR",
+      "kind": "artifact-boundary",
+      "cases": [
+        "core-roles-relators",
+        "business-organisation"
+      ],
+      "detail": "The connection manifests contain no connection rows. Package dependency and link-ontology imports do not count as mediation or material facts."
+    },
+    {
+      "id": "F1-FORMAL-AUTHORITY",
+      "kind": "blocked-research-authority",
+      "cases": [
+        "core-roles-relators",
+        "business-organisation"
+      ],
+      "detail": "The available Batch 029 reports exercise governed supplied evidence only. Formal #880 rows and phase lifecycle validation remain open."
+    }
+  ]
+}

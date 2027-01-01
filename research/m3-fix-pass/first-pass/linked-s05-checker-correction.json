@@ -1,0 +1,97 @@
+{
+  "candidate": {
+    "archiveSha256": "sha256:e11e407544b80147d8b963623acb00dcb0e5c53a0dacc8d15a13031d4d11fcbd",
+    "binarySha256": "sha256:f0da2c5da34d1030d619627661183d21e0ab9669ffcf50868a52b9dc3cb41403",
+    "manifestSha256": "sha256:1cdd341153b36dbf98e83966faf365ec3f7db492c3f29af2096f2907faabab80",
+    "sourceCommit": "13dfba78c5946459ba6937fee999290f9c1af4a6"
+  },
+  "checkerCorrection": {
+    "expectedStatuses": {
+      "denied": 404,
+      "stale": 409
+    },
+    "issue": 3957,
+    "mergeCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+    "originalFailingResponseRetained": false,
+    "pullRequest": "https://github.com/governance-foundation/ontograph/pull/3975",
+    "reason": "The first checker excluded HTTP 404 although the installed API's Denied response deliberately uses HTTP 404. The checker now verifies the exact HTTP status and identical CLI/API body.",
+    "sourceCommit": "f750e63efad69654f459d3e08dbec2867c11c723",
+    "supplementalDenialSha256": "sha256:4cc1832af192c0fda0fdb097bab309859da10fe0ef0938535d856709852c3959"
+  },
+  "exit": 1,
+  "failure": "Bound S05 submit did not refuse denied on both surfaces",
+  "failureStage": "linked-predecessor-refusal checker",
+  "nativeAcceptanceSha256": "sha256:ce0715b2b3bd52a3aa7b4ed8d0fc8eb560aea4a876683ee5f4cff3a7a2eb1b9d",
+  "outcome": "failed",
+  "positiveNativeObservations": {
+    "foreignReceiptStatusObserved": 404,
+    "governedReadbackUnchangedAfterRecovery": true,
+    "httpProbes": {
+      "base": [
+        {
+          "body": "",
+          "input": "{\"reference\":\"P-17\"}",
+          "status": 204
+        },
+        {
+          "body": "",
+          "input": "{}",
+          "status": 204
+        },
+        {
+          "body": "{\"error\":\"reference_type\"}",
+          "input": "{\"reference\":17}",
+          "status": 400
+        },
+        {
+          "body": "{\"error\":\"request_type\"}",
+          "input": "null",
+          "status": 400
+        }
+      ],
+      "required": [
+        {
+          "body": "",
+          "input": "{\"reference\":\"P-17\"}",
+          "status": 204
+        },
+        {
+          "body": "{\"error\":\"reference_required\"}",
+          "input": "{}",
+          "status": 400
+        },
+        {
+          "body": "{\"error\":\"reference_type\"}",
+          "input": "{\"reference\":17}",
+          "status": 400
+        },
+        {
+          "body": "{\"error\":\"request_type\"}",
+          "input": "null",
+          "status": 400
+        }
+      ]
+    },
+    "predecessor": {
+      "assertionRef": "assertion:resolved-temporal-end:20092a8dcfe7619212bc87808634bac3ab14065cf231f762b9b44ff70e323bce",
+      "commandKey": "93be2ab622ec357c2c8ad07137a70c28ee419dc9f0ed78e3c4fa589ee0a13a8f",
+      "packageRef": "package:ga-1-appointment",
+      "promotionRef": "promotion:candidate-c98174e7f3fa14b5f0337f89f3a97e4671750232aa9c13aac767ea2d6880439a",
+      "receiptDigest": "sha256:36306b1c27da4a1a769ae8423dda327aa4de980c87decdf16105390dcd4e045a",
+      "versionRef": "version:candidate-ef510bb383de9acbcf894a983bee319311774f38349f82a29f085385c2c3bc4e"
+    },
+    "recovery": [
+      {
+        "disposition": "expired",
+        "generation": 1
+      },
+      {
+        "disposition": "succeeded",
+        "generation": 2
+      }
+    ],
+    "retainedReceiptAndArtifactMatchedBothSurfaces": true
+  },
+  "recordedAt": "2026-12-15T09:46:38+11:00",
+  "wrapperSha256": "sha256:b3ecf2a90200cd62a36205e1be6dbbcb2404e3cf0e0917102d2839bd90ef441a"
+}

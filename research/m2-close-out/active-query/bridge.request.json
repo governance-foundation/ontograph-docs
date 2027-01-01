@@ -1,0 +1,44 @@
+{
+  "cartridges": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:example-agents",
+      "contentDigest": "sha256:20322b69b6d78f0a8c2e9b112494e72f24c2e3278e1bf98a994411cef1c139e8",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "example-agents"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:example-places",
+      "contentDigest": "sha256:3c079c6636e8a207f990f98e390e24046b94d708f31da668eb165088a97ce79e",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "example-places"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:example-staffing",
+      "contentDigest": "sha256:e2964cd9894ab21412d3f0f9481211a153afb5aaf923f37ddea3df531ad76286",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "example-staffing"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:m2-decision-bridge",
+      "contentDigest": "sha256:25e2ea52a95b8cf5dbf03f0e1c93825011888f308d98fa1500db03c38293f390",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "m2-decision-bridge"
+    }
+  ],
+  "questions": [
+    {
+      "from": "example-staffing:class:employee",
+      "to": "example-agents:class:person"
+    },
+    {
+      "from": "example-staffing:class:contractor",
+      "to": "example-agents:class:worker"
+    }
+  ],
+  "schemaVersion": "ontograph.cartridge.active-query-request.v1",
+  "workspace": "declared-link-workspace"
+}

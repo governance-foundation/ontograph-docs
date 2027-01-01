@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "core-time-events:class:atomic-event"
+      ],
+      "id": "pilot:core-time-events-snapshot-b",
+      "name": "Workshop Opening"
+    }
+  ],
+  "modelRef": "core-time-events:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}

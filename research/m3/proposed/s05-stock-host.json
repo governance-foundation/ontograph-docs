@@ -1,0 +1,63 @@
+{
+  "recordedAt": "2026-12-15T00:26:30+11:00",
+  "platform": "x86_64-linux",
+  "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121",
+  "pinLockDigest": "sha256:942d2934bea58563c169c0c0d80491c19a8a16862f418c4f9f238d53ac2b569c",
+  "custodyBefore": {
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4"
+  },
+  "custodyAfter": {
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4"
+  },
+  "driver": {
+    "path": "scripts/run_installed_ontouml_regeneration_acceptance.py",
+    "sha256": "sha256:3507f1a59fecdee388d5fdc081f620db13245ea2f08f9daa8749f0fd95c637ba",
+    "exit": 1
+  },
+  "tools": {
+    "hostFiles": {
+      "expected": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      },
+      "observed": {
+        "/usr/bin/bwrap": "sha256:523da3e7399044be5163aee6f57a77a6bef7454376e28f0a0627920bae1b76b6",
+        "/usr/bin/prlimit": "sha256:519775de741acb1f41b8ca8b09d1af7372f7499211f90e6b5ec36e5bf9c4e78f",
+        "/lib64/ld-linux-x86-64.so.2": "sha256:8ca1a184ad6a9326fa2a9aca9b21e78ee73b74eaf2970ee92131e17b1ba531df",
+        "/usr/lib/x86_64-linux-gnu/libdl.so.2": "sha256:bfff839f584e06fb3210ce4411761cdc5c94817e46b61eaabdb83b5bfdf0ee43",
+        "/usr/lib/x86_64-linux-gnu/libstdc++.so.6": "sha256:131f4348936e57fe0dbc4aa5ea3cf6299795bee082349be9d5bd5adf595ca768",
+        "/usr/lib/x86_64-linux-gnu/libm.so.6": "sha256:5b6e6e88a31ee02d3b4587bdfe7a116a4cb21b941b1b3af09d03ff59b2212cb0",
+        "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1": "sha256:e898b75d98406c52d1297317440c172d435f2f2d8edfe0cc067681a990923343",
+        "/usr/lib/x86_64-linux-gnu/libpthread.so.0": "sha256:3d3a29603c8a8cd39b6207a2efa5feaa21f8a24d28bd6e58f8c250f7d4f6521c",
+        "/usr/lib/x86_64-linux-gnu/libc.so.6": "sha256:84039e504775f21108120293af37094656c586ae974c9b9b13aae26463e4a476"
+      }
+    },
+    "node": "sha256:7fde7b8afa198da66257f42ee2001d874c7355631e6d1579a5fb5ef1f246df4c",
+    "typescript": "sha512:cb64efbb14993c3c906a490544f6472859be28a56a222b1d83dfc26709bd7edbca5cb3fc3515a3dfcfce0e335baf8dd2b285ea36e022b047f519d0b1a9671d07"
+  },
+  "rawAcceptanceDigest": "sha256:c6c358fd1a781d6eadae11872726fe26316dbd842a0df30e45b0502a5457d273",
+  "outcome": "failed",
+  "oracle": {
+    "bytes": "sha256:df5ef75e8bcaf2186cadf69b89d39f924b904fbe993727d48db1cbc8d9a53344",
+    "http": "sha256:f6ad743e4b170a337613632320b677f6accbb8020c6411168ab18e15e9fade3d"
+  },
+  "hostDescriptorDigest": "sha256:33a2a8205664d77a0a48a6512bfc5fd8c66622e40c1504236fdd6c8f152b53fa",
+  "available": true,
+  "controls": {
+    "authority": [
+      "foreignMissingReceipt"
+    ]
+  },
+  "failureDiagnosticDigest": "109149a916241522794f86f90f9eaba6c83e5ab9b1f9d153a98984e5edb611c6"
+}

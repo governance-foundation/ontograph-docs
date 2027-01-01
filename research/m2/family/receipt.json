@@ -1,0 +1,346 @@
+{
+  "binary": {
+    "archiveSha256": "sha256:12b192c0e4577014eb35298d0419fb3d046b3577f9bf2fe2590db7aeec275de3",
+    "binarySha256": "sha256:33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369",
+    "manifestSha256": "sha256:f241f5383a320b3860968d49e98b023256c1abd55ffa9a0225c9921a91b44e4a",
+    "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d",
+    "targetTriple": "x86_64-linux"
+  },
+  "cases": [
+    {
+      "adverseControl": {
+        "exitCode": 0,
+        "findings": [
+          {
+            "justification": "gUFO's XSD point properties have xsd:date or xsd:dateTimeStamp ranges.",
+            "message": "\"2026-04-03T12:00:00\" is not a valid xsd:dateTimeStamp lexical form",
+            "relatedRefs": [],
+            "ruleId": "OG-GUFO-TEMPORAL-VALUE",
+            "severity": "error",
+            "sourcePointer": "/temporalValues/0/valueLiteral",
+            "sourceRef": "fixture:start"
+          }
+        ],
+        "graphSha256": null,
+        "inputInstanceSha256": "sha256:5c1ce763952bc2d06044f4f8a4c16d8054ddc31a170028d2fcf0a6c97269a47f",
+        "inputModelSha256": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+        "pass": true,
+        "requestSha256": "sha256:900d727c6c731fa02b2059271c3e32d093c96bf3eb79913fefadf254df9ee83a",
+        "status": "rejected",
+        "stdoutSha256": "sha256:4bd79a58c72ab9b5aadba7aa28beb58c63a5effb7a2706205aa03d3e1f7ceba7"
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+        "version": "0.1.0"
+      },
+      "fixture": "dated-event.json",
+      "model": "cartridges/core-time-events/models/core-time-events.json",
+      "pass": true,
+      "projection": {
+        "checks": [
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:opening",
+              "rdf:type",
+              "core-time-events:class:atomic-event"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:opening",
+              "gufo:hasBeginPointInXSDDateTimeStamp",
+              {
+                "datatype": "dateTimeStamp",
+                "literal": "2026-04-03T12:00:00+00:00"
+              }
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:opening",
+              "gufo:hasEndPointInXSDDateTimeStamp",
+              {
+                "datatype": "dateTimeStamp",
+                "literal": "2026-04-03T12:30:00+00:00"
+              }
+            ]
+          }
+        ],
+        "exitCode": 0,
+        "findings": [],
+        "graphSha256": "sha256:8a0ca852377d6c3b7d61a70defe04b7628bd75a4b6e5e30c2867eb9db92cedda",
+        "inputInstanceSha256": "sha256:51bb11e7c45ec0332a9dd381cecc56d738c4455841dbb15c07469c9de1bf2779",
+        "inputModelSha256": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+        "pass": true,
+        "requestSha256": "sha256:4031fcc0febc643fa0260cbf89746cf9652b6d61e003c90ffc22df4ce2328ffe",
+        "status": "projected",
+        "stdoutSha256": "sha256:80fa39297950797d292b350a42edabfa2fc283d30aa0645d03c496cffefb79ea"
+      }
+    },
+    {
+      "adverseControl": {
+        "exitCode": 0,
+        "findings": [
+          {
+            "justification": "A situation must be one of gUFO's five kinds, use only that kind's fields, and refer to model elements and individuals that fit it.",
+            "message": "partRef/wholeRef do not instantiate the relation's part/whole classes",
+            "relatedRefs": [],
+            "ruleId": "OG-GUFO-SITUATION",
+            "severity": "error",
+            "sourcePointer": "/individuals/5/situation",
+            "sourceRef": "fixture:membership-1"
+          }
+        ],
+        "graphSha256": null,
+        "inputInstanceSha256": "sha256:d49f3fa9800e61b1dc5c0d7db8faee87bf401f635f2437578d147ba84dab4cf4",
+        "inputModelSha256": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+        "pass": true,
+        "requestSha256": "sha256:3388b85e0e73e39698421359c273b4f07e949da1e99fae1c5fd27bfe8c50f8df",
+        "status": "rejected",
+        "stdoutSha256": "sha256:f04483eddaf0025ba0821c50000d5448091ec2312121f528b046b9233b53963c"
+      },
+      "cartridgePin": {
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+        "version": "0.1.0"
+      },
+      "fixture": "agents-situations.json",
+      "model": "cartridges/core-agents/models/core-agents.json",
+      "pass": true,
+      "projection": {
+        "checks": [
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "rdf:type",
+              "core-agents:class:person"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-2",
+              "rdf:type",
+              "core-agents:class:person"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "gufo:standsInQualifiedInstantiation",
+              "fixture:living"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "gufo:standsInQualifiedInstantiation",
+              "fixture:deceased"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:living",
+              "gufo:concernsNonRigidType",
+              "core-agents:class:living-person"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:deceased",
+              "gufo:concernsNonRigidType",
+              "core-agents:class:deceased-person"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:living",
+              "gufo:hasEndPointInXSDDate",
+              {
+                "datatype": "date",
+                "literal": "2026-01-03"
+              }
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:deceased",
+              "gufo:hasBeginPointInXSDDate",
+              {
+                "datatype": "date",
+                "literal": "2026-01-04"
+              }
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "gufo:standsInQualifiedParthood",
+              "fixture:membership-1"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-2",
+              "gufo:standsInQualifiedParthood",
+              "fixture:membership-2"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:membership-1",
+              "gufo:concernsTemporaryWhole",
+              "fixture:collective"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:membership-2",
+              "gufo:concernsTemporaryWhole",
+              "fixture:collective"
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:membership-1",
+              "gufo:hasBeginPointInXSDDate",
+              {
+                "datatype": "date",
+                "literal": "2025-02-01"
+              }
+            ]
+          },
+          {
+            "expectedPresent": true,
+            "pass": true,
+            "pattern": [
+              "fixture:membership-1",
+              "gufo:hasEndPointInXSDDate",
+              {
+                "datatype": "date",
+                "literal": "2025-03-01"
+              }
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "rdf:type",
+              "core-agents:class:living-person"
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "rdf:type",
+              "core-agents:class:deceased-person"
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "gufo:isCollectionMemberOf",
+              "fixture:collective"
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "owl:sameAs",
+              "fixture:sam-2"
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-1",
+              "core-agents:relation:member-of-collective",
+              "fixture:collective"
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-2",
+              "core-agents:relation:member-of-collective",
+              "fixture:collective"
+            ]
+          },
+          {
+            "expectedPresent": false,
+            "pass": true,
+            "pattern": [
+              "fixture:sam-2",
+              "owl:sameAs",
+              "fixture:sam-1"
+            ]
+          },
+          {
+            "distinct": [
+              "fixture:sam-1",
+              "fixture:sam-2"
+            ],
+            "pass": true
+          }
+        ],
+        "exitCode": 0,
+        "findings": [],
+        "graphSha256": "sha256:502a262204a330130734483e6c36ae7702fb732cce8caff09fd1e2e6a932e214",
+        "inputInstanceSha256": "sha256:e248c073f1dfc2050faaffe523ff5603387638b059ca7afccd14d285514a3a75",
+        "inputModelSha256": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+        "pass": true,
+        "requestSha256": "sha256:3c89eddfb197a6d7b25a2ed98c6b7f651e26f2cb06d3aba8f531c16fb73dfed4",
+        "status": "projected",
+        "stdoutSha256": "sha256:64145d01864db6c07c576ba97110a755a180bf90f2c13871f7fb9ec76106ed5a"
+      }
+    }
+  ],
+  "checkScriptSha256": "sha256:5157daab75a312f5faa86fe57e8ab29f51e996a61929c9d16c4004af931a61e2",
+  "expectationsSha256": "sha256:43a972a43b4825587042f87e380a7d3d4b2676bdb9a50dee2b28da540f9b6918",
+  "fixtureCommit": "6e793c7e6eef099ece656c178b47ee3e7cdca778",
+  "modelSourceCommit": "cefaeb9f95352be9430aa9153cb6c872b5206d34",
+  "observedAt": "2026-12-14T19:15:09+11:00",
+  "rdflib": "7.6.0"
+}

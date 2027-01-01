@@ -1,0 +1,4912 @@
+{
+  "cases": [
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  "1H9APOGFS_j2pNyc",
+                  "MH9APOGFS_j2pNyP"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "1H9APOGFS_j2pNyY",
+                  "1H9APOGFS_j2pNyZ",
+                  "1H9APOGFS_j2pNya",
+                  "1H9APOGFS_j2pNyd",
+                  "1H9APOGFS_j2pNye",
+                  "1H9APOGFS_j2pNyg",
+                  "1H9APOGFS_j2pNyh",
+                  "1H9APOGFS_j2pNyi",
+                  "1H9APOGFS_j2pNyj",
+                  "1H9APOGFS_j2pNyk",
+                  "2H9APOGFS_j2pNyU",
+                  "2H9APOGFS_j2pNyV",
+                  "2H9APOGFS_j2pNyW",
+                  "MH9APOGFS_j2pNyN"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "1H9APOGFS_j2pNyY",
+                  "1H9APOGFS_j2pNyZ",
+                  "1H9APOGFS_j2pNya",
+                  "1H9APOGFS_j2pNyd",
+                  "1H9APOGFS_j2pNye",
+                  "1H9APOGFS_j2pNyg",
+                  "1H9APOGFS_j2pNyh",
+                  "1H9APOGFS_j2pNyi",
+                  "1H9APOGFS_j2pNyj",
+                  "1H9APOGFS_j2pNyk",
+                  "2H9APOGFS_j2pNyR",
+                  "2H9APOGFS_j2pNyT",
+                  "2H9APOGFS_j2pNyU",
+                  "2H9APOGFS_j2pNyV",
+                  "2H9APOGFS_j2pNyW",
+                  "MH9APOGFS_j2pNyN"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "1H9APOGFS_j2pNyb",
+              "/elements/10/propertyType"
+            ],
+            [
+              "1H9APOGFS_j2pNyf",
+              "/elements/14/propertyType"
+            ]
+          ],
+          "observed": [
+            [
+              "1H9APOGFS_j2pNyb",
+              "/elements/10/propertyType"
+            ],
+            [
+              "1H9APOGFS_j2pNyf",
+              "/elements/14/propertyType"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/bank-account2013/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "bank-account2013",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  "1H9APOGFS_j2pNyc",
+                  "MH9APOGFS_j2pNyP"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "1H9APOGFS_j2pNyY",
+                  "1H9APOGFS_j2pNyZ",
+                  "1H9APOGFS_j2pNya",
+                  "1H9APOGFS_j2pNyd",
+                  "1H9APOGFS_j2pNye",
+                  "1H9APOGFS_j2pNyg",
+                  "1H9APOGFS_j2pNyh",
+                  "1H9APOGFS_j2pNyi",
+                  "1H9APOGFS_j2pNyj",
+                  "1H9APOGFS_j2pNyk",
+                  "2H9APOGFS_j2pNyU",
+                  "2H9APOGFS_j2pNyV",
+                  "2H9APOGFS_j2pNyW",
+                  "MH9APOGFS_j2pNyN"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "1H9APOGFS_j2pNyY",
+                  "1H9APOGFS_j2pNyZ",
+                  "1H9APOGFS_j2pNya",
+                  "1H9APOGFS_j2pNyd",
+                  "1H9APOGFS_j2pNye",
+                  "1H9APOGFS_j2pNyg",
+                  "1H9APOGFS_j2pNyh",
+                  "1H9APOGFS_j2pNyi",
+                  "1H9APOGFS_j2pNyj",
+                  "1H9APOGFS_j2pNyk",
+                  "2H9APOGFS_j2pNyR",
+                  "2H9APOGFS_j2pNyT",
+                  "2H9APOGFS_j2pNyU",
+                  "2H9APOGFS_j2pNyV",
+                  "2H9APOGFS_j2pNyW",
+                  "MH9APOGFS_j2pNyN"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "1H9APOGFS_j2pNyb",
+              "/elements/10/propertyType"
+            ],
+            [
+              "1H9APOGFS_j2pNyf",
+              "/elements/14/propertyType"
+            ]
+          ],
+          "observed": [
+            [
+              "1H9APOGFS_j2pNyb",
+              "/elements/10/propertyType"
+            ],
+            [
+              "1H9APOGFS_j2pNyf",
+              "/elements/14/propertyType"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/bank-account2013/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  ".55V0LmGAqACkA.6",
+                  "0Ue10LmGAqACkA_l",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "Gw.10LmGAqACkA_3",
+                  "I_e10LmGAqACkA_u",
+                  "PbZwSzmGAqACkBC5",
+                  "Sz.10LmGAqACkBAA",
+                  "TFodiZmD.AAAAQeR",
+                  "Uf0m0LmGAqACkAtB",
+                  "dLyV0LmGAqACkA9x",
+                  "lROl0LmGAqACkA6w",
+                  "nUJV0LmGAqACkA.r",
+                  "siCV0LmGAqACkA9i",
+                  "w4WV0LmGAqACkA.D",
+                  "yCeV0LmGAqACkA.S"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "8W3ZiZmD.AAAAQW0",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "PbZwSzmGAqACkBC5",
+                  "Tan1iZmD.AAAAQcm",
+                  "Uf0m0LmGAqACkAtB",
+                  "X829iZmD.AAAAQf7",
+                  "cChjiZmD.AAAAQhS",
+                  "fBJgSzmGAqACkBAP",
+                  "fNXZiZmD.AAAAQWt",
+                  "lROl0LmGAqACkA6w",
+                  "no8t0LmGAqACkBFp",
+                  "tZA9iZmD.AAAAQfm"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capacity",
+                  "core-qualities-measurement:class:disposition",
+                  "core-qualities-measurement:class:salary"
+                ],
+                "matchedModelElementIds": [
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "EqIsWLmGAqACkBaS",
+                  "PbZwSzmGAqACkBC5",
+                  "Uf0m0LmGAqACkAtB",
+                  "lROl0LmGAqACkA6w"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:owned-object",
+                  "core-resources-objects:class:owner",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object",
+                  "core-resources-objects:class:resource"
+                ],
+                "matchedModelElementIds": [
+                  "8W3ZiZmD.AAAAQW0",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "PbZwSzmGAqACkBC5",
+                  "Tan1iZmD.AAAAQcm",
+                  "Uf0m0LmGAqACkAtB",
+                  "X829iZmD.AAAAQf7",
+                  "lROl0LmGAqACkA6w",
+                  "no8t0LmGAqACkBFp",
+                  "tZA9iZmD.AAAAQfm"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:object-location",
+                  "core-location:class:person-location",
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "EqIsWLmGAqACkBaS",
+                  "PbZwSzmGAqACkBC5",
+                  "Uf0m0LmGAqACkAtB",
+                  "lROl0LmGAqACkA6w"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:contracting-party",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:registered-office",
+                  "business-organisation:class:site",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "8W3ZiZmD.AAAAQW0",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "PbZwSzmGAqACkBC5",
+                  "Tan1iZmD.AAAAQcm",
+                  "Uf0m0LmGAqACkAtB",
+                  "X829iZmD.AAAAQf7",
+                  "cChjiZmD.AAAAQhS",
+                  "fBJgSzmGAqACkBAP",
+                  "fNXZiZmD.AAAAQWt",
+                  "lROl0LmGAqACkA6w",
+                  "no8t0LmGAqACkBFp",
+                  "tZA9iZmD.AAAAQfm"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "projected-with-findings",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "E1cPizmGAqACkA.g",
+              "/elements/2/propertyType"
+            ],
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "observed": [
+            [
+              "E1cPizmGAqACkA.g",
+              "/elements/2/propertyType"
+            ],
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": true,
+        "queries": [],
+        "raw": "raw/oliveira2026mortgage/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": []
+        },
+        "statusMatches": true,
+        "surface": "api",
+        "validators": {
+          "computed": true,
+          "gufoshapes": {
+            "conforms": true,
+            "results": [],
+            "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+          },
+          "pellet": {
+            "consistent": true,
+            "tool": "Pellet via owlready2 0.51",
+            "unsatisfiable": []
+          }
+        }
+      },
+      "caseRef": "oliveira2026mortgage",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  ".55V0LmGAqACkA.6",
+                  "0Ue10LmGAqACkA_l",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "Gw.10LmGAqACkA_3",
+                  "I_e10LmGAqACkA_u",
+                  "PbZwSzmGAqACkBC5",
+                  "Sz.10LmGAqACkBAA",
+                  "TFodiZmD.AAAAQeR",
+                  "Uf0m0LmGAqACkAtB",
+                  "dLyV0LmGAqACkA9x",
+                  "lROl0LmGAqACkA6w",
+                  "nUJV0LmGAqACkA.r",
+                  "siCV0LmGAqACkA9i",
+                  "w4WV0LmGAqACkA.D",
+                  "yCeV0LmGAqACkA.S"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "8W3ZiZmD.AAAAQW0",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "PbZwSzmGAqACkBC5",
+                  "Tan1iZmD.AAAAQcm",
+                  "Uf0m0LmGAqACkAtB",
+                  "X829iZmD.AAAAQf7",
+                  "cChjiZmD.AAAAQhS",
+                  "fBJgSzmGAqACkBAP",
+                  "fNXZiZmD.AAAAQWt",
+                  "lROl0LmGAqACkA6w",
+                  "no8t0LmGAqACkBFp",
+                  "tZA9iZmD.AAAAQfm"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capacity",
+                  "core-qualities-measurement:class:disposition",
+                  "core-qualities-measurement:class:salary"
+                ],
+                "matchedModelElementIds": [
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "EqIsWLmGAqACkBaS",
+                  "PbZwSzmGAqACkBC5",
+                  "Uf0m0LmGAqACkAtB",
+                  "lROl0LmGAqACkA6w"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:owned-object",
+                  "core-resources-objects:class:owner",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object",
+                  "core-resources-objects:class:resource"
+                ],
+                "matchedModelElementIds": [
+                  "8W3ZiZmD.AAAAQW0",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "PbZwSzmGAqACkBC5",
+                  "Tan1iZmD.AAAAQcm",
+                  "Uf0m0LmGAqACkAtB",
+                  "X829iZmD.AAAAQf7",
+                  "lROl0LmGAqACkA6w",
+                  "no8t0LmGAqACkBFp",
+                  "tZA9iZmD.AAAAQfm"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:object-location",
+                  "core-location:class:person-location",
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "EqIsWLmGAqACkBaS",
+                  "PbZwSzmGAqACkBC5",
+                  "Uf0m0LmGAqACkAtB",
+                  "lROl0LmGAqACkA6w"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:contracting-party",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:registered-office",
+                  "business-organisation:class:site",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "8W3ZiZmD.AAAAQW0",
+                  "AlVF0LmGAqACkA5F",
+                  "Eh.F0LmGAqACkA4r",
+                  "PbZwSzmGAqACkBC5",
+                  "Tan1iZmD.AAAAQcm",
+                  "Uf0m0LmGAqACkAtB",
+                  "X829iZmD.AAAAQf7",
+                  "cChjiZmD.AAAAQhS",
+                  "fBJgSzmGAqACkBAP",
+                  "fNXZiZmD.AAAAQWt",
+                  "lROl0LmGAqACkA6w",
+                  "no8t0LmGAqACkBFp",
+                  "tZA9iZmD.AAAAQfm"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "projected-with-findings",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "E1cPizmGAqACkA.g",
+              "/elements/2/propertyType"
+            ],
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "observed": [
+            [
+              "E1cPizmGAqACkA.g",
+              "/elements/2/propertyType"
+            ],
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": true,
+        "queries": [],
+        "raw": "raw/oliveira2026mortgage/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": []
+        },
+        "statusMatches": true,
+        "surface": "cli",
+        "validators": {
+          "computed": true,
+          "gufoshapes": {
+            "conforms": true,
+            "results": [],
+            "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+          },
+          "pellet": {
+            "consistent": true,
+            "tool": "Pellet via owlready2 0.51",
+            "unsatisfiable": []
+          }
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": true,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "observed-only (fallback)",
+          "observed": {
+            "computed": true,
+            "gufoshapes": {
+              "conforms": true,
+              "results": [],
+              "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+            },
+            "pellet": {
+              "consistent": true,
+              "tool": "Pellet via owlready2 0.51",
+              "unsatisfiable": []
+            }
+          }
+        },
+        "cli": {
+          "mode": "observed-only (fallback)",
+          "observed": {
+            "computed": true,
+            "gufoshapes": {
+              "conforms": true,
+              "results": [],
+              "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+            },
+            "pellet": {
+              "consistent": true,
+              "tool": "Pellet via owlready2 0.51",
+              "unsatisfiable": []
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:organisation",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  "NEhdG06GAqACHRW2"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [
+                  "core-time-events:class:atomic-event",
+                  "core-time-events:class:complex-event",
+                  "core-time-events:class:event",
+                  "core-time-events:class:participation"
+                ],
+                "matchedModelElementIds": [
+                  "T6M9G06GAqACHRZM",
+                  "YBK9G06GAqACHRZY"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:agent-participation",
+                  "core-roles-relators:class:claim",
+                  "core-roles-relators:class:commitment",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "FhFdG06GAqACHRXS",
+                  "NEhdG06GAqACHRW2",
+                  "P1HdG06GAqACHRYQ",
+                  "T6M9G06GAqACHRZM",
+                  "YBK9G06GAqACHRZY",
+                  "YGZdG06GAqACHRXG",
+                  "lT9dG06GAqACHRX4",
+                  "tVLdG06GAqACHRYE",
+                  "y5VdG06GAqACHRXi"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capability",
+                  "core-qualities-measurement:class:disposition"
+                ],
+                "matchedModelElementIds": [
+                  "NEhdG06GAqACHRW2",
+                  "P1HdG06GAqACHRYQ",
+                  "tVLdG06GAqACHRYE"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:owned-object",
+                  "core-resources-objects:class:owner",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object",
+                  "core-resources-objects:class:resource"
+                ],
+                "matchedModelElementIds": [
+                  "FhFdG06GAqACHRXS",
+                  "NEhdG06GAqACHRW2",
+                  "YGZdG06GAqACHRXG",
+                  "y5VdG06GAqACHRXi"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "NEhdG06GAqACHRW2"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:contracting-party",
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:registered-office",
+                  "business-organisation:class:site",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:training"
+                ],
+                "matchedModelElementIds": [
+                  "FhFdG06GAqACHRXS",
+                  "IfB9G06GAqACHRZ6",
+                  "NEhdG06GAqACHRW2",
+                  "T6M9G06GAqACHRZM",
+                  "YBK9G06GAqACHRZY",
+                  "YGZdG06GAqACHRXG",
+                  "g9e9G06GAqACHRZu",
+                  "lT9dG06GAqACHRX4",
+                  "y5VdG06GAqACHRXi"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "observed": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/guarino2018rea/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "guarino2018rea",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:organisation",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  "NEhdG06GAqACHRW2"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [
+                  "core-time-events:class:atomic-event",
+                  "core-time-events:class:complex-event",
+                  "core-time-events:class:event",
+                  "core-time-events:class:participation"
+                ],
+                "matchedModelElementIds": [
+                  "T6M9G06GAqACHRZM",
+                  "YBK9G06GAqACHRZY"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:agent-participation",
+                  "core-roles-relators:class:claim",
+                  "core-roles-relators:class:commitment",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "FhFdG06GAqACHRXS",
+                  "NEhdG06GAqACHRW2",
+                  "P1HdG06GAqACHRYQ",
+                  "T6M9G06GAqACHRZM",
+                  "YBK9G06GAqACHRZY",
+                  "YGZdG06GAqACHRXG",
+                  "lT9dG06GAqACHRX4",
+                  "tVLdG06GAqACHRYE",
+                  "y5VdG06GAqACHRXi"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capability",
+                  "core-qualities-measurement:class:disposition"
+                ],
+                "matchedModelElementIds": [
+                  "NEhdG06GAqACHRW2",
+                  "P1HdG06GAqACHRYQ",
+                  "tVLdG06GAqACHRYE"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:owned-object",
+                  "core-resources-objects:class:owner",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object",
+                  "core-resources-objects:class:resource"
+                ],
+                "matchedModelElementIds": [
+                  "FhFdG06GAqACHRXS",
+                  "NEhdG06GAqACHRW2",
+                  "YGZdG06GAqACHRXG",
+                  "y5VdG06GAqACHRXi"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "NEhdG06GAqACHRW2"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:contracting-party",
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:registered-office",
+                  "business-organisation:class:site",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:training"
+                ],
+                "matchedModelElementIds": [
+                  "FhFdG06GAqACHRXS",
+                  "IfB9G06GAqACHRZ6",
+                  "NEhdG06GAqACHRW2",
+                  "T6M9G06GAqACHRZM",
+                  "YBK9G06GAqACHRZY",
+                  "YGZdG06GAqACHRXG",
+                  "g9e9G06GAqACHRZu",
+                  "lT9dG06GAqACHRX4",
+                  "y5VdG06GAqACHRXi"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "observed": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/guarino2018rea/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  "BrHue36D.AAAAUCS",
+                  "KasWe36D.AAAAT1U",
+                  "i_Che36D.AAAAULJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "2cuue36D.AAAAUAg",
+                  "4drCe36D.AAAATuW",
+                  "9VBOe36D.AAAAT9R",
+                  "Axc2e36D.AAAAT4W",
+                  "LnIWe36D.AAAAT0v",
+                  "M3Ime36D.AAAATxJ",
+                  "M_lme36D.AAAATzH",
+                  "Mh6Be36D.AAAAUIy",
+                  "QQf2e36D.AAAAT7u",
+                  "TB1.e36D.AAAAUIZ",
+                  "Td7ee36D.AAAAUFt",
+                  "Xc42e36D.AAAAT4D",
+                  "fvoOe36D.AAAAT8B",
+                  "h.fWe36D.AAAAT3v",
+                  "jL..e36D.AAAAUH6",
+                  "jUJGe36D.AAAATvd",
+                  "k6mue36D.AAAAUAW",
+                  "kLSGe36D.AAAATux",
+                  "ohLee36D.AAAAUFj",
+                  "xiWGe36D.AAAATu.",
+                  "zQSOe36D.AAAAT8s"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "2cuue36D.AAAAUAg",
+                  "4drCe36D.AAAATuW",
+                  "9VBOe36D.AAAAT9R",
+                  "Axc2e36D.AAAAT4W",
+                  "LnIWe36D.AAAAT0v",
+                  "M3Ime36D.AAAATxJ",
+                  "M_lme36D.AAAATzH",
+                  "Mh6Be36D.AAAAUIy",
+                  "O6eWe36D.AAAAT19",
+                  "QQf2e36D.AAAAT7u",
+                  "SOyWe36D.AAAAT1l",
+                  "TB1.e36D.AAAAUIZ",
+                  "Td7ee36D.AAAAUFt",
+                  "Xc42e36D.AAAAT4D",
+                  "fvoOe36D.AAAAT8B",
+                  "h.fWe36D.AAAAT3v",
+                  "jL..e36D.AAAAUH6",
+                  "jUJGe36D.AAAATvd",
+                  "k6mue36D.AAAAUAW",
+                  "kLSGe36D.AAAATux",
+                  "ohLee36D.AAAAUFj",
+                  "xiWGe36D.AAAATu.",
+                  "zQSOe36D.AAAAT8s"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "4uZOe36D.AAAAT9k",
+              "/elements/17/propertyType"
+            ],
+            [
+              "PclOe36D.AAAAT9n",
+              "/elements/18/propertyType"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "observed": [
+            [
+              "4uZOe36D.AAAAT9k",
+              "/elements/17/propertyType"
+            ],
+            [
+              "PclOe36D.AAAAT9n",
+              "/elements/18/propertyType"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/internship/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": []
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "internship",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  "BrHue36D.AAAAUCS",
+                  "KasWe36D.AAAAT1U",
+                  "i_Che36D.AAAAULJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "2cuue36D.AAAAUAg",
+                  "4drCe36D.AAAATuW",
+                  "9VBOe36D.AAAAT9R",
+                  "Axc2e36D.AAAAT4W",
+                  "LnIWe36D.AAAAT0v",
+                  "M3Ime36D.AAAATxJ",
+                  "M_lme36D.AAAATzH",
+                  "Mh6Be36D.AAAAUIy",
+                  "QQf2e36D.AAAAT7u",
+                  "TB1.e36D.AAAAUIZ",
+                  "Td7ee36D.AAAAUFt",
+                  "Xc42e36D.AAAAT4D",
+                  "fvoOe36D.AAAAT8B",
+                  "h.fWe36D.AAAAT3v",
+                  "jL..e36D.AAAAUH6",
+                  "jUJGe36D.AAAATvd",
+                  "k6mue36D.AAAAUAW",
+                  "kLSGe36D.AAAATux",
+                  "ohLee36D.AAAAUFj",
+                  "xiWGe36D.AAAATu.",
+                  "zQSOe36D.AAAAT8s"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "2cuue36D.AAAAUAg",
+                  "4drCe36D.AAAATuW",
+                  "9VBOe36D.AAAAT9R",
+                  "Axc2e36D.AAAAT4W",
+                  "LnIWe36D.AAAAT0v",
+                  "M3Ime36D.AAAATxJ",
+                  "M_lme36D.AAAATzH",
+                  "Mh6Be36D.AAAAUIy",
+                  "O6eWe36D.AAAAT19",
+                  "QQf2e36D.AAAAT7u",
+                  "SOyWe36D.AAAAT1l",
+                  "TB1.e36D.AAAAUIZ",
+                  "Td7ee36D.AAAAUFt",
+                  "Xc42e36D.AAAAT4D",
+                  "fvoOe36D.AAAAT8B",
+                  "h.fWe36D.AAAAT3v",
+                  "jL..e36D.AAAAUH6",
+                  "jUJGe36D.AAAATvd",
+                  "k6mue36D.AAAAUAW",
+                  "kLSGe36D.AAAATux",
+                  "ohLee36D.AAAAUFj",
+                  "xiWGe36D.AAAATu.",
+                  "zQSOe36D.AAAAT8s"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "4uZOe36D.AAAAT9k",
+              "/elements/17/propertyType"
+            ],
+            [
+              "PclOe36D.AAAAT9n",
+              "/elements/18/propertyType"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "observed": [
+            [
+              "4uZOe36D.AAAAT9k",
+              "/elements/17/propertyType"
+            ],
+            [
+              "PclOe36D.AAAAT9n",
+              "/elements/18/propertyType"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/internship/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": []
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  ".NH0uxGEEWXUvQ.d",
+                  "4ttellGEEWXe8Qsw",
+                  "8VZDubGEifh24RgB",
+                  "9hN6uxGEEWXUvQ2t",
+                  "CJ87ubGEifh24Ryh",
+                  "DmC_erGEEWQerw1g",
+                  "GI5xVlGEEWXe8RM8",
+                  "MzU_ubGEifh24R47",
+                  "NilPuvGGAqAChQ6M",
+                  "TKAEubGEifh24Qvt",
+                  "TcFMuxGEEWXUvRA3",
+                  "Xi1MuxGEEWXUvRBF",
+                  "dnFvubGEifh24R31",
+                  "ndlxVlGEEWXe8RNM"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "01O_VfGD.AAAAQ1c",
+                  "4ttellGEEWXe8Qsw",
+                  "5RyyuxGEEWXUvQn6",
+                  "OnRcuxGEEWXUvRGn",
+                  "T7tsuxGEEWXUvRCS",
+                  "VhzsuxGEEWXUvRCc",
+                  "dnFvubGEifh24R31",
+                  "p4S_ubGEifh24R5f",
+                  "vnsHubGEifh24Rzh"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capacity",
+                  "core-qualities-measurement:class:disposition",
+                  "core-qualities-measurement:class:salary"
+                ],
+                "matchedModelElementIds": [
+                  "4ttellGEEWXe8Qsw",
+                  "coHE1fGD.AAAARMD",
+                  "dnFvubGEifh24R31"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:owned-object",
+                  "core-resources-objects:class:owner",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object",
+                  "core-resources-objects:class:resource"
+                ],
+                "matchedModelElementIds": [
+                  "4ttellGEEWXe8Qsw",
+                  "OnRcuxGEEWXUvRGn",
+                  "dnFvubGEifh24R31"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:object-location",
+                  "core-location:class:person-location",
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "4ttellGEEWXe8Qsw",
+                  "coHE1fGD.AAAARMD",
+                  "dnFvubGEifh24R31"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:contracting-party",
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:registered-office",
+                  "business-organisation:class:site",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "01O_VfGD.AAAAQ1c",
+                  "4ttellGEEWXe8Qsw",
+                  "5RyyuxGEEWXUvQn6",
+                  "Dmi3XDGEifh6biH0",
+                  "FzAQTbGEEWQe1Q3i",
+                  "OnRcuxGEEWXUvRGn",
+                  "T7tsuxGEEWXUvRCS",
+                  "VhzsuxGEEWXUvRCc",
+                  "dnFvubGEifh24R31",
+                  "mbMQTbGEEWQe1Q4A",
+                  "p4S_ubGEifh24R5f",
+                  "vnsHubGEifh24Rzh"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              ".V9mubGEifh24RST",
+              "/elements/22/propertyType"
+            ],
+            [
+              "1QLLubGEifh24Rpk",
+              "/elements/5/propertyType"
+            ],
+            [
+              "2iw7ubGEifh24RyB",
+              "/elements/25/propertyType"
+            ],
+            [
+              "71ysubGEifh24Q5E",
+              "/elements/28/propertyType"
+            ],
+            [
+              "73Y6kkmGAqAeBBKP",
+              "/elements/14/propertyType"
+            ],
+            [
+              "8I_subGEifh24Q6a",
+              "/elements/33/propertyType"
+            ],
+            [
+              "90OjubGEifh24Ri1",
+              "/elements/3/propertyType"
+            ],
+            [
+              "Atq6kkmGAqAeBBLi",
+              "/elements/17/propertyType"
+            ],
+            [
+              "CvRcubGEifh24Q6s",
+              "/elements/35/propertyType"
+            ],
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "EUGsubGEifh24Q5N",
+              "/elements/29/propertyType"
+            ],
+            [
+              "IMocubGEifh24Q6j",
+              "/elements/34/propertyType"
+            ],
+            [
+              "N8hsubGEifh24Q54",
+              "/elements/30/propertyType"
+            ],
+            [
+              "NB3subGEifh24Q6R",
+              "/elements/32/propertyType"
+            ],
+            [
+              "OA7lRbGEifh24SXU",
+              "/elements/36/propertyType"
+            ],
+            [
+              "OCfcubGEifh24Q76",
+              "/elements/24/propertyType"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "RUqjubGEifh24Rin",
+              "/elements/4/propertyType"
+            ],
+            [
+              "S4u6kkmGAqAeBBL7",
+              "/elements/18/propertyType"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "Wis6kkmGAqAeBBKo",
+              "/elements/15/propertyType"
+            ],
+            [
+              "XS_WRbGEifh24SWs",
+              "/elements/26/propertyType"
+            ],
+            [
+              "XprsubGEifh24Q6I",
+              "/elements/31/propertyType"
+            ],
+            [
+              "_5tmubGEifh24RSK",
+              "/elements/21/propertyType"
+            ],
+            [
+              "_cYHQfGGAqAChA1y",
+              "/elements/37/propertyType"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "gGSjubGEifh24RiW",
+              "/elements/2/propertyType"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ],
+            [
+              "yji6kkmGAqAeBBLH",
+              "/elements/16/propertyType"
+            ]
+          ],
+          "observed": [
+            [
+              ".V9mubGEifh24RST",
+              "/elements/22/propertyType"
+            ],
+            [
+              "1QLLubGEifh24Rpk",
+              "/elements/5/propertyType"
+            ],
+            [
+              "2iw7ubGEifh24RyB",
+              "/elements/25/propertyType"
+            ],
+            [
+              "71ysubGEifh24Q5E",
+              "/elements/28/propertyType"
+            ],
+            [
+              "73Y6kkmGAqAeBBKP",
+              "/elements/14/propertyType"
+            ],
+            [
+              "8I_subGEifh24Q6a",
+              "/elements/33/propertyType"
+            ],
+            [
+              "90OjubGEifh24Ri1",
+              "/elements/3/propertyType"
+            ],
+            [
+              "Atq6kkmGAqAeBBLi",
+              "/elements/17/propertyType"
+            ],
+            [
+              "CvRcubGEifh24Q6s",
+              "/elements/35/propertyType"
+            ],
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "EUGsubGEifh24Q5N",
+              "/elements/29/propertyType"
+            ],
+            [
+              "IMocubGEifh24Q6j",
+              "/elements/34/propertyType"
+            ],
+            [
+              "N8hsubGEifh24Q54",
+              "/elements/30/propertyType"
+            ],
+            [
+              "NB3subGEifh24Q6R",
+              "/elements/32/propertyType"
+            ],
+            [
+              "OA7lRbGEifh24SXU",
+              "/elements/36/propertyType"
+            ],
+            [
+              "OCfcubGEifh24Q76",
+              "/elements/24/propertyType"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "RUqjubGEifh24Rin",
+              "/elements/4/propertyType"
+            ],
+            [
+              "S4u6kkmGAqAeBBL7",
+              "/elements/18/propertyType"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "Wis6kkmGAqAeBBKo",
+              "/elements/15/propertyType"
+            ],
+            [
+              "XS_WRbGEifh24SWs",
+              "/elements/26/propertyType"
+            ],
+            [
+              "XprsubGEifh24Q6I",
+              "/elements/31/propertyType"
+            ],
+            [
+              "_5tmubGEifh24RSK",
+              "/elements/21/propertyType"
+            ],
+            [
+              "_cYHQfGGAqAChA1y",
+              "/elements/37/propertyType"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "gGSjubGEifh24RiW",
+              "/elements/2/propertyType"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ],
+            [
+              "yji6kkmGAqAeBBLH",
+              "/elements/16/propertyType"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/soares2024fair/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "soares2024fair",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  ".NH0uxGEEWXUvQ.d",
+                  "4ttellGEEWXe8Qsw",
+                  "8VZDubGEifh24RgB",
+                  "9hN6uxGEEWXUvQ2t",
+                  "CJ87ubGEifh24Ryh",
+                  "DmC_erGEEWQerw1g",
+                  "GI5xVlGEEWXe8RM8",
+                  "MzU_ubGEifh24R47",
+                  "NilPuvGGAqAChQ6M",
+                  "TKAEubGEifh24Qvt",
+                  "TcFMuxGEEWXUvRA3",
+                  "Xi1MuxGEEWXUvRBF",
+                  "dnFvubGEifh24R31",
+                  "ndlxVlGEEWXe8RNM"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employer",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "01O_VfGD.AAAAQ1c",
+                  "4ttellGEEWXe8Qsw",
+                  "5RyyuxGEEWXUvQn6",
+                  "OnRcuxGEEWXUvRGn",
+                  "T7tsuxGEEWXUvRCS",
+                  "VhzsuxGEEWXUvRCc",
+                  "dnFvubGEifh24R31",
+                  "p4S_ubGEifh24R5f",
+                  "vnsHubGEifh24Rzh"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capacity",
+                  "core-qualities-measurement:class:disposition",
+                  "core-qualities-measurement:class:salary"
+                ],
+                "matchedModelElementIds": [
+                  "4ttellGEEWXe8Qsw",
+                  "coHE1fGD.AAAARMD",
+                  "dnFvubGEifh24R31"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:owned-object",
+                  "core-resources-objects:class:owner",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object",
+                  "core-resources-objects:class:resource"
+                ],
+                "matchedModelElementIds": [
+                  "4ttellGEEWXe8Qsw",
+                  "OnRcuxGEEWXUvRGn",
+                  "dnFvubGEifh24R31"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:object-location",
+                  "core-location:class:person-location",
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "4ttellGEEWXe8Qsw",
+                  "coHE1fGD.AAAARMD",
+                  "dnFvubGEifh24R31"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:contracting-party",
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:registered-office",
+                  "business-organisation:class:site",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "01O_VfGD.AAAAQ1c",
+                  "4ttellGEEWXe8Qsw",
+                  "5RyyuxGEEWXUvQn6",
+                  "Dmi3XDGEifh6biH0",
+                  "FzAQTbGEEWQe1Q3i",
+                  "OnRcuxGEEWXUvRGn",
+                  "T7tsuxGEEWXUvRCS",
+                  "VhzsuxGEEWXUvRCc",
+                  "dnFvubGEifh24R31",
+                  "mbMQTbGEEWQe1Q4A",
+                  "p4S_ubGEifh24R5f",
+                  "vnsHubGEifh24Rzh"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              ".V9mubGEifh24RST",
+              "/elements/22/propertyType"
+            ],
+            [
+              "1QLLubGEifh24Rpk",
+              "/elements/5/propertyType"
+            ],
+            [
+              "2iw7ubGEifh24RyB",
+              "/elements/25/propertyType"
+            ],
+            [
+              "71ysubGEifh24Q5E",
+              "/elements/28/propertyType"
+            ],
+            [
+              "73Y6kkmGAqAeBBKP",
+              "/elements/14/propertyType"
+            ],
+            [
+              "8I_subGEifh24Q6a",
+              "/elements/33/propertyType"
+            ],
+            [
+              "90OjubGEifh24Ri1",
+              "/elements/3/propertyType"
+            ],
+            [
+              "Atq6kkmGAqAeBBLi",
+              "/elements/17/propertyType"
+            ],
+            [
+              "CvRcubGEifh24Q6s",
+              "/elements/35/propertyType"
+            ],
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "EUGsubGEifh24Q5N",
+              "/elements/29/propertyType"
+            ],
+            [
+              "IMocubGEifh24Q6j",
+              "/elements/34/propertyType"
+            ],
+            [
+              "N8hsubGEifh24Q54",
+              "/elements/30/propertyType"
+            ],
+            [
+              "NB3subGEifh24Q6R",
+              "/elements/32/propertyType"
+            ],
+            [
+              "OA7lRbGEifh24SXU",
+              "/elements/36/propertyType"
+            ],
+            [
+              "OCfcubGEifh24Q76",
+              "/elements/24/propertyType"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "RUqjubGEifh24Rin",
+              "/elements/4/propertyType"
+            ],
+            [
+              "S4u6kkmGAqAeBBL7",
+              "/elements/18/propertyType"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "Wis6kkmGAqAeBBKo",
+              "/elements/15/propertyType"
+            ],
+            [
+              "XS_WRbGEifh24SWs",
+              "/elements/26/propertyType"
+            ],
+            [
+              "XprsubGEifh24Q6I",
+              "/elements/31/propertyType"
+            ],
+            [
+              "_5tmubGEifh24RSK",
+              "/elements/21/propertyType"
+            ],
+            [
+              "_cYHQfGGAqAChA1y",
+              "/elements/37/propertyType"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "gGSjubGEifh24RiW",
+              "/elements/2/propertyType"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ],
+            [
+              "yji6kkmGAqAeBBLH",
+              "/elements/16/propertyType"
+            ]
+          ],
+          "observed": [
+            [
+              ".V9mubGEifh24RST",
+              "/elements/22/propertyType"
+            ],
+            [
+              "1QLLubGEifh24Rpk",
+              "/elements/5/propertyType"
+            ],
+            [
+              "2iw7ubGEifh24RyB",
+              "/elements/25/propertyType"
+            ],
+            [
+              "71ysubGEifh24Q5E",
+              "/elements/28/propertyType"
+            ],
+            [
+              "73Y6kkmGAqAeBBKP",
+              "/elements/14/propertyType"
+            ],
+            [
+              "8I_subGEifh24Q6a",
+              "/elements/33/propertyType"
+            ],
+            [
+              "90OjubGEifh24Ri1",
+              "/elements/3/propertyType"
+            ],
+            [
+              "Atq6kkmGAqAeBBLi",
+              "/elements/17/propertyType"
+            ],
+            [
+              "CvRcubGEifh24Q6s",
+              "/elements/35/propertyType"
+            ],
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "EUGsubGEifh24Q5N",
+              "/elements/29/propertyType"
+            ],
+            [
+              "IMocubGEifh24Q6j",
+              "/elements/34/propertyType"
+            ],
+            [
+              "N8hsubGEifh24Q54",
+              "/elements/30/propertyType"
+            ],
+            [
+              "NB3subGEifh24Q6R",
+              "/elements/32/propertyType"
+            ],
+            [
+              "OA7lRbGEifh24SXU",
+              "/elements/36/propertyType"
+            ],
+            [
+              "OCfcubGEifh24Q76",
+              "/elements/24/propertyType"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "RUqjubGEifh24Rin",
+              "/elements/4/propertyType"
+            ],
+            [
+              "S4u6kkmGAqAeBBL7",
+              "/elements/18/propertyType"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "Wis6kkmGAqAeBBKo",
+              "/elements/15/propertyType"
+            ],
+            [
+              "XS_WRbGEifh24SWs",
+              "/elements/26/propertyType"
+            ],
+            [
+              "XprsubGEifh24Q6I",
+              "/elements/31/propertyType"
+            ],
+            [
+              "_5tmubGEifh24RSK",
+              "/elements/21/propertyType"
+            ],
+            [
+              "_cYHQfGGAqAChA1y",
+              "/elements/37/propertyType"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "gGSjubGEifh24RiW",
+              "/elements/2/propertyType"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ],
+            [
+              "yji6kkmGAqAeBBLH",
+              "/elements/16/propertyType"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/soares2024fair/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:active-formal-organisation",
+                  "core-agents:class:collective-social-agent",
+                  "core-agents:class:deceased-person",
+                  "core-agents:class:extinct-formal-organisation",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:living-person",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  ".zFyfy6GAqACHRFS",
+                  ".zFyfy6GAqACHRFT",
+                  "2TFyfy6GAqACHRE5",
+                  "3TFyfy6GAqACHRFA",
+                  "7TFyfy6GAqACHRE9",
+                  "BzFyfy6GAqACHRFU",
+                  "HTFyfy6GAqACHRE.",
+                  "JzFyfy6GAqACHRFX",
+                  "KzFyfy6GAqACHRFG",
+                  "OzFyfy6GAqACHRFO",
+                  "OzFyfy6GAqACHRFP",
+                  "PTFyfy6GAqACHRFB",
+                  "XTFyfy6GAqACHRE_",
+                  "_TFyfy6GAqACHRFC",
+                  "ezFyfy6GAqACHRFR",
+                  "gzFyfy6GAqACHRFD",
+                  "mzFyfy6GAqACHRFK",
+                  "uzFyfy6GAqACHRFQ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "2zFyfy6GAqACHRFN",
+                  "RzFyfy6GAqACHRFW",
+                  "WzFyfy6GAqACHRFM",
+                  "hzFyfy6GAqACHRFV",
+                  "mzFyfy6GAqACHRFL"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "2zFyfy6GAqACHRFN",
+                  "GzFyfy6GAqACHRFJ",
+                  "NTFyfy6GAqACHRE7",
+                  "RzFyfy6GAqACHRFW",
+                  "WzFyfy6GAqACHRFM",
+                  "azFyfy6GAqACHRFI",
+                  "hzFyfy6GAqACHRFV",
+                  "mzFyfy6GAqACHRFL",
+                  "ozFyfy6GAqACHRFE",
+                  "qzFyfy6GAqACHRFH",
+                  "tTFyfy6GAqACHRE8",
+                  "uTFyfy6GAqACHRE6",
+                  "yzFyfy6GAqACHRFF"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "projected-with-findings",
+        "oracle": {
+          "disjointFormProblems": [],
+          "disjointPairsExtra": [],
+          "disjointPairsMissing": [],
+          "engineTriplesOutsideKeptSubjects": [],
+          "extraKeptSubjectTriples": [],
+          "missing": [],
+          "passed": true,
+          "status": "compared"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "Xftyfy6GAqACHSzT",
+              "/elements/84/stereotype"
+            ],
+            [
+              "ePtyfy6GAqACHSyn",
+              "/elements/64/cardinality"
+            ],
+            [
+              "ePtyfy6GAqACHSyp",
+              "/elements/65/cardinality"
+            ],
+            [
+              "tftyfy6GAqACHSzM",
+              "/elements/80/cardinality"
+            ]
+          ],
+          "observed": [
+            [
+              "Xftyfy6GAqACHSzT",
+              "/elements/84/stereotype"
+            ],
+            [
+              "ePtyfy6GAqACHSyn",
+              "/elements/64/cardinality"
+            ],
+            [
+              "ePtyfy6GAqACHSyp",
+              "/elements/65/cardinality"
+            ],
+            [
+              "tftyfy6GAqACHSzM",
+              "/elements/80/cardinality"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": true,
+        "queries": [
+          {
+            "expectedRows": 31,
+            "extraRows": [],
+            "missingRows": [],
+            "name": "gufo-metaclass-types",
+            "observedRows": 31,
+            "passed": true
+          },
+          {
+            "expectedRows": 17,
+            "extraRows": [],
+            "missingRows": [],
+            "name": "model-subclass-edges",
+            "observedRows": 17,
+            "passed": true
+          }
+        ],
+        "raw": "raw/it-infrastructure/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": []
+        },
+        "statusMatches": true,
+        "surface": "api",
+        "validators": {
+          "computed": true,
+          "gufoshapes": {
+            "conforms": true,
+            "results": [],
+            "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+          },
+          "pellet": {
+            "consistent": true,
+            "tool": "Pellet via owlready2 0.51",
+            "unsatisfiable": []
+          }
+        }
+      },
+      "caseRef": "it-infrastructure",
+      "cli": {
+        "gaps": [],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:active-formal-organisation",
+                  "core-agents:class:collective-social-agent",
+                  "core-agents:class:deceased-person",
+                  "core-agents:class:extinct-formal-organisation",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:living-person",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  ".zFyfy6GAqACHRFS",
+                  ".zFyfy6GAqACHRFT",
+                  "2TFyfy6GAqACHRE5",
+                  "3TFyfy6GAqACHRFA",
+                  "7TFyfy6GAqACHRE9",
+                  "BzFyfy6GAqACHRFU",
+                  "HTFyfy6GAqACHRE.",
+                  "JzFyfy6GAqACHRFX",
+                  "KzFyfy6GAqACHRFG",
+                  "OzFyfy6GAqACHRFO",
+                  "OzFyfy6GAqACHRFP",
+                  "PTFyfy6GAqACHRFB",
+                  "XTFyfy6GAqACHRE_",
+                  "_TFyfy6GAqACHRFC",
+                  "ezFyfy6GAqACHRFR",
+                  "gzFyfy6GAqACHRFD",
+                  "mzFyfy6GAqACHRFK",
+                  "uzFyfy6GAqACHRFQ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "2zFyfy6GAqACHRFN",
+                  "RzFyfy6GAqACHRFW",
+                  "WzFyfy6GAqACHRFM",
+                  "hzFyfy6GAqACHRFV",
+                  "mzFyfy6GAqACHRFL"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "2zFyfy6GAqACHRFN",
+                  "GzFyfy6GAqACHRFJ",
+                  "NTFyfy6GAqACHRE7",
+                  "RzFyfy6GAqACHRFW",
+                  "WzFyfy6GAqACHRFM",
+                  "azFyfy6GAqACHRFI",
+                  "hzFyfy6GAqACHRFV",
+                  "mzFyfy6GAqACHRFL",
+                  "ozFyfy6GAqACHRFE",
+                  "qzFyfy6GAqACHRFH",
+                  "tTFyfy6GAqACHRE8",
+                  "uTFyfy6GAqACHRE6",
+                  "yzFyfy6GAqACHRFF"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "projected-with-findings",
+        "oracle": {
+          "disjointFormProblems": [],
+          "disjointPairsExtra": [],
+          "disjointPairsMissing": [],
+          "engineTriplesOutsideKeptSubjects": [],
+          "extraKeptSubjectTriples": [],
+          "missing": [],
+          "passed": true,
+          "status": "compared"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "Xftyfy6GAqACHSzT",
+              "/elements/84/stereotype"
+            ],
+            [
+              "ePtyfy6GAqACHSyn",
+              "/elements/64/cardinality"
+            ],
+            [
+              "ePtyfy6GAqACHSyp",
+              "/elements/65/cardinality"
+            ],
+            [
+              "tftyfy6GAqACHSzM",
+              "/elements/80/cardinality"
+            ]
+          ],
+          "observed": [
+            [
+              "Xftyfy6GAqACHSzT",
+              "/elements/84/stereotype"
+            ],
+            [
+              "ePtyfy6GAqACHSyn",
+              "/elements/64/cardinality"
+            ],
+            [
+              "ePtyfy6GAqACHSyp",
+              "/elements/65/cardinality"
+            ],
+            [
+              "tftyfy6GAqACHSzM",
+              "/elements/80/cardinality"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": true,
+        "queries": [
+          {
+            "expectedRows": 31,
+            "extraRows": [],
+            "missingRows": [],
+            "name": "gufo-metaclass-types",
+            "observedRows": 31,
+            "passed": true
+          },
+          {
+            "expectedRows": 17,
+            "extraRows": [],
+            "missingRows": [],
+            "name": "model-subclass-edges",
+            "observedRows": 17,
+            "passed": true
+          }
+        ],
+        "raw": "raw/it-infrastructure/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": []
+        },
+        "statusMatches": true,
+        "surface": "cli",
+        "validators": {
+          "computed": true,
+          "gufoshapes": {
+            "conforms": true,
+            "results": [],
+            "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+          },
+          "pellet": {
+            "consistent": true,
+            "tool": "Pellet via owlready2 0.51",
+            "unsatisfiable": []
+          }
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": true,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": true,
+      "validators": {
+        "api": {
+          "frozenPelletConsistent": true,
+          "frozenShaclConforms": true,
+          "mode": "compare-with-frozen",
+          "observed": {
+            "computed": true,
+            "gufoshapes": {
+              "conforms": true,
+              "results": [],
+              "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+            },
+            "pellet": {
+              "consistent": true,
+              "tool": "Pellet via owlready2 0.51",
+              "unsatisfiable": []
+            }
+          },
+          "passed": true,
+          "pelletMatches": true,
+          "shaclMatches": true
+        },
+        "cli": {
+          "frozenPelletConsistent": true,
+          "frozenShaclConforms": true,
+          "mode": "compare-with-frozen",
+          "observed": {
+            "computed": true,
+            "gufoshapes": {
+              "conforms": true,
+              "results": [],
+              "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+            },
+            "pellet": {
+              "consistent": true,
+              "tool": "Pellet via owlready2 0.51",
+              "unsatisfiable": []
+            }
+          },
+          "passed": true,
+          "pelletMatches": true,
+          "shaclMatches": true
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:collective-social-agent",
+                  "core-agents:class:organisation",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "MXmV2X6GAqACAxrw",
+                  "VofZ2X6GAqACAxkJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:claim",
+                  "core-roles-relators:class:commitment",
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "3gR52X6GAqACAxlm",
+                  "6ea52X6GAqACAxkv",
+                  "IGJV2X6GAqACAxsJ",
+                  "Oi352X6GAqACAxnA",
+                  "VofZ2X6GAqACAxkJ",
+                  "_qgl2X6GAqACAxok",
+                  "aV1Z2X6GAqACAxjC",
+                  "i4FZ2X6GAqACAxi2",
+                  "j7S52X6GAqACAxkg",
+                  "nYOl2X6GAqACAxpc"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capability",
+                  "core-qualities-measurement:class:disposition"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "VofZ2X6GAqACAxkJ",
+                  "_qgl2X6GAqACAxok",
+                  "nYOl2X6GAqACAxpc"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "VofZ2X6GAqACAxkJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "VofZ2X6GAqACAxkJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "3gR52X6GAqACAxlm",
+                  "6ea52X6GAqACAxkv",
+                  "IGJV2X6GAqACAxsJ",
+                  "Oi352X6GAqACAxnA",
+                  "VofZ2X6GAqACAxkJ",
+                  "aV1Z2X6GAqACAxjC",
+                  "i4FZ2X6GAqACAxi2",
+                  "j7S52X6GAqACAxkg"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "5H5l2X6GAqACAxpt",
+              "/elements/32/stereotype"
+            ],
+            [
+              "AA252X6GAqACAxlD",
+              "/elements/14/stereotype"
+            ],
+            [
+              "SEl52X6GAqACAxl_",
+              "/elements/17/stereotype"
+            ],
+            [
+              "XZHV2X6GAqACAxtK",
+              "/elements/45/cardinality"
+            ],
+            [
+              "anw12X6GAqACAxt.",
+              "/elements/47/stereotype"
+            ],
+            [
+              "doMV2X6GAqACAxrH",
+              "/elements/38/stereotype"
+            ]
+          ],
+          "observed": [
+            [
+              "5H5l2X6GAqACAxpt",
+              "/elements/32/stereotype"
+            ],
+            [
+              "AA252X6GAqACAxlD",
+              "/elements/14/stereotype"
+            ],
+            [
+              "SEl52X6GAqACAxl_",
+              "/elements/17/stereotype"
+            ],
+            [
+              "XZHV2X6GAqACAxtK",
+              "/elements/45/cardinality"
+            ],
+            [
+              "anw12X6GAqACAxt.",
+              "/elements/47/stereotype"
+            ],
+            [
+              "doMV2X6GAqACAxrH",
+              "/elements/38/stereotype"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/chartered-service/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "chartered-service",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:agent",
+                  "core-agents:class:collective-social-agent",
+                  "core-agents:class:organisation",
+                  "core-agents:class:social-agent"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "MXmV2X6GAqACAxrw",
+                  "VofZ2X6GAqACAxkJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:claim",
+                  "core-roles-relators:class:commitment",
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer",
+                  "core-roles-relators:class:social-relator"
+                ],
+                "matchedModelElementIds": [
+                  "3gR52X6GAqACAxlm",
+                  "6ea52X6GAqACAxkv",
+                  "IGJV2X6GAqACAxsJ",
+                  "Oi352X6GAqACAxnA",
+                  "VofZ2X6GAqACAxkJ",
+                  "_qgl2X6GAqACAxok",
+                  "aV1Z2X6GAqACAxjC",
+                  "i4FZ2X6GAqACAxi2",
+                  "j7S52X6GAqACAxkg",
+                  "nYOl2X6GAqACAxpc"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [
+                  "core-qualities-measurement:class:capability",
+                  "core-qualities-measurement:class:disposition"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "VofZ2X6GAqACAxkJ",
+                  "_qgl2X6GAqACAxok",
+                  "nYOl2X6GAqACAxpc"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [
+                  "core-resources-objects:class:amount-of-matter",
+                  "core-resources-objects:class:artefact",
+                  "core-resources-objects:class:function",
+                  "core-resources-objects:class:object-collection",
+                  "core-resources-objects:class:ownership",
+                  "core-resources-objects:class:physical-object"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "VofZ2X6GAqACAxkJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [
+                  "core-location:class:place",
+                  "core-location:class:spatial-location"
+                ],
+                "matchedModelElementIds": [
+                  "6ea52X6GAqACAxkv",
+                  "VofZ2X6GAqACAxkJ"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:contract",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "3gR52X6GAqACAxlm",
+                  "6ea52X6GAqACAxkv",
+                  "IGJV2X6GAqACAxsJ",
+                  "Oi352X6GAqACAxnA",
+                  "VofZ2X6GAqACAxkJ",
+                  "aV1Z2X6GAqACAxjC",
+                  "i4FZ2X6GAqACAxi2",
+                  "j7S52X6GAqACAxkg"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "5H5l2X6GAqACAxpt",
+              "/elements/32/stereotype"
+            ],
+            [
+              "AA252X6GAqACAxlD",
+              "/elements/14/stereotype"
+            ],
+            [
+              "SEl52X6GAqACAxl_",
+              "/elements/17/stereotype"
+            ],
+            [
+              "XZHV2X6GAqACAxtK",
+              "/elements/45/cardinality"
+            ],
+            [
+              "anw12X6GAqACAxt.",
+              "/elements/47/stereotype"
+            ],
+            [
+              "doMV2X6GAqACAxrH",
+              "/elements/38/stereotype"
+            ]
+          ],
+          "observed": [
+            [
+              "5H5l2X6GAqACAxpt",
+              "/elements/32/stereotype"
+            ],
+            [
+              "AA252X6GAqACAxlD",
+              "/elements/14/stereotype"
+            ],
+            [
+              "SEl52X6GAqACAxl_",
+              "/elements/17/stereotype"
+            ],
+            [
+              "XZHV2X6GAqACAxtK",
+              "/elements/45/cardinality"
+            ],
+            [
+              "anw12X6GAqACAxt.",
+              "/elements/47/stereotype"
+            ],
+            [
+              "doMV2X6GAqACAxrH",
+              "/elements/38/stereotype"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/chartered-service/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:collective-social-agent",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  "2ecUSf6GAqAAbwbE",
+                  "5QkUSf6GAqAAbwah",
+                  "6RVkSf6GAqAAbwXQ",
+                  "929kSf6GAqAAbwX9",
+                  "HRiUSf6GAqAAbwba",
+                  "I5eUSf6GAqAAbwce",
+                  "MLMUSf6GAqAAbwa5",
+                  "QlzkSf6GAqAAbwYe",
+                  "SK4USf6GAqAAbwaL",
+                  "ST8USf6GAqAAbwbP",
+                  "Z9rkSf6GAqAAbwYp",
+                  "ekgUSf6GAqAAbwZq",
+                  "hXSUSf6GAqAAbwbl",
+                  "iV0USf6GAqAAbwau",
+                  "jsTkSf6GAqAAbwYT",
+                  "l6EUSf6GAqAAbwaW",
+                  "lNlkSf6GAqAAbwXF",
+                  "oNDkSf6GAqAAbwYI",
+                  "u3KUSf6GAqAAbwbw",
+                  "uwdkSf6GAqAAbwXx",
+                  "v_ZkSf6GAqAAbwWv"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:claim",
+                  "core-roles-relators:class:commitment",
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "3l1kSf6GAqAAbwXb",
+                  "6RVkSf6GAqAAbwXQ",
+                  "KfgUSf6GAqAAbwZ1",
+                  "OBIUSf6GAqAAbwaA",
+                  "lNlkSf6GAqAAbwXF",
+                  "qFNkSf6GAqAAbwXm",
+                  "whFkSf6GAqAAbwW6"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "3l1kSf6GAqAAbwXb",
+                  "5.nkSf6GAqAAbwY8",
+                  "9oPkSf6GAqAAbwZS",
+                  "KfgUSf6GAqAAbwZ1",
+                  "OBIUSf6GAqAAbwaA",
+                  "gpWUSf6GAqAAbwcR",
+                  "k.mUSf6GAqAAbwcG",
+                  "mrvkSf6GAqAAbwZd",
+                  "qFNkSf6GAqAAbwXm",
+                  "upXkSf6GAqAAbwZH",
+                  "whFkSf6GAqAAbwW6",
+                  "z96USf6GAqAAbwb7"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "DJhcSf6GAqAAbwz8",
+              "/elements/111/stereotype"
+            ],
+            [
+              "DikcSf6GAqAAbwyd",
+              "/elements/105/stereotype"
+            ],
+            [
+              "_O6cSf6GAqAAbwzI",
+              "/elements/108/stereotype"
+            ],
+            [
+              "iGCMSf6GAqAAbwno",
+              "/elements/63/stereotype"
+            ],
+            [
+              "m_8ytf6GAqACCzzd",
+              "/elements/138/isDerived"
+            ],
+            [
+              "sK9cSf6GAqAAbw02",
+              "/elements/114/stereotype"
+            ]
+          ],
+          "observed": [
+            [
+              "DJhcSf6GAqAAbwz8",
+              "/elements/111/stereotype"
+            ],
+            [
+              "DikcSf6GAqAAbwyd",
+              "/elements/105/stereotype"
+            ],
+            [
+              "_O6cSf6GAqAAbwzI",
+              "/elements/108/stereotype"
+            ],
+            [
+              "iGCMSf6GAqAAbwno",
+              "/elements/63/stereotype"
+            ],
+            [
+              "m_8ytf6GAqACCzzd",
+              "/elements/138/isDerived"
+            ],
+            [
+              "sK9cSf6GAqAAbw02",
+              "/elements/114/stereotype"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/social-contract/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "social-contract",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+        ],
+        "linkage": {
+          "note": "engine surface observed; states recorded, not re-judged (gap reporting only)",
+          "passed": true,
+          "rows": [
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-agents",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-agents",
+                "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+                "matchedCartridgeTermIds": [
+                  "core-agents:class:collective-social-agent",
+                  "core-agents:class:formal-organisation",
+                  "core-agents:class:organisational-unit",
+                  "core-agents:class:person"
+                ],
+                "matchedModelElementIds": [
+                  "2ecUSf6GAqAAbwbE",
+                  "5QkUSf6GAqAAbwah",
+                  "6RVkSf6GAqAAbwXQ",
+                  "929kSf6GAqAAbwX9",
+                  "HRiUSf6GAqAAbwba",
+                  "I5eUSf6GAqAAbwce",
+                  "MLMUSf6GAqAAbwa5",
+                  "QlzkSf6GAqAAbwYe",
+                  "SK4USf6GAqAAbwaL",
+                  "ST8USf6GAqAAbwbP",
+                  "Z9rkSf6GAqAAbwYp",
+                  "ekgUSf6GAqAAbwZq",
+                  "hXSUSf6GAqAAbwbl",
+                  "iV0USf6GAqAAbwau",
+                  "jsTkSf6GAqAAbwYT",
+                  "l6EUSf6GAqAAbwaW",
+                  "lNlkSf6GAqAAbwXF",
+                  "oNDkSf6GAqAAbwYI",
+                  "u3KUSf6GAqAAbwbw",
+                  "uwdkSf6GAqAAbwXx",
+                  "v_ZkSf6GAqAAbwWv"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-time-events",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-time-events",
+                "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+                "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+                "matchedCartridgeTermIds": [
+                  "core-roles-relators:class:claim",
+                  "core-roles-relators:class:commitment",
+                  "core-roles-relators:class:employee",
+                  "core-roles-relators:class:employment",
+                  "core-roles-relators:class:formal-organisation-member",
+                  "core-roles-relators:class:membership",
+                  "core-roles-relators:class:organisational-employer",
+                  "core-roles-relators:class:personal-employer"
+                ],
+                "matchedModelElementIds": [
+                  "3l1kSf6GAqAAbwXb",
+                  "6RVkSf6GAqAAbwXQ",
+                  "KfgUSf6GAqAAbwZ1",
+                  "OBIUSf6GAqAAbwaA",
+                  "lNlkSf6GAqAAbwXF",
+                  "qFNkSf6GAqAAbwXm",
+                  "whFkSf6GAqAAbwW6"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+                "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+                "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:core-location",
+              "expectedState": "absent",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:core-location",
+                "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+                "matchedCartridgeTermIds": [],
+                "matchedModelElementIds": [],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "absent"
+              }
+            },
+            {
+              "cartridgeId": "cartridge:governance-foundation:business-organisation",
+              "expectedState": "proposed",
+              "observed": {
+                "cartridgeId": "cartridge:governance-foundation:business-organisation",
+                "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+                "matchedCartridgeTermIds": [
+                  "business-organisation:class:human-capability",
+                  "business-organisation:class:line-unit",
+                  "business-organisation:class:missionary-assignment",
+                  "business-organisation:class:missionary-unit",
+                  "business-organisation:class:missionary-unit-member",
+                  "business-organisation:class:office-registration",
+                  "business-organisation:class:organisational-contracting-party",
+                  "business-organisation:class:personal-competence",
+                  "business-organisation:class:personal-contracting-party",
+                  "business-organisation:class:site-occupancy",
+                  "business-organisation:class:skill",
+                  "business-organisation:class:staff-unit",
+                  "business-organisation:class:structural-assignment",
+                  "business-organisation:class:structural-unit",
+                  "business-organisation:class:structural-unit-member"
+                ],
+                "matchedModelElementIds": [
+                  "3l1kSf6GAqAAbwXb",
+                  "5.nkSf6GAqAAbwY8",
+                  "9oPkSf6GAqAAbwZS",
+                  "KfgUSf6GAqAAbwZ1",
+                  "OBIUSf6GAqAAbwaA",
+                  "gpWUSf6GAqAAbwcR",
+                  "k.mUSf6GAqAAbwcG",
+                  "mrvkSf6GAqAAbwZd",
+                  "qFNkSf6GAqAAbwXm",
+                  "upXkSf6GAqAAbwZH",
+                  "whFkSf6GAqAAbwW6",
+                  "z96USf6GAqAAbwb7"
+                ],
+                "rule": "fixed-rule stereotype-or-name match v1",
+                "state": "proposed"
+              }
+            }
+          ],
+          "status": "produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "DJhcSf6GAqAAbwz8",
+              "/elements/111/stereotype"
+            ],
+            [
+              "DikcSf6GAqAAbwyd",
+              "/elements/105/stereotype"
+            ],
+            [
+              "_O6cSf6GAqAAbwzI",
+              "/elements/108/stereotype"
+            ],
+            [
+              "iGCMSf6GAqAAbwno",
+              "/elements/63/stereotype"
+            ],
+            [
+              "m_8ytf6GAqACCzzd",
+              "/elements/138/isDerived"
+            ],
+            [
+              "sK9cSf6GAqAAbw02",
+              "/elements/114/stereotype"
+            ]
+          ],
+          "observed": [
+            [
+              "DJhcSf6GAqAAbwz8",
+              "/elements/111/stereotype"
+            ],
+            [
+              "DikcSf6GAqAAbwyd",
+              "/elements/105/stereotype"
+            ],
+            [
+              "_O6cSf6GAqAAbwzI",
+              "/elements/108/stereotype"
+            ],
+            [
+              "iGCMSf6GAqAAbwno",
+              "/elements/63/stereotype"
+            ],
+            [
+              "m_8ytf6GAqACCzzd",
+              "/elements/138/isDerived"
+            ],
+            [
+              "sK9cSf6GAqAAbw02",
+              "/elements/114/stereotype"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/social-contract/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    }
+  ],
+  "failCount": 7,
+  "gapCount": 7,
+  "heldOut1Met": false,
+  "inProfilePassCount": 2,
+  "ownerFreezeLine": "owner freeze line: pending",
+  "passCount": 1,
+  "passed": false,
+  "schemaVersion": "ontograph.held-out-1.run.v2"
+}

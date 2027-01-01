@@ -1,0 +1,263 @@
+{
+  "answers": [
+    {
+      "gap": "no-direct-source-specialization",
+      "lineage": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:business-organisation",
+          "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+          "declarationId": "business-organisation:generalization:missionary-unit--organisational-unit",
+          "from": "business-organisation:class:missionary-unit",
+          "kind": "specialization",
+          "layer": "source",
+          "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+          "sourcePath": "models/business-organisation.json",
+          "sourceRefs": [
+            "readme:README.md",
+            "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+            "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+            "url:https://governance.foundation/knowledgeontology/model/business/",
+            "doi:10.3233/AO-210256",
+            "url:http://doc.utwente.nl/50826",
+            "arxiv:2603.20948v1",
+            "doi:10.1007/978-3-540-87877-3_8",
+            "doi:10.1016/j.is.2015.01.012",
+            "doi:10.1016/j.is.2015.04.008",
+            "doi:10.1109/EDOC.2019.00014",
+            "doi:10.1145/2554850.2554983",
+            "doi:10.1007/978-3-642-04947-7_22",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+          ],
+          "state": "usable",
+          "to": "core-agents:class:organisational-unit",
+          "validationBasis": "validated-installed-model",
+          "version": "0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "declarationId": "core-agents:generalization:organisational-unit--organisation",
+          "from": "core-agents:class:organisational-unit",
+          "kind": "specialization",
+          "layer": "source",
+          "sourceDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+          "sourcePath": "models/core-agents.json",
+          "sourceRefs": [
+            "readme:README.md",
+            "research:ontograph-research/docs/core-cartridges-study.md#41-core-agents",
+            "doi:10.1016/j.is.2012.09.004",
+            "doi:10.3233/AO-210256",
+            "isbn:9075176813",
+            "url:http://doc.utwente.nl/50826",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+          ],
+          "state": "usable",
+          "to": "core-agents:class:organisation",
+          "validationBasis": "validated-installed-model",
+          "version": "0.1.0"
+        }
+      ],
+      "origin": "inferred",
+      "question": {
+        "from": "business-organisation:class:missionary-unit",
+        "to": "core-agents:class:organisation"
+      },
+      "reason": "The query composed the listed specialization edges into a transitive path.",
+      "status": "answered"
+    },
+    {
+      "gap": "no-direct-source-specialization",
+      "lineage": [
+        {
+          "cartridgeId": "cartridge:governance-foundation:business-organisation",
+          "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+          "declarationId": "business-organisation:generalization:structural-unit--organisational-unit",
+          "from": "business-organisation:class:structural-unit",
+          "kind": "specialization",
+          "layer": "source",
+          "sourceDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+          "sourcePath": "models/business-organisation.json",
+          "sourceRefs": [
+            "readme:README.md",
+            "research:ontograph-research/docs/core-cartridges-study.md#9-suggested-first-sub-domain-for-max-to-decide",
+            "research:ontograph-research/docs/cartridge-design.md#9-gufo-output-layout",
+            "url:https://governance.foundation/knowledgeontology/model/business/",
+            "doi:10.3233/AO-210256",
+            "url:http://doc.utwente.nl/50826",
+            "arxiv:2603.20948v1",
+            "doi:10.1007/978-3-540-87877-3_8",
+            "doi:10.1016/j.is.2015.01.012",
+            "doi:10.1016/j.is.2015.04.008",
+            "doi:10.1109/EDOC.2019.00014",
+            "doi:10.1145/2554850.2554983",
+            "doi:10.1007/978-3-642-04947-7_22",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+          ],
+          "state": "usable",
+          "to": "core-agents:class:organisational-unit",
+          "validationBasis": "validated-installed-model",
+          "version": "0.1.0"
+        },
+        {
+          "cartridgeId": "cartridge:governance-foundation:core-agents",
+          "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+          "declarationId": "core-agents:generalization:organisational-unit--organisation",
+          "from": "core-agents:class:organisational-unit",
+          "kind": "specialization",
+          "layer": "source",
+          "sourceDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+          "sourcePath": "models/core-agents.json",
+          "sourceRefs": [
+            "readme:README.md",
+            "research:ontograph-research/docs/core-cartridges-study.md#41-core-agents",
+            "doi:10.1016/j.is.2012.09.004",
+            "doi:10.3233/AO-210256",
+            "isbn:9075176813",
+            "url:http://doc.utwente.nl/50826",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+            "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+          ],
+          "state": "usable",
+          "to": "core-agents:class:organisation",
+          "validationBasis": "validated-installed-model",
+          "version": "0.1.0"
+        }
+      ],
+      "origin": "inferred",
+      "question": {
+        "from": "business-organisation:class:structural-unit",
+        "to": "core-agents:class:organisation"
+      },
+      "reason": "The query composed the listed specialization edges into a transitive path.",
+      "status": "answered"
+    },
+    {
+      "lineage": [],
+      "question": {
+        "from": "business-organisation:class:unlisted-unit",
+        "to": "core-agents:class:organisation"
+      },
+      "status": "unknown"
+    }
+  ],
+  "binary": {
+    "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "targetTriple": "x86_64-linux"
+  },
+  "cartridgeInputTarSha256": "sha256:bb44be16feea16875fc46e058c5776824f32580a8f1a366f591985478044c75f",
+  "checkScriptSha256": "sha256:94e48c490a8cb80508ed2fe4c1d4442b92c63d5354308cbc63248ac123c5ea57",
+  "matchingSurfaces": [
+    "active",
+    "bad-pin",
+    "wrong-scope",
+    "missing-dependency",
+    "bounded-hops",
+    "declared",
+    "declared-opt-in",
+    "bridge",
+    "bridge-opt-in",
+    "d16-source",
+    "d16-bridge",
+    "challenged-baseline",
+    "challenged",
+    "challenged-opt-in",
+    "challenged-substituted-pin"
+  ],
+  "observedAt": "2026-12-15T18:44:00+11:00",
+  "operationsSha256": {
+    "activate-business-organisation.json": "sha256:6bfcf34baee9b2ebdb9541327932b4614e31a90e48536d81bc755eb207b1dd90",
+    "activate-core-agents.json": "sha256:3424720b1a7b061381c03c3b9214751b45edd2534395d19e3e9209cba2c977ad",
+    "activate-core-location.json": "sha256:2e1cf2244c9ca5cd0b188e9abe687f24ca1dd8cf48f323dee58d534359f704f5",
+    "activate-core-qualities-measurement.json": "sha256:75d4a3df7c860b9db86da98d89e08d0e0791382a7f4facc8a157c565d149931c",
+    "activate-core-resources-objects.json": "sha256:89ceb59e34dc80e09cb68358fd522a4d8cd33949d187d815b3f09bcd3e2cdb36",
+    "activate-core-roles-relators.json": "sha256:c328c7a71e7aa4fdf1f41a17961e98905da41a8f05c00482d36545ce90f1cd97",
+    "activate-core-time-events.json": "sha256:5f3252983e2a05d6ce9960fef39c7e4bb4f19f34bc0797e27f4ccf4cd1eb2b0d",
+    "active.api.json": "sha256:f4f399e57de6edb075f8cd1492c78dffb33309427ce2470ed3cd68ae35c75718",
+    "active.cli.json": "sha256:5bbc47bf9db588f2b48cff9a6aeb2cbef23d2f39cd5da6a99d556398ff33b8c4",
+    "active.request.json": "sha256:845fdbdac1d36274eda148e3fc659563a77098ad1e3a457f05f8eae133a3e89c",
+    "bad-pin.api.json": "sha256:31ea63c0ea94d9670096e2a050d1aaefae790c6444ce5ab23ffcef470dfa1b7a",
+    "bad-pin.cli.json": "sha256:c4f799055040519edced47beb5cabae746aa73aa05d745ec66bcd5d8bb0ca6eb",
+    "bad-pin.request.json": "sha256:0f8eae82cffc9660afc07ad21ca59e49391d5f51ddc55887a64364623bf07e6c",
+    "bounded-hops.api.json": "sha256:a86f02df8a39ddcb7ec68623353aa2031448a57dc2dd28955ae243ed30d77ba8",
+    "bounded-hops.cli.json": "sha256:dfa5883d2b0c68742ab3fa319d609c2bfd0b95c4d01aab1cdaa3a79270af39f6",
+    "bounded-hops.request.json": "sha256:2bfb3243b9a52e05039e7a0c4e341bd6b803e2128e556b923affedca86d56327",
+    "bridge-opt-in.api.json": "sha256:5c4cf2e39550b039f1e4ab14cab9b3249e47b2af3dcf3f8dcf1237e5ba69cf44",
+    "bridge-opt-in.cli.json": "sha256:a930e9373b9b4b732585fdec0f87da0b253dc96a0646ecdfed346ed3577f3557",
+    "bridge-opt-in.request.json": "sha256:c255822d26007a1d872825ca5fd7b2fa8f1e4a546f4357a77d3c8b4897dcbc50",
+    "bridge.api.json": "sha256:d4dd0f49f5ab97a5633191da69fc3be8160ffff4e8d350afed3d5af0b19efa22",
+    "bridge.cli.json": "sha256:8cb6f6dab6cd937f7385c528c85c2f3aa6f723ec178a93e53bc6aaac6cca61fd",
+    "bridge.request.json": "sha256:6be78a7a5500a34f2a57e5fe98d24cdc72a6ade404ae139a17ae5836457ddd18",
+    "challenged-baseline.api.json": "sha256:227c0af90dc9bb2631d4de78e1f03819aa48f30f5358f68ecc66de1a06e2ce3b",
+    "challenged-baseline.cli.json": "sha256:c67443bc049573cd455d8215a689a10d6d1dc5ffb493f4bcfcc9d7941e72ee3d",
+    "challenged-baseline.request.json": "sha256:639cd4ccd7edb6bb582e1dc77166c7d99d2f69d02a98dbd7176c69736728ee6e",
+    "challenged-opt-in.api.json": "sha256:bac1a93229acc39504e47d401b8f1cceb88f1e8327f8353d2384a39701901896",
+    "challenged-opt-in.cli.json": "sha256:34209106e82cbef6483d4308c17bb8071e86ddbf42112d8b7518b5bc710ef893",
+    "challenged-opt-in.request.json": "sha256:801da30eb1050545598689ce87933a371b1a012c53121421f9dc9598b27fd4ba",
+    "challenged-substituted-pin.api.json": "sha256:54d840097da1dca9a8e927fcfb84fad22b8d4dbb6a0adda0cdb1e64ca26f389c",
+    "challenged-substituted-pin.cli.json": "sha256:46f4823626b352cdbdd0c2fea2ca81dd3543d98f62919e37a773989afde6272a",
+    "challenged-substituted-pin.request.json": "sha256:9199ecba5653398a7fb74a392598b17a6e7448bbb70c303f2ebe6d978e67fc68",
+    "challenged.api.json": "sha256:bac1a93229acc39504e47d401b8f1cceb88f1e8327f8353d2384a39701901896",
+    "challenged.cli.json": "sha256:34209106e82cbef6483d4308c17bb8071e86ddbf42112d8b7518b5bc710ef893",
+    "challenged.request.json": "sha256:9a304293977e061aa03909e93a4b9e0a04405571a7e045cc7d5215e9692e5575",
+    "d16-bridge.api.json": "sha256:129782356b0407b9bb760aba45a77e91e729ed96ccee22fa5cc3c8e42a6a8a78",
+    "d16-bridge.cli.json": "sha256:70ad532949a7ca70eed432bfb9147f9d41cd3e5bbbf6f7f467687f3feb4f55ab",
+    "d16-bridge.request.json": "sha256:f9f5afc7c5ac6ca7e97705875f15ac94ea4923338d6f6a0b54cc695b542b6d8f",
+    "d16-source.api.json": "sha256:8aeb20d138722c69c7dce3078427044a5e55f02f3589b486bc7827f55450463d",
+    "d16-source.cli.json": "sha256:46439be173634b90f122f2f1c9ad2b5dc62a1f16c62b66b651b153dfcf3ab80a",
+    "d16-source.request.json": "sha256:09e1c1b5a483fd1913ad30e3bdb5601a1687204a8a7bbda5f97f4f6ff63abca2",
+    "declared-opt-in.api.json": "sha256:334aff558159cf8683e8305af726275e0432ab43626624ab49587572dca00f20",
+    "declared-opt-in.cli.json": "sha256:a15c9691498f27dbb09434ef35c6a671ba81f08b981a6de287ba72f3d524b9e4",
+    "declared-opt-in.request.json": "sha256:cad809135fe3d33e2677f9bf8cdff02169ecdbfdd4f1059eec56a2edd251427b",
+    "declared.api.json": "sha256:22c389f7641cb3999df0e05a193211197ae95b3ae046a2520bdcb8c1cb95fe79",
+    "declared.cli.json": "sha256:76d92b49efbdf1ddad72a675276bdef06aee83067c853deaddd6ab31907870c0",
+    "declared.request.json": "sha256:6fe003ecdc597a86d954d5dbf467b97bcf453b7f084f29c04ad3edd713e3dd6a",
+    "init.json": "sha256:d2d13d91a1216156ef691002e9fff9271762209c10c9d054307fa99578e74f17",
+    "install-business-organisation.json": "sha256:87c7c229f7032ab966ecb6b5ac18aa13bccbb1f774a9acc01ae1c5a8acc9b8b8",
+    "install-core-agents.json": "sha256:9604abfc57b10b509a5d81e39631b1b48087ae1e7c5418c59fb77801b11231cd",
+    "install-core-location.json": "sha256:b9c0510a87ca8c22a51cb4e66056da5268ed11c8f10f1b0993641e18cbd3b26c",
+    "install-core-qualities-measurement.json": "sha256:ce0ed2f0769e5e749401ce2c87ce33bd832c5f1891d9e0620f136c80681192a2",
+    "install-core-resources-objects.json": "sha256:c33c95e69e4bcba580a7729df497dc94516fe4433fbacec3ab76b37342dd83e1",
+    "install-core-roles-relators.json": "sha256:72ed235dd4a66d2135fe7166662b4e26c79a6894f4b2366f82360de8ffd5cf1d",
+    "install-core-time-events.json": "sha256:b7aae4eabcb57a70f10ae5e8bb3c6e9a55486260e5f559220f82c0c0a019feeb",
+    "missing-dependency.api.json": "sha256:9f5fc2843d4addec7a19710e8f24061fce06657314aa3cbe8f211e471ed3b865",
+    "missing-dependency.cli.json": "sha256:196116e51316539eb7c8740e575038ee65202b40d75242f1d0b34ed62d6540db",
+    "missing-dependency.request.json": "sha256:48bc9b57d2f5610c7c2b733995635f4e5038e1f1ae4563f39979b0c208a03460",
+    "wrong-scope.api.json": "sha256:31ea63c0ea94d9670096e2a050d1aaefae790c6444ce5ab23ffcef470dfa1b7a",
+    "wrong-scope.cli.json": "sha256:c4f799055040519edced47beb5cabae746aa73aa05d745ec66bcd5d8bb0ca6eb",
+    "wrong-scope.request.json": "sha256:52fa233a9e94b02d7efd418183022d8054b79c058ee7a5a83db9723a6385150e"
+  },
+  "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+  "workspaceFiles": {
+    "challenged-alignment-workspace": {
+      "metadata/cartridge-registry.json": "sha256:d58dc12ef4e9521029025755a3abfd6ee5d036e43b97d8806fdb3f350d1a3ad7",
+      "metadata/operation-history.json": "sha256:93eb4806302c5e7f3cdb91a05cdc02320531060115c50975a41474cd43a6678c",
+      "metadata/workspace.json": "sha256:e1e6ad1b1f0cb74c893685f72bb850c69d4e050e5ec7852a1ff84b92009e1e46",
+      "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689"
+    },
+    "declared-link-workspace": {
+      "metadata/cartridge-registry.json": "sha256:2536e0c2308d525a5e1fa64b16988452fc095b5194b3abf892cbfdba3a016932",
+      "metadata/operation-history.json": "sha256:0d313f1090931928706b5a9c6199601057aed434801b6c765964b061e9bbd944",
+      "metadata/workspace.json": "sha256:c18e70c01a3f7cd96f3c24f94820885f37bfbedac5c71f974f3d1582768cb663",
+      "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689"
+    },
+    "model-override-workspace": {
+      "metadata/cartridge-registry.json": "sha256:3ac014dbecf63477c6c5a2bea09033bf2a7580f324512242ac5651671832609f",
+      "metadata/operation-history.json": "sha256:0d313f1090931928706b5a9c6199601057aed434801b6c765964b061e9bbd944",
+      "metadata/workspace.json": "sha256:6b41c4064c6185d93611746a8af4c08c1a3c946ab310cde1214f9dc142162684",
+      "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689"
+    },
+    "proof-workspace": {
+      "metadata/cartridge-registry.json": "sha256:4ef815f2c6bb4f89259411cc420390cc5a32e75116104865e31a28b6a3fbd0b8",
+      "metadata/operation-history.json": "sha256:832c89f7eea01599c2080d4e1f967d82b9b671e4a6c223142397f2db380d3774",
+      "metadata/workspace.json": "sha256:b2b697236f21187f6ea90120f5d5be6a16d816b64be91b2c8d3063a0342d6159",
+      "ontograph-workspace.json": "sha256:175dd62e53316d17deba6bd915f27a591e5005ef86ec13320e6de770ff280689"
+    }
+  },
+  "workspaceUnchanged": true
+}

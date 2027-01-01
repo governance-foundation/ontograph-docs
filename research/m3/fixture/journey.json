@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "ontograph.ga-1.linux-fixture.v1",
+  "issue": 3898,
+  "referenceSourceCommit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+  "case": "synthetic-appointment-governance",
+  "execution": {
+    "platform": "x86_64-linux",
+    "storage": "file",
+    "transports": ["installed-cli-json", "installed-loopback-api"],
+    "workspaces": "fresh-separated",
+    "network": "loopback",
+    "expectedAnswers": "expected-answers.json"
+  },
+  "packageRef": "package:ga-1-appointment",
+  "scope": {
+    "personRef": "person:a",
+    "differentSameLabelRef": "person:b",
+    "organisationRef": "organization:one",
+    "targetAppointmentRef": "appointment:two",
+    "targetClaim": {"predicate": "appointmentEffectiveEnd", "value": "2024-02-29T13:00:00Z"},
+    "earlier": "2024-02-29T10:30:00Z",
+    "later": "2024-02-29T12:00:00Z",
+    "interval": "start-inclusive-end-exclusive"
+  },
+  "actors": {
+    "operator": "actor:ga-1-operator",
+    "reviewer": "actor:ga-1-reviewer",
+    "decider": "actor:ga-1-decider",
+    "promoter": "actor:ga-1-promoter"
+  },
+  "stages": [
+    {
+      "id": "register-admission",
+      "sources": [
+        "sources/register-note.md",
+        "fixtures/giancarlo-demonstration/model.json",
+        "fixtures/giancarlo-demonstration/instances.json"
+      ],
+      "expected": "Exact snapshot and source admission receipts. Earlier returns two appointments, later returns only appointment:two, with distinct source paths."
+    },
+    {
+      "id": "challenge-admission",
+      "sources": ["sources/challenge.md"],
+      "expected": "Return conflicted for appointment:two at noon, retain both source roles, and open a typed factual question about the earlier time."
+    },
+    {
+      "id": "answer-admission",
+      "question": {
+        "kind": "source-clarification",
+        "targetRef": "appointment:two",
+        "prompt": "Does 11:45 UTC refer to the appointment end or another event?"
+      },
+      "sources": ["sources/confirmed-answer.md"],
+      "expected": "Admit the clarification as source evidence, recalculate, preserve the challenge, and produce a validated ChangeSet preview."
+    },
+    {
+      "id": "governed-write",
+      "expected": "Persist proposal, approval review and approving decision in order. Advance current only with a separate authorized promotion."
+    },
+    {
+      "id": "reopen",
+      "expected": "Read back the promoted version and all six answers with both surfaces. Retain expected scoped refusals for wrong base and insufficient authority."
+    }
+  ]
+}

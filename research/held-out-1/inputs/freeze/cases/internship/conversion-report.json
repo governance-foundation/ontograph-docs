@@ -1,0 +1,336 @@
+{
+  "schemaVersion": "ontograph.held-out-1.catalog-conversion-report.v1",
+  "sourceBasename": "ontology.json",
+  "sourceSha256": "sha256:abdef276a2ee0747d24eba7199be35f37b8fe3c34192b1687a621afa2a2a4b03",
+  "outputSha256": "sha256:93b53dbdcb07ae9b240615760768d7bf91f0d898b2d7e11ce5c904e8f107d1b1",
+  "inputElementCounts": {
+    "Class": 26,
+    "Generalization": 19,
+    "GeneralizationSet": 4,
+    "Package": 2,
+    "Property": 36,
+    "Relation": 17
+  },
+  "outputElementCounts": {
+    "BinaryRelation": 17,
+    "Class": 26,
+    "Generalization": 19,
+    "GeneralizationSet": 4,
+    "Property": 36
+  },
+  "emptyName": [
+    {
+      "id": "QrXGe36D.AAAATwW",
+      "field": "name"
+    },
+    {
+      "id": "eVdWe36D.AAAAT2o",
+      "field": "name"
+    },
+    {
+      "id": "qVTue36D.AAAAUB9",
+      "field": "name"
+    },
+    {
+      "id": "bBs.e36D.AAAAUGv",
+      "field": "name"
+    },
+    {
+      "id": "wWjme36D.AAAATzX",
+      "field": "name"
+    },
+    {
+      "id": "cyHme36D.AAAATz5",
+      "field": "name"
+    },
+    {
+      "id": "2Lu2e36D.AAAAT5M",
+      "field": "name"
+    },
+    {
+      "id": "Zrx2e36D.AAAAT5u",
+      "field": "name"
+    },
+    {
+      "id": "cLEue36D.AAAAT_A",
+      "field": "name"
+    },
+    {
+      "id": "rJSue36D.AAAAT_6",
+      "field": "name"
+    },
+    {
+      "id": "hEgee36D.AAAAUCq",
+      "field": "name"
+    },
+    {
+      "id": "v9Mee36D.AAAAUDa",
+      "field": "name"
+    },
+    {
+      "id": "nIuee36D.AAAAUEU",
+      "field": "name"
+    },
+    {
+      "id": "nIuee36D.AAAAUEW",
+      "field": "name"
+    },
+    {
+      "id": "l26he36D.AAAAULZ",
+      "field": "name"
+    }
+  ],
+  "customProperties": [],
+  "orderNullReadAsFirstOrder": [
+    {
+      "id": "4drCe36D.AAAATuW"
+    },
+    {
+      "id": "kLSGe36D.AAAATux"
+    },
+    {
+      "id": "xiWGe36D.AAAATu."
+    },
+    {
+      "id": "jUJGe36D.AAAATvd"
+    },
+    {
+      "id": "M3Ime36D.AAAATxJ"
+    },
+    {
+      "id": "M_lme36D.AAAATzH"
+    },
+    {
+      "id": "LnIWe36D.AAAAT0v"
+    },
+    {
+      "id": "KasWe36D.AAAAT1U"
+    },
+    {
+      "id": "SOyWe36D.AAAAT1l"
+    },
+    {
+      "id": "O6eWe36D.AAAAT19"
+    },
+    {
+      "id": "h.fWe36D.AAAAT3v"
+    },
+    {
+      "id": "Xc42e36D.AAAAT4D"
+    },
+    {
+      "id": "Axc2e36D.AAAAT4W"
+    },
+    {
+      "id": "QQf2e36D.AAAAT7u"
+    },
+    {
+      "id": "fvoOe36D.AAAAT8B"
+    },
+    {
+      "id": "zQSOe36D.AAAAT8s"
+    },
+    {
+      "id": "9VBOe36D.AAAAT9R"
+    },
+    {
+      "id": "k6mue36D.AAAAUAW"
+    },
+    {
+      "id": "2cuue36D.AAAAUAg"
+    },
+    {
+      "id": "BrHue36D.AAAAUCS"
+    },
+    {
+      "id": "ohLee36D.AAAAUFj"
+    },
+    {
+      "id": "Td7ee36D.AAAAUFt"
+    },
+    {
+      "id": "jL..e36D.AAAAUH6"
+    },
+    {
+      "id": "TB1.e36D.AAAAUIZ"
+    },
+    {
+      "id": "Mh6Be36D.AAAAUIy"
+    },
+    {
+      "id": "i_Che36D.AAAAULJ"
+    }
+  ],
+  "isPowertypeNullReadAsFalse": [
+    {
+      "id": "4drCe36D.AAAATuW"
+    },
+    {
+      "id": "kLSGe36D.AAAATux"
+    },
+    {
+      "id": "xiWGe36D.AAAATu."
+    },
+    {
+      "id": "jUJGe36D.AAAATvd"
+    },
+    {
+      "id": "M3Ime36D.AAAATxJ"
+    },
+    {
+      "id": "M_lme36D.AAAATzH"
+    },
+    {
+      "id": "LnIWe36D.AAAAT0v"
+    },
+    {
+      "id": "KasWe36D.AAAAT1U"
+    },
+    {
+      "id": "SOyWe36D.AAAAT1l"
+    },
+    {
+      "id": "O6eWe36D.AAAAT19"
+    },
+    {
+      "id": "h.fWe36D.AAAAT3v"
+    },
+    {
+      "id": "Xc42e36D.AAAAT4D"
+    },
+    {
+      "id": "Axc2e36D.AAAAT4W"
+    },
+    {
+      "id": "QQf2e36D.AAAAT7u"
+    },
+    {
+      "id": "fvoOe36D.AAAAT8B"
+    },
+    {
+      "id": "zQSOe36D.AAAAT8s"
+    },
+    {
+      "id": "9VBOe36D.AAAAT9R"
+    },
+    {
+      "id": "k6mue36D.AAAAUAW"
+    },
+    {
+      "id": "2cuue36D.AAAAUAg"
+    },
+    {
+      "id": "BrHue36D.AAAAUCS"
+    },
+    {
+      "id": "ohLee36D.AAAAUFj"
+    },
+    {
+      "id": "Td7ee36D.AAAAUFt"
+    },
+    {
+      "id": "jL..e36D.AAAAUH6"
+    },
+    {
+      "id": "TB1.e36D.AAAAUIZ"
+    },
+    {
+      "id": "Mh6Be36D.AAAAUIy"
+    },
+    {
+      "id": "i_Che36D.AAAAULJ"
+    }
+  ],
+  "packages": [
+    {
+      "id": "y_DCe36D.AAAATeu_root",
+      "name": "ontology",
+      "parentPackageId": null,
+      "memberElementIds": [
+        "JVLCe36D.AAAATuT",
+        "yigWe36D.AAAAT0i"
+      ]
+    },
+    {
+      "id": "JVLCe36D.AAAATuT",
+      "name": "diagram1",
+      "parentPackageId": "y_DCe36D.AAAATeu_root",
+      "memberElementIds": [
+        "4drCe36D.AAAATuW",
+        "kLSGe36D.AAAATux",
+        "xiWGe36D.AAAATu.",
+        "jUJGe36D.AAAATvd",
+        "M3Ime36D.AAAATxJ",
+        "M_lme36D.AAAATzH",
+        "LnIWe36D.AAAAT0v",
+        "KasWe36D.AAAAT1U",
+        "SOyWe36D.AAAAT1l",
+        "O6eWe36D.AAAAT19",
+        "h.fWe36D.AAAAT3v",
+        "Xc42e36D.AAAAT4D",
+        "Axc2e36D.AAAAT4W",
+        "QQf2e36D.AAAAT7u",
+        "fvoOe36D.AAAAT8B",
+        "zQSOe36D.AAAAT8s",
+        "9VBOe36D.AAAAT9R",
+        "k6mue36D.AAAAUAW",
+        "2cuue36D.AAAAUAg",
+        "BrHue36D.AAAAUCS",
+        "ohLee36D.AAAAUFj",
+        "Td7ee36D.AAAAUFt",
+        "jL..e36D.AAAAUH6",
+        "TB1.e36D.AAAAUIZ",
+        "Mh6Be36D.AAAAUIy",
+        "i_Che36D.AAAAULJ",
+        "WHTGe36D.AAAATv3",
+        "mrzGe36D.AAAATv7",
+        "74bGe36D.AAAATwB",
+        "QEMWe36D.AAAAT1P",
+        "slFWe36D.AAAAT2K",
+        "xqlWe36D.AAAAT2O",
+        "3hHWe36D.AAAAT3c",
+        "qY12e36D.AAAAT6X",
+        "7nd2e36D.AAAAT6h",
+        "J2UOe36D.AAAAT8R",
+        "CScOe36D.AAAAT8f",
+        "3tuOe36D.AAAAT9C",
+        "_jtue36D.AAAAUBo",
+        "Mz9ue36D.AAAAUBu",
+        "Dio.e36D.AAAAUGW",
+        "aB4.e36D.AAAAUGe",
+        ".v2.e36D.AAAAUHp",
+        "ill.e36D.AAAAUIQ",
+        "f_P.e36D.AAAAUIp",
+        "QrXGe36D.AAAATwW",
+        "eVdWe36D.AAAAT2o",
+        "qVTue36D.AAAAUB9",
+        "bBs.e36D.AAAAUGv",
+        "NQume36D.AAAATyX",
+        "wWjme36D.AAAATzW",
+        "cyHme36D.AAAATz4",
+        "lfK2e36D.AAAAT4m",
+        "2Lu2e36D.AAAAT5L",
+        "Zrx2e36D.AAAAT5t",
+        "PEQue36D.AAAAT.Z",
+        "sLEue36D.AAAAT._",
+        "rJSue36D.AAAAT_5",
+        "BEgee36D.AAAAUCp",
+        "v9Mee36D.AAAAUDZ",
+        "nIuee36D.AAAAUET",
+        "uZZBe36D.AAAAUJX",
+        "JeNBe36D.AAAAUJy",
+        "FNLBe36D.AAAAUKd",
+        "F26he36D.AAAAULY"
+      ]
+    }
+  ],
+  "diagramsNotCarried": {
+    "count": 1,
+    "ids": [
+      "n.zCe36D.AAAATuJ"
+    ]
+  },
+  "unrepresentedField": [],
+  "createdValue": "2013",
+  "createdSource": "catalog-metadata-issued:metadata.yaml"
+}

@@ -1,0 +1,69 @@
+{
+  "cartridges": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "contentDigest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "core-agents"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "core-time-events"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "core-roles-relators"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "core-qualities-measurement"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "core-resources-objects"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "core-location"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+      "version": "0.1.0",
+      "viewpoint": null,
+      "workMode": "business-organisation"
+    }
+  ],
+  "questions": [
+    {
+      "from": "business-organisation:class:missionary-unit",
+      "to": "core-agents:class:organisation"
+    },
+    {
+      "from": "business-organisation:class:structural-unit",
+      "to": "core-agents:class:organisation"
+    },
+    {
+      "from": "business-organisation:class:unlisted-unit",
+      "to": "core-agents:class:organisation"
+    }
+  ],
+  "schemaVersion": "ontograph.cartridge.active-query-request.v1",
+  "workspace": "proof-workspace"
+}

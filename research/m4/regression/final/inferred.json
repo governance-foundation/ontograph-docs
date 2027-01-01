@@ -1,0 +1,690 @@
+{
+  "binary": {
+    "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "targetTriple": "x86_64-linux"
+  },
+  "checkerSha256": "sha256:59c7627cc1e3e7539d0105e52006810ccbe1b86a63774862b23af9f260bd7704",
+  "checks": {
+    "activeCanonReview": {
+      "records": 2,
+      "status": "pass"
+    },
+    "activeTraversal": {
+      "records": 3,
+      "status": "pass"
+    },
+    "associationCandidates": {
+      "records": 3,
+      "status": "pass"
+    },
+    "autoLoadedDependencies": {
+      "records": 6,
+      "status": "pass"
+    },
+    "canonGuidance": {
+      "records": 3,
+      "status": "pass"
+    },
+    "installedValidator": {
+      "refusalCount": 10,
+      "status": "pass"
+    },
+    "liveBrainQuestions": {
+      "records": 7,
+      "status": "pass"
+    },
+    "modelAwareQuestions": {
+      "records": 6,
+      "status": "pass"
+    },
+    "temporalQuestions": {
+      "records": 2,
+      "status": "pass"
+    }
+  },
+  "comparisons": {
+    "active-review": {
+      "apiDigest": "sha256:01050390f547cdd87ad7f4a671481e54d03064eb0bb6f0e49ecc777b440c1226",
+      "cliDigest": "sha256:01050390f547cdd87ad7f4a671481e54d03064eb0bb6f0e49ecc777b440c1226",
+      "identical": true
+    },
+    "brain-question-omissions": {
+      "apiDigest": "sha256:a30f5a30c1963a62ebfd3a5789db6ba518c51d0810f78f094df6bf9896382980",
+      "cliDigest": "sha256:a30f5a30c1963a62ebfd3a5789db6ba518c51d0810f78f094df6bf9896382980",
+      "identical": true
+    },
+    "brain-questions": {
+      "apiDigest": "sha256:8bc8b56ca85e677794a58e47d24a4980afd3dbc58b8413d30a3539ce6c8c9109",
+      "cliDigest": "sha256:8bc8b56ca85e677794a58e47d24a4980afd3dbc58b8413d30a3539ce6c8c9109",
+      "identical": true
+    },
+    "canon-guidance": {
+      "apiDigest": "sha256:b9199c3d959da6521481771cc93e6fb2086d70750f65979beb50400f0d706e2c",
+      "cliDigest": "sha256:b9199c3d959da6521481771cc93e6fb2086d70750f65979beb50400f0d706e2c",
+      "identical": true
+    },
+    "model-aware-questions": {
+      "apiDigest": "sha256:bebfdb0e28ee6fa2e077f3f5c56dd636908699d4b7799ec7b0b2257085f0f454",
+      "cliDigest": "sha256:bebfdb0e28ee6fa2e077f3f5c56dd636908699d4b7799ec7b0b2257085f0f454",
+      "identical": true
+    },
+    "validate-false-source-origin": {
+      "apiDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "cliDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "identical": true
+    },
+    "validate-missing-lineage": {
+      "apiDigest": "sha256:88f33f2f9808efbf2f5630a559237709ff86163bb450f644cee0725b061da26e",
+      "cliDigest": "sha256:88f33f2f9808efbf2f5630a559237709ff86163bb450f644cee0725b061da26e",
+      "identical": true
+    },
+    "validate-positive": {
+      "apiDigest": "sha256:02079843308a31260c4bff7c940092437bf7bb0d2a0d04295b6344e87bb4ddd1",
+      "cliDigest": "sha256:02079843308a31260c4bff7c940092437bf7bb0d2a0d04295b6344e87bb4ddd1",
+      "identical": true
+    },
+    "validate-without-gap": {
+      "apiDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "cliDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "identical": true
+    },
+    "validate-without-origin": {
+      "apiDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "cliDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "identical": true
+    },
+    "validate-without-origin-active-canon-review-action": {
+      "apiDigest": "sha256:a600e81451e37025ebd2104c5819ead402362bee01d2b45bdf70d28847e1eda4",
+      "cliDigest": "sha256:a600e81451e37025ebd2104c5819ead402362bee01d2b45bdf70d28847e1eda4",
+      "identical": true
+    },
+    "validate-without-origin-active-canon-review-question": {
+      "apiDigest": "sha256:b2daeb058101eeacac94f443c78f68a603de0525a60d86ed3d2fade751d68233",
+      "cliDigest": "sha256:b2daeb058101eeacac94f443c78f68a603de0525a60d86ed3d2fade751d68233",
+      "identical": true
+    },
+    "validate-without-origin-canon-guidance-action": {
+      "apiDigest": "sha256:aa514c22ee97032fb506371bc5d1c377f11615bd00ea0a79f0cff30cf8e92b98",
+      "cliDigest": "sha256:aa514c22ee97032fb506371bc5d1c377f11615bd00ea0a79f0cff30cf8e92b98",
+      "identical": true
+    },
+    "validate-without-origin-canon-guidance-question": {
+      "apiDigest": "sha256:db1f4f4814cb8638771a2d9985dcda82e5aba33d7b6e66ce9911abbceea7d24e",
+      "cliDigest": "sha256:db1f4f4814cb8638771a2d9985dcda82e5aba33d7b6e66ce9911abbceea7d24e",
+      "identical": true
+    },
+    "validate-without-origin-model-aware-question": {
+      "apiDigest": "sha256:21737f253dcc1304aad59b84bd7ca9ccc28c5107f50648d71f04fd674f919268",
+      "cliDigest": "sha256:21737f253dcc1304aad59b84bd7ca9ccc28c5107f50648d71f04fd674f919268",
+      "identical": true
+    },
+    "validate-without-reason": {
+      "apiDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "cliDigest": "sha256:237f3f694886fbf5de4b5117d7008af896d6df52fadad030777a81543a799272",
+      "identical": true
+    }
+  },
+  "inputBindings": {
+    "activeTraversal": {
+      "active.api.json": "sha256:f4f399e57de6edb075f8cd1492c78dffb33309427ce2470ed3cd68ae35c75718",
+      "active.cli.json": "sha256:5bbc47bf9db588f2b48cff9a6aeb2cbef23d2f39cd5da6a99d556398ff33b8c4",
+      "declared-opt-in.api.json": "sha256:334aff558159cf8683e8305af726275e0432ab43626624ab49587572dca00f20",
+      "declared-opt-in.cli.json": "sha256:a15c9691498f27dbb09434ef35c6a671ba81f08b981a6de287ba72f3d524b9e4",
+      "receipt": "sha256:f39549444d0b1f3acff72ead3cd6c979b60ae5c011a6156f30fb90c1c00e99fe"
+    },
+    "associationProjector": {
+      "esbuild": "sha256:e1698a3d5c6c0798fee4fd3b5cc816651f460c63d390a7a26ea4beb0b1884100",
+      "fixture": "sha256:d3f7d325c8322b08272a8d1f0da6e643d05265d450de92bceafab0389d00b346",
+      "node": "sha256:7fde7b8afa198da66257f42ee2001d874c7355631e6d1579a5fb5ef1f246df4c",
+      "npmLock": "sha256:370daa32606203e367f5ec039363bf2cbfdb2dbad79b5ccd77e06037a4a89a1d",
+      "tsx": "sha256:8420e19483e82bf21d984fbb9aad752df9e83dfeec3237fef5e62f5546d45ec9"
+    },
+    "brainCoverageSeed": "sha256:024790c2f16f36a7d7d1f147c1cc0f6e982f43f2d4a08f44f378d385c1035a06",
+    "governedJourney": "sha256:7d76693558e11344c9b2952b357296b6e69549cfb86dfae47604a2afd200543c",
+    "sourceInputArchive": "sha256:d2fd195217e38d7e35fc15d86889649fd47afabdd529b12855d03fd394eac28a"
+  },
+  "issue": 3901,
+  "negative": {
+    "active-canon-review-action": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "candidate-action:assessment:active-canon:phase-role:invalid:result:0003:human-review"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "active-canon-review-question": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "question:assessment:active-canon:phase-role:invalid:result:0003:source-backed-resolution"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "canon-guidance-action": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "candidate-action:repair-guidance:employment-mediation:1"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "canon-guidance-question": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "question:accepted-exception:employment-mediation:bounded:rereview-trigger"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "falseSourceOrigin": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "active:0"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "gap": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "active:0"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "missingLineage": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_LINEAGE_MISSING",
+          "message": "The output lacks the lineage or review boundary for its record kind.",
+          "ref": "active:0"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "model-aware-question": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "question-cmp-value-planning-gap-slot-completion-beneficiary"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "origin": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "active:0"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    },
+    "reason": {
+      "canonicalStateMutated": false,
+      "checked": 1,
+      "diagnostics": [
+        {
+          "code": "INFERRED_OUTPUT_UNMARKED",
+          "message": "Engine outputs require inferred origin, reason and gap.",
+          "ref": "active:0"
+        }
+      ],
+      "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+      "valid": false
+    }
+  },
+  "operations": [
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "compose",
+        "composition.json",
+        "--catalog",
+        "cartridges/catalog.json"
+      ],
+      "exitCode": 0,
+      "name": "composition",
+      "stderr": "composition.cli.stderr",
+      "stdout": "composition.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "args": [
+        "--json",
+        "model-aware-question-generate",
+        "fixtures/model-aware-question-generation/model-aware-question-generation-valid.json"
+      ],
+      "exitCode": 0,
+      "name": "model-aware",
+      "stderr": "model-aware.cli.stderr",
+      "stdout": "model-aware.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "model-aware",
+      "output": "model-aware.api.response.json",
+      "path": "/model-aware-questions/generate",
+      "request": "model-aware.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "init",
+        "<m4-regression-output>/inferred/runtime/brain-workspace",
+        "<m4-regression-output>/inferred/evidence/brain-coverage-input.json"
+      ],
+      "exitCode": 0,
+      "name": "brain-init",
+      "stderr": "brain-init.cli.stderr",
+      "stdout": "brain-init.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "install",
+        "fixtures/installed-binary-acceptance/cartridges/headless-brain-v1.json",
+        "--registry",
+        "brain-registry.json",
+        "--trust-local"
+      ],
+      "exitCode": 0,
+      "name": "brain-install",
+      "stderr": "brain-install.cli.stderr",
+      "stdout": "brain-install.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "args": [
+        "--json",
+        "cartridge",
+        "activate",
+        "cartridge:governance-foundation:headless-brain@0.1.0#sha256:2b7c43a5b9a73630347f4c7e6ca72e5ab7314bca9ef9e09174d24db01860416e",
+        "--workspace",
+        "<m4-regression-output>/inferred/runtime/brain-workspace",
+        "--registry",
+        "brain-registry.json",
+        "--reason",
+        "Verify generated question provenance"
+      ],
+      "exitCode": 0,
+      "name": "brain-activate",
+      "stderr": "brain-activate.cli.stderr",
+      "stdout": "brain-activate.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "args": [
+        "--json",
+        "brain",
+        "run",
+        "--workspace",
+        "<m4-regression-output>/inferred/runtime/brain-workspace"
+      ],
+      "exitCode": 0,
+      "name": "brain-questions",
+      "stderr": "brain-questions.cli.stderr",
+      "stdout": "brain-questions.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "brain-questions",
+      "output": "brain-questions.api.response.json",
+      "path": "/workspaces/%2Fhome%2Fmaxbarrass%2Fprojects%2Fgovernance-foundation%2F_worktrees%2Fontograph%2F.tmp%2Fm4-final-regression-verified%2Finferred%2Fruntime%2Fbrain-workspace/brain-runs",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "canon",
+        "guidance",
+        "fixtures/ontouml-canon-validation/antipattern-diagnostics-positive.json"
+      ],
+      "exitCode": 0,
+      "name": "canon-guidance",
+      "stderr": "canon-guidance.cli.stderr",
+      "stdout": "canon-guidance.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "GET",
+      "name": "canon-guidance",
+      "output": "canon-guidance.api.response.json",
+      "path": "/canon/guidance?fixture=fixtures/ontouml-canon-validation/antipattern-diagnostics-positive.json",
+      "request": null,
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "model",
+        "suggest",
+        "fixtures/ontouml-canon-model-validation/active-canon-invalid.json",
+        "--element",
+        "class:employee"
+      ],
+      "exitCode": 0,
+      "name": "active-review",
+      "stderr": "active-review.cli.stderr",
+      "stdout": "active-review.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "active-review",
+      "output": "active-review.api.response.json",
+      "path": "/models/ontouml/suggest",
+      "request": "active-review.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-positive.request.json"
+      ],
+      "exitCode": 0,
+      "name": "validate-positive",
+      "stderr": "validate-positive.cli.stderr",
+      "stdout": "validate-positive.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-positive",
+      "output": "validate-positive.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-positive.api.request.json",
+      "status": 200,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-origin.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-origin",
+      "stderr": "validate-without-origin.cli.stderr",
+      "stdout": "validate-without-origin.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-origin",
+      "output": "validate-without-origin.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-origin.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-reason.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-reason",
+      "stderr": "validate-without-reason.cli.stderr",
+      "stdout": "validate-without-reason.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-reason",
+      "output": "validate-without-reason.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-reason.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-gap.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-gap",
+      "stderr": "validate-without-gap.cli.stderr",
+      "stdout": "validate-without-gap.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-gap",
+      "output": "validate-without-gap.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-gap.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-false-source-origin.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-false-source-origin",
+      "stderr": "validate-false-source-origin.cli.stderr",
+      "stdout": "validate-false-source-origin.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-false-source-origin",
+      "output": "validate-false-source-origin.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-false-source-origin.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-missing-lineage.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-missing-lineage",
+      "stderr": "validate-missing-lineage.cli.stderr",
+      "stdout": "validate-missing-lineage.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-missing-lineage",
+      "output": "validate-missing-lineage.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-missing-lineage.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-origin-model-aware-question.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-origin-model-aware-question",
+      "stderr": "validate-without-origin-model-aware-question.cli.stderr",
+      "stdout": "validate-without-origin-model-aware-question.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-origin-model-aware-question",
+      "output": "validate-without-origin-model-aware-question.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-origin-model-aware-question.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-origin-canon-guidance-question.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-origin-canon-guidance-question",
+      "stderr": "validate-without-origin-canon-guidance-question.cli.stderr",
+      "stdout": "validate-without-origin-canon-guidance-question.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-origin-canon-guidance-question",
+      "output": "validate-without-origin-canon-guidance-question.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-origin-canon-guidance-question.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-origin-canon-guidance-action.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-origin-canon-guidance-action",
+      "stderr": "validate-without-origin-canon-guidance-action.cli.stderr",
+      "stdout": "validate-without-origin-canon-guidance-action.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-origin-canon-guidance-action",
+      "output": "validate-without-origin-canon-guidance-action.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-origin-canon-guidance-action.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-origin-active-canon-review-question.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-origin-active-canon-review-question",
+      "stderr": "validate-without-origin-active-canon-review-question.cli.stderr",
+      "stdout": "validate-without-origin-active-canon-review-question.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-origin-active-canon-review-question",
+      "output": "validate-without-origin-active-canon-review-question.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-origin-active-canon-review-question.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    },
+    {
+      "args": [
+        "--json",
+        "inferred-output",
+        "validate",
+        "validate-without-origin-active-canon-review-action.request.json"
+      ],
+      "exitCode": 66,
+      "name": "validate-without-origin-active-canon-review-action",
+      "stderr": "validate-without-origin-active-canon-review-action.cli.stderr",
+      "stdout": "validate-without-origin-active-canon-review-action.cli.stdout",
+      "surface": "CLI"
+    },
+    {
+      "method": "POST",
+      "name": "validate-without-origin-active-canon-review-action",
+      "output": "validate-without-origin-active-canon-review-action.api.response.json",
+      "path": "/inferred-output/validate",
+      "request": "validate-without-origin-active-canon-review-action.api.request.json",
+      "status": 422,
+      "surface": "loopback API"
+    }
+  ],
+  "outcome": "pass",
+  "pinCommit": "e799b8d0429a8fdb24c7d8a152832fa944961366",
+  "pinLockDigest": "sha256:756652398ce8757985dab3a25da8574b9ded5c889effdf26952ab8c6bc94ae7b",
+  "positive": {
+    "canonicalStateMutated": false,
+    "checked": 32,
+    "diagnostics": [],
+    "schemaVersion": "ontograph.inferred-output-validation-report.v1",
+    "valid": true
+  },
+  "recordedAt": "2026-12-15T11:11:53+11:00"
+}

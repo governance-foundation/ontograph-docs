@@ -1,0 +1,13 @@
+{
+  "individuals": [
+    {
+      "classRefs": [
+        "core-roles-relators:class:employment"
+      ],
+      "id": "pilot:core-roles-relators-snapshot-a",
+      "name": "Workshop Employment"
+    }
+  ],
+  "modelRef": "core-roles-relators:project",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1"
+}

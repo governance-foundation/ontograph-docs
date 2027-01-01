@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "ontograph.ga-1.input-freeze.v1",
+  "status": "frozen-unexecuted",
+  "recordedAt": "2026-12-15T09:42:48+11:00",
+  "inputs": [
+    {
+      "path": "journey.json",
+      "sha256": "sha256:8d831b68c1cf35db928178a0306be92edea6019185a8d74c15ae78e075ef94f5"
+    },
+    {
+      "path": "expected-answers.json",
+      "sha256": "sha256:e939de6eee17fffb13aab25eefe7330a6cffe189687e38ab36ca16687e4a96e5"
+    },
+    {
+      "path": "sources/register-note.md",
+      "sha256": "sha256:de9f8770beacb0a9359b6d9c09be538389ab980a95937f7bc3e570364f74df83"
+    },
+    {
+      "path": "sources/challenge.md",
+      "sha256": "sha256:599b9c35460780600d6e16c999974a59954d6153736966ac300ea2101fd80d11"
+    },
+    {
+      "path": "sources/confirmed-answer.md",
+      "sha256": "sha256:99b2efa21a622909755de1ac88017bd6d49925b769a8136563c2a257acccf209"
+    },
+    {
+      "path": "fixtures/giancarlo-demonstration/model.json",
+      "commit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+      "sha256": "sha256:4c1de4b4412a36d0ff303d44fa9ac7f20a09f2f91c467e73eaac840dcef2e8b8"
+    },
+    {
+      "path": "fixtures/giancarlo-demonstration/instances.json",
+      "commit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+      "sha256": "sha256:3228676de03c90731871c64f9232a57e495431a732858958c2ec0681216bdebe"
+    },
+    {
+      "path": "schemas/external/ontouml/ontouml-schema-v1.0.2.yaml",
+      "commit": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+      "sha256": "sha256:f24705c3a39e5bd4576b8fd0f0b9447ce9f54320444d7b59973add2b8caaec0e"
+    }
+  ],
+  "linuxArchive": {
+    "filename": "ontograph-2026.12.15-13dfba7-x86_64-linux.tar.gz",
+    "archiveSha256": "sha256:e11e407544b80147d8b963623acb00dcb0e5c53a0dacc8d15a13031d4d11fcbd",
+    "binarySha256": "sha256:f0da2c5da34d1030d619627661183d21e0ab9669ffcf50868a52b9dc3cb41403",
+    "manifestSha256": "sha256:1cdd341153b36dbf98e83966faf365ec3f7db492c3f29af2096f2907faabab80",
+    "canonBuildInputSha256": "sha256:2ac6d9086c7a45864287af77653ab464ba8ff17306fc38abac71e947d3b8816b",
+    "targetTriple": "x86_64-linux",
+    "sourceCommit": "13dfba78c5946459ba6937fee999290f9c1af4a6"
+  },
+  "canon": {
+    "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+    "version": "0.36.0",
+    "expectedContentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9"
+  },
+  "prePackagingExecutablePinCommit": "57acbbdbe4b03d0183451f99a1b7b5072fe0bf81",
+  "qualificationIssue": 3953,
+  "packagedQualificationAssets": {
+    "standards/gufo/f412254/gufo.ttl": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+    "standards/gufo/f412254/gufoshapes.ttl": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033",
+    "toolchains/s05-linux-x86_64/node": "sha256:7fde7b8afa198da66257f42ee2001d874c7355631e6d1579a5fb5ef1f246df4c",
+    "toolchains/s05-linux-x86_64/libgcc_s.so.1": "sha256:9d339ecb409578d6a5d587e6c537a8f9589b8a13fefba30d167433a4b5758bee",
+    "toolchains/s05-linux-x86_64/libstdc++.so.6": "sha256:5bb0d21308f123b6ad46c6f35b42cedfcb8d6d439a53aa3dae04d880aaffdde3",
+    "toolchains/s05-linux-x86_64/typescript.tgz": "sha256:33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a"
+  }
+}

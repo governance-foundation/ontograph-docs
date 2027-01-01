@@ -1,0 +1,1556 @@
+{
+  "adopted": false,
+  "binarySha256": "0d84b12a880168afccc0414101c3acbb02e05b30fbd0c5c08b89b2482acbe514",
+  "cases": [
+    {
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Aone"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8",
+      "id": "valid",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": true,
+        "dataArtifact": {
+          "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "conformant",
+        "shaclResults": [],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "selected-constraints-satisfied"
+    },
+    {
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2",
+      "id": "missing-cwa",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": false,
+        "dataArtifact": {
+          "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "nonconformant",
+        "shaclResults": [
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": "https://example.org/composition/individual/appointment%3Aone",
+            "message": "minCount[2]: Invalid cardinality: expected min 2: Got count = 1",
+            "resultPath": "http://purl.org/nemo/gufo#mediates",
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": null,
+            "sourceShapeKind": "blank-node",
+            "value": null,
+            "valueKind": "absent"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+            "focusNode": "https://example.org/composition/individual/appointment%3Aone",
+            "message": "QualifiedValueShape[1,_,false]: Min = 1 but got 0 validations",
+            "resultPath": "https://example.org/composition/relation/relation%3Aorganization-mediation",
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": null,
+            "sourceShapeKind": "blank-node",
+            "value": null,
+            "valueKind": "absent"
+          }
+        ],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "invalid"
+    },
+    {
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2",
+      "id": "missing-owa",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": false,
+        "dataArtifact": {
+          "digest": "sha256:b92b21dc6c2f9b26a2d918b85c027185aed6b5d5014d72d162eb787e4335a7d2"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "nonconformant",
+        "shaclResults": [
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
+            "focusNode": "https://example.org/composition/individual/appointment%3Aone",
+            "message": "minCount[2]: Invalid cardinality: expected min 2: Got count = 1",
+            "resultPath": "http://purl.org/nemo/gufo#mediates",
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": null,
+            "sourceShapeKind": "blank-node",
+            "value": null,
+            "valueKind": "absent"
+          },
+          {
+            "constraintComponent": "http://www.w3.org/ns/shacl#QualifiedMinCountConstraintComponent",
+            "focusNode": "https://example.org/composition/individual/appointment%3Aone",
+            "message": "QualifiedValueShape[1,_,false]: Min = 1 but got 0 validations",
+            "resultPath": "https://example.org/composition/relation/relation%3Aorganization-mediation",
+            "severity": "http://www.w3.org/ns/shacl#Violation",
+            "sourceShape": null,
+            "sourceShapeKind": "blank-node",
+            "value": null,
+            "valueKind": "absent"
+          }
+        ],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "unknown"
+    },
+    {
+      "activeRoleIds": [
+        "membership:two"
+      ],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Aone"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8",
+      "id": "end-boundary",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": true,
+        "dataArtifact": {
+          "digest": "sha256:dcc42fa9dadede11d1b378b1eb198df7d7580247cac0c7c6969f40a19db6a0f8"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "conformant",
+        "shaclResults": [],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "selected-constraints-satisfied"
+    },
+    {
+      "activeRoleIds": [],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:3e43c4cda3acb00e5822ef5a0a2ff33027ca42c89d1c0eb63cd37de773368077"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Aone"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:3e43c4cda3acb00e5822ef5a0a2ff33027ca42c89d1c0eb63cd37de773368077"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:3e43c4cda3acb00e5822ef5a0a2ff33027ca42c89d1c0eb63cd37de773368077"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "3e43c4cda3acb00e5822ef5a0a2ff33027ca42c89d1c0eb63cd37de773368077",
+      "id": "empty-role",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": true,
+        "dataArtifact": {
+          "digest": "sha256:3e43c4cda3acb00e5822ef5a0a2ff33027ca42c89d1c0eb63cd37de773368077"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "conformant",
+        "shaclResults": [],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "selected-constraints-satisfied"
+    },
+    {
+      "activeRoleIds": [
+        "membership:one",
+        "membership:two"
+      ],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Aone"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0",
+      "id": "edge-leap-day-offsets",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": true,
+        "dataArtifact": {
+          "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "conformant",
+        "shaclResults": [],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "selected-constraints-satisfied"
+    },
+    {
+      "activeRoleIds": [
+        "membership:two"
+      ],
+      "answers": {
+        "organisationAppointments": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:b8357c2bc192c276fe95a25387216da7b528ea95c27814fa2047e5e67a6ed180"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Aone"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "appointment": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/appointment%3Atwo"
+              },
+              "organisation": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/organization%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "appointment",
+            "person",
+            "organisation"
+          ]
+        },
+        "participations": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:2c1e34ea892e9f57d9e178fa2fb3bfaaf756f9a0a79a552a906190e04a125e10"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Aone"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Aa"
+              }
+            },
+            {
+              "event": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/event%3Aseminar"
+              },
+              "fact": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/fact/participation%3Atwo"
+              },
+              "person": {
+                "datatype": null,
+                "kind": "uri",
+                "language": null,
+                "value": "https://example.org/composition/individual/person%3Ab"
+              }
+            }
+          ],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "fact",
+            "person",
+            "event"
+          ]
+        },
+        "qualities": {
+          "boundary": {
+            "actualStandardsExecution": true,
+            "canonicalStateMutated": false,
+            "claimsComprehensiveConformance": false,
+            "createsDecisionOrPromotion": false,
+            "sourceMutated": false
+          },
+          "conforms": null,
+          "dataArtifact": {
+            "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+          },
+          "definitionArtifact": {
+            "digest": "sha256:ab004bf4acc697fbb3b4adc83937f9b61e20680969e2da06ebb3b11805193968"
+          },
+          "operation": "sparql-select",
+          "pinRef": "shacl-sparql:apache-jena-6.2.0",
+          "rows": [],
+          "schemaVersion": "ontograph.shacl-sparql.result.v1",
+          "semanticStatus": "completed",
+          "shaclResults": [],
+          "variables": [
+            "quality",
+            "bearer",
+            "value"
+          ]
+        }
+      },
+      "canonicalSha256": "ebe489c0b5dbdcc490aca7bf76516d3e988e4eaa49ab172500532f003ef6902d",
+      "canonicalUnchanged": true,
+      "entailments": {
+        "mediation": true,
+        "timeless-host-role": false,
+        "timeless-role": false
+      },
+      "graphSha256": "62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0",
+      "id": "edge-end-boundary",
+      "owlConsistent": true,
+      "reloadIsomorphic": true,
+      "shacl": {
+        "boundary": {
+          "actualStandardsExecution": true,
+          "canonicalStateMutated": false,
+          "claimsComprehensiveConformance": false,
+          "createsDecisionOrPromotion": false,
+          "sourceMutated": false
+        },
+        "conforms": true,
+        "dataArtifact": {
+          "digest": "sha256:62213a27f2bc197692718a76f6caec1be2ed36b9370de7515f9c410a5fdbcde0"
+        },
+        "definitionArtifact": {
+          "digest": "sha256:03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed"
+        },
+        "operation": "shacl-validation",
+        "pinRef": "shacl-sparql:apache-jena-6.2.0",
+        "rows": [],
+        "schemaVersion": "ontograph.shacl-sparql.result.v1",
+        "semanticStatus": "conformant",
+        "shaclResults": [],
+        "variables": [
+          "conforms",
+          "focusNode",
+          "sourceShapeKind",
+          "sourceShape",
+          "constraintComponent",
+          "resultPath",
+          "severity",
+          "valueKind",
+          "value",
+          "message"
+        ]
+      },
+      "shapesSha256": "03d1695308d46b7faad3c75e42374f3a5cbdc92c04076d1a0a8ba011fdaed0ed",
+      "sourceAssistedReimportEqual": true,
+      "sourceOutcome": "selected-constraints-satisfied"
+    }
+  ],
+  "comprehensiveGateCredit": 0,
+  "inputNonmutation": true,
+  "instanceSha256": "99af958a9f5caabdde4c8633b08213fa09bab838e2a03434cd6678aae04e9faa",
+  "limitations": [
+    "Selected source constraints only; SHACL checks each source mediation minimum by participant class, not full UFO grounding.",
+    "Explicit half-open membership records; no temporal role commitment inferred from labels.",
+    "Persistence is staged candidate readback/regeneration; reimport requires original source."
+  ],
+  "mode": "actual",
+  "modelSha256": "40ff806dac4216916aaa8450bf2817e553020a0ea95b1e083d1a414afa96322a",
+  "operationCount": 196,
+  "oracleSha256": "2e9d63d015f6ce02bb96a2e075b79b6590f89b2589a32249c64e596618d25592",
+  "repeatEqual": true,
+  "repeats": 2,
+  "runtimeCommit": "42442aa169d55fe2ace3a7cf59914a7cba4f9766",
+  "schemaVersion": "ontograph.research.organisation-results.v1"
+}

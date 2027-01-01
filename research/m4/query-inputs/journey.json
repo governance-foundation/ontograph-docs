@@ -1,0 +1,9 @@
+{
+  "journey": {
+    "actorRef": "actor:ga-1-promoter",
+    "operation": "answers",
+    "packageRef": "package:ga-1-appointment",
+    "predicate": "appointmentEffectiveEnd",
+    "subjectRef": "appointment:two"
+  }
+}

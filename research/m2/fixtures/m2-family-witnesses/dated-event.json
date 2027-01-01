@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "ontograph.gufo.ontouml-examples.instances.v1",
+  "modelRef": "core-time-events:project",
+  "individuals": [
+    {
+      "id": "fixture:opening",
+      "name": "Opening",
+      "classRefs": [
+        "core-time-events:class:atomic-event"
+      ]
+    }
+  ],
+  "temporalValues": [
+    {
+      "id": "fixture:start",
+      "subjectRef": "fixture:opening",
+      "property": "hasBeginPointInXSDDateTimeStamp",
+      "valueLiteral": "2026-04-03T12:00:00+00:00"
+    },
+    {
+      "id": "fixture:end",
+      "subjectRef": "fixture:opening",
+      "property": "hasEndPointInXSDDateTimeStamp",
+      "valueLiteral": "2026-04-03T12:30:00+00:00"
+    }
+  ]
+}

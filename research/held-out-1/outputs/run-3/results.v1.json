@@ -1,0 +1,1423 @@
+{
+  "cases": [
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "1H9APOGFS_j2pNyb",
+              "/elements/10/propertyType"
+            ],
+            [
+              "1H9APOGFS_j2pNyf",
+              "/elements/14/propertyType"
+            ]
+          ],
+          "observed": [],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/bank-account2013/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-DEPENDENT-END",
+            "OG-GUFO-IRI-COLLISION",
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": [
+            "OG-GUFO-DEPENDENT-END",
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "bank-account2013",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "1H9APOGFS_j2pNyb",
+              "/elements/10/propertyType"
+            ],
+            [
+              "1H9APOGFS_j2pNyf",
+              "/elements/14/propertyType"
+            ]
+          ],
+          "observed": [],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/bank-account2013/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-DEPENDENT-END",
+            "OG-GUFO-IRI-COLLISION",
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": [
+            "OG-GUFO-DEPENDENT-END",
+            "OG-GUFO-IRI-COLLISION"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "cartridge linkage not produced by the engine",
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "projected-with-findings",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "E1cPizmGAqACkA.g",
+              "/elements/2/propertyType"
+            ],
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "observed": [
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/oliveira2026mortgage/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": []
+        },
+        "statusMatches": true,
+        "surface": "api",
+        "validators": {
+          "computed": true,
+          "gufoshapes": {
+            "conforms": true,
+            "results": [],
+            "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+          },
+          "pellet": {
+            "consistent": true,
+            "tool": "Pellet via owlready2 0.51",
+            "unsatisfiable": []
+          }
+        }
+      },
+      "caseRef": "oliveira2026mortgage",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "projected-with-findings",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "E1cPizmGAqACkA.g",
+              "/elements/2/propertyType"
+            ],
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "observed": [
+            [
+              "Ve4sSZmD.AAAAQtj",
+              "/elements/26/cardinality"
+            ]
+          ],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/oliveira2026mortgage/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": []
+        },
+        "statusMatches": true,
+        "surface": "cli",
+        "validators": {
+          "computed": true,
+          "gufoshapes": {
+            "conforms": true,
+            "results": [],
+            "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+          },
+          "pellet": {
+            "consistent": true,
+            "tool": "Pellet via owlready2 0.51",
+            "unsatisfiable": []
+          }
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "cartridge linkage not produced by the engine",
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "observed-only (fallback)",
+          "observed": {
+            "computed": true,
+            "gufoshapes": {
+              "conforms": true,
+              "results": [],
+              "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+            },
+            "pellet": {
+              "consistent": true,
+              "tool": "Pellet via owlready2 0.51",
+              "unsatisfiable": []
+            }
+          }
+        },
+        "cli": {
+          "mode": "observed-only (fallback)",
+          "observed": {
+            "computed": true,
+            "gufoshapes": {
+              "conforms": true,
+              "results": [],
+              "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+            },
+            "pellet": {
+              "consistent": true,
+              "tool": "Pellet via owlready2 0.51",
+              "unsatisfiable": []
+            }
+          }
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "observed": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/guarino2018rea/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "guarino2018rea",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "observed": [
+            [
+              "FhFdG06GAqACHRXS",
+              "/elements/2/isAbstract"
+            ],
+            [
+              "NEhdG06GAqACHRW2",
+              "/elements/0/isAbstract"
+            ],
+            [
+              "YGZdG06GAqACHRXG",
+              "/elements/1/isAbstract"
+            ],
+            [
+              "y5VdG06GAqACHRXi",
+              "/elements/3/isAbstract"
+            ]
+          ],
+          "passed": true
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/guarino2018rea/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "cartridge linkage not produced by the engine",
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "4uZOe36D.AAAAT9k",
+              "/elements/17/propertyType"
+            ],
+            [
+              "PclOe36D.AAAAT9n",
+              "/elements/18/propertyType"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "observed": [
+            [
+              "7c7ff7ff-c052-4048-ac6b-63bdd2510d62",
+              "/elements/101/aggregationKind"
+            ],
+            [
+              "f3c4cf80-4f49-4cb0-8f11-102b78a14ff2",
+              "/elements/100/aggregationKind"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/internship/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": []
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "internship",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              "4uZOe36D.AAAAT9k",
+              "/elements/17/propertyType"
+            ],
+            [
+              "PclOe36D.AAAAT9n",
+              "/elements/18/propertyType"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "observed": [
+            [
+              "7c7ff7ff-c052-4048-ac6b-63bdd2510d62",
+              "/elements/101/aggregationKind"
+            ],
+            [
+              "f3c4cf80-4f49-4cb0-8f11-102b78a14ff2",
+              "/elements/100/aggregationKind"
+            ],
+            [
+              "yigWe36D.AAAAT0i",
+              "/elements/99/isDerived"
+            ]
+          ],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/internship/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-UFO-KIND-SUPERTYPE",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "passed": false,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [
+            "OG-UFO-KIND-SUPERTYPE"
+          ],
+          "unpredictedObserved": []
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "cartridge linkage not produced by the engine",
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              ".V9mubGEifh24RST",
+              "/elements/22/propertyType"
+            ],
+            [
+              "1QLLubGEifh24Rpk",
+              "/elements/5/propertyType"
+            ],
+            [
+              "2iw7ubGEifh24RyB",
+              "/elements/25/propertyType"
+            ],
+            [
+              "71ysubGEifh24Q5E",
+              "/elements/28/propertyType"
+            ],
+            [
+              "73Y6kkmGAqAeBBKP",
+              "/elements/14/propertyType"
+            ],
+            [
+              "8I_subGEifh24Q6a",
+              "/elements/33/propertyType"
+            ],
+            [
+              "90OjubGEifh24Ri1",
+              "/elements/3/propertyType"
+            ],
+            [
+              "Atq6kkmGAqAeBBLi",
+              "/elements/17/propertyType"
+            ],
+            [
+              "CvRcubGEifh24Q6s",
+              "/elements/35/propertyType"
+            ],
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "EUGsubGEifh24Q5N",
+              "/elements/29/propertyType"
+            ],
+            [
+              "IMocubGEifh24Q6j",
+              "/elements/34/propertyType"
+            ],
+            [
+              "N8hsubGEifh24Q54",
+              "/elements/30/propertyType"
+            ],
+            [
+              "NB3subGEifh24Q6R",
+              "/elements/32/propertyType"
+            ],
+            [
+              "OA7lRbGEifh24SXU",
+              "/elements/36/propertyType"
+            ],
+            [
+              "OCfcubGEifh24Q76",
+              "/elements/24/propertyType"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "RUqjubGEifh24Rin",
+              "/elements/4/propertyType"
+            ],
+            [
+              "S4u6kkmGAqAeBBL7",
+              "/elements/18/propertyType"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "Wis6kkmGAqAeBBKo",
+              "/elements/15/propertyType"
+            ],
+            [
+              "XS_WRbGEifh24SWs",
+              "/elements/26/propertyType"
+            ],
+            [
+              "XprsubGEifh24Q6I",
+              "/elements/31/propertyType"
+            ],
+            [
+              "_5tmubGEifh24RSK",
+              "/elements/21/propertyType"
+            ],
+            [
+              "_cYHQfGGAqAChA1y",
+              "/elements/37/propertyType"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "gGSjubGEifh24RiW",
+              "/elements/2/propertyType"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ],
+            [
+              "yji6kkmGAqAeBBLH",
+              "/elements/16/propertyType"
+            ]
+          ],
+          "observed": [
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ]
+          ],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/soares2024fair/api.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "api",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "caseRef": "soares2024fair",
+      "cli": {
+        "gaps": [
+          "oracle comparison not available (oracle stops on untyped attribute or structured datatype)",
+          "cartridge linkage not produced by the engine"
+        ],
+        "linkage": {
+          "note": "engine output reports nothing about cartridges; missing surface is a gap",
+          "passed": false,
+          "status": "not-produced"
+        },
+        "observedStatus": "rejected",
+        "oracle": {
+          "gap": true,
+          "reason": "not available (oracle stops on untyped attribute or structured datatype)",
+          "status": "not-available"
+        },
+        "outsideProfile": {
+          "expected": [
+            [
+              ".V9mubGEifh24RST",
+              "/elements/22/propertyType"
+            ],
+            [
+              "1QLLubGEifh24Rpk",
+              "/elements/5/propertyType"
+            ],
+            [
+              "2iw7ubGEifh24RyB",
+              "/elements/25/propertyType"
+            ],
+            [
+              "71ysubGEifh24Q5E",
+              "/elements/28/propertyType"
+            ],
+            [
+              "73Y6kkmGAqAeBBKP",
+              "/elements/14/propertyType"
+            ],
+            [
+              "8I_subGEifh24Q6a",
+              "/elements/33/propertyType"
+            ],
+            [
+              "90OjubGEifh24Ri1",
+              "/elements/3/propertyType"
+            ],
+            [
+              "Atq6kkmGAqAeBBLi",
+              "/elements/17/propertyType"
+            ],
+            [
+              "CvRcubGEifh24Q6s",
+              "/elements/35/propertyType"
+            ],
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "EUGsubGEifh24Q5N",
+              "/elements/29/propertyType"
+            ],
+            [
+              "IMocubGEifh24Q6j",
+              "/elements/34/propertyType"
+            ],
+            [
+              "N8hsubGEifh24Q54",
+              "/elements/30/propertyType"
+            ],
+            [
+              "NB3subGEifh24Q6R",
+              "/elements/32/propertyType"
+            ],
+            [
+              "OA7lRbGEifh24SXU",
+              "/elements/36/propertyType"
+            ],
+            [
+              "OCfcubGEifh24Q76",
+              "/elements/24/propertyType"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "RUqjubGEifh24Rin",
+              "/elements/4/propertyType"
+            ],
+            [
+              "S4u6kkmGAqAeBBL7",
+              "/elements/18/propertyType"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "Wis6kkmGAqAeBBKo",
+              "/elements/15/propertyType"
+            ],
+            [
+              "XS_WRbGEifh24SWs",
+              "/elements/26/propertyType"
+            ],
+            [
+              "XprsubGEifh24Q6I",
+              "/elements/31/propertyType"
+            ],
+            [
+              "_5tmubGEifh24RSK",
+              "/elements/21/propertyType"
+            ],
+            [
+              "_cYHQfGGAqAChA1y",
+              "/elements/37/propertyType"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "gGSjubGEifh24RiW",
+              "/elements/2/propertyType"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ],
+            [
+              "yji6kkmGAqAeBBLH",
+              "/elements/16/propertyType"
+            ]
+          ],
+          "observed": [
+            [
+              "EEh_VfGD.AAAAQ19",
+              "/elements/99/cardinality"
+            ],
+            [
+              "PYmHubGEifh24R02",
+              "/elements/78/cardinality"
+            ],
+            [
+              "UnPQevGGAqAChRIO",
+              "/elements/93/cardinality"
+            ],
+            [
+              "b56HubGEifh24R0p",
+              "/elements/75/cardinality"
+            ],
+            [
+              "filPuvGGAqAChQ6R",
+              "/elements/87/cardinality"
+            ],
+            [
+              "p_3qr7GEifh24Qw.",
+              "/elements/84/cardinality"
+            ],
+            [
+              "refg1fGD.AAAAQ8b",
+              "/elements/105/cardinality"
+            ],
+            [
+              "umxQevGGAqAChRF4",
+              "/elements/90/cardinality"
+            ]
+          ],
+          "passed": false
+        },
+        "passed": false,
+        "queries": [],
+        "raw": "raw/soares2024fair/cli.json",
+        "rules": {
+          "notPredictedNote": "observed only; not counted as pass or fail",
+          "notPredictedObserved": [],
+          "notPredictedRules": [
+            "OG-UFO-CATEGORIZER-TYPE",
+            "OG-UFO-NATURE-COMPATIBLE",
+            "OG-UFO-NONSORTAL-UNDER-SORTAL",
+            "OG-UFO-PARTITION-DISJOINT",
+            "OG-UFO-SORTAL-IDENTITY"
+          ],
+          "observedErrorRules": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ],
+          "passed": true,
+          "predictedErrorRules": [],
+          "predictedErrorsMissing": [],
+          "predictedNoFindingButObserved": [],
+          "unpredictedObserved": [
+            "OG-GUFO-IRI-COLLISION",
+            "OG-GUFO-MISSING-NAME"
+          ]
+        },
+        "statusMatches": false,
+        "surface": "cli",
+        "validators": {
+          "computed": false,
+          "reason": "no gUFO output"
+        }
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [
+        "cartridge linkage not produced by the engine",
+        "oracle comparison not available (oracle stops on untyped attribute or structured datatype)"
+      ],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false,
+            "reason": "no gUFO output"
+          },
+          "passed": null
+        },
+        "passed": true
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_ERROR\",\"message\":\"OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\"},\"ok\":false}",
+            "httpStatus": 500
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/it-infrastructure/api.json",
+        "surface": "api"
+      },
+      "caseRef": "it-infrastructure",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 66,
+            "stderr": "error[ONTOGRAPH_VALIDATION] category=validation exit_code=66\nOntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/it-infrastructure/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_ERROR\",\"message\":\"OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\"},\"ok\":false}",
+            "httpStatus": 500
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/chartered-service/api.json",
+        "surface": "api"
+      },
+      "caseRef": "chartered-service",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 66,
+            "stderr": "error[ONTOGRAPH_VALIDATION] category=validation exit_code=66\nOntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/chartered-service/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    },
+    {
+      "api": {
+        "execution": {
+          "diagnostic": {
+            "body": "{\"boundary\":{\"artifactRegistrationRequiresFingerprint\":true,\"artifactsAreNotEvidenceOrAssertions\":true,\"bpmnLensValidationKeepsNotationEvidenceDistinct\":true,\"brainRoutesDelegateToEngineOrchestration\":true,\"brainRoutesDoNotCreateApproval\":true,\"brainRoutesDoNotPromoteCanonicalTruth\":true,\"coverageStalenessProjectionIsNotCanonicalTruth\":true,\"coverageStalenessRouteIsReadOnly\":true,\"evaluationHarnessDoesNotStartTraining\":true,\"evaluationHarnessRouteIsReadOnly\":true,\"evaluationScoresAreNotEvidenceOrCanonicalTruth\":true,\"eventLogIsOutsideCanonicalGraphState\":true,\"evidenceRegistrationDoesNotPromoteAssertions\":true,\"exportBundleEndpointPreservesReimportableMetadata\":true,\"exportJobStatusReadsWorkspaceArtifactsOnly\":true,\"frameworkLensRecordsAreRegistryMetadataNotCanonicalState\":true,\"frameworkLensRegistryDoesNotPromoteSourceLocalTerms\":true,\"graphAndObjectReadResultsAreReadModelsOnly\":true,\"gufoEvidenceReportIsNotCanonicalTruth\":true,\"gufoEvidenceReportPreservesAuthorityProjectionValidationReviewLayers\":true,\"gufoEvidenceReportRouteIsReadOnly\":true,\"gufoProjectionArtifactsAreNotCanonicalTruth\":true,\"gufoProjectionResponsePreservesEvidenceLimitationsAndValidation\":true,\"gufoProjectionRouteIsReadOnly\":true,\"modafLensValidationKeepsRepresentationLayersDistinct\":true,\"modelAwareQuestionGenerationDoesNotPromoteTruth\":true,\"modelAwareQuestionsAreNotAssertions\":true,\"objectCreationRequiresGovernanceMetadata\":true,\"ontoumlImportsPreserveStereotypes\":true,\"ontoumlUfoLensValidationKeepsStereotypeRelatorBoundariesDistinct\":true,\"owlImportsPreserveSourceLocalVocabulary\":true,\"pinnedOwlReasonerExecutionDoesNotMutateOrPromote\":true,\"pinnedOwlReasonerRouteIsInternalAndNonStable\":true,\"preservesProposalReviewDecisionPromotion\":true,\"preservesSourceArtifactEvidenceAssertion\":true,\"productJobsAreOutsideCanonicalGraphState\":true,\"queryResultsAreReadModelsOnly\":true,\"reimportValidationEndpointBlocksLossyCleanCurrentClaims\":true,\"schemaProposalCreationDoesNotMutateActiveSchema\":true,\"schemaProposalPromotionRequiresGovernanceGates\":true,\"schemaProposalReadPreservesReviewDecisionBoundaries\":true,\"schemaProposalReviewDecisionDoesNotPromoteSchema\":true,\"schemaProposalValidationDoesNotApproveOrPromote\":true,\"sourceBundleImportsCreateAuditableLifecycleRecords\":true,\"uafUpdmLensValidationDoesNotPromoteSourceLocalTerms\":true,\"validationAndExportJobsDoNotPromoteCanonicalTruth\":true,\"workspaceMetadataIsNotCanonicalState\":true,\"workspaceOpenRequiresExplicitPath\":true,\"zachmanLensValidationKeepsMatrixCoordinatesDistinct\":true},\"error\":{\"code\":\"ONTOGRAPH_API_ERROR\",\"message\":\"OntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\"},\"ok\":false}",
+            "httpStatus": 500
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/social-contract/api.json",
+        "surface": "api"
+      },
+      "caseRef": "social-contract",
+      "cli": {
+        "execution": {
+          "diagnostic": {
+            "exitCode": 66,
+            "stderr": "error[ONTOGRAPH_VALIDATION] category=validation exit_code=66\nOntoUML Project failed schema 1.0.2 admission, normalization or reference integrity; see ontouml-exchange-normalize\n"
+          },
+          "ok": false
+        },
+        "passed": false,
+        "raw": "raw/social-contract/cli.json",
+        "surface": "cli"
+      },
+      "expectedStatus": "projected-with-findings",
+      "gaps": [],
+      "inProfilePassed": false,
+      "parity": {
+        "graphDigestEqual": true,
+        "outsideEqual": true,
+        "passed": true,
+        "statusEqual": true,
+        "tripleCountEqual": true
+      },
+      "passed": false,
+      "validators": {
+        "api": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "cli": {
+          "mode": "not-computed",
+          "observed": {
+            "computed": false
+          },
+          "passed": false
+        },
+        "passed": false
+      }
+    }
+  ],
+  "failCount": 8,
+  "gapCount": 10,
+  "heldOut1Met": false,
+  "inProfilePassCount": 0,
+  "ownerFreezeLine": "owner freeze line: pending",
+  "passCount": 0,
+  "passed": false,
+  "schemaVersion": "ontograph.held-out-1.run.v2"
+}

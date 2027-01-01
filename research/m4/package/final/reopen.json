@@ -1,0 +1,111 @@
+{
+  "result": "passed",
+  "recordedAt": "2026-12-15T11:22:07.649605+11:00",
+  "native": {
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "binarySha256": "339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "lockCommit": "e799b8d0429a8fdb24c7d8a152832fa944961366",
+    "lockSha256": "756652398ce8757985dab3a25da8574b9ded5c889effdf26952ab8c6bc94ae7b"
+  },
+  "packageSha256": "ce47c8558f33ba4fca5964422ee4bf7e2ad27b56c6c140951cf0b1648d53e37f",
+  "checkScriptSha256": "819641ab9276ea8b92debec6c1aa2b75aef310cbbe731787c08bdda8a7427ae8",
+  "processes": {
+    "native-opened": {
+      "port": 58283,
+      "processGroup": 2554840,
+      "listenMarker": "OntoGraph local API listening at http://127.0.0.1:58283",
+      "ready": true,
+      "exit": -15,
+      "stopped": true
+    },
+    "console-opened": {
+      "port": 59795,
+      "processGroup": 2554841,
+      "listenMarker": "OntoGraph Console listening b5b1805f5fcd4ccc92645434e25cd1cc http://127.0.0.1:59795",
+      "ready": true,
+      "exit": -15,
+      "stopped": true
+    },
+    "native-reopened": {
+      "port": 38965,
+      "processGroup": 2554928,
+      "listenMarker": "OntoGraph local API listening at http://127.0.0.1:38965",
+      "ready": true,
+      "exit": -15,
+      "stopped": true
+    },
+    "console-reopened": {
+      "port": 59795,
+      "processGroup": 2554929,
+      "listenMarker": "OntoGraph Console listening b48aa5ccfc154cfb82eecc4eb9941281 http://127.0.0.1:59795",
+      "ready": true,
+      "exit": -15,
+      "stopped": true
+    }
+  },
+  "consoleSource": "157084c990032912f6963085ca999f41d287d329",
+  "manifestSha256": "4e3094d99e5b391729a08de93ecb3ca8938fcd5110a990d14b04030c674e4aed",
+  "verification": {
+    "checksums": "verified",
+    "build": "passed",
+    "acceptance": "verified",
+    "liveJourney": "verified"
+  },
+  "seedSha256": "85f2c131bfcf45ebe17f4580210dd2428054688938a6e8c0ea6deda48e589a39",
+  "passes": [
+    {
+      "label": "opened",
+      "indexSha256": "a92392a56f552b8f7e35ff307f85923900928f6ab87d67f84e5cc85aa80d4f92",
+      "contextSha256": "0b82cb89b8dfbbd71dc4eb2d6ccf266bbd56c846ba51f9559c0303e6b7148d06",
+      "canonicalDataSha256": "f881acbf2e3178276e6b84d076092953e2e7b52a73864a2db1defa10f8947dd2",
+      "descriptor": {
+        "context": {
+          "datasetKey": "sha256:85e62b3af812fe2ab9175420fafaee0c39713a5cbc226d5bee0e72aeeb5f90ac",
+          "generation": 1,
+          "requestId": "39264cf3-0c6c-458f-b650-b9ad696ad7f5",
+          "workspaceId": "workspace:7867e2a9ad3556c3422d96dcc1f7aa439580cfdeabc797c488375d91e1193984"
+        },
+        "observedAt": "unix-seconds:1797294149",
+        "revision": {
+          "canonicalDataSha256": "sha256:f881acbf2e3178276e6b84d076092953e2e7b52a73864a2db1defa10f8947dd2",
+          "key": "sha256:6a5e169c2de4622465adc28532fb129964b55a0562ece37bc32a38a66b1fd6de",
+          "packageVersionRef": null,
+          "proposalSetDigest": null
+        },
+        "scope": {
+          "depth": 2,
+          "nodeLimit": 100,
+          "proposalRefs": [],
+          "roots": []
+        }
+      }
+    },
+    {
+      "label": "reopened",
+      "indexSha256": "a92392a56f552b8f7e35ff307f85923900928f6ab87d67f84e5cc85aa80d4f92",
+      "contextSha256": "045baf0c34708918620c491e06946e4747ad32fa94d8406c723489209a421751",
+      "canonicalDataSha256": "f881acbf2e3178276e6b84d076092953e2e7b52a73864a2db1defa10f8947dd2",
+      "descriptor": {
+        "context": {
+          "datasetKey": "sha256:85e62b3af812fe2ab9175420fafaee0c39713a5cbc226d5bee0e72aeeb5f90ac",
+          "generation": 1,
+          "requestId": "e15d939a-8ccf-4321-ae26-1fe49ad5e2dc",
+          "workspaceId": "workspace:7867e2a9ad3556c3422d96dcc1f7aa439580cfdeabc797c488375d91e1193984"
+        },
+        "observedAt": "unix-seconds:1797294149",
+        "revision": {
+          "canonicalDataSha256": "sha256:f881acbf2e3178276e6b84d076092953e2e7b52a73864a2db1defa10f8947dd2",
+          "key": "sha256:6a5e169c2de4622465adc28532fb129964b55a0562ece37bc32a38a66b1fd6de",
+          "packageVersionRef": null,
+          "proposalSetDigest": null
+        },
+        "scope": {
+          "depth": 2,
+          "nodeLimit": 100,
+          "proposalRefs": [],
+          "roots": []
+        }
+      }
+    }
+  ]
+}

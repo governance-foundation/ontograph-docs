@@ -1,0 +1,349 @@
+{
+  "assets": {
+    "assets/dist-B2CmqJ8f.js": "sha256:07af1fef4e58739214dbf4656864b12b92d47cf35d2f8f76d6573d2e535e8171",
+    "assets/entry-CfRc6_Jo.js": "sha256:c3eacb0c5d5ffa669df9747740359e69309841ff82edbe1723e66e6bd38f7c1c",
+    "assets/index-DHR0ElYF.css": "sha256:a6376114c732e9a3c6d128b6f72a8cd07b096db53326dfd097c0362d2bf179d7",
+    "assets/index-DNOz6xOf.js": "sha256:b68621a7a8ae0273ebe79ce6d7f83f18dd1c5f78b08bbbd6f0029b58d33616ac",
+    "assets/webgl-device-B4PB2oMx.js": "sha256:c9baf4979e38fa1ae0e9475aeb826470a08d8c7a5be7b98de5c29298951898f4",
+    "index.html": "sha256:a92392a56f552b8f7e35ff307f85923900928f6ab87d67f84e5cc85aa80d4f92"
+  },
+  "browser": {
+    "accessibility": {
+      "checks": [
+        "named header and live connection status",
+        "keyboard dialog dismissal and focus restoration",
+        "named inspector and exact readonly identity",
+        "desktop and short-mobile header and inspector"
+      ],
+      "layouts": [
+        {
+          "headerHeight": 56,
+          "height": 900,
+          "selectedCanonicalId": "actor:ga-1-decider",
+          "width": 1440
+        },
+        {
+          "headerHeight": 56,
+          "height": 640,
+          "selectedCanonicalId": "actor:ga-1-decider",
+          "width": 390
+        }
+      ]
+    },
+    "browser": {
+      "engine": "chromium",
+      "headless": true,
+      "version": "156.0.8078.4"
+    },
+    "checks": [
+      "GA-1 six reopened questions and exact records and lineage",
+      "GA-1 unknown remains unknown",
+      "GA-2 exact challenge withheld with and without opt-in",
+      "GA-2 proposed answer requires opt-in and remains unconfirmed",
+      "GA-10 three scoped views match M3 and proposed projections stay behind opt-in",
+      "GA-11 markings validated and unavailable when the installed validator rejects input",
+      "no browser canonical write request"
+    ],
+    "evidenceClass": "installed-readback",
+    "observations": [
+      {
+        "bodySha256": "1fe05442a4f4515c14abc3259ce885cd30b7042da02d95a8230f273718830f82",
+        "endpoint": "journey",
+        "requestSha256": "d1cc05e28311cebcc519e369e4cff8b7ad988d557bd4e30ba30f0eca6a2b9ac7",
+        "status": 200
+      },
+      {
+        "bodySha256": "dcea9548708da62d8966b678e4a5585e8fee742708c495121b15a1c06347228a",
+        "endpoint": "journey",
+        "requestSha256": "0a71810b95cc83ab065c50738d084b22dda150b129e17134fc88de2a8c0ce70b",
+        "status": 200
+      },
+      {
+        "bodySha256": "bac1a93229acc39504e47d401b8f1cceb88f1e8327f8353d2384a39701901896",
+        "endpoint": "traversal",
+        "proposed": false,
+        "requestSha256": "7f965142f89996ddda80e40810eed06314e1231a199dd083c052a3fdaed01185",
+        "status": 200
+      },
+      {
+        "bodySha256": "bac1a93229acc39504e47d401b8f1cceb88f1e8327f8353d2384a39701901896",
+        "endpoint": "traversal",
+        "proposed": true,
+        "requestSha256": "2219eda3131dc9ac2a69cb75d4856d90e14ad548d4ec4be64562730e255b9e31",
+        "status": 200
+      },
+      {
+        "bodySha256": "d4dd0f49f5ab97a5633191da69fc3be8160ffff4e8d350afed3d5af0b19efa22",
+        "endpoint": "traversal",
+        "proposed": false,
+        "requestSha256": "60fdbad0fbb7906ed251b5618b42854955436605c6ad2d5cb17bc19062da7016",
+        "status": 200
+      },
+      {
+        "bodySha256": "5c4cf2e39550b039f1e4ab14cab9b3249e47b2af3dcf3f8dcf1237e5ba69cf44",
+        "endpoint": "traversal",
+        "proposed": true,
+        "requestSha256": "c8282185749df7b810577bc00c9841b5c0bed98b79746bb5f2d8cb11c94ee7d1",
+        "status": 200
+      },
+      {
+        "bodySha256": "5aad59548f60c973cba76303006666741ac417277fbfb140c1a54b37dbc4a2f4",
+        "endpoint": "perspective",
+        "proposed": true,
+        "requestSha256": "033aebd691bc294ddabcd196c0c6c4c0ae693e92cbba5aa663600dbf4a81d86c",
+        "status": 200,
+        "viewpoint": "conceptual"
+      },
+      {
+        "bodySha256": "453fe8145cb49d211f7722928fad7b79a39ed5730b4db7e2e8cee7d2d674d4be",
+        "endpoint": "perspective",
+        "proposed": true,
+        "requestSha256": "22c5bcabde8b6e89270d4261178cbf44a50e8c0291175e8fa629d02126a1030c",
+        "status": 200,
+        "viewpoint": "organisational"
+      },
+      {
+        "bodySha256": "fed8084657e2985147a212f407b49fd989b0089c59dda9b97398757564ca4212",
+        "endpoint": "perspective",
+        "proposed": true,
+        "requestSha256": "a6cc6ac0b41dcce08c888b30cae3f06d5d50ced9ec694b6b0ab50108865d6afd",
+        "status": 200,
+        "viewpoint": "owl-gufo"
+      },
+      {
+        "bodySha256": "b40a870ffe587f1420a158d7f23bfc200e1e668374c125337ed5f0dec3acf31a",
+        "endpoint": "inferred",
+        "requestSha256": "c6fa40d69d5c638b83834bdeb60b39e88bcb501f30704b78c3c9a36e9ef9a89c",
+        "status": 200
+      },
+      {
+        "bodySha256": "8c98725521b315ddabe407ac78d0e69054ada5a77616e8dd3dfc7cd7e596b4c9",
+        "endpoint": "inferred",
+        "expectedStatus": 422,
+        "requestSha256": "c3c8951d80ea8258b04ba698dec4f968aa73901638847d64e2307dfbb1ec5bfb",
+        "status": 422
+      }
+    ],
+    "outcome": "pass",
+    "pageErrors": [],
+    "requests": [
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/context",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/snapshot",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/imports/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/snapshot",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/inspect",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/inspect",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/journey",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/journey",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/context",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/traversal",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/traversal",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/context",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/traversal",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/traversal",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/context",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/snapshot",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/imports/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/perspective",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/perspective",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/perspective",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/context",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/snapshot",
+        "sameOrigin": true
+      },
+      {
+        "method": "GET",
+        "path": "/console/imports/capabilities",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/inferred",
+        "sameOrigin": true
+      },
+      {
+        "method": "POST",
+        "path": "/console/evidence/inferred",
+        "sameOrigin": true
+      }
+    ],
+    "scenarioSha256": "e6653ef03ab10e51abdf76ba9a99e7d42f3f8ee768a2ba661bb1bd0cd7d43d95"
+  },
+  "browserExit": 0,
+  "browserInputSha256": "sha256:e6653ef03ab10e51abdf76ba9a99e7d42f3f8ee768a2ba661bb1bd0cd7d43d95",
+  "browserResultSha256": "sha256:cfbe42f6fd76db8c8b5a84fbcbb4ac8f3c01b96147c3187ad0fbd30eda840170",
+  "canonicalAfter": {
+    "api-workspace/data/canonical.json": "sha256:6ad7615daad9afb623da6f384dc347335690af50c55974d8e2ec7a9bc7caca76",
+    "challenged-alignment-workspace/data/canonical.json": null,
+    "declared-link-workspace/data/canonical.json": null,
+    "perspectives/data/canonical.json": "sha256:52b740a7e64bd31119f21e0cbb01d51e69f67abc0b68d732099d0c5cf3fade26"
+  },
+  "canonicalBefore": {
+    "api-workspace/data/canonical.json": "sha256:6ad7615daad9afb623da6f384dc347335690af50c55974d8e2ec7a9bc7caca76",
+    "challenged-alignment-workspace/data/canonical.json": null,
+    "declared-link-workspace/data/canonical.json": null,
+    "perspectives/data/canonical.json": "sha256:52b740a7e64bd31119f21e0cbb01d51e69f67abc0b68d732099d0c5cf3fade26"
+  },
+  "contract": "ontograph.console.m4.readback-browser.v1",
+  "finishedAt": "2026-12-15T11:12:49+11:00",
+  "m3InputReceipts": {
+    "controls/active-controls/receipt.json": "sha256:f39549444d0b1f3acff72ead3cd6c979b60ae5c011a6156f30fb90c1c00e99fe",
+    "inferred/receipt.json": "sha256:cd6c2bf6d558c9c4c95a426c707f0aba797f528d56648728811c2182d2c85223",
+    "journey.json": "sha256:7d76693558e11344c9b2952b357296b6e69549cfb86dfae47604a2afd200543c",
+    "perspectives/receipt.json": "sha256:ac5fae87855ee0b49016bf27ed6b203a18ba293718b661c985be711e02209733"
+  },
+  "native": {
+    "archiveSha256": "sha256:2a6cf5a2f1c93ca0f6a63b6d87ffb3e008559de526d1254db32b7fe4e224815f",
+    "binarySha256": "sha256:339cbaa00aa17345e82c8973acb6beae5c9954500fc10af04044a8389381ae64",
+    "canonBuildInputSha256": "sha256:2ac6d9086c7a45864287af77653ab464ba8ff17306fc38abac71e947d3b8816b",
+    "filename": "ontograph-2026.12.15-20c641c-x86_64-linux.tar.gz",
+    "manifestSha256": "sha256:a959694271e5268dd1bb5cb8a679466f2ed76ade7d92b1b975aed247d7989cc0",
+    "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108",
+    "targetTriple": "x86_64-linux"
+  },
+  "nativePinMerge": "e799b8d0429a8fdb24c7d8a152832fa944961366",
+  "observedAt": "2026-12-15T11:12:40+11:00",
+  "outcome": "pass",
+  "ownedListeners": {
+    "console": {
+      "pid": 2531484,
+      "port": 56225
+    },
+    "native": {
+      "pid": 2531483,
+      "port": 44295
+    }
+  },
+  "scripts": {
+    "apps/ontograph-console/tests/m4-preview-a11y.mjs": "sha256:6fee95cbdb82af30cdf6bd2ecddc086719ba6ba5bfd38cfc82abe94bbae78331",
+    "apps/ontograph-console/tests/m4-preview-browser.mjs": "sha256:b9486df8a728553688b20aad9b980454da03e845ba431bc4f25bd15f008c6ee3",
+    "scripts/console-acceptance/m4_preview.py": "sha256:2f7c83e0a90c7443df56c6af898da53a2f6ebbe878273af42a116a19e37238cd"
+  },
+  "sourceCommit": "20c641cc7a0ae1d6a9207a4341dc0dd03db74108"
+}

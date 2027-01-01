@@ -1,0 +1,240 @@
+{
+  "observedAt": "2026-12-14T23:30:04+11:00",
+  "timeZone": "AEDT",
+  "auditBaseline": "38e3434b214ca0855e8c9a4ac3a0b51b5f5d6511",
+  "scriptSha256": "387c045ca872f68512f397b58155ae18f40c87db86b99a94077094574f7bbc16",
+  "sourceReceiptSha256": "01089678369f48597fee73f09a4539e81d718617e63d0b76d02de7f28cf4a6a6",
+  "sourcePins": {
+    "catalog": "5a11a84e2fcd2b45c87e7b77bd68ec6cd256b8da",
+    "research": "092f7a0e25b9776824272cf4e715a3e78f0d04c2",
+    "productBaseline": "cefaeb9f95352be9430aa9153cb6c872b5206d34",
+    "frozenCatalog": "4e8e8b7478347b8340c438d925bd2cddb7413f92"
+  },
+  "publishedTemplateArchiveSha256": "7c1940a75ee6680244630278ccd9854b40439c6ceeb3c8ac718f91a4d9f960dc",
+  "publishedTemplateFilesMatched": 44,
+  "templatePackages": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "version": "0.1.0",
+      "contentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240",
+      "manifestPath": "cartridges/business-organisation/cartridge.json",
+      "manifestSha256": "cb081a8f3af36cba1d07b70ab8ac761290f1d438a7ce80a5701870f375c7b9b6",
+      "noticeSha256": "97de25db167cedc2b8a84a64149f201238f177cd12566638cc8bc840900731dc",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": [
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+      ]
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "version": "0.1.0",
+      "contentDigest": "sha256:9a268476bf4cdf4dd7ac52276c2bd91eecc3a2fdb79aeec3c91beac50f056854",
+      "manifestPath": "cartridges/core-agents/cartridge.json",
+      "manifestSha256": "479f5a748315457e66699064a36bcdd4b92925fcaffd4aca254faeeb5e783f19",
+      "noticeSha256": "70ccf8c6446553a9b73b286edbb2539e7b15fd22e478731b86aac2d83427862d",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": [
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+      ]
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "version": "0.1.0",
+      "contentDigest": "sha256:e18432a331ee93db4b5f3104f2b659b6e020683a82fd11c4e79b82542ce5a766",
+      "manifestPath": "cartridges/core-location/cartridge.json",
+      "manifestSha256": "31079c528075e0a6959cc405ec00962c578a106fee5ac38bb736c1778542bd53",
+      "noticeSha256": "5a23de5a3b1daec4009e1c6c00da52669b4e6ac50ed209d53034b16afdaa0188",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": [
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2005ontological",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/o3ontology2015"
+      ]
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "version": "0.1.0",
+      "contentDigest": "sha256:a15624148b89f0afbb746134edf0c3812b979cbd899e47e8fc557d478d758102",
+      "manifestPath": "cartridges/core-qualities-measurement/cartridge.json",
+      "manifestSha256": "7c9ca868745567dffc6d3534858bdf872278efc1e1850d7e5d9349a8c2560e38",
+      "noticeSha256": "5610393be4a4d683905104028aa32fa5c7d85745e0cf3ecb12902542601ce3b6",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": [
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo"
+      ]
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "version": "0.1.0",
+      "contentDigest": "sha256:2d2fe1b21cff1ea00650d9c7452a4ab710e079401cd234f62b425b96fb5125bf",
+      "manifestPath": "cartridges/core-resources-objects/cartridge.json",
+      "manifestSha256": "af51b4171d4c72a44ee099535c5bcb7416d0fd9f3869a7247192d2b4dbae158c",
+      "noticeSha256": "e84e27f5281eb3253b7dbd216d215033dab1474fb53c1aa0bff8b33f25aa4214",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": [
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/weigand2021artifact",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/core-o2023"
+      ]
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "version": "0.1.0",
+      "contentDigest": "sha256:eb6074313f8ea47fb23fc501bbcb1209d2e0ccc323c2261d326589aa47c993e3",
+      "manifestPath": "cartridges/core-roles-relators/cartridge.json",
+      "manifestSha256": "8877e4f5c3a120e7a4e5f0619f2a5f229f81b07e80244f9b8ceea0e49a0cff4c",
+      "noticeSha256": "51cbc9c84ab8ac3c2df8ce2f07c666081678992b67cec8f0f61a8fbee1844706",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": [
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/guizzardi2022ufo",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/nardi2015ufo-s",
+        "catalog:OntoUML/ontouml-models@5a11a84e/models/short-examples2013"
+      ]
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "version": "0.1.0",
+      "contentDigest": "sha256:eaf6c42225f9885ce73146650a0bdd4bc4574bcb085b0843376cb5f378b1d87a",
+      "manifestPath": "cartridges/core-time-events/cartridge.json",
+      "manifestSha256": "02dc5a4dbb206025dee2bc43ef434fb90aaa50df8d663d6305d49930e6bd1be0",
+      "noticeSha256": "5caeb0def3b0323929e979c81c58018838fd345eec4cc5f9c261142454dcbb87",
+      "declaredLicense": "CC-BY-4.0",
+      "catalogueSourceRefs": []
+    }
+  ],
+  "catalogueReferences": [
+    {
+      "sourcePath": "models/core-o2023",
+      "exactResearchDistributions": 12,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    },
+    {
+      "sourcePath": "models/guizzardi2005ontological",
+      "exactResearchDistributions": 13,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    },
+    {
+      "sourcePath": "models/guizzardi2022ufo",
+      "exactResearchDistributions": 21,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    },
+    {
+      "sourcePath": "models/nardi2015ufo-s",
+      "exactResearchDistributions": 41,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    },
+    {
+      "sourcePath": "models/o3ontology2015",
+      "exactResearchDistributions": 96,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    },
+    {
+      "sourcePath": "models/short-examples2013",
+      "exactResearchDistributions": 24,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    },
+    {
+      "sourcePath": "models/weigand2021artifact",
+      "exactResearchDistributions": 29,
+      "observedDeclarations": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ],
+      "originalRightsReview": "pending"
+    }
+  ],
+  "canon": {
+    "cartridgeId": "cartridge:governance-foundation:ontouml-canon",
+    "version": "0.36.0",
+    "contentDigest": "sha256:70bf44c201c79a5dcf071f93ea797a88c8677a836a282ebe32d7d5b2b7cc4bb9",
+    "lifecycleBuildEvidence": {
+      "archiveSha256": "sha256:12b192c0e4577014eb35298d0419fb3d046b3577f9bf2fe2590db7aeec275de3",
+      "binarySha256": "sha256:33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369",
+      "manifestSha256": "sha256:f241f5383a320b3860968d49e98b023256c1abd55ffa9a0225c9921a91b44e4a",
+      "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d",
+      "targetTriple": "x86_64-linux"
+    },
+    "buildInputSha256": "sha256:2ac6d9086c7a45864287af77653ab464ba8ff17306fc38abac71e947d3b8816b",
+    "cartridgeFixtureSha256": "sha256:c6695c7957707bc4ecfbb08da3e08b9fb70afbbf0c38ff5e9c8fb2ea99c99855",
+    "packagePayloadPaths": [
+      "canon/manifest.json",
+      "canon/records/CAN-SB189-008--MATRIX-ITEM-228.json",
+      "canon/records/CAN-SB189-008--MATRIX-ITEM-229.json",
+      "canon/records/CAN-SB189-008--MATRIX-ITEM-230.json",
+      "canon/records/CAN-SB189-008--MATRIX-ITEM-231.json",
+      "constraints/CAN-SB189-008--MATRIX-ITEM-228.json",
+      "constraints/CAN-SB189-008--MATRIX-ITEM-229.json",
+      "constraints/CAN-SB189-008--MATRIX-ITEM-230.json",
+      "constraints/CAN-SB189-008--MATRIX-ITEM-231.json",
+      "diagnostics/CAN-SB189-008--MATRIX-ITEM-228.json",
+      "diagnostics/CAN-SB189-008--MATRIX-ITEM-229.json",
+      "diagnostics/CAN-SB189-008--MATRIX-ITEM-230.json",
+      "diagnostics/CAN-SB189-008--MATRIX-ITEM-231.json",
+      "evaluations/CAN-SB189-008--MATRIX-ITEM-228.json",
+      "evaluations/CAN-SB189-008--MATRIX-ITEM-229.json",
+      "evaluations/CAN-SB189-008--MATRIX-ITEM-230.json",
+      "evaluations/CAN-SB189-008--MATRIX-ITEM-231.json",
+      "limitations/CAN-SB189-008--MATRIX-ITEM-228.json",
+      "limitations/CAN-SB189-008--MATRIX-ITEM-229.json",
+      "limitations/CAN-SB189-008--MATRIX-ITEM-230.json",
+      "limitations/CAN-SB189-008--MATRIX-ITEM-231.json",
+      "sources/digests.json"
+    ],
+    "researchReturnCommit": "3276e78ceb0a0d5793ee05336552e8f69371fc88",
+    "sourceDigests": {
+      "adoptionDecisionRefs": [
+        "https://github.com/governance-foundation/ontograph-research/issues/534#issuecomment-5253269150",
+        "https://github.com/governance-foundation/ontograph/issues/1352#issuecomment-5253272971",
+        "https://github.com/governance-foundation/ontograph/issues/1829",
+        "https://github.com/governance-foundation/ontograph/issues/1831#issuecomment-5255470191",
+        "https://github.com/governance-foundation/ontograph/pull/1830"
+      ],
+      "authorityRegisterDigest": "sha256:06b2580989be8e45478885163f7c93bcd4a1d271c14bff876fa319df4b8f1d50",
+      "handoffBatchDigest": "sha256:3a67799fa1ede8ff454d86323e848ca667d97ecb1b4f7ef5c4115ac2e08977c7",
+      "researchMatrixDigest": "sha256:5b210c2375ea4474a4e4b79ae071546cb6eb4e9e31fe5007a382fb9e7a25a710",
+      "sourceAuthorityRefs": [
+        "AUTH-SRC-004",
+        "AUTH-SRC-080",
+        "AUTH-SRC-190"
+      ]
+    },
+    "sourceIdentityRecords": [
+      {
+        "authority_source_id": "AUTH-SRC-004",
+        "source_body_id": "SB-189",
+        "edition_or_version": "arXiv:2603.20948v1, 2026-03-21",
+        "authority_state": "external-authoritative"
+      },
+      {
+        "authority_source_id": "AUTH-SRC-080",
+        "source_body_id": "SB-076",
+        "edition_or_version": "Reviewed corpus source body; SHA-256 bf25e038f4b67595d142f74f3eef6b49c8ce6aad8f86f87bf4fb535a6035fc0e",
+        "authority_state": "source-local"
+      },
+      {
+        "authority_source_id": "AUTH-SRC-190",
+        "source_body_id": "SB-193",
+        "edition_or_version": "v1.0.2 released 2026-07-26; commit 7a0fe7ef7d4caea8d62f2782fb3681261a75f452; source blob 68d20679b0b553b0ce81a18a3bab49ef50b18ea0; SHA-256 f24705c3a39e5bd4576b8fd0f0b9447ce9f54320444d7b59973add2b8caaec0e",
+        "authority_state": "external-authoritative"
+      }
+    ]
+  }
+}

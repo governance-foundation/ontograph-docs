@@ -1,0 +1,2147 @@
+{
+  "schemaVersion": "ontograph.family-profile.v1",
+  "profile": "FAMILY-4",
+  "issue": 3916,
+  "default": "default taken, pending owner confirmation",
+  "sourceCommit": "cb6eaae765505f84eefca2784dcc4857f02a7e02",
+  "gufo": {
+    "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+    "files": {
+      "gufo.ttl": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66",
+      "examples/common/gufoshapes.ttl": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+    }
+  },
+  "catalog": {
+    "path": "cartridges/catalog.json",
+    "sha256": "sha256:5d867e98fff8358401e32cd21f47195c05bbf3ded96e6c63bc8a7bcbcd77bf86"
+  },
+  "cases": [
+    {
+      "id": "core-agents",
+      "modelPath": "cartridges/core-agents/models/core-agents.json",
+      "graphPath": "cartridges/core-agents/gufo/core-agents.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-agents:class:agent",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "functional-complex",
+            "collective"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:person",
+          "type": "Class",
+          "stereotype": "kind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:living-person",
+          "type": "Class",
+          "stereotype": "phase",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:deceased-person",
+          "type": "Class",
+          "stereotype": "phase",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:social-agent",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "functional-complex",
+            "collective"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:organisation",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:formal-organisation",
+          "type": "Class",
+          "stereotype": "kind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:active-formal-organisation",
+          "type": "Class",
+          "stereotype": "phase",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:extinct-formal-organisation",
+          "type": "Class",
+          "stereotype": "phase",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:organisational-unit",
+          "type": "Class",
+          "stereotype": "kind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:class:collective-social-agent",
+          "type": "Class",
+          "stereotype": "collective",
+          "restrictedTo": [
+            "collective"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-agents:generalization:person--agent",
+          "type": "Generalization",
+          "general": "core-agents:class:agent",
+          "specific": "core-agents:class:person"
+        },
+        {
+          "id": "core-agents:generalization:social-agent--agent",
+          "type": "Generalization",
+          "general": "core-agents:class:agent",
+          "specific": "core-agents:class:social-agent"
+        },
+        {
+          "id": "core-agents:generalization:organisation--social-agent",
+          "type": "Generalization",
+          "general": "core-agents:class:social-agent",
+          "specific": "core-agents:class:organisation"
+        },
+        {
+          "id": "core-agents:generalization:collective-social-agent--social-agent",
+          "type": "Generalization",
+          "general": "core-agents:class:social-agent",
+          "specific": "core-agents:class:collective-social-agent"
+        },
+        {
+          "id": "core-agents:generalization:formal-organisation--organisation",
+          "type": "Generalization",
+          "general": "core-agents:class:organisation",
+          "specific": "core-agents:class:formal-organisation"
+        },
+        {
+          "id": "core-agents:generalization:organisational-unit--organisation",
+          "type": "Generalization",
+          "general": "core-agents:class:organisation",
+          "specific": "core-agents:class:organisational-unit"
+        },
+        {
+          "id": "core-agents:generalization:living-person--person",
+          "type": "Generalization",
+          "general": "core-agents:class:person",
+          "specific": "core-agents:class:living-person"
+        },
+        {
+          "id": "core-agents:generalization:deceased-person--person",
+          "type": "Generalization",
+          "general": "core-agents:class:person",
+          "specific": "core-agents:class:deceased-person"
+        },
+        {
+          "id": "core-agents:generalization:active-formal-organisation--formal-organisation",
+          "type": "Generalization",
+          "general": "core-agents:class:formal-organisation",
+          "specific": "core-agents:class:active-formal-organisation"
+        },
+        {
+          "id": "core-agents:generalization:extinct-formal-organisation--formal-organisation",
+          "type": "Generalization",
+          "general": "core-agents:class:formal-organisation",
+          "specific": "core-agents:class:extinct-formal-organisation"
+        },
+        {
+          "id": "core-agents:generalization-set:person-life-phases",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null,
+          "generalizations": [
+            "core-agents:generalization:living-person--person",
+            "core-agents:generalization:deceased-person--person"
+          ]
+        },
+        {
+          "id": "core-agents:generalization-set:formal-organisation-phases",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null,
+          "generalizations": [
+            "core-agents:generalization:active-formal-organisation--formal-organisation",
+            "core-agents:generalization:extinct-formal-organisation--formal-organisation"
+          ]
+        },
+        {
+          "id": "core-agents:generalization-set:organisation-kinds",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null,
+          "generalizations": [
+            "core-agents:generalization:formal-organisation--organisation",
+            "core-agents:generalization:organisational-unit--organisation"
+          ]
+        },
+        {
+          "id": "core-agents:relation:unit-of-organisation",
+          "type": "BinaryRelation",
+          "stereotype": "componentOf",
+          "properties": [
+            "core-agents:property:unit-of-organisation:part",
+            "core-agents:property:unit-of-organisation:whole"
+          ]
+        },
+        {
+          "id": "core-agents:property:unit-of-organisation:part",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": "0..*",
+          "propertyType": "core-agents:class:organisational-unit",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-agents:property:unit-of-organisation:whole",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "0..1",
+          "propertyType": "core-agents:class:formal-organisation",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-agents:relation:subunit-of-unit",
+          "type": "BinaryRelation",
+          "stereotype": "componentOf",
+          "properties": [
+            "core-agents:property:subunit-of-unit:part",
+            "core-agents:property:subunit-of-unit:whole"
+          ]
+        },
+        {
+          "id": "core-agents:property:subunit-of-unit:part",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": "0..*",
+          "propertyType": "core-agents:class:organisational-unit",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-agents:property:subunit-of-unit:whole",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "0..1",
+          "propertyType": "core-agents:class:organisational-unit",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-agents:relation:member-of-collective",
+          "type": "BinaryRelation",
+          "stereotype": "memberOf",
+          "properties": [
+            "core-agents:property:member-of-collective:part",
+            "core-agents:property:member-of-collective:whole"
+          ]
+        },
+        {
+          "id": "core-agents:property:member-of-collective:part",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": "2..*",
+          "propertyType": "core-agents:class:agent",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-agents:property:member-of-collective:whole",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "0..*",
+          "propertyType": "core-agents:class:collective-social-agent",
+          "isReadOnly": false
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "agent",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#Agent> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#Agent> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "person",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#Person> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#Person> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "living-person",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#LivingPerson> a owl:Class, gufo:Phase . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#LivingPerson> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "deceased-person",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#DeceasedPerson> a owl:Class, gufo:Phase . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#DeceasedPerson> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "social-agent",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#SocialAgent> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#SocialAgent> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#Organisation> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#Organisation> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "formal-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#FormalOrganisation> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "active-formal-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> a owl:Class, gufo:Phase . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "extinct-formal-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#ExtinctFormalOrganisation> a owl:Class, gufo:Phase . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#ExtinctFormalOrganisation> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "organisational-unit",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "collective-social-agent",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#CollectiveSocialAgent> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-agents#CollectiveSocialAgent> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "person-life-phases-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/core-agents#LivingPerson> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-agents#DeceasedPerson> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-agents#LivingPerson> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-agents#DeceasedPerson> . }",
+          "expected": true
+        },
+        {
+          "id": "formal-organisation-phases-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-agents#ExtinctFormalOrganisation> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-agents#ExtinctFormalOrganisation> . }",
+          "expected": true
+        },
+        {
+          "id": "organisation-kinds-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> . }",
+          "expected": true
+        },
+        {
+          "id": "unit-of-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#isUnitOf> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> ; rdfs:subPropertyOf gufo:isComponentOf . <https://ontograph.dev/cartridges/core-agents#isUnitOf> a owl:FunctionalProperty .",
+          "expected": true
+        },
+        {
+          "id": "subunit-of-unit",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#isSubunitOf> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> ; rdfs:subPropertyOf gufo:isComponentOf . <https://ontograph.dev/cartridges/core-agents#isSubunitOf> a owl:FunctionalProperty .",
+          "expected": true
+        },
+        {
+          "id": "member-of-collective",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#isMemberOf> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-agents#Agent> ; rdfs:range <https://ontograph.dev/cartridges/core-agents#CollectiveSocialAgent> ; rdfs:subPropertyOf gufo:isCollectionMemberOf . <https://ontograph.dev/cartridges/core-agents#CollectiveSocialAgent> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-agents#isMemberOf> ] ; owl:onClass <https://ontograph.dev/cartridges/core-agents#Agent> ; owl:minQualifiedCardinality \"2\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "person-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#Person> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Agent> .",
+          "expected": true
+        },
+        {
+          "id": "social-agent-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#SocialAgent> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Agent> .",
+          "expected": true
+        },
+        {
+          "id": "organisation-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#Organisation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#SocialAgent> .",
+          "expected": true
+        },
+        {
+          "id": "collective-social-agent-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#CollectiveSocialAgent> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#SocialAgent> .",
+          "expected": true
+        },
+        {
+          "id": "formal-organisation-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#FormalOrganisation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Organisation> .",
+          "expected": true
+        },
+        {
+          "id": "organisational-unit-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Organisation> .",
+          "expected": true
+        },
+        {
+          "id": "living-person-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#LivingPerson> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Person> .",
+          "expected": true
+        },
+        {
+          "id": "deceased-person-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#DeceasedPerson> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Person> .",
+          "expected": true
+        },
+        {
+          "id": "active-formal-organisation-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> .",
+          "expected": true
+        },
+        {
+          "id": "extinct-formal-organisation-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-agents#ExtinctFormalOrganisation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#FormalOrganisation> .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-agents/models/core-agents.json": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+        "cartridges/core-agents/cartridge.json": "sha256:479f5a748315457e66699064a36bcdd4b92925fcaffd4aca254faeeb5e783f19",
+        "cartridges/core-agents/README.md": "sha256:70ccf8c6446553a9b73b286edbb2539e7b15fd22e478731b86aac2d83427862d",
+        "cartridges/core-agents/gufo/core-agents.ttl": "sha256:2232357f9dc188138994c715b8e238f74f11640a028789442215ce8c57e3e140",
+        "cartridges/core-agents/gufo/core-agents.links.ttl": "sha256:5a0d01de3458e7d6f9223a2530880836ad51aeae29883cf2b849d44c6e5e5d46",
+        "cartridges/core-agents/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-resources-objects",
+      "modelPath": "cartridges/core-resources-objects/models/core-resources-objects.json",
+      "graphPath": "cartridges/core-resources-objects/gufo/core-resources-objects.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-resources-objects:class:physical-object",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:class:artefact",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:generalization:artefact--physical-object",
+          "type": "Generalization",
+          "general": "core-resources-objects:class:physical-object",
+          "specific": "core-resources-objects:class:artefact"
+        },
+        {
+          "id": "core-resources-objects:class:amount-of-matter",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "quantity"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:class:object-collection",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "collective"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:class:function",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:generalization:function--disposition",
+          "type": "Generalization",
+          "general": "core-qualities-measurement:class:disposition",
+          "specific": "core-resources-objects:class:function"
+        },
+        {
+          "id": "core-resources-objects:class:resource",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex",
+            "collective",
+            "quantity"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:class:ownership",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:generalization:ownership--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "core-resources-objects:class:ownership"
+        },
+        {
+          "id": "core-resources-objects:class:owner",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex",
+            "collective"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:generalization:owner--agent",
+          "type": "Generalization",
+          "general": "core-agents:class:agent",
+          "specific": "core-resources-objects:class:owner"
+        },
+        {
+          "id": "core-resources-objects:class:owned-object",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex",
+            "collective",
+            "quantity"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-resources-objects:relation:object-component",
+          "type": "BinaryRelation",
+          "stereotype": "componentOf",
+          "properties": [
+            "core-resources-objects:property:object-component:source",
+            "core-resources-objects:property:object-component:target"
+          ]
+        },
+        {
+          "id": "core-resources-objects:property:object-component:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": null,
+          "propertyType": "core-resources-objects:class:physical-object",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-resources-objects:property:object-component:target",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "0..1",
+          "propertyType": "core-resources-objects:class:physical-object",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-resources-objects:relation:collection-member",
+          "type": "BinaryRelation",
+          "stereotype": "memberOf",
+          "properties": [
+            "core-resources-objects:property:collection-member:source",
+            "core-resources-objects:property:collection-member:target"
+          ]
+        },
+        {
+          "id": "core-resources-objects:property:collection-member:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": null,
+          "propertyType": "core-resources-objects:class:physical-object",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-resources-objects:property:collection-member:target",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": null,
+          "propertyType": "core-resources-objects:class:object-collection",
+          "isReadOnly": false
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "physical-object",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "artefact",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Artefact> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#Artefact> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "amount-of-matter",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#AmountofMatter> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#AmountofMatter> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "object-collection",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#ObjectCollection> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#ObjectCollection> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "function",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Function> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#Function> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "resource",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Resource> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#Resource> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "ownership",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Ownership> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#Ownership> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "owner",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Owner> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#Owner> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "owned-object",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#OwnedObject> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-resources-objects#OwnedObject> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "object-component",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#isComponentOf> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> ; rdfs:range <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> ; rdfs:subPropertyOf gufo:isComponentOf . <https://ontograph.dev/cartridges/core-resources-objects#isComponentOf> a owl:FunctionalProperty .",
+          "expected": true
+        },
+        {
+          "id": "collection-member",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#isMemberOfCollection> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> ; rdfs:range <https://ontograph.dev/cartridges/core-resources-objects#ObjectCollection> ; rdfs:subPropertyOf gufo:isCollectionMemberOf .",
+          "expected": true
+        },
+        {
+          "id": "artefact-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Artefact> rdfs:subClassOf <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> .",
+          "expected": true
+        },
+        {
+          "id": "function-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Function> rdfs:subClassOf <https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> .",
+          "expected": true
+        },
+        {
+          "id": "ownership-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Ownership> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "owner-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-resources-objects#Owner> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Agent> .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-resources-objects/models/core-resources-objects.json": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+        "cartridges/core-resources-objects/cartridge.json": "sha256:af51b4171d4c72a44ee099535c5bcb7416d0fd9f3869a7247192d2b4dbae158c",
+        "cartridges/core-resources-objects/README.md": "sha256:e84e27f5281eb3253b7dbd216d215033dab1474fb53c1aa0bff8b33f25aa4214",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.ttl": "sha256:8c4cdab80c42ee54b4576fd4e8bddb8d3dfc93a53532baaf28ead3409db8c807",
+        "cartridges/core-resources-objects/gufo/core-resources-objects.links.ttl": "sha256:6d79377c29907bd3c54aacff5b83d0bd449354e6205184bc4062ddcc238af860",
+        "cartridges/core-resources-objects/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-location",
+      "modelPath": "cartridges/core-location/models/core-location.json",
+      "graphPath": "cartridges/core-location/gufo/core-location.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-location:class:place",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-location:generalization:place--physical-object",
+          "type": "Generalization",
+          "general": "core-resources-objects:class:physical-object",
+          "specific": "core-location:class:place"
+        },
+        {
+          "id": "core-location:class:spatial-location",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "quality"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-location:class:object-location",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-location:generalization:object-location--spatial-location",
+          "type": "Generalization",
+          "general": "core-location:class:spatial-location",
+          "specific": "core-location:class:object-location"
+        },
+        {
+          "id": "core-location:class:person-location",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-location:generalization:person-location--spatial-location",
+          "type": "Generalization",
+          "general": "core-location:class:spatial-location",
+          "specific": "core-location:class:person-location"
+        },
+        {
+          "id": "core-location:relation:object-located-in",
+          "type": "BinaryRelation",
+          "stereotype": "comparative",
+          "properties": [
+            "core-location:property:object-located-in:source",
+            "core-location:property:object-located-in:target"
+          ]
+        },
+        {
+          "id": "core-location:property:object-located-in:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "core-resources-objects:class:physical-object"
+        },
+        {
+          "id": "core-location:property:object-located-in:target",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "core-location:class:place"
+        },
+        {
+          "id": "core-location:relation:person-located-in",
+          "type": "BinaryRelation",
+          "stereotype": "comparative",
+          "properties": [
+            "core-location:property:person-located-in:source",
+            "core-location:property:person-located-in:target"
+          ]
+        },
+        {
+          "id": "core-location:property:person-located-in:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "core-agents:class:person"
+        },
+        {
+          "id": "core-location:property:person-located-in:target",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "core-location:class:place"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "place",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#Place> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#Place> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "spatial-location",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#SpatialLocation> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#SpatialLocation> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "object-location",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#ObjectLocation> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#ObjectLocation> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "person-location",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#PersonLocation> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#PersonLocation> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "object-located-in",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#isLocatedIn> a gufo:ComparativeRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#isLocatedIn> rdfs:subPropertyOf ?part . VALUES ?part { gufo:isComponentOf gufo:isCollectionMemberOf gufo:isSubCollectionOf gufo:isSubQuantityOf gufo:isAspectProperPartOf gufo:isEventProperPartOf } }",
+          "expected": true
+        },
+        {
+          "id": "person-located-in",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#personIsLocatedIn> a gufo:ComparativeRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-location#personIsLocatedIn> rdfs:subPropertyOf ?part . VALUES ?part { gufo:isComponentOf gufo:isCollectionMemberOf gufo:isSubCollectionOf gufo:isSubQuantityOf gufo:isAspectProperPartOf gufo:isEventProperPartOf } }",
+          "expected": true
+        },
+        {
+          "id": "place-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#Place> rdfs:subClassOf <https://ontograph.dev/cartridges/core-resources-objects#PhysicalObject> .",
+          "expected": true
+        },
+        {
+          "id": "object-location-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#ObjectLocation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "person-location-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-location#PersonLocation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-location#SpatialLocation> .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-location/models/core-location.json": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+        "cartridges/core-location/cartridge.json": "sha256:31079c528075e0a6959cc405ec00962c578a106fee5ac38bb736c1778542bd53",
+        "cartridges/core-location/README.md": "sha256:5a23de5a3b1daec4009e1c6c00da52669b4e6ac50ed209d53034b16afdaa0188",
+        "cartridges/core-location/gufo/core-location.ttl": "sha256:120741c9c66528156c8a4334267460c29bcf7212fe797916842b35a4612d42ef",
+        "cartridges/core-location/gufo/core-location.links.ttl": "sha256:dc034f9de3fc201818d6195b8c44ba8105dd1075bd27ca512da6caae9aa3b02a",
+        "cartridges/core-location/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-roles-relators",
+      "modelPath": "cartridges/core-roles-relators/models/core-roles-relators.json",
+      "graphPath": "cartridges/core-roles-relators/gufo/core-roles-relators.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-roles-relators:class:social-relator",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:employment",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:membership",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:generalization:employment--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "core-roles-relators:class:employment"
+        },
+        {
+          "id": "core-roles-relators:generalization:membership--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "core-roles-relators:class:membership"
+        },
+        {
+          "id": "core-roles-relators:class:employee",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:employer",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:personal-employer",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:organisational-employer",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:formal-organisation-member",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:generalization:employee--living-person",
+          "type": "Generalization",
+          "general": "core-agents:class:living-person",
+          "specific": "core-roles-relators:class:employee"
+        },
+        {
+          "id": "core-roles-relators:generalization:personal-employer--employer",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:employer",
+          "specific": "core-roles-relators:class:personal-employer"
+        },
+        {
+          "id": "core-roles-relators:generalization:organisational-employer--employer",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:employer",
+          "specific": "core-roles-relators:class:organisational-employer"
+        },
+        {
+          "id": "core-roles-relators:generalization:personal-employer--living-person",
+          "type": "Generalization",
+          "general": "core-agents:class:living-person",
+          "specific": "core-roles-relators:class:personal-employer"
+        },
+        {
+          "id": "core-roles-relators:generalization:organisational-employer--active-formal-organisation",
+          "type": "Generalization",
+          "general": "core-agents:class:active-formal-organisation",
+          "specific": "core-roles-relators:class:organisational-employer"
+        },
+        {
+          "id": "core-roles-relators:generalization:employer--agent",
+          "type": "Generalization",
+          "general": "core-agents:class:agent",
+          "specific": "core-roles-relators:class:employer"
+        },
+        {
+          "id": "core-roles-relators:generalization:formal-organisation-member--living-person",
+          "type": "Generalization",
+          "general": "core-agents:class:living-person",
+          "specific": "core-roles-relators:class:formal-organisation-member"
+        },
+        {
+          "id": "core-roles-relators:generalization-set:employer-kinds",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null,
+          "generalizations": [
+            "core-roles-relators:generalization:personal-employer--employer",
+            "core-roles-relators:generalization:organisational-employer--employer"
+          ]
+        },
+        {
+          "id": "core-roles-relators:class:commitment",
+          "type": "Class",
+          "stereotype": "mode",
+          "restrictedTo": [
+            "extrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:class:claim",
+          "type": "Class",
+          "stereotype": "mode",
+          "restrictedTo": [
+            "extrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-roles-relators:generalization:agent-participation--participation",
+          "type": "Generalization",
+          "general": "core-time-events:class:participation",
+          "specific": "core-roles-relators:class:agent-participation"
+        },
+        {
+          "id": "core-roles-relators:relation:member-organisation",
+          "type": "BinaryRelation",
+          "stereotype": "material",
+          "properties": [
+            "core-roles-relators:property:member-organisation:source",
+            "core-roles-relators:property:member-organisation:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:member-organisation:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "core-roles-relators:class:formal-organisation-member"
+        },
+        {
+          "id": "core-roles-relators:property:member-organisation:target",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "core-agents:class:formal-organisation"
+        },
+        {
+          "id": "core-roles-relators:relation:commitment-relator",
+          "type": "BinaryRelation",
+          "stereotype": null,
+          "properties": [
+            "core-roles-relators:property:commitment-relator:source",
+            "core-roles-relators:property:commitment-relator:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:commitment-relator:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": "1..*",
+          "propertyType": "core-roles-relators:class:commitment",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-roles-relators:property:commitment-relator:target",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "1",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-roles-relators:relation:claim-relator",
+          "type": "BinaryRelation",
+          "stereotype": null,
+          "properties": [
+            "core-roles-relators:property:claim-relator:source",
+            "core-roles-relators:property:claim-relator:target"
+          ]
+        },
+        {
+          "id": "core-roles-relators:property:claim-relator:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": "1..*",
+          "propertyType": "core-roles-relators:class:claim",
+          "isReadOnly": false
+        },
+        {
+          "id": "core-roles-relators:property:claim-relator:target",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "1",
+          "propertyType": "core-roles-relators:class:social-relator",
+          "isReadOnly": true
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "social-relator",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "employment",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employment> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#Employment> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "membership",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Membership> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#Membership> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "employee",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employee> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#Employee> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "employer",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employer> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#Employer> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "personal-employer",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#PersonalEmployer> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#PersonalEmployer> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "organisational-employer",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#OrganisationalEmployer> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#OrganisationalEmployer> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "formal-organisation-member",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "employer-kinds-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/core-roles-relators#PersonalEmployer> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-roles-relators#OrganisationalEmployer> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-roles-relators#PersonalEmployer> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-roles-relators#OrganisationalEmployer> . }",
+          "expected": true
+        },
+        {
+          "id": "commitment",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Commitment> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#Commitment> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "claim",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Claim> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#Claim> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "member-organisation",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> a gufo:MaterialRelationshipType . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-roles-relators#hasMembershipIn> rdfs:subPropertyOf ?part . VALUES ?part { gufo:isComponentOf gufo:isCollectionMemberOf gufo:isSubCollectionOf gufo:isSubQuantityOf gufo:isAspectProperPartOf gufo:isEventProperPartOf } }",
+          "expected": true
+        },
+        {
+          "id": "commitment-relator",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#isCommitmentIn> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Commitment> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:subPropertyOf gufo:isAspectProperPartOf . <https://ontograph.dev/cartridges/core-roles-relators#isCommitmentIn> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#Commitment> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#isCommitmentIn> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#isCommitmentIn> ] ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Commitment> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "claim-relator",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#isClaimIn> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-roles-relators#Claim> ; rdfs:range <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; rdfs:subPropertyOf gufo:isAspectProperPartOf . <https://ontograph.dev/cartridges/core-roles-relators#isClaimIn> a owl:FunctionalProperty . <https://ontograph.dev/cartridges/core-roles-relators#Claim> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty <https://ontograph.dev/cartridges/core-roles-relators#isClaimIn> ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] . <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-roles-relators#isClaimIn> ] ; owl:onClass <https://ontograph.dev/cartridges/core-roles-relators#Claim> ; owl:minQualifiedCardinality \"1\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "employment-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employment> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "membership-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Membership> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "employee-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employee> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#LivingPerson> .",
+          "expected": true
+        },
+        {
+          "id": "personal-employer-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#PersonalEmployer> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#Employer>, <https://ontograph.dev/cartridges/core-agents#LivingPerson> .",
+          "expected": true
+        },
+        {
+          "id": "organisational-employer-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#OrganisationalEmployer> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#Employer>, <https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> .",
+          "expected": true
+        },
+        {
+          "id": "employer-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#Employer> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Agent> .",
+          "expected": true
+        },
+        {
+          "id": "formal-organisation-member-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#LivingPerson> .",
+          "expected": true
+        },
+        {
+          "id": "agent-participation-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-roles-relators#AgentParticipation> rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Participation> .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-roles-relators/models/core-roles-relators.json": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+        "cartridges/core-roles-relators/cartridge.json": "sha256:8877e4f5c3a120e7a4e5f0619f2a5f229f81b07e80244f9b8ceea0e49a0cff4c",
+        "cartridges/core-roles-relators/README.md": "sha256:51cbc9c84ab8ac3c2df8ce2f07c666081678992b67cec8f0f61a8fbee1844706",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.ttl": "sha256:fb087f497261104e99bac4665b566278425f1fc1685053d1d04c9b749a150aa3",
+        "cartridges/core-roles-relators/gufo/core-roles-relators.links.ttl": "sha256:44578b1276a09ab0cfccb45ff5a18c9d8f996f061c47e689d4a6f72a615ccfff",
+        "cartridges/core-roles-relators/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-qualities-measurement",
+      "modelPath": "cartridges/core-qualities-measurement/models/core-qualities-measurement.json",
+      "graphPath": "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-qualities-measurement:class:disposition",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-qualities-measurement:class:capability",
+          "type": "Class",
+          "stereotype": "mode",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-qualities-measurement:generalization:capability--disposition",
+          "type": "Generalization",
+          "general": "core-qualities-measurement:class:disposition",
+          "specific": "core-qualities-measurement:class:capability"
+        },
+        {
+          "id": "core-qualities-measurement:class:capacity",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "core-qualities-measurement:class:salary",
+          "type": "Class",
+          "stereotype": "quality",
+          "restrictedTo": [
+            "quality"
+          ],
+          "order": "1"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "disposition",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "capability",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Capability> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#Capability> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "capacity",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#Capacity> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "salary",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Salary> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/core-qualities-measurement#Salary> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "capability-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/core-qualities-measurement#Capability> rdfs:subClassOf <https://ontograph.dev/cartridges/core-qualities-measurement#Disposition> .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-qualities-measurement/models/core-qualities-measurement.json": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+        "cartridges/core-qualities-measurement/cartridge.json": "sha256:7c9ca868745567dffc6d3534858bdf872278efc1e1850d7e5d9349a8c2560e38",
+        "cartridges/core-qualities-measurement/README.md": "sha256:5610393be4a4d683905104028aa32fa5c7d85745e0cf3ecb12902542601ce3b6",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.ttl": "sha256:a3dc7741c88f100bf0eb3253dad5c40b2606f7113f688aeeb4f8edb0b430398c",
+        "cartridges/core-qualities-measurement/gufo/core-qualities-measurement.links.ttl": "sha256:93a56958e10717364c58a7d0395cdda35f0614e9641d2c16a81ce98161e30277",
+        "cartridges/core-qualities-measurement/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "business-organisation",
+      "modelPath": "cartridges/business-organisation/models/business-organisation.json",
+      "graphPath": "cartridges/business-organisation/gufo/business-organisation.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "business-organisation:class:structural-unit",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:structural-unit--organisational-unit",
+          "type": "Generalization",
+          "general": "core-agents:class:organisational-unit",
+          "specific": "business-organisation:class:structural-unit"
+        },
+        {
+          "id": "business-organisation:class:line-unit",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:line-unit--structural-unit",
+          "type": "Generalization",
+          "general": "business-organisation:class:structural-unit",
+          "specific": "business-organisation:class:line-unit"
+        },
+        {
+          "id": "business-organisation:class:staff-unit",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:staff-unit--structural-unit",
+          "type": "Generalization",
+          "general": "business-organisation:class:structural-unit",
+          "specific": "business-organisation:class:staff-unit"
+        },
+        {
+          "id": "business-organisation:class:missionary-unit",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:missionary-unit--organisational-unit",
+          "type": "Generalization",
+          "general": "core-agents:class:organisational-unit",
+          "specific": "business-organisation:class:missionary-unit"
+        },
+        {
+          "id": "business-organisation:generalization-set:organisational-unit-kinds",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": false,
+          "categorizer": null,
+          "generalizations": [
+            "business-organisation:generalization:structural-unit--organisational-unit",
+            "business-organisation:generalization:missionary-unit--organisational-unit"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization-set:structural-unit-kinds",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": false,
+          "categorizer": null,
+          "generalizations": [
+            "business-organisation:generalization:line-unit--structural-unit",
+            "business-organisation:generalization:staff-unit--structural-unit"
+          ]
+        },
+        {
+          "id": "business-organisation:relation:line-authority",
+          "type": "BinaryRelation",
+          "stereotype": null,
+          "properties": [
+            "business-organisation:property:line-authority:source",
+            "business-organisation:property:line-authority:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:line-authority:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "business-organisation:class:line-unit"
+        },
+        {
+          "id": "business-organisation:property:line-authority:target",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "business-organisation:class:line-unit"
+        },
+        {
+          "id": "business-organisation:class:structural-unit-member",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:structural-unit-member--formal-organisation-member",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:formal-organisation-member",
+          "specific": "business-organisation:class:structural-unit-member"
+        },
+        {
+          "id": "business-organisation:class:missionary-unit-member",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:missionary-unit-member--formal-organisation-member",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:formal-organisation-member",
+          "specific": "business-organisation:class:missionary-unit-member"
+        },
+        {
+          "id": "business-organisation:class:structural-assignment",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:structural-assignment--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:structural-assignment"
+        },
+        {
+          "id": "business-organisation:class:missionary-assignment",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:missionary-assignment--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:missionary-assignment"
+        },
+        {
+          "id": "business-organisation:class:contract",
+          "type": "Class",
+          "stereotype": "category",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:contract--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:contract"
+        },
+        {
+          "id": "business-organisation:class:contracting-party",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:contracting-party--agent",
+          "type": "Generalization",
+          "general": "core-agents:class:agent",
+          "specific": "business-organisation:class:contracting-party"
+        },
+        {
+          "id": "business-organisation:class:personal-contracting-party",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:personal-contracting-party--contracting-party",
+          "type": "Generalization",
+          "general": "business-organisation:class:contracting-party",
+          "specific": "business-organisation:class:personal-contracting-party"
+        },
+        {
+          "id": "business-organisation:generalization:personal-contracting-party--living-person",
+          "type": "Generalization",
+          "general": "core-agents:class:living-person",
+          "specific": "business-organisation:class:personal-contracting-party"
+        },
+        {
+          "id": "business-organisation:class:organisational-contracting-party",
+          "type": "Class",
+          "stereotype": "role",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:organisational-contracting-party--contracting-party",
+          "type": "Generalization",
+          "general": "business-organisation:class:contracting-party",
+          "specific": "business-organisation:class:organisational-contracting-party"
+        },
+        {
+          "id": "business-organisation:generalization:organisational-contracting-party--active-formal-organisation",
+          "type": "Generalization",
+          "general": "core-agents:class:active-formal-organisation",
+          "specific": "business-organisation:class:organisational-contracting-party"
+        },
+        {
+          "id": "business-organisation:class:human-capability",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:human-capability--capability",
+          "type": "Generalization",
+          "general": "core-qualities-measurement:class:capability",
+          "specific": "business-organisation:class:human-capability"
+        },
+        {
+          "id": "business-organisation:class:skill",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:skill--human-capability",
+          "type": "Generalization",
+          "general": "business-organisation:class:human-capability",
+          "specific": "business-organisation:class:skill"
+        },
+        {
+          "id": "business-organisation:class:personal-competence",
+          "type": "Class",
+          "stereotype": "subkind",
+          "restrictedTo": [
+            "intrinsic-mode"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:personal-competence--human-capability",
+          "type": "Generalization",
+          "general": "business-organisation:class:human-capability",
+          "specific": "business-organisation:class:personal-competence"
+        },
+        {
+          "id": "business-organisation:generalization-set:human-capability-kinds",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": false,
+          "categorizer": null,
+          "generalizations": [
+            "business-organisation:generalization:skill--human-capability",
+            "business-organisation:generalization:personal-competence--human-capability"
+          ]
+        },
+        {
+          "id": "business-organisation:generalization:training--event",
+          "type": "Generalization",
+          "general": "core-time-events:class:event",
+          "specific": "business-organisation:class:training"
+        },
+        {
+          "id": "business-organisation:relation:skill-in-competence",
+          "type": "BinaryRelation",
+          "stereotype": null,
+          "properties": [
+            "business-organisation:property:skill-in-competence:source",
+            "business-organisation:property:skill-in-competence:target"
+          ]
+        },
+        {
+          "id": "business-organisation:property:skill-in-competence:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "business-organisation:class:skill"
+        },
+        {
+          "id": "business-organisation:property:skill-in-competence:target",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "propertyType": "business-organisation:class:personal-competence"
+        },
+        {
+          "id": "business-organisation:class:site",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:site--place",
+          "type": "Generalization",
+          "general": "core-location:class:place",
+          "specific": "business-organisation:class:site"
+        },
+        {
+          "id": "business-organisation:class:registered-office",
+          "type": "Class",
+          "stereotype": "roleMixin",
+          "restrictedTo": [
+            "functional-complex"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:registered-office--place",
+          "type": "Generalization",
+          "general": "core-location:class:place",
+          "specific": "business-organisation:class:registered-office"
+        },
+        {
+          "id": "business-organisation:class:site-occupancy",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:site-occupancy--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:site-occupancy"
+        },
+        {
+          "id": "business-organisation:class:office-registration",
+          "type": "Class",
+          "stereotype": "relator",
+          "restrictedTo": [
+            "relator"
+          ],
+          "order": "1"
+        },
+        {
+          "id": "business-organisation:generalization:office-registration--social-relator",
+          "type": "Generalization",
+          "general": "core-roles-relators:class:social-relator",
+          "specific": "business-organisation:class:office-registration"
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "structural-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralUnit> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "line-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#LineUnit> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#LineUnit> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "staff-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StaffUnit> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#StaffUnit> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "missionary-unit",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "organisational-unit-kinds-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> . }",
+          "expected": true
+        },
+        {
+          "id": "structural-unit-kinds-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/business-organisation#LineUnit> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/business-organisation#StaffUnit> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/business-organisation#LineUnit> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/business-organisation#StaffUnit> . }",
+          "expected": true
+        },
+        {
+          "id": "line-authority",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#isManagedBy> a owl:ObjectProperty . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#isManagedBy> rdfs:subPropertyOf ?part . VALUES ?part { gufo:isComponentOf gufo:isCollectionMemberOf gufo:isSubCollectionOf gufo:isSubQuantityOf gufo:isAspectProperPartOf gufo:isEventProperPartOf } }",
+          "expected": true
+        },
+        {
+          "id": "structural-unit-member",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "missionary-unit-member",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "structural-assignment",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "missionary-assignment",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "contract",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Contract> a owl:Class, gufo:Category . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#Contract> a ?facet . VALUES ?facet { gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "contracting-party",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#ContractingParty> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#ContractingParty> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "personal-contracting-party",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#PersonalContractingParty> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#PersonalContractingParty> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "organisational-contracting-party",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#OrganisationalContractingParty> a owl:Class, gufo:Role . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#OrganisationalContractingParty> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "human-capability",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#HumanCapability> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#HumanCapability> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "skill",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Skill> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#Skill> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "personal-competence",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#PersonalCompetence> a owl:Class, gufo:SubKind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#PersonalCompetence> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:RoleMixin } }",
+          "expected": true
+        },
+        {
+          "id": "human-capability-kinds-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/business-organisation#Skill> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/business-organisation#PersonalCompetence> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/business-organisation#Skill> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/business-organisation#PersonalCompetence> . }",
+          "expected": true
+        },
+        {
+          "id": "skill-in-competence",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#isPartOfCompetence> a owl:ObjectProperty . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#isPartOfCompetence> rdfs:subPropertyOf ?part . VALUES ?part { gufo:isComponentOf gufo:isCollectionMemberOf gufo:isSubCollectionOf gufo:isSubQuantityOf gufo:isAspectProperPartOf gufo:isEventProperPartOf } }",
+          "expected": true
+        },
+        {
+          "id": "site",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Site> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#Site> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "registered-office",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> a owl:Class, gufo:RoleMixin . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> a ?facet . VALUES ?facet { gufo:Category gufo:Kind gufo:Phase gufo:Role gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "site-occupancy",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "office-registration",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> a owl:Class, gufo:Kind . FILTER NOT EXISTS { <https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> a ?facet . VALUES ?facet { gufo:Category gufo:Phase gufo:Role gufo:RoleMixin gufo:SubKind } }",
+          "expected": true
+        },
+        {
+          "id": "structural-unit-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralUnit> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> .",
+          "expected": true
+        },
+        {
+          "id": "line-unit-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#LineUnit> rdfs:subClassOf <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> .",
+          "expected": true
+        },
+        {
+          "id": "staff-unit-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StaffUnit> rdfs:subClassOf <https://ontograph.dev/cartridges/business-organisation#StructuralUnit> .",
+          "expected": true
+        },
+        {
+          "id": "missionary-unit-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryUnit> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#OrganisationalUnit> .",
+          "expected": true
+        },
+        {
+          "id": "structural-unit-member-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralUnitMember> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> .",
+          "expected": true
+        },
+        {
+          "id": "missionary-unit-member-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryUnitMember> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#FormalOrganisationMember> .",
+          "expected": true
+        },
+        {
+          "id": "structural-assignment-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#StructuralAssignment> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "missionary-assignment-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#MissionaryAssignment> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "contract-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Contract> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "contracting-party-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#ContractingParty> rdfs:subClassOf <https://ontograph.dev/cartridges/core-agents#Agent> .",
+          "expected": true
+        },
+        {
+          "id": "personal-contracting-party-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#PersonalContractingParty> rdfs:subClassOf <https://ontograph.dev/cartridges/business-organisation#ContractingParty>, <https://ontograph.dev/cartridges/core-agents#LivingPerson> .",
+          "expected": true
+        },
+        {
+          "id": "organisational-contracting-party-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#OrganisationalContractingParty> rdfs:subClassOf <https://ontograph.dev/cartridges/business-organisation#ContractingParty>, <https://ontograph.dev/cartridges/core-agents#ActiveFormalOrganisation> .",
+          "expected": true
+        },
+        {
+          "id": "human-capability-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#HumanCapability> rdfs:subClassOf <https://ontograph.dev/cartridges/core-qualities-measurement#Capability> .",
+          "expected": true
+        },
+        {
+          "id": "skill-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Skill> rdfs:subClassOf <https://ontograph.dev/cartridges/business-organisation#HumanCapability> .",
+          "expected": true
+        },
+        {
+          "id": "personal-competence-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#PersonalCompetence> rdfs:subClassOf <https://ontograph.dev/cartridges/business-organisation#HumanCapability> .",
+          "expected": true
+        },
+        {
+          "id": "training-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Training> rdfs:subClassOf <https://ontograph.dev/cartridges/core-time-events#Event> .",
+          "expected": true
+        },
+        {
+          "id": "site-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#Site> rdfs:subClassOf <https://ontograph.dev/cartridges/core-location#Place> .",
+          "expected": true
+        },
+        {
+          "id": "registered-office-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#RegisteredOffice> rdfs:subClassOf <https://ontograph.dev/cartridges/core-location#Place> .",
+          "expected": true
+        },
+        {
+          "id": "site-occupancy-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#SiteOccupancy> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "office-registration-generalizations",
+          "pattern": "<https://ontograph.dev/cartridges/business-organisation#OfficeRegistration> rdfs:subClassOf <https://ontograph.dev/cartridges/core-roles-relators#SocialRelator> .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/business-organisation/models/business-organisation.json": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+        "cartridges/business-organisation/cartridge.json": "sha256:cb081a8f3af36cba1d07b70ab8ac761290f1d438a7ce80a5701870f375c7b9b6",
+        "cartridges/business-organisation/README.md": "sha256:97de25db167cedc2b8a84a64149f201238f177cd12566638cc8bc840900731dc",
+        "cartridges/business-organisation/gufo/business-organisation.ttl": "sha256:0996495e45b7919f841132668541858323e135640634779c29f62aea7de7be85",
+        "cartridges/business-organisation/gufo/business-organisation.links.ttl": "sha256:c22c1057da1e33d986b127174efd7abbe2f1b5e35e3bd06eae700b413e7a8616",
+        "cartridges/business-organisation/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    },
+    {
+      "id": "core-time-events",
+      "modelPath": "cartridges/core-time-events/models/core-time-events.json",
+      "graphPath": "cartridges/core-time-events/gufo/core-time-events.ttl",
+      "expectedCheckStatus": "pass",
+      "modelRecords": [
+        {
+          "id": "core-time-events:generalization-set:event-mereology",
+          "type": "GeneralizationSet",
+          "isDisjoint": true,
+          "isComplete": null,
+          "categorizer": null,
+          "generalizations": [
+            "core-time-events:generalization:atomic-event--event",
+            "core-time-events:generalization:complex-event--event"
+          ]
+        },
+        {
+          "id": "core-time-events:relation:event-part-of",
+          "type": "BinaryRelation",
+          "stereotype": null,
+          "properties": [
+            "core-time-events:property:event-part-of:source",
+            "core-time-events:property:event-part-of:target"
+          ]
+        },
+        {
+          "id": "core-time-events:property:event-part-of:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": "2..*",
+          "propertyType": "core-time-events:class:event",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-time-events:property:event-part-of:target",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": "0..*",
+          "propertyType": "core-time-events:class:complex-event",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-time-events:relation:participation-in",
+          "type": "BinaryRelation",
+          "stereotype": "participational",
+          "properties": [
+            "core-time-events:property:participation-in:source",
+            "core-time-events:property:participation-in:target"
+          ]
+        },
+        {
+          "id": "core-time-events:property:participation-in:source",
+          "type": "Property",
+          "aggregationKind": "NONE",
+          "cardinality": null,
+          "propertyType": "core-time-events:class:participation",
+          "isReadOnly": true
+        },
+        {
+          "id": "core-time-events:property:participation-in:target",
+          "type": "Property",
+          "aggregationKind": "COMPOSITE",
+          "cardinality": null,
+          "propertyType": "core-time-events:class:event",
+          "isReadOnly": true
+        }
+      ],
+      "graphChecks": [
+        {
+          "id": "event-mereology-disjoint-1",
+          "pattern": "{ <https://ontograph.dev/cartridges/core-time-events#AtomicEvent> (owl:disjointWith|^owl:disjointWith) <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> . } UNION { ?set a owl:AllDisjointClasses ; owl:members ?list . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-time-events#AtomicEvent> . ?list rdf:rest*/rdf:first <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> . }",
+          "expected": true
+        },
+        {
+          "id": "event-part-of",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#isEventPartOf> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> ; rdfs:subPropertyOf gufo:isEventProperPartOf . <https://ontograph.dev/cartridges/core-time-events#ComplexEvent> rdfs:subClassOf [ a owl:Restriction ; owl:onProperty [ owl:inverseOf <https://ontograph.dev/cartridges/core-time-events#isEventPartOf> ] ; owl:onClass <https://ontograph.dev/cartridges/core-time-events#Event> ; owl:minQualifiedCardinality \"2\"^^xsd:nonNegativeInteger ] .",
+          "expected": true
+        },
+        {
+          "id": "participation-in",
+          "pattern": "<https://ontograph.dev/cartridges/core-time-events#isParticipationIn> a owl:ObjectProperty, owl:IrreflexiveProperty, owl:AsymmetricProperty ; rdfs:domain <https://ontograph.dev/cartridges/core-time-events#Participation> ; rdfs:range <https://ontograph.dev/cartridges/core-time-events#Event> ; rdfs:subPropertyOf gufo:isEventProperPartOf .",
+          "expected": true
+        },
+        {
+          "id": "no-subcollection-or-subquantity-declarations",
+          "pattern": "?property rdfs:subPropertyOf ?kind . VALUES ?kind { gufo:isSubCollectionOf gufo:isSubQuantityOf }",
+          "expected": false
+        },
+        {
+          "id": "no-individual-identity-or-inequality-assertions",
+          "pattern": "{ ?individual a owl:NamedIndividual . } UNION { ?individual ?predicate ?other . VALUES ?predicate { owl:sameAs owl:differentFrom } }",
+          "expected": false
+        }
+      ],
+      "inputDigests": {
+        "cartridges/core-time-events/models/core-time-events.json": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+        "cartridges/core-time-events/cartridge.json": "sha256:02dc5a4dbb206025dee2bc43ef434fb90aaa50df8d663d6305d49930e6bd1be0",
+        "cartridges/core-time-events/README.md": "sha256:5caeb0def3b0323929e979c81c58018838fd345eec4cc5f9c261142454dcbb87",
+        "cartridges/core-time-events/gufo/core-time-events.ttl": "sha256:13077c2216a82291bcbbbc920cd0f6eb57af4270293fa35515025523bb0acfb0",
+        "cartridges/core-time-events/gufo/core-time-events.links.ttl": "sha256:fe6fb65fecff24fabbc83839a5010126bbb852e0aef9f462d70f93d8f04fd9d2",
+        "cartridges/core-time-events/connections/connections.json": "sha256:dc7dfcea8efc8afce0283edf7a33acf77711cc13708a156004b03336658ca408"
+      }
+    }
+  ],
+  "controls": [],
+  "declaredLimits": [
+    {
+      "id": "F4-MODAL-IDENTITY",
+      "kind": "unavailable-population",
+      "cases": [
+        "core-agents",
+        "core-resources-objects",
+        "core-location",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "business-organisation",
+        "core-time-events"
+      ],
+      "detail": "The models and cartridge RDF supply classifier identity providers and kind, subkind, phase, role, role mixin and category distinctions. Population equality, inequality, identity persistence and cross-cartridge same-identity witnesses require separate instance data."
+    },
+    {
+      "id": "F4-PART-DECLARATION-IDENTITY",
+      "kind": "source-document-representation",
+      "cases": [
+        "core-agents",
+        "core-resources-objects",
+        "core-location",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "business-organisation",
+        "core-time-events"
+      ],
+      "detail": "Source end identities, aggregation flag, direction-selection convention and read-only field remain source records. The oriented structural RDF, endpoint types and stated bounds are checked."
+    },
+    {
+      "id": "F4-PART-MODAL-SEMANTICS",
+      "kind": "unavailable-population",
+      "cases": [
+        "core-agents",
+        "core-resources-objects",
+        "core-location",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "business-organisation",
+        "core-time-events"
+      ],
+      "detail": "The retained asymmetric and irreflexive RDF assertions are schema facts. Mereological closure on data, temporally qualified parthood and identity through part replacement have no population witnesses here."
+    },
+    {
+      "id": "F4-MISSING-PART-FAMILIES",
+      "kind": "blocked-corpus-coverage",
+      "cases": [
+        "core-agents",
+        "core-resources-objects",
+        "core-location",
+        "core-roles-relators",
+        "core-qualities-measurement",
+        "business-organisation",
+        "core-time-events"
+      ],
+      "detail": "Subcollection and subquantity relations have no declarations in the seven GA models. Their separate NINE-1 example evidence does not qualify GA cartridge usage."
+    },
+    {
+      "id": "F4-PHASE-CLOSURE",
+      "kind": "unmodelled-source-scope",
+      "cases": [
+        "core-agents",
+        "core-time-events"
+      ],
+      "detail": "The mixed source flag states and explicit disjointness are checked. No closed-world individual phase partition or completeness inference is made."
+    }
+  ]
+}

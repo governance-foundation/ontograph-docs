@@ -1,0 +1,921 @@
+{
+  "caseRef": "social-contract",
+  "expectedStatus": "projected-with-findings",
+  "linkage": {
+    "cartridges": [
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-agents",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-agents:class:collective-social-agent",
+          "core-agents:class:formal-organisation",
+          "core-agents:class:organisational-unit",
+          "core-agents:class:person"
+        ],
+        "matchedModelElementIds": [
+          "2ecUSf6GAqAAbwbE",
+          "5QkUSf6GAqAAbwah",
+          "6RVkSf6GAqAAbwXQ",
+          "929kSf6GAqAAbwX9",
+          "HRiUSf6GAqAAbwba",
+          "I5eUSf6GAqAAbwce",
+          "MLMUSf6GAqAAbwa5",
+          "QlzkSf6GAqAAbwYe",
+          "SK4USf6GAqAAbwaL",
+          "ST8USf6GAqAAbwbP",
+          "Z9rkSf6GAqAAbwYp",
+          "ekgUSf6GAqAAbwZq",
+          "hXSUSf6GAqAAbwbl",
+          "iV0USf6GAqAAbwau",
+          "jsTkSf6GAqAAbwYT",
+          "l6EUSf6GAqAAbwaW",
+          "lNlkSf6GAqAAbwXF",
+          "oNDkSf6GAqAAbwYI",
+          "u3KUSf6GAqAAbwbw",
+          "uwdkSf6GAqAAbwXx",
+          "v_ZkSf6GAqAAbwWv"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-time-events",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "core-roles-relators:class:claim",
+          "core-roles-relators:class:commitment",
+          "core-roles-relators:class:employee",
+          "core-roles-relators:class:employment",
+          "core-roles-relators:class:formal-organisation-member",
+          "core-roles-relators:class:membership",
+          "core-roles-relators:class:organisational-employer",
+          "core-roles-relators:class:personal-employer"
+        ],
+        "matchedModelElementIds": [
+          "3l1kSf6GAqAAbwXb",
+          "6RVkSf6GAqAAbwXQ",
+          "KfgUSf6GAqAAbwZ1",
+          "OBIUSf6GAqAAbwaA",
+          "lNlkSf6GAqAAbwXF",
+          "qFNkSf6GAqAAbwXm",
+          "whFkSf6GAqAAbwW6"
+        ]
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:core-location",
+        "expectedState": "absent",
+        "matchedCartridgeTermIds": [],
+        "matchedModelElementIds": []
+      },
+      {
+        "basis": "default taken, pending owner confirmation: no governed connection decision exists for catalog models, so never \"connected\"; \"proposed\" when the model has a class whose stereotype or name matches a term the cartridge declares, else \"absent\"",
+        "cartridgeId": "cartridge:governance-foundation:business-organisation",
+        "expectedState": "proposed",
+        "matchedCartridgeTermIds": [
+          "business-organisation:class:human-capability",
+          "business-organisation:class:line-unit",
+          "business-organisation:class:missionary-assignment",
+          "business-organisation:class:missionary-unit",
+          "business-organisation:class:missionary-unit-member",
+          "business-organisation:class:office-registration",
+          "business-organisation:class:organisational-contracting-party",
+          "business-organisation:class:personal-competence",
+          "business-organisation:class:personal-contracting-party",
+          "business-organisation:class:site-occupancy",
+          "business-organisation:class:skill",
+          "business-organisation:class:staff-unit",
+          "business-organisation:class:structural-assignment",
+          "business-organisation:class:structural-unit",
+          "business-organisation:class:structural-unit-member"
+        ],
+        "matchedModelElementIds": [
+          "3l1kSf6GAqAAbwXb",
+          "5.nkSf6GAqAAbwY8",
+          "9oPkSf6GAqAAbwZS",
+          "KfgUSf6GAqAAbwZ1",
+          "OBIUSf6GAqAAbwaA",
+          "gpWUSf6GAqAAbwcR",
+          "k.mUSf6GAqAAbwcG",
+          "mrvkSf6GAqAAbwZd",
+          "qFNkSf6GAqAAbwXm",
+          "upXkSf6GAqAAbwZH",
+          "whFkSf6GAqAAbwW6",
+          "z96USf6GAqAAbwb7"
+        ]
+      }
+    ],
+    "expectedEngineSurface": "the observed engine output must be compared against this; a missing surface is reported as a gap"
+  },
+  "oracleGraph": {
+    "disjointPairs": [
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Individual"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Population"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Individual"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Population"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#Norm"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#Principal"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#Rule"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Claim",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#Norm"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#Principal"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#Rule"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#Individual"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#Population"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#Population"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Individual",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Population"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LegalSystem",
+        "https://w3id.org/ontouml-models/model/social-contract#PublicAsset"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#LegalSystem",
+        "https://w3id.org/ontouml-models/model/social-contract#SocialContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Norm",
+        "https://w3id.org/ontouml-models/model/social-contract#Principal"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Norm",
+        "https://w3id.org/ontouml-models/model/social-contract#Rule"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Norm",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Norm",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Norm",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Norm",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+        "https://w3id.org/ontouml-models/model/social-contract#Population"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Population",
+        "https://w3id.org/ontouml-models/model/social-contract#Society"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Population",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Population",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Population",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Population",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Principal",
+        "https://w3id.org/ontouml-models/model/social-contract#Rule"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Principal",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Principal",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Principal",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Principal",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#PublicAsset",
+        "https://w3id.org/ontouml-models/model/social-contract#SocialContract"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Rule",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Rule",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Rule",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Rule",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Society",
+        "https://w3id.org/ontouml-models/model/social-contract#State"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Society",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Society",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Society",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim",
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment",
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#State",
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#State",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#State",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#StateClaim",
+        "https://w3id.org/ontouml-models/model/social-contract#StateCommitment"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower",
+        "https://w3id.org/ontouml-models/model/social-contract#Territory"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ],
+      [
+        "https://w3id.org/ontouml-models/model/social-contract#Territory",
+        "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart"
+      ]
+    ],
+    "dropped": {
+      "DJhcSf6GAqAAbwz8": "relation stereotype 'Formal' outside profile",
+      "DikcSf6GAqAAbwyd": "relation stereotype 'Formal' outside profile",
+      "_O6cSf6GAqAAbwzI": "relation stereotype 'Formal' outside profile",
+      "iGCMSf6GAqAAbwno": "relation stereotype 'Formal' outside profile",
+      "sK9cSf6GAqAAbw02": "relation stereotype 'Formal' outside profile"
+    },
+    "elementIris": {
+      "2ecUSf6GAqAAbwbE": "https://w3id.org/ontouml-models/model/social-contract#Territory",
+      "3l1kSf6GAqAAbwXb": "https://w3id.org/ontouml-models/model/social-contract#Rulee",
+      "5.nkSf6GAqAAbwY8": "https://w3id.org/ontouml-models/model/social-contract#FamiliarSociety",
+      "5QkUSf6GAqAAbwah": "https://w3id.org/ontouml-models/model/social-contract#Norm",
+      "6RVkSf6GAqAAbwXQ": "https://w3id.org/ontouml-models/model/social-contract#Commitment",
+      "8.70Sf6GAqAAbwmV": "https://w3id.org/ontouml-models/model/social-contract#independentgovermentcomposesstate",
+      "929kSf6GAqAAbwX9": "https://w3id.org/ontouml-models/model/social-contract#Society",
+      "9oPkSf6GAqAAbwZS": "https://w3id.org/ontouml-models/model/social-contract#EducationalSociety",
+      "EXAcSf6GAqAAbwxo": "https://w3id.org/ontouml-models/model/social-contract#sign",
+      "HRiUSf6GAqAAbwba": "https://w3id.org/ontouml-models/model/social-contract#AerialPart",
+      "I5eUSf6GAqAAbwce": "https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower",
+      "JY9MSf6GAqAAbwp5": "https://w3id.org/ontouml-models/model/social-contract#subjects",
+      "KfgUSf6GAqAAbwZ1": "https://w3id.org/ontouml-models/model/social-contract#PublicAsset",
+      "MLMUSf6GAqAAbwa5": "https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment",
+      "N3IMSf6GAqAAbwnJ": "https://w3id.org/ontouml-models/model/social-contract#territrio-compe-Estado",
+      "OBIUSf6GAqAAbwaA": "https://w3id.org/ontouml-models/model/social-contract#LegalSystem",
+      "QlzkSf6GAqAAbwYe": "https://w3id.org/ontouml-models/model/social-contract#StateCommitment",
+      "S6rsSf6GAqAAbwwR": "https://w3id.org/ontouml-models/model/social-contract#waivestherightofprivaterevenge",
+      "SK4USf6GAqAAbwaL": "https://w3id.org/ontouml-models/model/social-contract#Principal",
+      "ST8USf6GAqAAbwbP": "https://w3id.org/ontouml-models/model/social-contract#LandPart",
+      "Z9rkSf6GAqAAbwYp": "https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment",
+      "aTT0Sf6GAqAAbwly": "https://w3id.org/ontouml-models/model/social-contract#populationcomposesstate",
+      "ekgUSf6GAqAAbwZq": "https://w3id.org/ontouml-models/model/social-contract#State",
+      "gpWUSf6GAqAAbwcR": "https://w3id.org/ontouml-models/model/social-contract#DeadBorder",
+      "hXSUSf6GAqAAbwbl": "https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart",
+      "iV0USf6GAqAAbwau": "https://w3id.org/ontouml-models/model/social-contract#Population",
+      "jsTkSf6GAqAAbwYT": "https://w3id.org/ontouml-models/model/social-contract#SocietyClaim",
+      "k.mUSf6GAqAAbwcG": "https://w3id.org/ontouml-models/model/social-contract#LiveBorder",
+      "l6EUSf6GAqAAbwaW": "https://w3id.org/ontouml-models/model/social-contract#Rule",
+      "lNlkSf6GAqAAbwXF": "https://w3id.org/ontouml-models/model/social-contract#Claim",
+      "mrvkSf6GAqAAbwZd": "https://w3id.org/ontouml-models/model/social-contract#PoliticalSociety",
+      "oNDkSf6GAqAAbwYI": "https://w3id.org/ontouml-models/model/social-contract#StateClaim",
+      "qFNkSf6GAqAAbwXm": "https://w3id.org/ontouml-models/model/social-contract#Ruler",
+      "u3KUSf6GAqAAbwbw": "https://w3id.org/ontouml-models/model/social-contract#BorderPart",
+      "upXkSf6GAqAAbwZH": "https://w3id.org/ontouml-models/model/social-contract#ReligiousSociety",
+      "uwdkSf6GAqAAbwXx": "https://w3id.org/ontouml-models/model/social-contract#Individual",
+      "v_ZkSf6GAqAAbwWv": "https://w3id.org/ontouml-models/model/social-contract#ObjectofContract",
+      "wH3sSf6GAqAAbww3": "https://w3id.org/ontouml-models/model/social-contract#sign",
+      "whFkSf6GAqAAbwW6": "https://w3id.org/ontouml-models/model/social-contract#SocialContract",
+      "z96USf6GAqAAbwb7": "https://w3id.org/ontouml-models/model/social-contract#SketchedBorder"
+    },
+    "namespace": "https://w3id.org/ontouml-models/model/social-contract#",
+    "status": "oracle-computed"
+  },
+  "outsideProfile": {
+    "findings": [
+      {
+        "construct": "relationStereotypes",
+        "elementId": "iGCMSf6GAqAAbwno",
+        "pointer": "/elements/63/stereotype",
+        "value": "Formal"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "DikcSf6GAqAAbwyd",
+        "pointer": "/elements/105/stereotype",
+        "value": "Formal"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "_O6cSf6GAqAAbwzI",
+        "pointer": "/elements/108/stereotype",
+        "value": "Formal"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "DJhcSf6GAqAAbwz8",
+        "pointer": "/elements/111/stereotype",
+        "value": "Formal"
+      },
+      {
+        "construct": "relationStereotypes",
+        "elementId": "sK9cSf6GAqAAbw02",
+        "pointer": "/elements/114/stereotype",
+        "value": "Formal"
+      },
+      {
+        "construct": "flagsSetTrue.relation",
+        "elementId": "m_8ytf6GAqACCzzd",
+        "pointer": "/elements/138/isDerived",
+        "value": "isDerived"
+      }
+    ],
+    "perKind": {
+      "flagsSetTrue.relation=isDerived": 1,
+      "relationStereotypes=Formal": 5
+    }
+  },
+  "queries": [
+    {
+      "name": "gufo-metaclass-types",
+      "rows": [
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#AerialPart>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#BorderPart>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Claim>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Commitment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#DeadBorder>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#EducationalSociety>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#FamiliarSociety>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#IndependentGoverment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Individual>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#LandPart>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#LegalSystem>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#LiveBorder>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Norm>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#ObjectofContract>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#PoliticalSociety>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Population>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Principal>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#PublicAsset>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#ReligiousSociety>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Rule>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Rulee>",
+          "<http://purl.org/nemo/gufo#Role>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Ruler>",
+          "<http://purl.org/nemo/gufo#Role>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#SketchedBorder>",
+          "<http://purl.org/nemo/gufo#SubKind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#SocialContract>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Society>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#SocietyClaim>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#SocietyCommitment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#State>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#StateClaim>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#StateCommitment>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#SupremacyofPower>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Territory>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#TerrritorialWatersPart>",
+          "<http://purl.org/nemo/gufo#Kind>"
+        ]
+      ],
+      "text": "SELECT ?c ?gufoType WHERE { VALUES ?gufoType { <http://purl.org/nemo/gufo#Kind> <http://purl.org/nemo/gufo#SubKind> <http://purl.org/nemo/gufo#Role> <http://purl.org/nemo/gufo#Phase> <http://purl.org/nemo/gufo#Category> <http://purl.org/nemo/gufo#Mixin> <http://purl.org/nemo/gufo#RoleMixin> <http://purl.org/nemo/gufo#PhaseMixin> <http://purl.org/nemo/gufo#Type> } ?c a ?gufoType . }",
+      "variables": [
+        "c",
+        "gufoType"
+      ]
+    },
+    {
+      "name": "model-subclass-edges",
+      "rows": [
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#DeadBorder>",
+          "<https://w3id.org/ontouml-models/model/social-contract#BorderPart>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#EducationalSociety>",
+          "<https://w3id.org/ontouml-models/model/social-contract#Society>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#FamiliarSociety>",
+          "<https://w3id.org/ontouml-models/model/social-contract#Society>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#LiveBorder>",
+          "<https://w3id.org/ontouml-models/model/social-contract#BorderPart>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#PoliticalSociety>",
+          "<https://w3id.org/ontouml-models/model/social-contract#Society>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#ReligiousSociety>",
+          "<https://w3id.org/ontouml-models/model/social-contract#Society>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Rulee>",
+          "<https://w3id.org/ontouml-models/model/social-contract#Individual>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#Ruler>",
+          "<https://w3id.org/ontouml-models/model/social-contract#Individual>"
+        ],
+        [
+          "<https://w3id.org/ontouml-models/model/social-contract#SketchedBorder>",
+          "<https://w3id.org/ontouml-models/model/social-contract#BorderPart>"
+        ]
+      ],
+      "text": "SELECT ?sub ?super WHERE { ?sub rdfs:subClassOf ?super . ?sub a owl:Class . ?super a owl:Class . FILTER(!STRSTARTS(STR(?sub), \"http://purl.org/nemo/gufo#\")) FILTER(!STRSTARTS(STR(?super), \"http://purl.org/nemo/gufo#\")) FILTER(!STRSTARTS(STR(?super), \"http://www.w3.org/\")) }",
+      "variables": [
+        "sub",
+        "super"
+      ]
+    }
+  ],
+  "schemaVersion": "ontograph.held-out-1.expectations.v1",
+  "ufoRuleErrors": {
+    "perElement": [],
+    "predictedErrorRules": [],
+    "predictions": [
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "GEX-RULE-001: a stereotype that fixes a nature admits only it in restrictedTo",
+        "rule": "OG-UFO-STEREOTYPE-NATURE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "a generalization path from a class back to itself",
+        "rule": "OG-UFO-GENERALIZATION-CYCLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "kinds cannot specialize sortal types (identity principle)",
+        "rule": "OG-UFO-KIND-SUPERTYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "rigid and semi-rigid types cannot specialize anti-rigid types",
+        "rule": "OG-UFO-RIGID-UNDER-ANTIRIGID"
+      },
+      {
+        "elementIds": [],
+        "prediction": "no-finding",
+        "reason": "CAiSE 2016 Table 3: «instantiation» target bound against generalization-set constraints",
+        "rule": "OG-UFO-INSTANTIATION-GENSET"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the identity-principle trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-SORTAL-IDENTITY"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the non-sortal/sortal trigger precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NONSORTAL-UNDER-SORTAL"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the nature-compatibility matrix precisely enough to predict element-level findings",
+        "rule": "OG-UFO-NATURE-COMPATIBLE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published description names the rule but does not specify the categorizer type constraints precisely enough to predict element-level findings",
+        "rule": "OG-UFO-CATEGORIZER-TYPE"
+      },
+      {
+        "elementIds": [],
+        "prediction": "not-predicted",
+        "reason": "the published pitfall (a partition member missing disjointness) is described but the exact trigger condition is not specified precisely enough to predict element-level findings",
+        "rule": "OG-UFO-PARTITION-DISJOINT"
+      }
+    ]
+  },
+  "validators": {
+    "computed": true,
+    "gufoshapes": {
+      "conforms": true,
+      "results": [],
+      "tool": "pyshacl 0.40.2 (advanced, inference none; data = gufo.ttl + output)"
+    },
+    "pellet": {
+      "consistent": false,
+      "detail": "WARNING: Unsupported axiom: Ignoring triple with unknown property from OWL namespace: http://purl.org/nemo/gufo# @owl:versionIRI http://purl.org/nemo/gufo#/1.0.0\nERROR: Ontology is inconsistent, run \"pellet explain\" to get the reason",
+      "tool": "Pellet via owlready2 0.51",
+      "unsatisfiable": []
+    }
+  }
+}

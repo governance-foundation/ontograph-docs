@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<first-source-checkout>/scripts/check_m3_workspace_perspectives.py", line 150, in <module>
+    main()
+    ~~~~^^
+  File "<first-source-checkout>/scripts/check_m3_workspace_perspectives.py", line 81, in main
+    require(imported.returncode == 0, "Research case custody failed")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<first-source-checkout>/scripts/check_m2_cross_cartridge_query.py", line 38, in require
+    raise RuntimeError(message)
+RuntimeError: Research case custody failed

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "ontograph.shacl-sparql.execution-request.v1",
+  "requestRef": "request:m2-cross-cartridge-projection",
+  "operation": "sparql-select",
+  "data": {
+    "artifactRef": "artifact:m2-cross-cartridge-projection",
+    "path": "projection-witness.ttl",
+    "digest": "sha256:bb1749cb95721c23c1ee4b27d1954ca6d6d5fd290f6269823ab7dfbff68bfdba"
+  },
+  "definition": {
+    "artifactRef": "query:m2-cross-cartridge-projection",
+    "path": "query.rq",
+    "digest": "sha256:4f703a5f9fbbb8b3f259b96f68d15f47fe7d6025f683a3660921afb6130f3f29"
+  },
+  "toolPinPath": "fixtures/gufo-interoperability/shacl-sparql/apache-jena-6.2.0.tool-pin.json",
+  "storePath": ".tmp/evidence-store",
+  "limits": {
+    "timeoutMs": 30000,
+    "memoryLimitMib": 512,
+    "maxStdoutBytes": 1048576,
+    "maxStderrBytes": 262144,
+    "networkPolicy": "offline-required"
+  }
+}

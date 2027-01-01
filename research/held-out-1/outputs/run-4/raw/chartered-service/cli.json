@@ -1,0 +1,379 @@
+{
+  "baseIri": "https://w3id.org/ontouml-models/model/chartered-service#",
+  "cartridgeLinkage": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-agents",
+      "cartridgeModelDigest": "sha256:da75b6b525424b28acc65787cf51fcbdd9e1a8fb31f0b138edf033c9356613d9",
+      "matchedCartridgeTermIds": [
+        "core-agents:class:agent",
+        "core-agents:class:collective-social-agent",
+        "core-agents:class:organisation",
+        "core-agents:class:social-agent"
+      ],
+      "matchedModelElementIds": [
+        "6ea52X6GAqACAxkv",
+        "MXmV2X6GAqACAxrw",
+        "VofZ2X6GAqACAxkJ"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-time-events",
+      "cartridgeModelDigest": "sha256:f14347ff656865541313a2e4c66288b1e62f9e502d09a8cf4f1c4221e4b19628",
+      "matchedCartridgeTermIds": [],
+      "matchedModelElementIds": [],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "absent"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-roles-relators",
+      "cartridgeModelDigest": "sha256:a13e39e674469d2afe6a62166b6d811cc2393d7c177c41eddc037e4fd7598537",
+      "matchedCartridgeTermIds": [
+        "core-roles-relators:class:claim",
+        "core-roles-relators:class:commitment",
+        "core-roles-relators:class:employee",
+        "core-roles-relators:class:employment",
+        "core-roles-relators:class:formal-organisation-member",
+        "core-roles-relators:class:membership",
+        "core-roles-relators:class:organisational-employer",
+        "core-roles-relators:class:personal-employer",
+        "core-roles-relators:class:social-relator"
+      ],
+      "matchedModelElementIds": [
+        "3gR52X6GAqACAxlm",
+        "6ea52X6GAqACAxkv",
+        "IGJV2X6GAqACAxsJ",
+        "Oi352X6GAqACAxnA",
+        "VofZ2X6GAqACAxkJ",
+        "_qgl2X6GAqACAxok",
+        "aV1Z2X6GAqACAxjC",
+        "i4FZ2X6GAqACAxi2",
+        "j7S52X6GAqACAxkg",
+        "nYOl2X6GAqACAxpc"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-qualities-measurement",
+      "cartridgeModelDigest": "sha256:f0286cfa05f503a82119d413851317a35c74de4567fc46d794f833e85fa7ca6d",
+      "matchedCartridgeTermIds": [
+        "core-qualities-measurement:class:capability",
+        "core-qualities-measurement:class:disposition"
+      ],
+      "matchedModelElementIds": [
+        "6ea52X6GAqACAxkv",
+        "VofZ2X6GAqACAxkJ",
+        "_qgl2X6GAqACAxok",
+        "nYOl2X6GAqACAxpc"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-resources-objects",
+      "cartridgeModelDigest": "sha256:080b9c763587910e46a963faa6fd4ffc2e1ec03a7adcb73df644c57f6e83d790",
+      "matchedCartridgeTermIds": [
+        "core-resources-objects:class:amount-of-matter",
+        "core-resources-objects:class:artefact",
+        "core-resources-objects:class:function",
+        "core-resources-objects:class:object-collection",
+        "core-resources-objects:class:ownership",
+        "core-resources-objects:class:physical-object"
+      ],
+      "matchedModelElementIds": [
+        "6ea52X6GAqACAxkv",
+        "VofZ2X6GAqACAxkJ"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:core-location",
+      "cartridgeModelDigest": "sha256:5f47efb8650fbcdc13021d93859b2477489c068d7e3a7c406109dc46830c3c1a",
+      "matchedCartridgeTermIds": [
+        "core-location:class:place",
+        "core-location:class:spatial-location"
+      ],
+      "matchedModelElementIds": [
+        "6ea52X6GAqACAxkv",
+        "VofZ2X6GAqACAxkJ"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    },
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "cartridgeModelDigest": "sha256:538495f3ef4ba6a05572f2f7ea55043bd36cac4b5ef5f080cfe544e12876a8ec",
+      "matchedCartridgeTermIds": [
+        "business-organisation:class:contract",
+        "business-organisation:class:missionary-assignment",
+        "business-organisation:class:missionary-unit-member",
+        "business-organisation:class:office-registration",
+        "business-organisation:class:organisational-contracting-party",
+        "business-organisation:class:personal-contracting-party",
+        "business-organisation:class:site-occupancy",
+        "business-organisation:class:structural-assignment",
+        "business-organisation:class:structural-unit-member"
+      ],
+      "matchedModelElementIds": [
+        "3gR52X6GAqACAxlm",
+        "6ea52X6GAqACAxkv",
+        "IGJV2X6GAqACAxsJ",
+        "Oi352X6GAqACAxnA",
+        "VofZ2X6GAqACAxkJ",
+        "aV1Z2X6GAqACAxjC",
+        "i4FZ2X6GAqACAxi2",
+        "j7S52X6GAqACAxkg"
+      ],
+      "rule": "fixed-rule stereotype-or-name match v1",
+      "state": "proposed"
+    }
+  ],
+  "findings": [
+    {
+      "justification": "Distinct source elements must not be merged into one IRI.",
+      "message": "o4q12X6GAqACAxum and R.0l2X6GAqACAxo7 both map to https://w3id.org/ontouml-models/model/chartered-service#inheresin",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-IRI-COLLISION",
+      "severity": "error",
+      "sourcePointer": "/elements/50",
+      "sourceRef": "o4q12X6GAqACAxum"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«role» IGJV2X6GAqACAxsJ reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/10",
+      "sourceRef": "IGJV2X6GAqACAxsJ"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«role» Oi352X6GAqACAxnA reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/6",
+      "sourceRef": "Oi352X6GAqACAxnA"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«role» aV1Z2X6GAqACAxjC reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/1",
+      "sourceRef": "aV1Z2X6GAqACAxjC"
+    },
+    {
+      "justification": "Every sortal that is not itself an identity provider (subkind, role, phase, historical role) must specialize exactly one ultimate sortal (kind), from which it inherits its unique principle of identity (Guizzardi 2005, ch. 4).",
+      "message": "«role» j7S52X6GAqACAxkg reaches 0 identity providers; exactly one is required",
+      "relatedRefs": [],
+      "ruleId": "OG-UFO-SORTAL-IDENTITY",
+      "severity": "error",
+      "sourcePointer": "/elements/3",
+      "sourceRef": "j7S52X6GAqACAxkg"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype part-of is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/32/stereotype",
+      "sourceRef": "5H5l2X6GAqACAxpt"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/14/stereotype",
+      "sourceRef": "AA252X6GAqACAxlD"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/17/stereotype",
+      "sourceRef": "SEl52X6GAqACAxl_"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation end multiplicity 2..* is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/45/cardinality",
+      "sourceRef": "XZHV2X6GAqACAxtK"
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/47/stereotype",
+      "sourceRef": "anw12X6GAqACAxt."
+    },
+    {
+      "justification": "The construct is outside the NINE-1 profile (specs/ontouml/nine-1-profile.v1.json). It is reported, never dropped; the rest of the model is still transformed (owner decision NINE1-D1).",
+      "message": "relation stereotype formal is outside the NINE-1 profile",
+      "relatedRefs": [],
+      "ruleId": "OG-PROFILE-OUTSIDE",
+      "severity": "outside-profile",
+      "sourcePointer": "/elements/38/stereotype",
+      "sourceRef": "doMV2X6GAqACAxrH"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "restrictedTo [] has no gUFO nature mapping in ontograph.gufo.ontouml-examples.v1",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/10/restrictedTo",
+      "sourceRef": "IGJV2X6GAqACAxsJ"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "restrictedTo [] has no gUFO nature mapping in ontograph.gufo.ontouml-examples.v1",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/6/restrictedTo",
+      "sourceRef": "Oi352X6GAqACAxnA"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "restrictedTo [] has no gUFO nature mapping in ontograph.gufo.ontouml-examples.v1",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/1/restrictedTo",
+      "sourceRef": "aV1Z2X6GAqACAxjC"
+    },
+    {
+      "justification": "The construct is valid OntoUML but this profile has no gUFO mapping for it yet; it is reported instead of being dropped.",
+      "message": "restrictedTo [] has no gUFO nature mapping in ontograph.gufo.ontouml-examples.v1",
+      "relatedRefs": [],
+      "ruleId": "OG-GUFO-UNSUPPORTED",
+      "severity": "unsupported",
+      "sourcePointer": "/elements/3/restrictedTo",
+      "sourceRef": "j7S52X6GAqACAxkg"
+    }
+  ],
+  "graphDigest": null,
+  "instanceDigest": "sha256:43a343fea4cb47f1d3f2d7bf0c2ea059e9956c16926d9ba969e81ed22804d43a",
+  "iriMappings": [
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#RailwayUsageAgreement",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "i4FZ2X6GAqACAxi2"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#RailwayConcessionaire",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "aV1Z2X6GAqACAxjC"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#PRCSDescription",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "VofZ2X6GAqACAxkJ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#RegulatoryAgency",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "j7S52X6GAqACAxkg"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#RegulatoryLegislation",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "6ea52X6GAqACAxkv"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#EventualPassengerRailCharteredService",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "3gR52X6GAqACAxlm"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#InterestedAgent",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "Oi352X6GAqACAxnA"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingCommitment",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "_qgl2X6GAqACAxok"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#PRCSOfferingClaim",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "nYOl2X6GAqACAxpc"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#UserCommunityofPRCS",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "MXmV2X6GAqACAxrw"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#UserofPRCS",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "IGJV2X6GAqACAxsJ"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#regulates",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "2PD52X6GAqACAxmd"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#provides",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "pxXF2X6GAqACAxoB"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#inheresin",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "R.0l2X6GAqACAxo7"
+    },
+    {
+      "iri": "https://w3id.org/ontouml-models/model/chartered-service#offeredto",
+      "mappingRule": "iri-policy:name",
+      "source": "model",
+      "sourceRef": "89NV2X6GAqACAxsm"
+    }
+  ],
+  "iriPolicy": "name",
+  "limits": [
+    "Instance data comes from an OntoGraph-specific file; OntoUML has no instance level.",
+    "Classifications by anti-rigid types (roles, phases, role/phase mixins) are snapshot rdf:type assertions with no temporal qualification.",
+    "Construct profile NINE-1 applied (specs/ontouml/nine-1-profile.v1.json sha256:c48f84aef0ee302c52e0ba94b4b25dc18111cf359560e60a09f433480f4ae2d3): constructs outside it are reported as OG-PROFILE-OUTSIDE and the rest is transformed unchanged."
+  ],
+  "modelDigest": "sha256:2cb1c49ce156e0c455d5dadf86607f66f4a1c89c993310f84f8729cc37cc3fd6",
+  "profileRef": "ontograph.gufo.ontouml-examples.v1",
+  "ruleEnforcement": "enforced",
+  "ruleSet": "ontograph.ontouml.ufo-rules.v1",
+  "schemaVersion": "ontograph.gufo.ontouml-examples.report.v1",
+  "status": "rejected",
+  "tripleCount": 0,
+  "turtle": null
+}

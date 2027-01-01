@@ -1,0 +1,573 @@
+{
+  "binary": {
+    "archiveSha256": "sha256:e11e407544b80147d8b963623acb00dcb0e5c53a0dacc8d15a13031d4d11fcbd",
+    "binarySha256": "sha256:f0da2c5da34d1030d619627661183d21e0ab9669ffcf50868a52b9dc3cb41403",
+    "manifestSha256": "sha256:1cdd341153b36dbf98e83966faf365ec3f7db492c3f29af2096f2907faabab80",
+    "sourceCommit": "13dfba78c5946459ba6937fee999290f9c1af4a6",
+    "targetTriple": "x86_64-linux"
+  },
+  "caseCommit": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123",
+  "controls": {
+    "substituted-viewpoint": {
+      "apiStatus": 500,
+      "cliExit": 66,
+      "reason": "receipt digest differs"
+    },
+    "unknown-perspective": {
+      "apiStatus": 500,
+      "cliExit": 66,
+      "reason": "shared case dossier"
+    }
+  },
+  "inputs": {
+    "docs/research-demonstration/case/case-dossier.json": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34",
+    "docs/research-demonstration/case/viewpoint-conceptual.json": "sha256:6b2801a7df4e6cd24041c93d21de157b5a61516124d8517bf1971d9a3d5ee453",
+    "docs/research-demonstration/case/viewpoint-organisational.json": "sha256:6a89359a79a523e1b8915fb419dab019e6084afdd2d971ea0d7a145041ba1af3",
+    "docs/research-demonstration/case/viewpoint-owl-gufo.json": "sha256:379db60bfc731e7ab7703b04d79dbe41d5d4f3425e6063f5c4949aa294eb8394",
+    "fixtures/research-demonstration/organisation/instances.json": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e",
+    "fixtures/research-demonstration/organisation/model.json": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+  },
+  "outputs": {
+    "conceptual.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "conceptual.cli.stdout": "sha256:41824ac3eba5ee562cbf7662a40b90390740777e5d20b8a9a26d04ac816bbc8a",
+    "conceptual.http.json": "sha256:5aad59548f60c973cba76303006666741ac417277fbfb140c1a54b37dbc4a2f4",
+    "conceptual.request.json": "sha256:2e00c9a5fe5b54750c539add4969901fdeff209de57ece67c8e4d0f38bc9b236",
+    "custody.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "custody.cli.stdout": "sha256:17aa5524c9fc60cfcec3214be6880186ea7a232e4bfc200eb7c32e3b40866ff5",
+    "init.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "init.cli.stdout": "sha256:eec4af00cdbb45140981ebf9e65b3cda61a2130787321d3486e9edc313d84b13",
+    "organisational.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "organisational.cli.stdout": "sha256:561902a9e15217ac8e140f6ad748a41cb19bb6fd7aa8a38ae8520a1c0c955596",
+    "organisational.http.json": "sha256:453fe8145cb49d211f7722928fad7b79a39ed5730b4db7e2e8cee7d2d674d4be",
+    "organisational.request.json": "sha256:8acd895b8704ee5bdbb75e4eaf8c0ad1b6055e4f0ad193a59a17c38b93c27b57",
+    "owl-gufo.cli.stderr": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "owl-gufo.cli.stdout": "sha256:43831e349db5c642046e6e456b89ebbe30a9696258953a80ad4ed0017504db02",
+    "owl-gufo.http.json": "sha256:fed8084657e2985147a212f407b49fd989b0089c59dda9b97398757564ca4212",
+    "owl-gufo.request.json": "sha256:3c87e16b127af627c63cbe433de69f43e3a8ba3e4459fbe7d0a5f67ec6e0d1b0",
+    "substituted-viewpoint.cli.stderr": "sha256:6d8be6ef369c866ac58289777375d2f5153bedf98e339b4614e9fc13d763f093",
+    "substituted-viewpoint.cli.stdout": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "substituted-viewpoint.http.json": "sha256:e2f093133c09d5510bf37e01ef476ce762ee426d811422fd6a61c6b67b22bc8e",
+    "substituted-viewpoint.request.json": "sha256:8aab9c54d682a2223928c9717bdf50e628ada497d02b254a7eeed85193b3dca0",
+    "unknown-perspective.cli.stderr": "sha256:c7accf2df1039e70477d2ddf8bf3f19e5f420c2d3865b5ba99d1bdea821a370c",
+    "unknown-perspective.cli.stdout": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "unknown-perspective.http.json": "sha256:20eb9aec2958603d0f6de8197da2052c0ccf528393591db272ca047a7261855d",
+    "unknown-perspective.request.json": "sha256:fe22f36f7dc27d601d0b92860cc056b13ea82330eac7630d9782614358cc4d3f"
+  },
+  "pinCommit": "2d73425ec72cc6202577444e3fcc2e826b8c31e2",
+  "pinSha256": "sha256:9f2aaa5dd0c43a388a40fe971ae62a6dfb18382442ab7899dcc4ecffcb4d3357",
+  "recordedAt": "2026-12-15T09:45:34+11:00",
+  "reportsIdenticalAcrossSurfaces": true,
+  "schemaVersion": "ontograph.m3.workspace-perspective-receipt.v1",
+  "scopes": {
+    "conceptual": {
+      "answers": [
+        {
+          "claimRefs": [
+            "claim:source-case"
+          ],
+          "displayRef": "display:class:researcher",
+          "gapRefs": [
+            "gap:canonical-adoption",
+            "gap:runtime-unexecuted"
+          ],
+          "identityRef": "identity:class:researcher",
+          "interpretationState": "source-declared fixture",
+          "label": "Researcher",
+          "lineage": {
+            "artifactRef": "artifact:model",
+            "pointer": "/elements/1",
+            "receiptRef": "source-import-receipt:ga-10-custody-model",
+            "sourcePath": "fixtures/research-demonstration/organisation/model.json",
+            "sourceRef": "source:ga-10-custody",
+            "sourceSha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+          },
+          "mappingRefs": [
+            "mapping:class:researcher"
+          ],
+          "qualifiedTime": null,
+          "recordRef": "class:researcher",
+          "status": "observed"
+        }
+      ],
+      "at": "2024-02-29T10:30:00Z",
+      "canonicalStateMutated": false,
+      "caseRef": "case:research-appointments-v1",
+      "recordRefs": [
+        "class:researcher",
+        "membership:one",
+        "membership:two"
+      ],
+      "schemaVersion": "ontograph.workspace-perspective-report.v1",
+      "scopeLineage": {
+        "dossier": {
+          "artifactRef": "artifact:dossier",
+          "byteLength": 19683,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-dossier.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-dossier",
+          "sha256": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34",
+          "sourcePath": "docs/research-demonstration/case/case-dossier.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "instances": {
+          "artifactRef": "artifact:instances",
+          "byteLength": 3369,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-instances.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-instances",
+          "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e",
+          "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "model": {
+          "artifactRef": "artifact:model",
+          "byteLength": 11885,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-model.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-model",
+          "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf",
+          "sourcePath": "fixtures/research-demonstration/organisation/model.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "viewpoint": {
+          "artifactRef": "artifact:viewpoint-conceptual",
+          "byteLength": 7929,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-viewpoint-conceptual.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-viewpoint-conceptual",
+          "sha256": "sha256:6b2801a7df4e6cd24041c93d21de157b5a61516124d8517bf1971d9a3d5ee453",
+          "sourcePath": "docs/research-demonstration/case/viewpoint-conceptual.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        }
+      },
+      "unknown": [
+        {
+          "reason": "not-visible-in-perspective-at-observation",
+          "recordRef": "membership:one",
+          "status": "unknown"
+        },
+        {
+          "reason": "not-visible-in-perspective-at-observation",
+          "recordRef": "membership:two",
+          "status": "unknown"
+        }
+      ],
+      "viewpointKind": "conceptual",
+      "viewpointRef": "viewpoint:conceptual"
+    },
+    "organisational": {
+      "answers": [
+        {
+          "claimRefs": [
+            "claim:source-case"
+          ],
+          "displayRef": "display:membership:one",
+          "gapRefs": [
+            "gap:canonical-adoption",
+            "gap:runtime-unexecuted"
+          ],
+          "identityRef": "identity:membership:one",
+          "interpretationState": "source-declared fixture",
+          "label": "membership:one",
+          "lineage": {
+            "artifactRef": "artifact:instances",
+            "pointer": "/roleMemberships/0",
+            "receiptRef": "source-import-receipt:ga-10-custody-instances",
+            "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+            "sourceRef": "source:ga-10-custody",
+            "sourceSha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+          },
+          "mappingRefs": [
+            "mapping:membership:one"
+          ],
+          "qualifiedTime": {
+            "canonicalStateMutated": false,
+            "comprehensiveConformance": false,
+            "intervalOrder": "less",
+            "membership": "inside",
+            "profileRef": "ontograph.ontouml-qualified-time.v1",
+            "request": {
+              "at": "2024-02-29T10:30:00Z",
+              "begin": "2024-02-29T10:00:00Z",
+              "end": "2024-02-29T12:00:00Z"
+            },
+            "sourceDigest": "sha256:6e9bbb7d287580186fd510ce94f08ebd420b094dd4336dfa9c70b801fb38688b",
+            "sourceModelMutated": false,
+            "values": [
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T10:00:00Z",
+                "timelineSeconds": "63876420000",
+                "timezoneMinutes": 0
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T12:00:00Z",
+                "timelineSeconds": "63876427200",
+                "timezoneMinutes": 0
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T10:30:00Z",
+                "timelineSeconds": "63876421800",
+                "timezoneMinutes": 0
+              }
+            ]
+          },
+          "recordRef": "membership:one",
+          "status": "observed"
+        },
+        {
+          "claimRefs": [
+            "claim:source-case"
+          ],
+          "displayRef": "display:membership:two",
+          "gapRefs": [
+            "gap:canonical-adoption",
+            "gap:runtime-unexecuted"
+          ],
+          "identityRef": "identity:membership:two",
+          "interpretationState": "source-declared fixture",
+          "label": "membership:two",
+          "lineage": {
+            "artifactRef": "artifact:instances",
+            "pointer": "/roleMemberships/1",
+            "receiptRef": "source-import-receipt:ga-10-custody-instances",
+            "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+            "sourceRef": "source:ga-10-custody",
+            "sourceSha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+          },
+          "mappingRefs": [
+            "mapping:membership:two"
+          ],
+          "qualifiedTime": {
+            "canonicalStateMutated": false,
+            "comprehensiveConformance": false,
+            "intervalOrder": "less",
+            "membership": "inside",
+            "profileRef": "ontograph.ontouml-qualified-time.v1",
+            "request": {
+              "at": "2024-02-29T10:30:00Z",
+              "begin": "2024-03-01T00:00:00+14:00",
+              "end": "2024-03-01T03:00:00+14:00"
+            },
+            "sourceDigest": "sha256:7efc6f6edf9fbcdda78759e840966eb487520e536e0e19a3e700f5d14c689c19",
+            "sourceModelMutated": false,
+            "values": [
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-03-01T00:00:00+14:00",
+                "timelineSeconds": "63876420000",
+                "timezoneMinutes": 840
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-03-01T03:00:00+14:00",
+                "timelineSeconds": "63876430800",
+                "timezoneMinutes": 840
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T10:30:00Z",
+                "timelineSeconds": "63876421800",
+                "timezoneMinutes": 0
+              }
+            ]
+          },
+          "recordRef": "membership:two",
+          "status": "observed"
+        }
+      ],
+      "at": "2024-02-29T10:30:00Z",
+      "canonicalStateMutated": false,
+      "caseRef": "case:research-appointments-v1",
+      "recordRefs": [
+        "class:researcher",
+        "membership:one",
+        "membership:two"
+      ],
+      "schemaVersion": "ontograph.workspace-perspective-report.v1",
+      "scopeLineage": {
+        "dossier": {
+          "artifactRef": "artifact:dossier",
+          "byteLength": 19683,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-dossier.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-dossier",
+          "sha256": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34",
+          "sourcePath": "docs/research-demonstration/case/case-dossier.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "instances": {
+          "artifactRef": "artifact:instances",
+          "byteLength": 3369,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-instances.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-instances",
+          "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e",
+          "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "model": {
+          "artifactRef": "artifact:model",
+          "byteLength": 11885,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-model.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-model",
+          "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf",
+          "sourcePath": "fixtures/research-demonstration/organisation/model.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "viewpoint": {
+          "artifactRef": "artifact:viewpoint-organisational",
+          "byteLength": 5024,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-viewpoint-organisational.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-viewpoint-organisational",
+          "sha256": "sha256:6a89359a79a523e1b8915fb419dab019e6084afdd2d971ea0d7a145041ba1af3",
+          "sourcePath": "docs/research-demonstration/case/viewpoint-organisational.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        }
+      },
+      "unknown": [
+        {
+          "reason": "not-visible-in-perspective-at-observation",
+          "recordRef": "class:researcher",
+          "status": "unknown"
+        }
+      ],
+      "viewpointKind": "organisational",
+      "viewpointRef": "viewpoint:organisational"
+    },
+    "owl-gufo": {
+      "answers": [
+        {
+          "claimRefs": [
+            "claim:projection"
+          ],
+          "displayRef": "projection-display:class:researcher",
+          "gapRefs": [
+            "gap:canonical-adoption",
+            "gap:runtime-unexecuted"
+          ],
+          "identityRef": "identity:class:researcher",
+          "interpretationState": "proposed projection fixture",
+          "label": "Researcher \u2014 expected https://example.org/composition/class/class%3Aresearcher",
+          "lineage": {
+            "artifactRef": "artifact:model",
+            "pointer": "/elements/1",
+            "receiptRef": "source-import-receipt:ga-10-custody-model",
+            "sourcePath": "fixtures/research-demonstration/organisation/model.json",
+            "sourceRef": "source:ga-10-custody",
+            "sourceSha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf"
+          },
+          "mappingRefs": [
+            "mapping:class:researcher"
+          ],
+          "qualifiedTime": null,
+          "recordRef": "class:researcher",
+          "status": "observed"
+        },
+        {
+          "claimRefs": [
+            "claim:projection"
+          ],
+          "displayRef": "projection-display:membership:one",
+          "gapRefs": [
+            "gap:canonical-adoption",
+            "gap:runtime-unexecuted"
+          ],
+          "identityRef": "identity:membership:one",
+          "interpretationState": "proposed projection fixture",
+          "label": "membership:one \u2014 expected https://example.org/composition/fact/membership%3Aone",
+          "lineage": {
+            "artifactRef": "artifact:instances",
+            "pointer": "/roleMemberships/0",
+            "receiptRef": "source-import-receipt:ga-10-custody-instances",
+            "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+            "sourceRef": "source:ga-10-custody",
+            "sourceSha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+          },
+          "mappingRefs": [
+            "mapping:membership:one"
+          ],
+          "qualifiedTime": {
+            "canonicalStateMutated": false,
+            "comprehensiveConformance": false,
+            "intervalOrder": "less",
+            "membership": "inside",
+            "profileRef": "ontograph.ontouml-qualified-time.v1",
+            "request": {
+              "at": "2024-02-29T10:30:00Z",
+              "begin": "2024-02-29T10:00:00Z",
+              "end": "2024-02-29T12:00:00Z"
+            },
+            "sourceDigest": "sha256:6e9bbb7d287580186fd510ce94f08ebd420b094dd4336dfa9c70b801fb38688b",
+            "sourceModelMutated": false,
+            "values": [
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T10:00:00Z",
+                "timelineSeconds": "63876420000",
+                "timezoneMinutes": 0
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T12:00:00Z",
+                "timelineSeconds": "63876427200",
+                "timezoneMinutes": 0
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T10:30:00Z",
+                "timelineSeconds": "63876421800",
+                "timezoneMinutes": 0
+              }
+            ]
+          },
+          "recordRef": "membership:one",
+          "status": "observed"
+        },
+        {
+          "claimRefs": [
+            "claim:projection"
+          ],
+          "displayRef": "projection-display:membership:two",
+          "gapRefs": [
+            "gap:canonical-adoption",
+            "gap:runtime-unexecuted"
+          ],
+          "identityRef": "identity:membership:two",
+          "interpretationState": "proposed projection fixture",
+          "label": "membership:two \u2014 expected https://example.org/composition/fact/membership%3Atwo",
+          "lineage": {
+            "artifactRef": "artifact:instances",
+            "pointer": "/roleMemberships/1",
+            "receiptRef": "source-import-receipt:ga-10-custody-instances",
+            "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+            "sourceRef": "source:ga-10-custody",
+            "sourceSha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e"
+          },
+          "mappingRefs": [
+            "mapping:membership:two"
+          ],
+          "qualifiedTime": {
+            "canonicalStateMutated": false,
+            "comprehensiveConformance": false,
+            "intervalOrder": "less",
+            "membership": "inside",
+            "profileRef": "ontograph.ontouml-qualified-time.v1",
+            "request": {
+              "at": "2024-02-29T10:30:00Z",
+              "begin": "2024-03-01T00:00:00+14:00",
+              "end": "2024-03-01T03:00:00+14:00"
+            },
+            "sourceDigest": "sha256:7efc6f6edf9fbcdda78759e840966eb487520e536e0e19a3e700f5d14c689c19",
+            "sourceModelMutated": false,
+            "values": [
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-03-01T00:00:00+14:00",
+                "timelineSeconds": "63876420000",
+                "timezoneMinutes": 840
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-03-01T03:00:00+14:00",
+                "timelineSeconds": "63876430800",
+                "timezoneMinutes": 840
+              },
+              {
+                "fractionalDigits": "",
+                "lexical": "2024-02-29T10:30:00Z",
+                "timelineSeconds": "63876421800",
+                "timezoneMinutes": 0
+              }
+            ]
+          },
+          "recordRef": "membership:two",
+          "status": "observed"
+        }
+      ],
+      "at": "2024-02-29T10:30:00Z",
+      "canonicalStateMutated": false,
+      "caseRef": "case:research-appointments-v1",
+      "recordRefs": [
+        "class:researcher",
+        "membership:one",
+        "membership:two"
+      ],
+      "schemaVersion": "ontograph.workspace-perspective-report.v1",
+      "scopeLineage": {
+        "dossier": {
+          "artifactRef": "artifact:dossier",
+          "byteLength": 19683,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-dossier.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-dossier",
+          "sha256": "sha256:fb769a0c7944b0f87bb05b34e5c8c11aa9f804bfd8dccee64ee166b90d5e5a34",
+          "sourcePath": "docs/research-demonstration/case/case-dossier.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "instances": {
+          "artifactRef": "artifact:instances",
+          "byteLength": 3369,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-instances.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-instances",
+          "sha256": "sha256:ae360805cfaee1ea90565f2a8f4a7b7d411f4963369697ab9c6b2b7253e2196e",
+          "sourcePath": "fixtures/research-demonstration/organisation/instances.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "model": {
+          "artifactRef": "artifact:model",
+          "byteLength": 11885,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-model.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-model",
+          "sha256": "sha256:b4d83f97ffb5f13d42cde732b99279293198c99dd290bf42c2c856350eb5c9bf",
+          "sourcePath": "fixtures/research-demonstration/organisation/model.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        },
+        "viewpoint": {
+          "artifactRef": "artifact:viewpoint-owl-gufo",
+          "byteLength": 10649,
+          "contentRef": "ontograph-workspace:artifacts/source-import-receipts/ga-10-custody-viewpoint-owl-gufo.utf8",
+          "contractVersion": "ontograph.source-import-candidate-receipt.v1",
+          "receiptRef": "source-import-receipt:ga-10-custody-viewpoint-owl-gufo",
+          "sha256": "sha256:379db60bfc731e7ab7703b04d79dbe41d5d4f3425e6063f5c4949aa294eb8394",
+          "sourcePath": "docs/research-demonstration/case/viewpoint-owl-gufo.json",
+          "sourceRef": "source:ga-10-custody",
+          "sourceRepository": "https://github.com/governance-foundation/ontograph",
+          "sourceRevision": "a4d01ef7503ecba2b809bb7e03e3241f8c3a7123"
+        }
+      },
+      "unknown": [],
+      "viewpointKind": "owl-gufo",
+      "viewpointRef": "viewpoint:owl-gufo"
+    }
+  },
+  "workspaceGraphSha256": "sha256:4a5cba8b09f27e6aafba1d377c72f4af789f9b85430cf9f14937ee0f0e368d23"
+}

@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d",
+  "testExecutable": "gufo_source_admission-85c961abd1e86224",
+  "testExecutableSha256": "sha256:eb62bc091145db959e237531ca72aaaac6a5419c66e2fc11ca59ffee07cb5198",
+  "stdoutSha256": "sha256:3ca4f2ccf1b160c1a54f2205c986e4ce77cee6ca341fba33a98040a8303af5ed",
+  "command": [
+    "gufo_source_admission-85c961abd1e86224",
+    "--color",
+    "never"
+  ]
+}

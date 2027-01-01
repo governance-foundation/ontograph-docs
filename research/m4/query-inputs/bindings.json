@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "ontograph.m4.evidence-query-inputs.v1",
+  "nativeCandidate": {
+    "archiveSha256": "sha256:0d27abf8b023c6e4fad94dc2debea47e6e6ed8d72441bbae49c9ad782e104376",
+    "binarySha256": "sha256:530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab",
+    "manifestSha256": "sha256:ee9cd538dc040d37d6febe2f29276e4345a0cc7238074b2384ef84dc81ce55db",
+    "sourceCommit": "063f5363ce9a92c7623baa0e4d1eb523507aad9c",
+    "targetTriple": "x86_64-linux"
+  },
+  "nativeArchiveLock": "bdf21a0829c324138c714072cf7a127858a6a0ef",
+  "replayReceiptSha256": "sha256:db01ebf289bd49933dc52f854ec4eaa22630ac1ede24da7fefc7f1fe69962aa3",
+  "inputs": {
+    "journey.json": {
+      "selector": "api-workspace",
+      "originalReplayRequests": {
+        "journey-runtime/api-api-reopened.json": "sha256:6cd12695f6b00d03a1323491d206c54dab80b66fa85e5dffa5dab38a799ad62f"
+      }
+    },
+    "challenged-traversal.json": {
+      "selector": "challenged-alignment-workspace",
+      "originalReplayRequests": {
+        "controls/active-controls/operations/challenged.request.json": "sha256:9a304293977e061aa03909e93a4b9e0a04405571a7e045cc7d5215e9692e5575"
+      }
+    },
+    "proposed-traversal.json": {
+      "selector": "declared-link-workspace",
+      "originalReplayRequests": {
+        "controls/active-controls/operations/bridge.request.json": "sha256:6be78a7a5500a34f2a57e5fe98d24cdc72a6ade404ae139a17ae5836457ddd18"
+      }
+    },
+    "perspectives.json": {
+      "selector": "perspectives",
+      "originalReplayRequests": {
+        "perspectives/operations/conceptual.request.json": "sha256:2e00c9a5fe5b54750c539add4969901fdeff209de57ece67c8e4d0f38bc9b236",
+        "perspectives/operations/organisational.request.json": "sha256:8acd895b8704ee5bdbb75e4eaf8c0ad1b6055e4f0ad193a59a17c38b93c27b57",
+        "perspectives/operations/owl-gufo.request.json": "sha256:3c87e16b127af627c63cbe433de69f43e3a8ba3e4459fbe7d0a5f67ec6e0d1b0"
+      }
+    },
+    "inferred.json": {
+      "selector": null,
+      "originalReplayRequests": {
+        "inferred/evidence/validate-positive.api.request.json": "sha256:a31b482c39fce7cbf321733042434f48814ebf982f7b87389fdb682442c5d493"
+      }
+    }
+  }
+}

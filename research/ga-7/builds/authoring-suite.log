@@ -1,0 +1,43 @@
+test_accepted_loss_requires_its_decision_and_loss_records (test_cartridge_authoring.AuthoringTests.test_accepted_loss_requires_its_decision_and_loss_records) ... ok
+test_accepted_mapping_requires_review_reference (test_cartridge_authoring.AuthoringTests.test_accepted_mapping_requires_review_reference) ... ok
+test_binary_payload_not_misrepresented_as_text (test_cartridge_authoring.AuthoringTests.test_binary_payload_not_misrepresented_as_text) ... ok
+test_build_never_grants_trust_or_approval (test_cartridge_authoring.AuthoringTests.test_build_never_grants_trust_or_approval) ... ok
+test_case_colliding_payload_paths (test_cartridge_authoring.AuthoringTests.test_case_colliding_payload_paths) ... ok
+test_cli_launch_error_returns_nonzero_and_preserves_receipt (test_cartridge_authoring.AuthoringTests.test_cli_launch_error_returns_nonzero_and_preserves_receipt) ... ok
+test_dependency_payload_tamper (test_cartridge_authoring.AuthoringTests.test_dependency_payload_tamper) ... ok
+test_dependency_unknown_field_rejected (test_cartridge_authoring.AuthoringTests.test_dependency_unknown_field_rejected) ... ok
+test_deterministic_package_and_receipt (test_cartridge_authoring.AuthoringTests.test_deterministic_package_and_receipt) ... ok
+test_duplicate_json_keys (test_cartridge_authoring.AuthoringTests.test_duplicate_json_keys) ... ok
+test_duplicate_source_identity (test_cartridge_authoring.AuthoringTests.test_duplicate_source_identity) ... ok
+test_legacy_shorthand_cannot_be_silently_reinterpreted (test_cartridge_authoring.AuthoringTests.test_legacy_shorthand_cannot_be_silently_reinterpreted) ... ok
+test_linkage_and_promotion_remain_distinct_without_granting_either (test_cartridge_authoring.AuthoringTests.test_linkage_and_promotion_remain_distinct_without_granting_either) ... ok
+test_mapping_cannot_reference_unknown_source (test_cartridge_authoring.AuthoringTests.test_mapping_cannot_reference_unknown_source) ... ok
+test_missing_dependency_rejected (test_cartridge_authoring.AuthoringTests.test_missing_dependency_rejected) ... ok
+test_missing_input (test_cartridge_authoring.AuthoringTests.test_missing_input) ... ok
+test_missing_mandatory_profile (test_cartridge_authoring.AuthoringTests.test_missing_mandatory_profile) ... ok
+test_nonfinite_numbers (test_cartridge_authoring.AuthoringTests.test_nonfinite_numbers) ... ok
+test_original_payload_newlines_preserved (test_cartridge_authoring.AuthoringTests.test_original_payload_newlines_preserved) ... ok
+test_oversized_source_and_total_budget (test_cartridge_authoring.AuthoringTests.test_oversized_source_and_total_budget) ... ok
+test_profile_change_changes_package_digest (test_cartridge_authoring.AuthoringTests.test_profile_change_changes_package_digest) ... ok
+test_published_schema_agrees_with_valid_and_unknown_field (test_cartridge_authoring.AuthoringTests.test_published_schema_agrees_with_valid_and_unknown_field) ... ok
+test_recursive_cycle_and_substitution (test_cartridge_authoring.AuthoringTests.test_recursive_cycle_and_substitution) ... ok
+test_reordering_input_objects_preserves_package (test_cartridge_authoring.AuthoringTests.test_reordering_input_objects_preserves_package) ... ok
+test_review_reference_is_not_authenticated_by_packaging (test_cartridge_authoring.AuthoringTests.test_review_reference_is_not_authenticated_by_packaging) ... ok
+test_runtime_execution_errors_fail_with_retained_diagnostics (test_cartridge_authoring.AuthoringTests.test_runtime_execution_errors_fail_with_retained_diagnostics) ... ok
+test_tampered_expectations (test_cartridge_authoring.AuthoringTests.test_tampered_expectations) ... ok
+test_tampered_source (test_cartridge_authoring.AuthoringTests.test_tampered_source) ... ok
+test_unknown_mandatory_field (test_cartridge_authoring.AuthoringTests.test_unknown_mandatory_field) ... ok
+test_unsafe_paths (test_cartridge_authoring.AuthoringTests.test_unsafe_paths) ... ok
+test_adverse_receipts (test_cartridge_authoring_evidence.EvidenceTests.test_adverse_receipts) ... ok
+test_additions_and_removals_are_not_silent_scope_changes (test_cartridge_source_reconciliation.SourceReconciliationTests.test_additions_and_removals_are_not_silent_scope_changes) ... ok
+test_bom_does_not_change_original_byte_identity (test_cartridge_source_reconciliation.SourceReconciliationTests.test_bom_does_not_change_original_byte_identity) ... ok
+test_duplicate_inventory_rejected (test_cartridge_source_reconciliation.SourceReconciliationTests.test_duplicate_inventory_rejected) ... ok
+test_invalid_encoding_is_visible (test_cartridge_source_reconciliation.SourceReconciliationTests.test_invalid_encoding_is_visible) ... ok
+test_json_parse_is_not_semantic_support (test_cartridge_source_reconciliation.SourceReconciliationTests.test_json_parse_is_not_semantic_support) ... ok
+test_malformed_json_is_preserved_and_not_parsed_as_empty_model (test_cartridge_source_reconciliation.SourceReconciliationTests.test_malformed_json_is_preserved_and_not_parsed_as_empty_model) ... ok
+test_missing_or_conflicting_licenses_are_observations (test_cartridge_source_reconciliation.SourceReconciliationTests.test_missing_or_conflicting_licenses_are_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.205s
+
+OK

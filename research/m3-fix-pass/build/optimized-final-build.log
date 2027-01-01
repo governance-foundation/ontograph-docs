@@ -1,0 +1,13 @@
+From https://github.com/governance-foundation/ontograph
+ * branch                develop    -> FETCH_HEAD
+Previous HEAD position was e41d8e7ef Merge inferred marking for live questions and review actions (#3901)
+HEAD is now at 063f5363c Merge the exact S05 refusal evidence check (#3957)
+   Compiling ontograph-core v0.4.0 (<source-checkout>/rust/ontograph-core)
+   Compiling ontograph-engine v0.4.0 (<source-checkout>/rust/ontograph-engine)
+   Compiling ontograph-query v0.4.0 (<source-checkout>/rust/ontograph-query)
+   Compiling ontograph-storage v0.4.0 (<source-checkout>/rust/ontograph-storage)
+   Compiling ontograph-server v0.4.0 (<source-checkout>/rust/ontograph-server)
+   Compiling ontograph-dsl-tonto v0.4.0 (<source-checkout>/rust/ontograph-dsl-tonto)
+   Compiling ontograph-cli v0.4.0 (<source-checkout>/rust/ontograph-cli)
+    Finished `release` profile [optimized] target(s) in 12m 19s
+530f3753aa4aeb03b5051b4848218ef0347a391842aa01bd3661c672210152ab  <task-artifacts>/cargo-release/release/ontograph

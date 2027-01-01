@@ -1,0 +1,183 @@
+{
+  "recordedAt": "2026-12-15T09:08:44+11:00",
+  "issue": 3960,
+  "predecessorRuntime": {
+    "archiveSha256": "sha256:25b3cbc6b69f44cf1c9bda9df8c8698306e0ff51bbc8097193bb413d0da62ec4",
+    "binarySha256": "sha256:38c25f00fba19c23fc59ccc8d68933c3d05c7c9b8971d81e226fba482342c4b4",
+    "manifestSha256": "sha256:1903ea4b3990e7dec36eddc45c2f9121f9986d8f8c912d18c3c100896dfde1bb",
+    "sourceCommit": "67717d8113065eae231ac532a039a89005a2e121",
+    "targetTriple": "x86_64-linux"
+  },
+  "predecessorInstalledEvidenceSha256": "sha256:4f95cc389f953c762df69ed1932aa94eac766a242ce2f5c8d3381a042daa3120",
+  "graphSha256": "sha256:aee595c56e5bbd41e5eccc134a1b8d9787f5ba619ba9905fa0abd1fa83c6d7c1",
+  "canonicalSchemaSha256": "sha256:6913d7f2ce008260b07dc4174f5553b416508b7edaa4ae626170bc5b21b9af73",
+  "strictSchemaErrors": [
+    {
+      "pointer": "$.actors[0]",
+      "keyword": "required",
+      "diagnostic": "'displayName' is a required property"
+    },
+    {
+      "pointer": "$.actors[0].actorKind",
+      "keyword": "enum",
+      "diagnostic": "'system' is not one of ['Person', 'Organization', 'Agent', 'Team', 'System']"
+    },
+    {
+      "pointer": "$.actors[0]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('actorKind', 'label' were unexpected)"
+    },
+    {
+      "pointer": "$.packages[0]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('packageKind' was unexpected)"
+    },
+    {
+      "pointer": "$.sources[0]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('bundleDocument', 'importRef', 'sourceImportReportDigest', 'sourceRepository', 'sourceRevision' were unexpected)"
+    },
+    {
+      "pointer": "$.sources[1]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('bundleDocument', 'importRef', 'sourceImportReportDigest', 'sourceRepository', 'sourceRevision' were unexpected)"
+    },
+    {
+      "pointer": "$.sources[2]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('bundleDocument', 'importRef', 'sourceImportReportDigest', 'sourceRepository', 'sourceRevision' were unexpected)"
+    },
+    {
+      "pointer": "$.sources[3]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('bundleDocument', 'importRef', 'sourceImportReportDigest', 'sourceRepository', 'sourceRevision' were unexpected)"
+    },
+    {
+      "pointer": "$.artifacts[0]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('adapterLossRefs', 'expectedSha256Digest', 'importStage', 'mediaType', 'sourcePath' were unexpected)"
+    },
+    {
+      "pointer": "$.artifacts[1]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('adapterLossRefs', 'expectedSha256Digest', 'importStage', 'mediaType', 'sourcePath' were unexpected)"
+    },
+    {
+      "pointer": "$.artifacts[2]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('adapterLossRefs', 'expectedSha256Digest', 'importStage', 'mediaType', 'sourcePath' were unexpected)"
+    },
+    {
+      "pointer": "$.artifacts[3]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('adapterLossRefs', 'expectedSha256Digest', 'importStage', 'mediaType', 'sourcePath' were unexpected)"
+    },
+    {
+      "pointer": "$.validationResults[0].outcome",
+      "keyword": "enum",
+      "diagnostic": "'partial' is not one of ['pass', 'warn', 'fail', 'not-applicable']"
+    },
+    {
+      "pointer": "$.validationResults[0]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('artifactRefs', 'assertionRefs', 'blockerRefs', 'checkRef', 'continuationAction', 'droppedEvidenceRefs', 'droppedSourceRefs', 'evidenceRefs', 'message', 'outcome', 'semanticGapRefs', 'targetRef' were unexpected)"
+    },
+    {
+      "pointer": "$.validationResults[1].outcome",
+      "keyword": "enum",
+      "diagnostic": "'partial' is not one of ['pass', 'warn', 'fail', 'not-applicable']"
+    },
+    {
+      "pointer": "$.validationResults[1]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('artifactRefs', 'assertionRefs', 'blockerRefs', 'checkRef', 'continuationAction', 'droppedEvidenceRefs', 'droppedSourceRefs', 'evidenceRefs', 'message', 'outcome', 'semanticGapRefs', 'targetRef' were unexpected)"
+    },
+    {
+      "pointer": "$.validationResults[2].outcome",
+      "keyword": "enum",
+      "diagnostic": "'partial' is not one of ['pass', 'warn', 'fail', 'not-applicable']"
+    },
+    {
+      "pointer": "$.validationResults[2]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('artifactRefs', 'assertionRefs', 'blockerRefs', 'checkRef', 'continuationAction', 'droppedEvidenceRefs', 'droppedSourceRefs', 'evidenceRefs', 'message', 'outcome', 'semanticGapRefs', 'targetRef' were unexpected)"
+    },
+    {
+      "pointer": "$.validationResults[3].outcome",
+      "keyword": "enum",
+      "diagnostic": "'partial' is not one of ['pass', 'warn', 'fail', 'not-applicable']"
+    },
+    {
+      "pointer": "$.validationResults[3]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('artifactRefs', 'assertionRefs', 'blockerRefs', 'checkRef', 'continuationAction', 'droppedEvidenceRefs', 'droppedSourceRefs', 'evidenceRefs', 'message', 'outcome', 'semanticGapRefs', 'targetRef' were unexpected)"
+    },
+    {
+      "pointer": "$.semanticGaps[0].gapKind",
+      "keyword": "enum",
+      "diagnostic": "'blocked-source-import' is not one of ['incomplete-interpretation', 'foreign-category-mismatch', 'ambiguous-relation', 'unmapped-normative-force', 'identity-boundary-uncertain']"
+    },
+    {
+      "pointer": "$.semanticGaps[0].stage",
+      "keyword": "enum",
+      "diagnostic": "'raw-artifact' is not one of ['raw-imported-artifact', 'extracted-descriptive-assertion', 'interpreted-assertion', 'proposed-canonical-change']"
+    },
+    {
+      "pointer": "$.semanticGaps[0]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('affectedObjectRef', 'blocksPromotion', 'declaredAt', 'declaredBy', 'followUp', 'gapKind', 'reason', 'stage' were unexpected)"
+    },
+    {
+      "pointer": "$.semanticGaps[1].gapKind",
+      "keyword": "enum",
+      "diagnostic": "'blocked-source-import' is not one of ['incomplete-interpretation', 'foreign-category-mismatch', 'ambiguous-relation', 'unmapped-normative-force', 'identity-boundary-uncertain']"
+    },
+    {
+      "pointer": "$.semanticGaps[1].stage",
+      "keyword": "enum",
+      "diagnostic": "'raw-artifact' is not one of ['raw-imported-artifact', 'extracted-descriptive-assertion', 'interpreted-assertion', 'proposed-canonical-change']"
+    },
+    {
+      "pointer": "$.semanticGaps[1]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('affectedObjectRef', 'blocksPromotion', 'declaredAt', 'declaredBy', 'followUp', 'gapKind', 'reason', 'stage' were unexpected)"
+    },
+    {
+      "pointer": "$.semanticGaps[2].gapKind",
+      "keyword": "enum",
+      "diagnostic": "'blocked-source-import' is not one of ['incomplete-interpretation', 'foreign-category-mismatch', 'ambiguous-relation', 'unmapped-normative-force', 'identity-boundary-uncertain']"
+    },
+    {
+      "pointer": "$.semanticGaps[2].stage",
+      "keyword": "enum",
+      "diagnostic": "'raw-artifact' is not one of ['raw-imported-artifact', 'extracted-descriptive-assertion', 'interpreted-assertion', 'proposed-canonical-change']"
+    },
+    {
+      "pointer": "$.semanticGaps[2]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('affectedObjectRef', 'blocksPromotion', 'declaredAt', 'declaredBy', 'followUp', 'gapKind', 'reason', 'stage' were unexpected)"
+    },
+    {
+      "pointer": "$.semanticGaps[3].gapKind",
+      "keyword": "enum",
+      "diagnostic": "'blocked-source-import' is not one of ['incomplete-interpretation', 'foreign-category-mismatch', 'ambiguous-relation', 'unmapped-normative-force', 'identity-boundary-uncertain']"
+    },
+    {
+      "pointer": "$.semanticGaps[3].stage",
+      "keyword": "enum",
+      "diagnostic": "'raw-artifact' is not one of ['raw-imported-artifact', 'extracted-descriptive-assertion', 'interpreted-assertion', 'proposed-canonical-change']"
+    },
+    {
+      "pointer": "$.semanticGaps[3]",
+      "keyword": "unevaluatedProperties",
+      "diagnostic": "Unevaluated properties are not allowed ('affectedObjectRef', 'blocksPromotion', 'declaredAt', 'declaredBy', 'followUp', 'gapKind', 'reason', 'stage' were unexpected)"
+    }
+  ],
+  "strictSchemaErrorCount": 32,
+  "developerRegressionObservation": {
+    "sourceHead": "e692054ead0f89055c888b752d81b49edabfa82f",
+    "stage": "explicit-candidate-promotion",
+    "outcome": "refused",
+    "diagnostic": "canonical snapshot schema differs: \"displayName\" is a required property"
+  }
+}

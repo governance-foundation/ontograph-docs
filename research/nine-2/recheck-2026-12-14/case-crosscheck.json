@@ -1,0 +1,162 @@
+{
+  "sourceCommit": "3a545a329983db4540d13645888173e205bd5c1d",
+  "binarySha256": "sha256:33d49e9927fe9b750bc0b6b6c39c63ec84d5fd3ae293f4846c9b34dd93f42369",
+  "archiveSha256": "sha256:12b192c0e4577014eb35298d0419fb3d046b3577f9bf2fe2590db7aeec275de3",
+  "frozenRoundTripContractSha256": "sha256:441948b6b432b59953ba10ea9691aa94bd3b59c22cc91c96464593d1228550d4",
+  "before": {
+    "failed": 2,
+    "passed": 7
+  },
+  "after": {
+    "failed": 0,
+    "passed": 9
+  },
+  "installed": {
+    "passCount": 9,
+    "failCount": 0,
+    "supplementaryPassed": true
+  },
+  "oracle": {
+    "passed": true,
+    "casePassCount": 9,
+    "controlPassCount": 7
+  },
+  "parity": {
+    "fail": 0,
+    "pass": 49,
+    "unpaired": 0
+  },
+  "parityExecutableSha256": "2a04d69518eba4a8d1f7ea8652a06d97ea5b88420e5ec3e6e37df4f2bae91651",
+  "cases": [
+    {
+      "caseRef": "01-endurant-types",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    },
+    {
+      "caseRef": "02-objects-and-parts",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    },
+    {
+      "caseRef": "03-qualities",
+      "before": false,
+      "after": true,
+      "forward": true,
+      "previousFailures": [
+        "N2-UNSUPPORTED-QUALIFIED-LOWER-BOUND"
+      ],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": null,
+        "readmittedDigest": null
+      }
+    },
+    {
+      "caseRef": "04-relators",
+      "before": false,
+      "after": true,
+      "forward": true,
+      "previousFailures": [
+        "N2-UNSUPPORTED-QUALIFIED-LOWER-BOUND"
+      ],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": null,
+        "readmittedDigest": null
+      }
+    },
+    {
+      "caseRef": "05-events",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    },
+    {
+      "caseRef": "06-situations",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    },
+    {
+      "caseRef": "07-higher-order-types",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    },
+    {
+      "caseRef": "invalid-01-endurant-types",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    },
+    {
+      "caseRef": "invalid-07-higher-order-types",
+      "before": true,
+      "after": true,
+      "forward": true,
+      "previousFailures": [],
+      "freshFailures": [],
+      "stable": {
+        "projectionDigest": true,
+        "declaredLosses": true,
+        "candidateDigest": true,
+        "readmittedDigest": true
+      }
+    }
+  ]
+}

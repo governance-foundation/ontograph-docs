@@ -1,0 +1,29 @@
+{
+  "result": "failed",
+  "origin": "live-browser-execution",
+  "checks": {},
+  "failure": "TimeoutError: page.waitForRequest: Timeout 30000ms exceeded while waiting for event \"request\"",
+  "limitations": [
+    "A source SHA echoed by capability metadata is declared metadata; exact clean build custody is retained by the host."
+  ],
+  "browserErrors": [],
+  "testScriptSha256": "49fb8b154f490fe7bddcd40dde7a35b959098aed2c01ad3fc9b607087e5b1fa0",
+  "appBuildIdentity": "525bf427ae697822442c8cfcc10b8ab6bd780414",
+  "builtAssetsSha256": {
+    "assets/dist-B2CmqJ8f.js": "07af1fef4e58739214dbf4656864b12b92d47cf35d2f8f76d6573d2e535e8171",
+    "assets/entry-CfRc6_Jo.js": "c3eacb0c5d5ffa669df9747740359e69309841ff82edbe1723e66e6bd38f7c1c",
+    "assets/index-DHR0ElYF.css": "a6376114c732e9a3c6d128b6f72a8cd07b096db53326dfd097c0362d2bf179d7",
+    "assets/index-DNOz6xOf.js": "b68621a7a8ae0273ebe79ce6d7f83f18dd1c5f78b08bbbd6f0029b58d33616ac",
+    "assets/webgl-device-B4PB2oMx.js": "c9baf4979e38fa1ae0e9475aeb826470a08d8c7a5be7b98de5c29298951898f4",
+    "index.html": "a92392a56f552b8f7e35ff307f85923900928f6ab87d67f84e5cc85aa80d4f92"
+  },
+  "recording": {
+    "file": "page@59b179fa8025d2bc41a6ec6fc50b5038.webm",
+    "origin": "actual-live-browser-journey"
+  },
+  "artifactsSha256": {
+    "page@59b179fa8025d2bc41a6ec6fc50b5038.webm": "be4f2e44aaf8005dbf5913de59f238657a629088afae6349e39ee4f628066f3f",
+    "wire-1.request.json": "3f31ecd53c6f7085f3003c3113204008d863c3de4b0edcae1d5aa39db72ff695",
+    "wire-1.response.json": "8d71752f37e23a85227622101f0a48c5c9aab1b579bc72ecbf8ca6a04a3b6bdd"
+  }
+}

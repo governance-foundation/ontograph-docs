@@ -1,0 +1,288 @@
+{
+  "evidenceClass": "installed-readback",
+  "outcome": "pass",
+  "scenarioSha256": "e6653ef03ab10e51abdf76ba9a99e7d42f3f8ee768a2ba661bb1bd0cd7d43d95",
+  "browser": {
+    "engine": "chromium",
+    "version": "156.0.8078.4",
+    "headless": true
+  },
+  "checks": [
+    "GA-1 six reopened questions and exact records and lineage",
+    "GA-1 unknown remains unknown",
+    "GA-2 exact challenge withheld with and without opt-in",
+    "GA-2 proposed answer requires opt-in and remains unconfirmed",
+    "GA-10 three scoped views match M3 and proposed projections stay behind opt-in",
+    "GA-11 markings validated and unavailable when the installed validator rejects input",
+    "no browser canonical write request"
+  ],
+  "requests": [
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/context",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/snapshot",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/imports/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/snapshot",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/inspect",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/inspect",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/journey",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/journey",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/context",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/traversal",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/traversal",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/context",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/traversal",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/traversal",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/context",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/snapshot",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/imports/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/perspective",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/perspective",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/perspective",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/context",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/snapshot",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/imports/capabilities",
+      "method": "GET",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/inferred",
+      "method": "POST",
+      "sameOrigin": true
+    },
+    {
+      "path": "/console/evidence/inferred",
+      "method": "POST",
+      "sameOrigin": true
+    }
+  ],
+  "observations": [
+    {
+      "endpoint": "journey",
+      "status": 200,
+      "bodySha256": "1fe05442a4f4515c14abc3259ce885cd30b7042da02d95a8230f273718830f82",
+      "requestSha256": "d1cc05e28311cebcc519e369e4cff8b7ad988d557bd4e30ba30f0eca6a2b9ac7"
+    },
+    {
+      "endpoint": "journey",
+      "status": 200,
+      "bodySha256": "dcea9548708da62d8966b678e4a5585e8fee742708c495121b15a1c06347228a",
+      "requestSha256": "0a71810b95cc83ab065c50738d084b22dda150b129e17134fc88de2a8c0ce70b"
+    },
+    {
+      "endpoint": "traversal",
+      "proposed": false,
+      "status": 200,
+      "bodySha256": "bac1a93229acc39504e47d401b8f1cceb88f1e8327f8353d2384a39701901896",
+      "requestSha256": "7f965142f89996ddda80e40810eed06314e1231a199dd083c052a3fdaed01185"
+    },
+    {
+      "endpoint": "traversal",
+      "proposed": true,
+      "status": 200,
+      "bodySha256": "bac1a93229acc39504e47d401b8f1cceb88f1e8327f8353d2384a39701901896",
+      "requestSha256": "2219eda3131dc9ac2a69cb75d4856d90e14ad548d4ec4be64562730e255b9e31"
+    },
+    {
+      "endpoint": "traversal",
+      "proposed": false,
+      "status": 200,
+      "bodySha256": "d4dd0f49f5ab97a5633191da69fc3be8160ffff4e8d350afed3d5af0b19efa22",
+      "requestSha256": "60fdbad0fbb7906ed251b5618b42854955436605c6ad2d5cb17bc19062da7016"
+    },
+    {
+      "endpoint": "traversal",
+      "proposed": true,
+      "status": 200,
+      "bodySha256": "5c4cf2e39550b039f1e4ab14cab9b3249e47b2af3dcf3f8dcf1237e5ba69cf44",
+      "requestSha256": "c8282185749df7b810577bc00c9841b5c0bed98b79746bb5f2d8cb11c94ee7d1"
+    },
+    {
+      "endpoint": "perspective",
+      "viewpoint": "conceptual",
+      "proposed": true,
+      "status": 200,
+      "bodySha256": "5aad59548f60c973cba76303006666741ac417277fbfb140c1a54b37dbc4a2f4",
+      "requestSha256": "033aebd691bc294ddabcd196c0c6c4c0ae693e92cbba5aa663600dbf4a81d86c"
+    },
+    {
+      "endpoint": "perspective",
+      "viewpoint": "organisational",
+      "proposed": true,
+      "status": 200,
+      "bodySha256": "453fe8145cb49d211f7722928fad7b79a39ed5730b4db7e2e8cee7d2d674d4be",
+      "requestSha256": "22c5bcabde8b6e89270d4261178cbf44a50e8c0291175e8fa629d02126a1030c"
+    },
+    {
+      "endpoint": "perspective",
+      "viewpoint": "owl-gufo",
+      "proposed": true,
+      "status": 200,
+      "bodySha256": "fed8084657e2985147a212f407b49fd989b0089c59dda9b97398757564ca4212",
+      "requestSha256": "a6cc6ac0b41dcce08c888b30cae3f06d5d50ced9ec694b6b0ab50108865d6afd"
+    },
+    {
+      "endpoint": "inferred",
+      "status": 200,
+      "bodySha256": "b40a870ffe587f1420a158d7f23bfc200e1e668374c125337ed5f0dec3acf31a",
+      "requestSha256": "c6fa40d69d5c638b83834bdeb60b39e88bcb501f30704b78c3c9a36e9ef9a89c"
+    },
+    {
+      "endpoint": "inferred",
+      "expectedStatus": 422,
+      "status": 422,
+      "bodySha256": "8c98725521b315ddabe407ac78d0e69054ada5a77616e8dd3dfc7cd7e596b4c9",
+      "requestSha256": "c3c8951d80ea8258b04ba698dec4f968aa73901638847d64e2307dfbb1ec5bfb"
+    }
+  ],
+  "pageErrors": [],
+  "accessibility": {
+    "checks": [
+      "named header and live connection status",
+      "keyboard dialog dismissal and focus restoration",
+      "named inspector and exact readonly identity",
+      "desktop and short-mobile header and inspector"
+    ],
+    "layouts": [
+      {
+        "width": 1440,
+        "height": 900,
+        "headerHeight": 56,
+        "selectedCanonicalId": "actor:ga-1-decider"
+      },
+      {
+        "width": 390,
+        "height": 640,
+        "headerHeight": 56,
+        "selectedCanonicalId": "actor:ga-1-decider"
+      }
+    ]
+  }
+}

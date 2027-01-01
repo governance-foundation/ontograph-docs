@@ -1,0 +1,22 @@
+classDiagram
+  class Animal["Animal"]
+  Animal : <<kind>>
+  class AnimalSpecies["AnimalSpecies"]
+  AnimalSpecies : <<type>>
+  AnimalSpecies : +ConservationStatus hasConservationStatus
+  class Lion["Lion"]
+  Lion : <<subkind>>
+  class Hyena["Hyena"]
+  Hyena : <<subkind>>
+  class Elephant["Elephant"]
+  Elephant : <<subkind>>
+  class ConservationStatus["ConservationStatus"]
+  ConservationStatus : <<enumeration>>
+  ConservationStatus : Endangered
+  ConservationStatus : Vulnerable
+  ConservationStatus : LeastConcern
+  Lion --|> Animal
+  Hyena --|> Animal
+  Elephant --|> Animal
+  AnimalSpecies ..> ConservationStatus
+  %% generalization set Animal by species {disjoint, complete}: Lion, Hyena, Elephant specialise Animal (categorizer AnimalSpecies)

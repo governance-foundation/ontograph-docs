@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "ontograph.cartridge.package.v1",
+  "cartridgeId": "cartridge:governance-foundation:m2-model-override",
+  "version": "0.1.0",
+  "kind": "bridge",
+  "title": "M2 decision control",
+  "publisher": "governance-foundation",
+  "license": "CC0-1.0",
+  "sourceRefs": [
+    "readme:README.md"
+  ],
+  "ontographCompatibility": ">=0.4.0 <0.5.0",
+  "baseIri": "https://ontograph.dev/cartridges/m2-model-override#",
+  "models": [],
+  "dependencies": [
+    {
+      "cartridgeId": "cartridge:governance-foundation:business-organisation",
+      "versionReq": "=0.1.0",
+      "exactContentDigest": "sha256:17dfeff2d80bbaca98fe0b068650b2dd7ec2e138faa5439c00a64cd536df9240"
+    }
+  ],
+  "contentDigest": "sha256:6c65ac933503554bf3a5d15d6637109628776735a82ad62216b12d1b90c7735c"
+}

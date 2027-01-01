@@ -1,0 +1,348 @@
+{
+  "cases": [
+    {
+      "caseRef": "bank-account2013",
+      "conversionReport": {
+        "path": "cases/bank-account2013/conversion-report.json",
+        "sha256": "sha256:8e6f6ff23c3f12782fe3a934252e18722fc032873ea8ed2c9620c1f26bfd4dfa"
+      },
+      "convertedModel": {
+        "path": "cases/bank-account2013/model.json",
+        "sha256": "sha256:ea67d796b6abc0661da96749d4069273422b7b37b366daec3127fe9d144b58a9"
+      },
+      "expectations": {
+        "path": "cases/bank-account2013/expectations.v1.json",
+        "sha256": "sha256:13cfd67c2a4c83b7d46970d3f6e9825f89580097e9073a50698ddf2520cad8b0"
+      },
+      "instances": {
+        "path": "cases/bank-account2013/instances.json",
+        "sha256": "sha256:e676cc915bfe5aab9444a58d6e1499631104277bf9e01f0ec1a4e83dd786701f"
+      },
+      "metadata": {
+        "contributors": [],
+        "licence": "https://creativecommons.org/licenses/by/4.0/",
+        "path": ".tmp/catalog/models/bank-account2013/metadata.yaml",
+        "sha256": "sha256:a49d768d800f57238ba689499b9b1d7304861dc2f5554d1054d7a9f25556f876",
+        "title": "Bank Account Ontology"
+      },
+      "oracle": {
+        "path": "cases/bank-account2013/oracle.ttl",
+        "sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/bank-account2013/ontology.json",
+        "sha256": "sha256:cc99e4f09439433c1e4bf1245a97f0d8b50cc23791f4375ef3841ed80d11ce3a"
+      }
+    },
+    {
+      "caseRef": "oliveira2026mortgage",
+      "conversionReport": {
+        "path": "cases/oliveira2026mortgage/conversion-report.json",
+        "sha256": "sha256:105e75ebd1a7cf516958261a675231b9ed68f98b3e96c3b28dae463c86652347"
+      },
+      "convertedModel": {
+        "path": "cases/oliveira2026mortgage/model.json",
+        "sha256": "sha256:813e237c9629b18651e5815d08ac8bbac1d724a1da429a6f9faf9aedf2be2e08"
+      },
+      "expectations": {
+        "path": "cases/oliveira2026mortgage/expectations.v1.json",
+        "sha256": "sha256:352f734508a6d29fa0ab3d28e7ad6b5ee58e702f68aa22606826deec62fab196"
+      },
+      "instances": {
+        "path": "cases/oliveira2026mortgage/instances.json",
+        "sha256": "sha256:10cf0229b54f247932fc58a1e76f3b829c120f80dff1b6012df8bac5f4377553"
+      },
+      "metadata": {
+        "contributors": [
+          "https://dblp.org/pid/212/6684",
+          "https://www.linkedin.com/in/jan-lyckle-bijlsma-9a0644192/",
+          "https://www.linkedin.com/in/wouter-siepman/",
+          "https://dblp.org/pid/393/9493"
+        ],
+        "licence": "https://spdx.org/licenses/Apache-2.0.html",
+        "path": ".tmp/catalog/models/oliveira2026mortgage/metadata.yaml",
+        "sha256": "sha256:cf83e9a9f2c51b6e44f29465aca2ea639919c90fe5c6e801689ab156d5f87b78",
+        "title": "Dutch Mortgage Ontology"
+      },
+      "oracle": {
+        "path": "cases/oliveira2026mortgage/oracle.ttl",
+        "sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/oliveira2026mortgage/ontology.json",
+        "sha256": "sha256:cddbba31f1703294f97d7786be2860dea4ecf197618a64e0f2f61f69a8aca49a"
+      }
+    },
+    {
+      "caseRef": "guarino2018rea",
+      "conversionReport": {
+        "path": "cases/guarino2018rea/conversion-report.json",
+        "sha256": "sha256:21b6775aaf09319955e1d0173045877c482263164a46db6a3a603173b912662f"
+      },
+      "convertedModel": {
+        "path": "cases/guarino2018rea/model.json",
+        "sha256": "sha256:821874b926df4f6a2cdd103faafb9c8b4a4d7cd32454b877e72fa98820827efe"
+      },
+      "expectations": {
+        "path": "cases/guarino2018rea/expectations.v1.json",
+        "sha256": "sha256:115861cecf2b1acb07f5585dd62e6081868f862635ec9e1e427e30de7981fb4a"
+      },
+      "instances": {
+        "path": "cases/guarino2018rea/instances.json",
+        "sha256": "sha256:55606c9a28f2f6d994feb72b65dcc00b45d05f4fcb202eb95fde0f102fbced21"
+      },
+      "metadata": {
+        "contributors": [
+          "https://dblp.org/pid/65/6778",
+          "https://dblp.org/pid/11/78",
+          "https://dblp.org/pid/134/4947"
+        ],
+        "licence": "https://creativecommons.org/licenses/by/4.0/",
+        "path": ".tmp/catalog/models/guarino2018rea/metadata.yaml",
+        "sha256": "sha256:26a1571ed7624081bd2693d141883ea91e028ca6b24c33bb2515f237c50082f0",
+        "title": "Ontological Analysis of REA"
+      },
+      "oracle": {
+        "path": "cases/guarino2018rea/oracle.ttl",
+        "sha256": "sha256:2da4bd6dd21a8a7ff92e339865bcbb4cd37be07cc645a61fa13fd1f96cd568a0"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/guarino2018rea/ontology.json",
+        "sha256": "sha256:43c1ac7f3e52c57406128101af9ffaa69208f81de19b2ed21dc655a2e45f1390"
+      }
+    },
+    {
+      "caseRef": "internship",
+      "conversionReport": {
+        "path": "cases/internship/conversion-report.json",
+        "sha256": "sha256:5d74d136eec3d34a7578e0e9c97400f0649e69f174017ec5dd31d77ab07d98ed"
+      },
+      "convertedModel": {
+        "path": "cases/internship/model.json",
+        "sha256": "sha256:93b53dbdcb07ae9b240615760768d7bf91f0d898b2d7e11ce5c904e8f107d1b1"
+      },
+      "expectations": {
+        "path": "cases/internship/expectations.v1.json",
+        "sha256": "sha256:9fefadc50168ed4b37dbff789060c4dc3e9db979ae8382964bc47f8a46be5283"
+      },
+      "instances": {
+        "path": "cases/internship/instances.json",
+        "sha256": "sha256:37d5d3373a772ec2f4024b5b77172c0783b592de5c541a75b9593dc3e327ee2c"
+      },
+      "metadata": {
+        "contributors": [],
+        "licence": "https://creativecommons.org/licenses/by/4.0",
+        "path": ".tmp/catalog/models/internship/metadata.yaml",
+        "sha256": "sha256:c2135965d1d96a1da0aba9c92e6844532459cda3dcf7fcd340124042fdbd2c76",
+        "title": "Internship Ontology"
+      },
+      "oracle": {
+        "path": "cases/internship/oracle.ttl",
+        "sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/internship/ontology.json",
+        "sha256": "sha256:abdef276a2ee0747d24eba7199be35f37b8fe3c34192b1687a621afa2a2a4b03"
+      }
+    },
+    {
+      "caseRef": "soares2024fair",
+      "conversionReport": {
+        "path": "cases/soares2024fair/conversion-report.json",
+        "sha256": "sha256:348b784d55c1554626af5d3b19ca9214474c78d445d23bee923d234f480bba12"
+      },
+      "convertedModel": {
+        "path": "cases/soares2024fair/model.json",
+        "sha256": "sha256:dcbd506235896b01512f898339912dea10a21864a717291a7fed606e00e21081"
+      },
+      "expectations": {
+        "path": "cases/soares2024fair/expectations.v1.json",
+        "sha256": "sha256:d93ac26331e58e832dba70620d6a54f308b05c9c26e0e800d35aeff14a63d32c"
+      },
+      "instances": {
+        "path": "cases/soares2024fair/instances.json",
+        "sha256": "sha256:3d35875c49dbf2dab5ddb141424bb7ac711b9555a4c0929d4c70d1ea744c5379"
+      },
+      "metadata": {
+        "contributors": [
+          "https://dblp.org/pid/331/1678",
+          "https://dblp.org/pid/p/LuisFerreiraPires",
+          "https://dblp.org/pid/68/84",
+          "https://dblp.org/pid/63/9777",
+          "https://dblp.org/pid/205/0604",
+          "https://dblp.org/pid/15/5508",
+          "https://dblp.org/pid/19/6474",
+          "https://dblp.org/pid/44/1984",
+          "https://dblp.org/pid/331/1865",
+          "https://dblp.org/pid/121/5232",
+          "https://dblp.org/pid/92/5149",
+          "https://dblp.org/pid/77/7381",
+          "https://dblp.org/pid/00/2863",
+          "https://dblp.org/pid/91/10025",
+          "https://dblp.org/pid/181/6647",
+          "https://dblp.org/pid/331/1682",
+          "https://dblp.org/pid/89/2110",
+          "https://dblp.org/pid/92/3940",
+          "https://dblp.org/pid/82/9539"
+        ],
+        "licence": "https://creativecommons.org/licenses/by/4.0/",
+        "path": ".tmp/catalog/models/soares2024fair/metadata.yaml",
+        "sha256": "sha256:eeb3929f53caec63116c0e50bf98075b048d85b01fde96d8207b5e0b29fd34de",
+        "title": "Conceptual Model of a FAIR Metadata Schema"
+      },
+      "oracle": {
+        "path": "cases/soares2024fair/oracle.ttl",
+        "sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/soares2024fair/ontology.json",
+        "sha256": "sha256:c16092c69ae33af17c90375492973bcbe60227e3867cf8bed5215712a446e4f3"
+      }
+    },
+    {
+      "caseRef": "it-infrastructure",
+      "conversionReport": {
+        "path": "cases/it-infrastructure/conversion-report.json",
+        "sha256": "sha256:534dd313c072997dbadf5fc6adc8fadc9b843f113c1385e4a899f2f93057228c"
+      },
+      "convertedModel": {
+        "path": "cases/it-infrastructure/model.json",
+        "sha256": "sha256:65daf9b1f65aa2c7ca42f702a34f5ab33f2812e48fcc0230f2e682983aa837c3"
+      },
+      "expectations": {
+        "path": "cases/it-infrastructure/expectations.v1.json",
+        "sha256": "sha256:cb7f9580c03b4cf523854cd5d93cb5e29c58e197a9823d49e5137c6d643d56cb"
+      },
+      "instances": {
+        "path": "cases/it-infrastructure/instances.json",
+        "sha256": "sha256:3c929a872cf7d9c421ebaa6110690d7e6660b4c417389ef4b2e9b6c31880111d"
+      },
+      "metadata": {
+        "contributors": [],
+        "licence": "https://creativecommons.org/licenses/by/4.0",
+        "path": ".tmp/catalog/models/it-infrastructure/metadata.yaml",
+        "sha256": "sha256:5a0920a2a59d76d8d1a51d9bbd800553fda09fcce4c4d2cbf1cf2e2cd4b510be",
+        "title": "IT Infrastructure Model"
+      },
+      "oracle": {
+        "path": "cases/it-infrastructure/oracle.ttl",
+        "sha256": "sha256:31415720fafc1c1fe09bc54dc7e2330293763cd3fc75c091ee327143fd82b2bc"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/it-infrastructure/ontology.json",
+        "sha256": "sha256:d500d8f8fda625bdb52c54536f97c98ba33eabe0ab64d86aec0a0a0abf418a69"
+      }
+    },
+    {
+      "caseRef": "chartered-service",
+      "conversionReport": {
+        "path": "cases/chartered-service/conversion-report.json",
+        "sha256": "sha256:ffd9c889620c872fb667294517559863f7f30ccc183ade543c4ad828d33bb8a7"
+      },
+      "convertedModel": {
+        "path": "cases/chartered-service/model.json",
+        "sha256": "sha256:2cb1c49ce156e0c455d5dadf86607f66f4a1c89c993310f84f8729cc37cc3fd6"
+      },
+      "expectations": {
+        "path": "cases/chartered-service/expectations.v1.json",
+        "sha256": "sha256:96368246d63f7534f07e888b9e433faa96c69870494ff9597fa23a3e74b4a661"
+      },
+      "instances": {
+        "path": "cases/chartered-service/instances.json",
+        "sha256": "sha256:43a343fea4cb47f1d3f2d7bf0c2ea059e9956c16926d9ba969e81ed22804d43a"
+      },
+      "metadata": {
+        "contributors": [],
+        "licence": "https://creativecommons.org/licenses/by/4.0/",
+        "path": ".tmp/catalog/models/chartered-service/metadata.yaml",
+        "sha256": "sha256:cc281c07a29deccd757680f4c6fa242775c3f6e8f463364ed16e3514af777e80",
+        "title": "Chartered Service Ontology"
+      },
+      "oracle": {
+        "path": "cases/chartered-service/oracle.ttl",
+        "sha256": "sha256:e54420d02d9438791c7fc23338a060a580b693b2d62e476b1df70cfd48843f4b"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/chartered-service/ontology.json",
+        "sha256": "sha256:4fe604244d56a575ace6c6d02c7a911789b9655ab8819bea363a7414a424b758"
+      }
+    },
+    {
+      "caseRef": "social-contract",
+      "conversionReport": {
+        "path": "cases/social-contract/conversion-report.json",
+        "sha256": "sha256:6604cfd8a2fd4d1fc2b1c34fbd90739770c19084a32ad78e928eb214a11fe7f9"
+      },
+      "convertedModel": {
+        "path": "cases/social-contract/model.json",
+        "sha256": "sha256:34598cce321004fd6d76999b1e247c614f62d611b78feef8b4a6b2da4f341da4"
+      },
+      "expectations": {
+        "path": "cases/social-contract/expectations.v1.json",
+        "sha256": "sha256:f5cfa0fdbfc97b8171ae7b67a18b2c6337735f01f2267ceb10e71addf23c09c1"
+      },
+      "instances": {
+        "path": "cases/social-contract/instances.json",
+        "sha256": "sha256:4b46ee0a411d7fc44a227b585550526858c2c1703cbfb3be88a875f8cb6be0ea"
+      },
+      "metadata": {
+        "contributors": [],
+        "licence": "https://creativecommons.org/licenses/by/4.0/",
+        "path": ".tmp/catalog/models/social-contract/metadata.yaml",
+        "sha256": "sha256:f274c9962913e66896a85b3a65b4d0b78ad2d6817b59e0d2a25256477990b199",
+        "title": "Social Contract Model"
+      },
+      "oracle": {
+        "path": "cases/social-contract/oracle.ttl",
+        "sha256": "sha256:f80e6fbfd4000d3ea329d60f69fcf274e7929d3288be2e0bf733d2df464c9167"
+      },
+      "source": {
+        "path": ".tmp/catalog/models/social-contract/ontology.json",
+        "sha256": "sha256:6ea74c5c53c84751e6226bc3e4940e467eb9d5c1f03c6a6e5d990eab327f8adb"
+      }
+    }
+  ],
+  "catalog": {
+    "commit": "5a11a84e2fcd2b45c87e7b77bd68ec6cd256b8da",
+    "repository": "https://github.com/OntoUML/ontouml-models"
+  },
+  "freezeDigest": "sha256:d280c3e7c420a626f3bbebef2cca1a56a541916271b4412fba0b882aff06a614",
+  "issue": 3813,
+  "pins": {
+    "gufo": {
+      "commit": "f4122544133544eb4c6c467ba316302ab20b754a",
+      "gufoshapes": {
+        "path": "examples/common/gufoshapes.ttl",
+        "sha256": "sha256:84b56419cca76dd6b91ff368061706915f73ff75726b0f2a20a48a9d7b100033"
+      },
+      "ontology": {
+        "path": "gufo.ttl",
+        "sha256": "sha256:0eb67c085a9ebf3bd559b1f19ca32cc9be1f4fd2d7f604eb7dfd92843f8dcc66"
+      },
+      "repository": "https://github.com/nemo-ufes/gufo"
+    },
+    "jena": "6.2.0",
+    "pellet": "0.51",
+    "pyshacl": "0.40.2",
+    "rdflib": "7.6.0"
+  },
+  "profile": {
+    "path": "specs/ontouml/nine-1-profile.v2.json",
+    "sha256": "sha256:840ee11638edc1328d8930bced3477c1f840129b7ca930d1fddd2bc10e94a37b"
+  },
+  "schemaVersion": "ontograph.held-out-1.freeze.v2",
+  "scripts": {
+    "converter": {
+      "path": "scripts/convert_ontouml_catalog.py",
+      "sha256": "sha256:808d97b872608057c171898f26b09be94bd01ae15d23b827207136f396e5c6d7"
+    },
+    "oracle": {
+      "path": "scripts/oracle_gufo_examples_ontouml.py",
+      "sha256": "sha256:2c99089c3ba268ef6208ab9360a27d264a92a8070c3eab989d19c80d1688c5f6"
+    },
+    "runner": {
+      "path": "scripts/run_held_out_1_v2.py",
+      "sha256": "sha256:521b99ffb0818ee188a3e4af93d6f6b0559dcf7ff32728182030da1a141387e2"
+    }
+  }
+}
